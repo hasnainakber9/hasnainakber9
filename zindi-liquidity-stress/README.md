@@ -1,7 +1,7 @@
 # Liquidity Stress Prediction (Zindi, 2026)
 
 The task is to predict the probability that a mobile money customer experiences liquidity stress in the next 30 days.
-The score is 60% log loss and 40% ROC-AUC.
+The score is 60% log loss and 40% ROC-AUC. Fitting published leaderboard rows gives the exact formula: **score = 0.6 + 0.4·AUC − 1.0083·log loss** (max error 1e-9). Per unit, log loss matters about 2.5× as much as AUC.
 
 ## Result (5-fold customer-grouped CV, 3 repeats)
 
@@ -15,6 +15,8 @@ The score is 60% log loss and 40% ROC-AUC.
 | CatBoost depth-2, all window features | 0.2309 | 0.9201 |
 | **blend (weights fit on held-out customers)** | **0.2287** | **0.9217** |
 
+On the leaderboard formula the blend's CV is about 0.738. The first submission scored **0.7423** on the public leaderboard.
+
 Prior-only log loss is 0.4227 (15% positive rate).
 
 ## What drives the target
@@ -27,6 +29,14 @@ Prior-only log loss is 0.4227 (15% positive rate).
   4. Withdrawal and bill-payment trends. These matter only at extreme spikes, such as a type that was zero in m4–m6.
   5. 90-day activity rate, balance volatility, and segment.
 - **Additive structure:** decision stumps (depth 1) match or beat deeper trees, so the signal is additive. Deeper models and the 700+ "kitchen sink" features overfit slightly. The final models are therefore low-variance additive learners.
+
+## Checked and ruled out
+
+- **Train/test shift:** none. An adversarial classifier scores AUC 0.499.
+- **Customer-level carry-over:** none. Residual correlation between a customer's snapshots is −0.006, and positives per customer match independent outcomes. Past labels don't help.
+- **Shifted snapshot windows:** none. Snapshots are not month-shifted copies of each other.
+- **Alternative signal definitions:** other balance windows, inflow and outflow mixes, and volume-based or 6-month ratios all score worse than the current ones.
+- **Denser GAM knots, extra ratio features, pairwise interactions:** each changes CV by under 0.001, which is within noise.
 
 ## Reproduce
 

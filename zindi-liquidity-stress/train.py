@@ -36,11 +36,13 @@ KNOT_Q = np.r_[0.001, 0.005, 0.01, 0.02, np.arange(0.05, 0.951, 0.05), 0.97, 0.9
 
 def score(y, p):
     p = np.clip(p, 1e-6, 1 - 1e-6)
-    return {"logloss": float(log_loss(y, p)), "auc": float(roc_auc_score(y, p))}
+    ll, auc = float(log_loss(y, p)), float(roc_auc_score(y, p))
+    # Zindi leaderboard score, recovered exactly from published leaderboard rows
+    return {"logloss": ll, "auc": auc, "zindi": 0.6 + 0.4 * auc - 1.0083 * ll}
 
 
 def fmt(s):
-    return f"LL {s['logloss']:.5f} | AUC {s['auc']:.5f}"
+    return f"LL {s['logloss']:.5f} | AUC {s['auc']:.5f} | zindi {s['zindi']:.5f}"
 
 
 # ----------------------------------------------------------------- models
