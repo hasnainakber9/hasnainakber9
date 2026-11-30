@@ -35,13 +35,15 @@ bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene
 bpy.ops.import_scene.gltf(filepath=a.glb)
 objs = [o for o in sc.objects if o.type in ("MESH", "CURVE")]
+
+
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import detail
 bpy.context.view_layer.update()
 _mn = min((o.matrix_world @ __import__("mathutils").Vector(c)).z for o in objs for c in o.bound_box)
 _mx = max((o.matrix_world @ __import__("mathutils").Vector(c)).z for o in objs for c in o.bound_box)
 if a.preset in detail.DETAILERS and not a.no_detail:
-    detail.DETAILERS[a.preset](_mx - _mn)
+    detail.DETAILERS[a.preset](_mx - _mn, PRESETS[a.preset]["height"])
 
 # ------------------------------------------------------------------ real size, centred, standing on z = 0
 def bbox():

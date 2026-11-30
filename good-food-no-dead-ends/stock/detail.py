@@ -119,9 +119,10 @@ def objects_with(mat_name):
     return [o for o in bpy.context.scene.objects if o.type == "MESH" and any(s.material and s.material.name == mat_name for s in o.material_slots)]
 
 # ------------------------------------------------------------------ the mosquito
-def mosquito(model_size):
-    """model_size: the model's height in its own (glTF) units, so detail scales with it."""
-    S = model_size
+def mosquito(model_size, real_height=0.006):
+    """model_size: the model's height in its own (glTF) units, so detail scales with it. Hair radius is in world
+    units (Blender does not scale it with the object), so it is set from the subject's real height."""
+    S = model_size; RH = real_height
     def mat(n): return bpy.data.materials.get(n)
     legs, abdomen, thorax, head, eyes, facets = "Material_12", "Material_1", "Material_0", "Material_2", "Material_3", "Material_4"
     # scales on the legs and abdomen: tiny overlapping plates (voronoi relief) with a faint thin-film sheen
@@ -141,16 +142,16 @@ def mosquito(model_size):
     gold = hair_material("setae_gold", (0.35, 0.24, 0.12), melanin=(0.45, 0.75), rough=0.32)
     pale = hair_material("setae_pale", (0.55, 0.45, 0.32), melanin=(0.3, 0.55), rough=0.34)
     for i, o in enumerate(objects_with(legs)):
-        add_hair(o, dark, 2600, S * 0.016, S * 0.0009, normal=0.35, rand=0.35, seed=10 + i)
+        add_hair(o, dark, 2600, S * 0.016, RH * 0.00035, normal=0.35, rand=0.35, seed=10 + i)
     for i, o in enumerate(objects_with(thorax)):
-        add_hair(o, gold, 5000, S * 0.028, S * 0.0008, normal=0.8, rand=0.45, seed=30 + i)
+        add_hair(o, gold, 5000, S * 0.028, RH * 0.0003, normal=0.8, rand=0.45, seed=30 + i)
     for i, o in enumerate(objects_with(abdomen)):
-        add_hair(o, pale, 4200, S * 0.022, S * 0.0007, normal=0.55, rand=0.5, seed=50 + i)
+        add_hair(o, pale, 4200, S * 0.022, RH * 0.00028, normal=0.55, rand=0.5, seed=50 + i)
     for i, o in enumerate(objects_with(head)):
-        add_hair(o, dark, 900, S * 0.012, S * 0.0006, normal=0.7, rand=0.3, seed=70 + i)
+        add_hair(o, dark, 900, S * 0.012, RH * 0.00022, normal=0.7, rand=0.3, seed=70 + i)
 
 # ------------------------------------------------------------------ the tortoise
-def tortoise(model_size):
+def tortoise(model_size, real_height=0.3):
     S = model_size
     tex = [m for m in bpy.data.materials if m.node_tree and bsdf_of(m) and bsdf_of(m).inputs["Base Color"].is_linked]
     shell = skin = None; best = -1
