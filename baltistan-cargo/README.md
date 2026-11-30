@@ -11,6 +11,8 @@ A WhatsApp-first booking tool for a small freight consolidator on the Rawalpindi
 
 The WhatsApp message is the booking record. The operator board reads it back, so nothing is retyped.
 
+The customer page has an English/Urdu switch. Share `https://baltistan-cargo.vercel.app/?lang=ur` to open it in Urdu. The WhatsApp message stays in English either way so the board can read it; customers can still type names and goods in Urdu. The operator board is English only.
+
 ## Set it up
 
 1. Put your business WhatsApp number in `config.js` (`whatsappNumber`, digits only, e.g. `923001234567`).

@@ -43,9 +43,18 @@ a { color: var(--brand); }
 header.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px; max-width: 1040px; margin: 0 auto; }
 .logo { font-weight: 700; letter-spacing: 0.01em; color: var(--ink); text-decoration: none; }
 .logo span { color: var(--accent); }
+.top-right { display: flex; align-items: center; gap: 12px; }
+.lang-toggle { min-height: 36px; padding: 4px 12px; font-weight: 700; }
+.lang-toggle:lang(ur) { font-family: "Noto Nastaliq Urdu", serif; line-height: 1.6; }
+/* Urdu: Nastaliq script needs a lot more line height than Latin text. */
+html:lang(ur) body, html:lang(ur) input, html:lang(ur) button, html:lang(ur) textarea { font-family: "Noto Nastaliq Urdu", system-ui, serif; }
+html:lang(ur) body { line-height: 2.1; }
+html:lang(ur) h1 { line-height: 1.9; font-size: 1.5rem; }
+html:lang(ur) h2, html:lang(ur) label, html:lang(ur) .quote dl { line-height: 2; }
+html:lang(ur) .logo, html:lang(ur) input[type="number"], html:lang(ur) input[type="tel"] { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
 
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; margin-bottom: 16px; }
-.notice { border-left: 4px solid var(--accent); }
+.notice { border-inline-start: 4px solid var(--accent); }
 
 label { display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: 4px; }
 input, select, textarea, button { font: inherit; color: inherit; }
@@ -77,10 +86,10 @@ button, .btn { cursor: pointer; border: 1px solid var(--line); background: var(-
 
 .quote dl { margin: 0; display: grid; grid-template-columns: 1fr auto; gap: 6px 16px; }
 .quote dt { color: var(--muted); }
-.quote dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
+.quote dd { margin: 0; text-align: end; font-variant-numeric: tabular-nums; }
 .quote .total { font-weight: 700; font-size: 1.25rem; color: var(--ink); border-top: 1px solid var(--line); padding-top: 8px; margin-top: 4px; }
 
-ol.steps { padding-left: 20px; margin: 0; }
+ol.steps { padding-inline-start: 20px; margin: 0; }
 ol.steps li { margin-bottom: 6px; }
 
 /* Operator board */

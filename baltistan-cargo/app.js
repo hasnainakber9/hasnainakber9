@@ -1,11 +1,41 @@
 (function () {
   const { rates, whatsappNumber, brand } = window.BC_CONFIG;
+  const I = window.BC_I18N;
+  const LANG_KEY = "bc-lang";
   const form = document.getElementById("booking");
   const $ = (id) => document.getElementById(id);
 
-  $("pickupFee").textContent = BC.rs(rates.doorPickup);
-  $("deliveryFee").textContent = BC.rs(rates.doorDelivery);
-  $("codNote").textContent = `We collect the cash and send it to you. Fee: ${rates.codPct * 100}% of the amount, minimum ${BC.rs(rates.codMin)}.`;
+  let saved = null;
+  try { saved = localStorage.getItem(LANG_KEY); } catch {}
+  let lang = I.pickLang(location.search, saved, navigator.language);
+
+  const t = (key, vars) => I.t(lang, key, vars);
+  const money = (n) => I.money(lang, n);
+
+  function applyLang() {
+    const html = document.documentElement;
+    html.lang = lang;
+    html.dir = lang === "ur" ? "rtl" : "ltr";
+    document.title = t("pageTitle");
+    document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
+    document.querySelectorAll("[data-i18n-ph]").forEach((el) => { el.placeholder = t(el.dataset.i18nPh); });
+    document.querySelectorAll("[data-i18n-aria]").forEach((el) => { el.setAttribute("aria-label", t(el.dataset.i18nAria)); });
+    $("pickupText").textContent = t("pickup", { fee: money(rates.doorPickup) });
+    $("deliveryText").textContent = t("delivery", { fee: money(rates.doorDelivery) });
+    $("codNote").textContent = t("codNote", { pct: rates.codPct * 100, min: money(rates.codMin) });
+    const toggle = $("langToggle");
+    toggle.textContent = t("switchTo");
+    toggle.lang = lang === "ur" ? "en" : "ur";
+    toggle.setAttribute("aria-label", t("switchLabel"));
+    $("error").hidden = true;
+    render();
+  }
+
+  $("langToggle").addEventListener("click", () => {
+    lang = lang === "ur" ? "en" : "ur";
+    try { localStorage.setItem(LANG_KEY, lang); } catch {}
+    applyLang();
+  });
 
   function read() {
     const d = new FormData(form);
@@ -39,25 +69,25 @@
       dl.append(dt, dd);
     };
     if (!q.kg) {
-      line("Enter the weight to see your price", "");
+      line(t("enterWeight"), "");
       return q;
     }
     const atMin = q.freight === rates.minCharge && q.kg * rates.perKg[input.dir] < rates.minCharge;
-    line(atMin ? "Freight (minimum charge)" : `Freight: ${q.kg} kg × ${BC.rs(rates.perKg[input.dir])}`, BC.rs(q.freight));
-    if (q.pickup) line("Pickup from your address", BC.rs(q.pickup));
-    if (q.delivery) line("Delivery to the door", BC.rs(q.delivery));
-    if (q.codFee) line(`Cash collection fee on ${BC.rs(q.cod)}`, BC.rs(q.codFee));
-    line("Total", BC.rs(q.total), "total");
+    line(atMin ? t("freightMin") : t("freight", { kg: q.kg, rate: money(rates.perKg[input.dir]) }), money(q.freight));
+    if (q.pickup) line(t("pickupLine"), money(q.pickup));
+    if (q.delivery) line(t("deliveryLine"), money(q.delivery));
+    if (q.codFee) line(t("codLine", { cod: money(q.cod) }), money(q.codFee));
+    line(t("total"), money(q.total), "total");
     return q;
   }
 
   function validate(input, q) {
-    if (!q.kg) return ["Enter the weight in kg.", "kg"];
-    if (!input.goods) return ["Tell us what the goods are.", "goods"];
-    if (input.pickup && !input.pickupAddress) return ["Enter the pickup address.", "pickupAddress"];
-    if (input.delivery && !input.deliveryAddress) return ["Enter the delivery address.", "deliveryAddress"];
-    if (!input.name) return ["Enter your name.", "name"];
-    if (!BC.normalizePhone(input.phone)) return ["Enter a valid mobile number, like 0300 1234567.", "phone"];
+    if (!q.kg) return ["errKg", "kg"];
+    if (!input.goods) return ["errGoods", "goods"];
+    if (input.pickup && !input.pickupAddress) return ["errPickup", "pickupAddress"];
+    if (input.delivery && !input.deliveryAddress) return ["errDelivery", "deliveryAddress"];
+    if (!input.name) return ["errName", "name"];
+    if (!BC.normalizePhone(input.phone)) return ["errPhone", "phone"];
     return null;
   }
 
@@ -72,15 +102,16 @@
     const q = render();
     const problem = validate(input, q);
     if (problem) {
-      $("error").textContent = problem[0];
+      $("error").textContent = t(problem[0]);
       $("error").hidden = false;
       $(problem[1]).focus();
       return;
     }
+    // The message stays in English so the operator board can parse it, whatever language the page is in.
     const message = BC.buildMessage({ ...input, kg: q.kg, cod: q.cod, total: q.total, brand, ref: BC.makeRef(input.dir) });
     const url = `https://wa.me/${whatsappNumber || ""}?text=${encodeURIComponent(message)}`;
     window.open(url, "_blank", "noopener");
   });
 
-  render();
+  applyLang();
 })();
