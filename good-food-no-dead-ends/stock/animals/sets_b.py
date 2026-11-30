@@ -175,3 +175,26 @@ def plumage_fuzz(ob, col, n, length, radius, flow=(0, 1, -0.6), lift=0.18, seed=
     rng = np.random.default_rng(seed); L = length * (0.6 + 0.8 * rng.random(len(P)))
     m = kit.hair_mat(name + "_mat", rough=0.35, radial=0.4)
     return kit.strands(name, P - Nn * radius, d, L, radius, m, c * 0.9, segs=3, droop=0.05, tip=0.2)
+
+def ice_ridges(seed=3, n=7, near=70.0, far=260.0, cliff=900.0):
+    """Distant pressure ridges (jumbled tilted ice blocks under snow) and a faint far ice-shelf cliff."""
+    rng = np.random.default_rng(seed)
+    ice = kit.plain("ice", (0.55, 0.72, 0.85), rough=0.25, sss=0.0)
+    snow = bpy.data.materials.get("snow") or snow_material()
+    for i in range(n):
+        r = near + (far - near) * rng.random(); a = (i + rng.random() * 0.6) / n * 2 * math.pi
+        cx, cy = r * math.cos(a), r * math.sin(a); L = 15 + 30 * rng.random(); ang = a + math.pi / 2 + rng.normal() * 0.4
+        B = kit.Body()
+        for k in range(int(L / 2.5)):
+            u = (k / max(1, int(L / 2.5) - 1) - 0.5) * L
+            c = (cx + u * math.cos(ang) + rng.normal() * 1.2, cy + u * math.sin(ang) + rng.normal() * 1.2, 0.0)
+            h = (1.0 + 2.5 * rng.random()) * (1 - abs(u) / L * 1.2)
+            B.add(kit.box(c, (1.0 + rng.random(), 0.5 + rng.random(), max(0.4, h)), rot=(rng.normal() * 25, rng.normal() * 25, rng.random() * 180), round_=0.15), "ice", 0.4)
+        ob, V, Nn = kit.mesh(f"ridge{i}", B, voxel=0.25, smooth=2)
+        ob.data.materials.append(snow); ob.data.materials.append(ice)
+        # bare blue ice on steep faces, snow on top
+        for poly in ob.data.polygons:
+            poly.material_index = 1 if poly.normal.z < 0.35 else 0
+    bpy.ops.mesh.primitive_cube_add(size=1, location=(cliff * 0.6, cliff * 0.8, 12)); c = bpy.context.object; c.name = "ice_shelf"
+    c.scale = (2600, 60, 30); c.rotation_euler = (0, 0, math.atan2(0.8, 0.6) + math.pi / 2)
+    c.data.materials.append(snow)
