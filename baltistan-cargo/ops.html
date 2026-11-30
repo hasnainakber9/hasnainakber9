@@ -38,7 +38,8 @@
             <div class="field"><label for="b-kg">Weight in kg</label><input id="b-kg" name="kg" type="number" min="0" step="any" required></div>
           </div>
           <div class="row">
-            <div class="field"><label for="b-name">Customer name</label><input id="b-name" name="name" type="text" required></div>
+            <div class="field"><label for="b-business">Business name</label><input id="b-business" name="business" type="text"></div>
+            <div class="field"><label for="b-name">Contact name</label><input id="b-name" name="name" type="text" required></div>
             <div class="field"><label for="b-phone">Phone</label><input id="b-phone" name="phone" type="tel"></div>
             <div class="field"><label for="b-goods">Goods</label><input id="b-goods" name="goods" type="text"></div>
           </div>
@@ -84,6 +85,11 @@
       <div class="field" style="max-width:220px"><label for="month">Month</label><input id="month" type="month"></div>
       <div class="stats" id="moneyStats"></div>
       <div class="card small" id="moneyNote"></div>
+      <div class="card">
+        <h2>Customers this month</h2>
+        <p class="muted small">Grouped by business name, or by contact name and phone. Use this to spot regulars and chase unpaid freight.</p>
+        <div class="table-wrap" id="customerTable"></div>
+      </div>
     </section>
 
     <section id="tab-settings" hidden>

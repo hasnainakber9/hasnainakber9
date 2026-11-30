@@ -27,6 +27,7 @@
     toggle.textContent = t("switchTo");
     toggle.lang = lang === "ur" ? "en" : "ur";
     toggle.setAttribute("aria-label", t("switchLabel"));
+    $("bizRate").href = `https://wa.me/${whatsappNumber || ""}?text=${encodeURIComponent(t("bizRateMsg"))}`;
     $("error").hidden = true;
     render();
   }
@@ -48,6 +49,7 @@
       delivery: d.has("delivery"),
       deliveryAddress: String(d.get("deliveryAddress") || "").trim(),
       cod: d.get("cod"),
+      business: String(d.get("business") || "").trim(),
       name: String(d.get("name") || "").trim(),
       phone: String(d.get("phone") || "").trim(),
       receiverName: String(d.get("receiverName") || "").trim(),

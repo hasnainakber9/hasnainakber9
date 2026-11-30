@@ -90,6 +90,14 @@ button, .btn { cursor: pointer; border: 1px solid var(--line); background: var(-
 .quote .total { font-weight: 700; font-size: 1.25rem; color: var(--ink); border-top: 1px solid var(--line); padding-top: 8px; margin-top: 4px; }
 
 ol.steps { padding-inline-start: 20px; margin: 0; }
+ul.ticks { list-style: none; padding: 0; margin: 0 0 12px; }
+ul.ticks li { padding-inline-start: 24px; position: relative; margin-bottom: 6px; }
+ul.ticks li::before { content: "✓"; position: absolute; inset-inline-start: 0; color: var(--good); font-weight: 700; }
+.biz { border-inline-start: 4px solid var(--brand); }
+table.cust { width: 100%; border-collapse: collapse; font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+table.cust th, table.cust td { padding: 8px 6px; border-bottom: 1px solid var(--line); text-align: end; white-space: nowrap; }
+table.cust th:first-child, table.cust td:first-child { text-align: start; white-space: normal; }
+.table-wrap { overflow-x: auto; }
 ol.steps li { margin-bottom: 6px; }
 
 /* Operator board */

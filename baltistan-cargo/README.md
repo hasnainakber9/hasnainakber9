@@ -2,6 +2,8 @@
 
 A WhatsApp-first booking tool for a small freight consolidator on the Rawalpindi ⇄ Skardu lane. Static files, no backend, no build step.
 
+It is aimed at small and medium businesses: shops restocking from Rawalpindi, sellers sending stock down-country, and online sellers shipping to Skardu. Customers can give a business name, ask for a business rate on WhatsApp, and the operator board totals each customer's bookings, kg, unpaid freight and cash to send on, per month.
+
 ## What is in it
 
 | Page | Who uses it | What it does |
