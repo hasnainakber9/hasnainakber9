@@ -1,93 +1,100 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Baltistan Cargo: Rawalpindi ⇄ Skardu</title>
   <meta name="description" content="Send goods between Rawalpindi and Skardu. Get a price now and book on WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="top">
     <a class="logo" href="./">Baltistan<span>Cargo</span></a>
-    <span class="muted small">Rawalpindi ⇄ Skardu</span>
+    <span class="top-right">
+      <span class="muted small" data-i18n="lane">Rawalpindi ⇄ Skardu</span>
+      <button type="button" id="langToggle" class="lang-toggle"></button>
+    </span>
   </header>
 
   <main>
-    <h1>Send goods between Rawalpindi and Skardu</h1>
-    <p class="muted">Get your price now, then book on WhatsApp. We collect, load on the next truck and hand over at the other end.</p>
+    <h1 data-i18n="title">Send goods between Rawalpindi and Skardu</h1>
+    <p class="muted" data-i18n="intro">Get your price now, then book on WhatsApp. We collect, load on the next truck and hand over at the other end.</p>
 
     <form id="booking" class="card" novalidate>
-      <h2>1. What are you sending?</h2>
+      <h2 data-i18n="step1">1. What are you sending?</h2>
       <div class="field">
-        <div class="seg" role="radiogroup" aria-label="Route">
-          <label><input type="radio" name="dir" value="up" checked><span>Rawalpindi → Skardu</span></label>
-          <label><input type="radio" name="dir" value="down"><span>Skardu → Rawalpindi</span></label>
+        <div class="seg" role="radiogroup" aria-label="Route" data-i18n-aria="routeLabel">
+          <label><input type="radio" name="dir" value="up" checked><span data-i18n="up">Rawalpindi → Skardu</span></label>
+          <label><input type="radio" name="dir" value="down"><span data-i18n="down">Skardu → Rawalpindi</span></label>
         </div>
       </div>
       <div class="row">
         <div class="field">
-          <label for="kg">Weight in kg</label>
-          <input id="kg" name="kg" type="number" inputmode="decimal" min="1" step="any" placeholder="e.g. 50" required>
+          <label for="kg" data-i18n="kg">Weight in kg</label>
+          <input id="kg" name="kg" type="number" inputmode="decimal" min="1" step="any" placeholder="e.g. 50" data-i18n-ph="kgPh" required>
         </div>
         <div class="field">
-          <label for="goods">Goods</label>
-          <input id="goods" name="goods" type="text" placeholder="e.g. 4 cartons dried apricots" required>
+          <label for="goods" data-i18n="goods">Goods</label>
+          <input id="goods" name="goods" type="text" placeholder="e.g. 4 cartons dried apricots" data-i18n-ph="goodsPh" required>
         </div>
       </div>
-      <label class="check"><input type="checkbox" name="pickup" id="pickup"> <span>Collect from my address (<span id="pickupFee"></span>)</span></label>
+      <label class="check"><input type="checkbox" name="pickup" id="pickup"> <span id="pickupText"></span></label>
       <div class="field" id="pickupAddressField" hidden>
-        <label for="pickupAddress">Pickup address</label>
+        <label for="pickupAddress" data-i18n="pickupAddress">Pickup address</label>
         <input id="pickupAddress" name="pickupAddress" type="text">
       </div>
-      <label class="check"><input type="checkbox" name="delivery" id="delivery"> <span>Deliver to the receiver's door (<span id="deliveryFee"></span>)</span></label>
+      <label class="check"><input type="checkbox" name="delivery" id="delivery"> <span id="deliveryText"></span></label>
       <div class="field" id="deliveryAddressField" hidden>
-        <label for="deliveryAddress">Delivery address</label>
+        <label for="deliveryAddress" data-i18n="deliveryAddress">Delivery address</label>
         <input id="deliveryAddress" name="deliveryAddress" type="text">
       </div>
       <div class="field">
-        <label for="cod">Cash to collect from the receiver, in Rs (optional)</label>
+        <label for="cod" data-i18n="cod">Cash to collect from the receiver, in Rs (optional)</label>
         <input id="cod" name="cod" type="number" inputmode="numeric" min="0" step="any" placeholder="0">
         <p class="muted small" id="codNote"></p>
       </div>
 
-      <h2>2. Your details</h2>
+      <h2 data-i18n="step2">2. Your details</h2>
       <div class="row">
         <div class="field">
-          <label for="name">Your name</label>
+          <label for="name" data-i18n="name">Your name</label>
           <input id="name" name="name" type="text" autocomplete="name" required>
         </div>
         <div class="field">
-          <label for="phone">Mobile number</label>
-          <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="03xx xxxxxxx" required>
+          <label for="phone" data-i18n="phone">Mobile number</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="03xx xxxxxxx" dir="ltr" required>
         </div>
       </div>
 
       <div class="quote" aria-live="polite">
-        <h2>Your price</h2>
+        <h2 data-i18n="price">Your price</h2>
         <dl id="quote"></dl>
       </div>
       <p class="small" id="error" role="alert" style="color:var(--bad)" hidden></p>
-      <button class="primary block" type="submit">Book on WhatsApp</button>
-      <p class="muted small" style="margin:8px 0 0">This opens WhatsApp with your booking written out. Press send to confirm.</p>
+      <button class="primary block" type="submit" data-i18n="book">Book on WhatsApp</button>
+      <p class="muted small" style="margin:8px 0 0" data-i18n="bookNote">This opens WhatsApp with your booking written out. Press send to confirm.</p>
     </form>
 
     <section class="card">
-      <h2>How it works</h2>
+      <h2 data-i18n="how">How it works</h2>
       <ol class="steps">
-        <li>Send the booking on WhatsApp. We reply with the drop-off point or pickup time.</li>
-        <li>We weigh the goods at handover. The final price uses the weighed kg.</li>
-        <li>You get a WhatsApp update when the truck leaves and when the goods arrive.</li>
+        <li data-i18n="how1">Send the booking on WhatsApp. We reply with the drop-off point or pickup time.</li>
+        <li data-i18n="how2">We weigh the goods at handover. The final price uses the weighed kg.</li>
+        <li data-i18n="how3">You get a WhatsApp update when the truck leaves and when the goods arrive.</li>
       </ol>
     </section>
 
     <section class="card notice small">
-      <b>Good to know.</b> The Skardu road closes at times for landslides and floods. When it does, goods wait safely and we message you with the new date. We do not carry fuel, weapons, live animals or anything illegal.
+      <b data-i18n="noticeTitle">Good to know.</b> <span data-i18n="notice">The Skardu road closes at times for landslides and floods. When it does, goods wait safely and we message you with the new date. We do not carry fuel, weapons, live animals or anything illegal.</span>
     </section>
   </main>
 
   <script src="config.js"></script>
   <script src="core.js"></script>
+  <script src="i18n.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
