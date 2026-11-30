@@ -85,7 +85,7 @@ def build(preview=False):
     kit.strands("spines", P - Nn * 0.001, d, ln, 0.00016, spine_mat(), tint, segs=5, tip=0.12, radius_root=0.00055, curl=curl)
 
     # ---------------------------------------------------------------- fur on face, flanks, belly, legs
-    nf = 12000 if preview else 40000
+    nf = 12000 if preview else 28000
     P2, N2, _ = kit.surface_samples(ob, nf, seed=4, mask=lambda P, N: (1 - spiny(P)) * (P[:, 2] > 0.006) * (P[:, 1] > -0.104))
     snout = np.clip(1 - np.linalg.norm(P2 - np.array((0, -0.104, 0.032)), axis=1) / 0.045, 0, 1)
     flow2 = np.c_[np.zeros(len(P2)), np.ones(len(P2)), -0.5 * np.ones(len(P2))]; flow2 /= np.linalg.norm(flow2, axis=1)[:, None]
@@ -106,7 +106,7 @@ def build(preview=False):
     # ---------------------------------------------------------------- autumn forest floor, low warm sun
     H = 0.11
     gr, h = sets_a.ground(H, extent=30, relief=0.3)
-    sets_a.leaves(H, 380 if preview else 700, 0.0, 6.5, size=(0.4, 0.85), hfn=h, avoid=(0, 0.01, 0.045, 0.085), seed=7, curl=0.22, palette=[tuple(0.6 * np.array(c)) for c in sets_a.AUTUMN])
+    sets_a.leaves(H, 380 if preview else 560, 0.0, 6.5, size=(0.4, 0.85), hfn=h, avoid=(0, 0.01, 0.045, 0.085), seed=7, curl=0.22, palette=[tuple(0.6 * np.array(c)) for c in sets_a.AUTUMN])
     sets_a.twigs(H, 5, 1.2, 6, h, avoid=(0, 0.01, 0.06, 0.1), seed=12)
     sets_a.woodland_world(strength=0.9, warm=True)
     kit.sun(16, -65, strength=3.6, angle_deg=2.0, colour=(1.0, 0.80, 0.58))

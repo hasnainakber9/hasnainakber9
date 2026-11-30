@@ -120,7 +120,7 @@ def build(preview=False):
     # ------------------------------------------------------------------ damp forest floor
     avoid = (0, 0.004, 0.012, 0.055)
     gr, h, mk = sets_a.mossy_ground(H, extent=24, cushion=0.72, clear=avoid)
-    sets_a.moss_fuzz(H, 40000 if preview else 150000, 4.0, h, mk, length=0.07)
+    sets_a.moss_fuzz(H, 40000 if preview else 100000, 4.0, h, mk, length=0.07)
     sets_a.leaves(H, 45 if preview else 80, 1.6, 11, size=(0.8, 1.7), hfn=h, avoid=avoid, seed=6, palette=sets_a.DAMP, curl=0.45, wet=0.15)
     sets_a.twigs(H, 5, 2.0, 8, h, avoid=avoid)
     sets_a.woodland_world(strength=0.8)
