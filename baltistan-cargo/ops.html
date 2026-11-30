@@ -44,9 +44,15 @@
           </div>
           <div class="row">
             <div class="field"><label for="b-pickupAddress">Pickup address (blank = drop-off)</label><input id="b-pickupAddress" name="pickupAddress" type="text"></div>
-            <div class="field"><label for="b-deliveryAddress">Delivery address (blank = collect)</label><input id="b-deliveryAddress" name="deliveryAddress" type="text"></div>
             <div class="field"><label for="b-cod">Cash to collect, Rs</label><input id="b-cod" name="cod" type="number" min="0" step="any"></div>
           </div>
+          <div class="row">
+            <div class="field"><label for="b-receiverName">Receiver name</label><input id="b-receiverName" name="receiverName" type="text"></div>
+            <div class="field"><label for="b-receiverPhone">Receiver phone</label><input id="b-receiverPhone" name="receiverPhone" type="tel"></div>
+            <div class="field"><label for="b-deliveryAddress">Receiver address</label><input id="b-deliveryAddress" name="deliveryAddress" type="text"></div>
+          </div>
+          <label class="check"><input type="checkbox" id="b-delivery" name="delivery"> Door delivery (otherwise the receiver collects)</label>
+
           <button class="primary" type="submit">Save booking</button>
         </form>
       </details>

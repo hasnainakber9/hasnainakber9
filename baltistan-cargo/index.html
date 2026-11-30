@@ -47,10 +47,6 @@
         <input id="pickupAddress" name="pickupAddress" type="text">
       </div>
       <label class="check"><input type="checkbox" name="delivery" id="delivery"> <span id="deliveryText"></span></label>
-      <div class="field" id="deliveryAddressField" hidden>
-        <label for="deliveryAddress" data-i18n="deliveryAddress">Delivery address</label>
-        <input id="deliveryAddress" name="deliveryAddress" type="text">
-      </div>
       <div class="field">
         <label for="cod" data-i18n="cod">Cash to collect from the receiver, in Rs (optional)</label>
         <input id="cod" name="cod" type="number" inputmode="numeric" min="0" step="any" placeholder="0">
@@ -67,6 +63,23 @@
           <label for="phone" data-i18n="phone">Mobile number</label>
           <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="03xx xxxxxxx" dir="ltr" required>
         </div>
+      </div>
+
+      <h2 data-i18n="step3">3. Receiver</h2>
+      <div class="row">
+        <div class="field">
+          <label for="receiverName" data-i18n="receiverName">Receiver's name</label>
+          <input id="receiverName" name="receiverName" type="text" required>
+        </div>
+        <div class="field">
+          <label for="receiverPhone" data-i18n="receiverPhone">Receiver's mobile number</label>
+          <input id="receiverPhone" name="receiverPhone" type="tel" placeholder="03xx xxxxxxx" dir="ltr" required>
+        </div>
+      </div>
+      <div class="field">
+        <label for="deliveryAddress" id="deliveryAddressLabel"></label>
+        <input id="deliveryAddress" name="deliveryAddress" type="text">
+        <p class="muted small" id="deliveryAddressNote"></p>
       </div>
 
       <div class="quote" aria-live="polite">

@@ -35,6 +35,7 @@ test("booking message round-trips through parseMessage", () => {
   const b = {
     ref: "BC-D-261130-7K2Q", dir: "down", name: "Ali Raza", phone: "0300 1234567", goods: "Dried apricots: 4 cartons",
     kg: 120, pickup: true, pickupAddress: "Hussaini Chowk, Skardu", delivery: false, cod: 25000, total: 3710,
+    receiverName: "Sana Bibi", receiverPhone: "0312 7654321", deliveryAddress: "",
   };
   const p = BC.parseMessage(BC.buildMessage(b));
   assert.equal(p.ref, b.ref);
@@ -47,6 +48,26 @@ test("booking message round-trips through parseMessage", () => {
   assert.equal(p.delivery, false);
   assert.equal(p.cod, 25000);
   assert.equal(p.quotedTotal, 3710);
+  assert.equal(p.receiverName, "Sana Bibi");
+  assert.equal(p.receiverPhone, "0312 7654321");
+  assert.equal(p.deliveryAddress, "");
+});
+
+test("receiver address round-trips with door delivery", () => {
+  const p = BC.parseMessage(BC.buildMessage({ ref: "BC-U-261130-AAAA", dir: "up", name: "A", phone: "1", goods: "g", kg: 5,
+    delivery: true, deliveryAddress: "Satellite Town, Rawalpindi", receiverName: "B", receiverPhone: "2", total: 700 }));
+  assert.equal(p.delivery, true);
+  assert.equal(p.deliveryAddress, "Satellite Town, Rawalpindi");
+  assert.equal(p.name, "A");
+  assert.equal(p.phone, "1");
+});
+
+test("messages sent before receiver fields existed still parse", () => {
+  const old = "Ref: BC-U-261130-OLD1\nRoute: Rawalpindi → Skardu\nName: A\nPhone: 1\nDoor delivery: Yes — Old Address\nWeight (kg): 3";
+  const p = BC.parseMessage(old);
+  assert.equal(p.delivery, true);
+  assert.equal(p.deliveryAddress, "Old Address");
+  assert.equal(p.receiverName, "");
 });
 
 test("parseMessage rejects text without a ref and tolerates surrounding chatter", () => {

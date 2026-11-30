@@ -53,10 +53,13 @@
       `Route: ${DIRECTIONS[b.dir].label}`,
       `Name: ${b.name}`,
       `Phone: ${b.phone}`,
+      `Receiver: ${b.receiverName || ""}`,
+      `Receiver phone: ${b.receiverPhone || ""}`,
+      `Receiver address: ${b.deliveryAddress || ""}`,
       `Goods: ${b.goods}`,
       `Weight (kg): ${b.kg}`,
       `Door pickup: ${yesNo(b.pickup, b.pickupAddress)}`,
-      `Door delivery: ${yesNo(b.delivery, b.deliveryAddress)}`,
+      `Door delivery: ${b.delivery ? "Yes" : "No"}`,
       `Cash to collect (Rs): ${b.cod || 0}`,
       `Quoted total (Rs): ${b.total}`,
     ].join("\n");
@@ -65,7 +68,7 @@
   function parseMessage(text) {
     const field = (label) => {
       const safe = label.replace(/[()]/g, "\\$&");
-      const m = String(text ?? "").match(new RegExp(`^\\W*${safe}\\s*:\\s*(.*)$`, "im"));
+      const m = String(text ?? "").match(new RegExp(`^[^\\w\\n]*${safe}[ \\t]*:[ \\t]*(.*)$`, "im"));
       return m ? m[1].replace(/\*/g, "").trim() : "";
     };
     const ref = field("Ref");
@@ -87,7 +90,10 @@
       pickup: pickup.on,
       pickupAddress: pickup.address,
       delivery: delivery.on,
-      deliveryAddress: delivery.address,
+      // Older messages put the address after "Door delivery: Yes —".
+      deliveryAddress: field("Receiver address") || delivery.address,
+      receiverName: field("Receiver"),
+      receiverPhone: field("Receiver phone"),
       cod: num(field("Cash to collect (Rs)")),
       quotedTotal: num(field("Quoted total (Rs)")),
     };
