@@ -131,7 +131,9 @@
     f.receiverPhone.value = p.receiverPhone;
     f.delivery.checked = p.delivery;
     f.cod.value = p.cod || "";
-    note.textContent = `Read ${p.ref}. Customer was quoted ${BC.rs(p.quotedTotal)}. Check the details and save.`;
+    note.textContent = p.handTyped
+      ? `Read a hand-typed SMS as ${p.ref}. Check every field, and call the customer to confirm the price: none was quoted.`
+      : `Read ${p.ref}. Customer was quoted ${BC.rs(p.quotedTotal)}. Check the details and save.`;
   });
 
   $("bookingForm").addEventListener("submit", (e) => {

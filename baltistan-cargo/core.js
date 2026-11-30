@@ -91,12 +91,44 @@
     };
   }
 
+  // Hand-typed SMS from the printed card, for people who never opened the site:
+  //   BC Skardu 50kg apricots / Ali 03001234567 / to Sana 03127654321
+  // Best effort only: the board marks it for checking and no price was quoted.
+  const PHONE = /(?:\+?92|0)3\d{2}[\s-]?\d{7}/;
+  function splitPerson(seg) {
+    const m = String(seg || "").match(PHONE);
+    const phone = m ? m[0].replace(/[\s-]/g, "") : "";
+    const name = String(seg || "").replace(PHONE, " ")
+      .replace(/^\s*(to|ko|for|وصول\s*کنندہ|بنام|کو)\s*[:\-]?\s*/i, "")
+      .replace(/\s+/g, " ").trim();
+    return { name, phone };
+  }
+  function parseLooseSms(text) {
+    const m = String(text ?? "").match(/(?:^|\s)BC\s+(?!1\|)([^\r\n]+)/i);
+    if (!m) return null;
+    const [what = "", from = "", to = ""] = m[1].split("/");
+    const kgMatch = what.match(/(\d+(?:\.\d+)?)\s*(?:kgs?|kilos?|کلو)/i);
+    if (!kgMatch) return null;
+    const down = /skardu|skd|سکردو/i.test(what);
+    const goods = what.replace(kgMatch[0], " ")
+      .replace(/rawalpindi|pindi|islamabad|isb|skardu|skd|راولپنڈی|پنڈی|اسلام\s*آباد|سکردو/gi, " ")
+      .replace(/\s+/g, " ").trim();
+    const sender = splitPerson(from);
+    const receiver = splitPerson(to);
+    return {
+      ref: makeRef(down ? "down" : "up"), dir: down ? "down" : "up", business: "", name: sender.name, phone: sender.phone,
+      goods, kg: num(kgMatch[1]), pickup: false, pickupAddress: "", delivery: false, deliveryAddress: "",
+      receiverName: receiver.name, receiverPhone: receiver.phone, cod: 0, quotedTotal: 0, viaSms: true, handTyped: true,
+    };
+  }
+
   // "?&body=" is the form both Android and iPhone message apps accept.
   const smsLink = (number, body) => `sms:${number ? "+" + number : ""}?&body=${encodeURIComponent(body)}`;
 
   function parseMessage(text) {
     const sms = parseSms(text);
     if (sms) return sms;
+    if (!/^[^\w\n]*Ref\s*:/im.test(String(text ?? ""))) return parseLooseSms(text);
     const field = (label) => {
       const safe = label.replace(/[()]/g, "\\$&");
       const m = String(text ?? "").match(new RegExp(`^[^\\w\\n]*${safe}[ \\t]*:[ \\t]*(.*)$`, "im"));
@@ -179,5 +211,5 @@
 
   const rs = (n) => "Rs " + Math.round(n).toLocaleString("en-PK");
 
-  return { DIRECTIONS, STATUSES, quote, normalizePhone, makeRef, buildMessage, parseMessage, loadPnl, monthSummary, customerSummary, buildSms, parseSms, smsLink, rs, num };
+  return { DIRECTIONS, STATUSES, quote, normalizePhone, makeRef, buildMessage, parseMessage, loadPnl, monthSummary, customerSummary, buildSms, parseSms, parseLooseSms, smsLink, rs, num };
 });

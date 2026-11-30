@@ -161,3 +161,33 @@ test("SMS is far shorter than the WhatsApp message", () => {
   assert.ok(sms.length < BC.buildMessage(b).length / 2);
   assert.equal(BC.smsLink("923484546990", "x y"), "sms:+923484546990?&body=x%20y");
 });
+
+test("hand-typed SMS from the printed card is read", () => {
+  const p = BC.parseMessage("BC Skardu 50kg dried apricots / Ali 0300 1234567 / to Sana 03127654321");
+  assert.equal(p.handTyped, true);
+  assert.equal(p.dir, "down");
+  assert.equal(p.kg, 50);
+  assert.equal(p.goods, "dried apricots");
+  assert.equal(p.name, "Ali");
+  assert.equal(p.phone, "03001234567");
+  assert.equal(p.receiverName, "Sana");
+  assert.equal(p.receiverPhone, "03127654321");
+  assert.match(p.ref, /^BC-D-/);
+});
+
+test("hand-typed SMS in Urdu, going up", () => {
+  const p = BC.parseMessage("BC پنڈی 20 کلو کپڑا / علی 03001234567 / وصول کنندہ ثنا 03127654321");
+  assert.equal(p.dir, "up");
+  assert.equal(p.kg, 20);
+  assert.equal(p.goods, "کپڑا");
+  assert.equal(p.name, "علی");
+  assert.equal(p.receiverName, "ثنا");
+  assert.equal(p.receiverPhone, "03127654321");
+});
+
+test("hand-typed parser leaves full messages, compact SMS and chatter alone", () => {
+  assert.equal(BC.parseMessage("BC1|BC-U-261130-AAAA|U|5|700|0|A|1||g|B|2|0||0|").handTyped, undefined);
+  assert.equal(BC.parseMessage("*Baltistan Cargo booking*\nRef: BC-U-1\nWeight (kg): 5").handTyped, undefined);
+  assert.equal(BC.parseMessage("BC rate kya hai?"), null);
+  assert.equal(BC.parseMessage("salam"), null);
+});

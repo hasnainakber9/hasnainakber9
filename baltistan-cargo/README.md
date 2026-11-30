@@ -22,6 +22,7 @@ Gilgit-Baltistan loses mobile data during power cuts and shutdowns (Skardu had 1
 - **Offline page.** `sw.js` saves the page, prices and calculator after the first visit. It loads from the network when that answers within 4 seconds, otherwise from the saved copy. It can be added to a phone's home screen (`manifest.webmanifest`).
 - **SMS booking.** "No internet? Book by SMS" sends the same booking as one compact line (`BC1|ref|U|kg|total|...`) to the business number. SMS needs only phone signal, so it still works when data is cut, though not during a full network shutdown. When the page is offline, SMS becomes the main button.
 - **Offline board.** After one online login, the operator board also opens offline. Paste an SMS booking into the same box as WhatsApp ones.
+- **Printed card for people who never opened the site.** `card.html` (linked from the board's Settings) prints on A5 in English and Urdu: a QR code to the site, the SMS number, and a hand-typed format, `BC Skardu 50kg apricots / Ali 0300… / to Sana 0312…`. The board reads that format too, flags it for checking, and reminds you to confirm the price, since none was quoted.
 
 ## Set it up
 
