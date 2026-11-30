@@ -58,7 +58,9 @@
     return el;
   };
 
-  const price = (b) => BC.quote({ dir: b.dir, kg: b.kg, cod: b.cod, pickup: !!b.pickupAddress, delivery: !!b.deliveryAddress }, rates);
+  // Bookings saved before receiver details existed have no delivery flag: then an address meant door delivery.
+  const isDoor = (b) => b.delivery ?? !!b.deliveryAddress;
+  const price = (b) => BC.quote({ dir: b.dir, kg: b.kg, cod: b.cod, pickup: !!b.pickupAddress, delivery: isDoor(b) }, rates);
   const isOpen = (b) => b.status !== "Delivered" || !b.paid || (BC.num(b.cod) > 0 && !b.codRemitted);
   const loadName = (l) => `${l.dir === "up" ? "Up" : "Down"} · ${l.date}${l.trucker ? " · " + l.trucker : ""}`;
   const wa = (phone, text) => `https://wa.me/${BC.normalizePhone(phone)}?text=${encodeURIComponent(text)}`;
@@ -69,7 +71,7 @@
     const term = $("search").value.trim().toLowerCase();
     const list = state.bookings
       .filter((b) => $("filter").value === "all" || isOpen(b))
-      .filter((b) => !term || [b.ref, b.name, b.phone].some((v) => String(v || "").toLowerCase().includes(term)));
+      .filter((b) => !term || [b.ref, b.name, b.phone, b.receiverName, b.receiverPhone].some((v) => String(v || "").toLowerCase().includes(term)));
     const box = $("bookingList");
     if (!list.length) {
       box.replaceChildren(h("p", { class: "empty" }, state.bookings.length ? "Nothing matches." : "No bookings yet. Add the first one above."));
@@ -84,7 +86,8 @@
           h("span", { class: "num" }, h("b", {}, BC.rs(b.total)), BC.num(b.cod) ? ` + collect ${BC.rs(b.cod)}` : "")),
         h("div", { class: "small muted" }, `${b.ref} · ${BC.DIRECTIONS[b.dir].label} · ${b.goods || "goods not stated"}`),
         b.pickupAddress && h("div", { class: "small" }, `Pickup: ${b.pickupAddress}`),
-        b.deliveryAddress && h("div", { class: "small" }, `Deliver: ${b.deliveryAddress}`),
+        h("div", { class: "small" }, `To: ${[b.receiverName || "receiver not given", b.receiverPhone, b.deliveryAddress].filter(Boolean).join(" · ")}`,
+          ` (${isDoor(b) ? "door delivery" : "collects from office"})`),
         h("div", { class: "controls" },
           select(BC.STATUSES.map((s) => [s, s]), b.status, (v) => { b.status = v; save(); }, "Status"),
           select([["", "No load yet"], ...loads.map((l) => [l.id, loadName(l)])], b.loadId || "", (v) => { b.loadId = v || null; save(); }, "Truck load"),
@@ -99,6 +102,8 @@
           BC.normalizePhone(b.phone)
             ? h("a", { class: "btn", href: wa(b.phone, update), target: "_blank", rel: "noopener" }, "Send update on WhatsApp")
             : h("span", { class: "small muted" }, "No valid phone for updates"),
+          BC.normalizePhone(b.receiverPhone) &&
+            h("a", { class: "btn", href: wa(b.receiverPhone, update), target: "_blank", rel: "noopener" }, "Message receiver"),
           h("button", { type: "button", class: "danger", onclick: () => {
             if (confirm(`Delete booking ${b.ref}?`)) { state.bookings = state.bookings.filter((x) => x !== b); save(); }
           } }, "Delete")));
@@ -121,6 +126,9 @@
     f.goods.value = p.goods;
     f.pickupAddress.value = p.pickupAddress;
     f.deliveryAddress.value = p.deliveryAddress;
+    f.receiverName.value = p.receiverName;
+    f.receiverPhone.value = p.receiverPhone;
+    f.delivery.checked = p.delivery;
     f.cod.value = p.cod || "";
     note.textContent = `Read ${p.ref}. Customer was quoted ${BC.rs(p.quotedTotal)}. Check the details and save.`;
   });
@@ -135,7 +143,8 @@
     }
     const b = {
       ref, dir: d.dir, name: d.name.trim(), phone: d.phone.trim(), goods: d.goods.trim(), kg: BC.num(d.kg), cod: BC.num(d.cod),
-      pickupAddress: d.pickupAddress.trim(), deliveryAddress: d.deliveryAddress.trim(),
+      pickupAddress: d.pickupAddress.trim(), deliveryAddress: d.deliveryAddress.trim(), delivery: "delivery" in d,
+      receiverName: d.receiverName.trim(), receiverPhone: d.receiverPhone.trim(),
       status: "Booked", loadId: null, paid: false, codRemitted: false, created: today(),
     };
     b.total = price(b).total;
@@ -153,8 +162,8 @@
 
   function manifest(l, bookings) {
     const lines = bookings.map((b, i) =>
-      `${i + 1}. ${b.ref} · ${b.name} ${b.phone} · ${b.goods} · ${b.kg} kg` +
-      (b.deliveryAddress ? ` · deliver: ${b.deliveryAddress}` : " · receiver collects") +
+      `${i + 1}. ${b.ref} · from ${b.name} ${b.phone} · to ${b.receiverName || "?"} ${b.receiverPhone || ""} · ${b.goods} · ${b.kg} kg` +
+      (isDoor(b) ? ` · deliver: ${b.deliveryAddress}` : " · receiver collects") +
       (BC.num(b.cod) ? ` · COLLECT ${BC.rs(b.cod)}` : "") +
       (b.paid ? "" : ` · freight due ${BC.rs(b.total)}`));
     const kg = bookings.reduce((s, b) => s + BC.num(b.kg), 0);
@@ -274,7 +283,7 @@
   }
   $("exportJson").addEventListener("click", () => download(`baltistan-cargo-${today()}.json`, JSON.stringify(state, null, 2), "application/json"));
   $("exportCsv").addEventListener("click", () => {
-    const cols = ["ref", "created", "dir", "name", "phone", "goods", "kg", "total", "cod", "status", "paid", "codRemitted", "loadId", "pickupAddress", "deliveryAddress"];
+    const cols = ["ref", "created", "dir", "name", "phone", "receiverName", "receiverPhone", "goods", "kg", "total", "cod", "status", "paid", "codRemitted", "loadId", "pickupAddress", "delivery", "deliveryAddress"];
     // Quote every cell, and neutralise cells a spreadsheet would run as a formula.
     const cell = (v) => {
       let s = String(v ?? "");

@@ -50,13 +50,16 @@
       cod: d.get("cod"),
       name: String(d.get("name") || "").trim(),
       phone: String(d.get("phone") || "").trim(),
+      receiverName: String(d.get("receiverName") || "").trim(),
+      receiverPhone: String(d.get("receiverPhone") || "").trim(),
     };
   }
 
   function render() {
     const input = read();
     $("pickupAddressField").hidden = !input.pickup;
-    $("deliveryAddressField").hidden = !input.delivery;
+    $("deliveryAddressLabel").textContent = t(input.delivery ? "receiverAddressReq" : "receiverAddressOpt");
+    $("deliveryAddressNote").textContent = input.delivery ? "" : t("receiverCollects");
     const q = BC.quote(input, rates);
     const dl = $("quote");
     dl.replaceChildren();
@@ -85,9 +88,11 @@
     if (!q.kg) return ["errKg", "kg"];
     if (!input.goods) return ["errGoods", "goods"];
     if (input.pickup && !input.pickupAddress) return ["errPickup", "pickupAddress"];
-    if (input.delivery && !input.deliveryAddress) return ["errDelivery", "deliveryAddress"];
     if (!input.name) return ["errName", "name"];
     if (!BC.normalizePhone(input.phone)) return ["errPhone", "phone"];
+    if (!input.receiverName) return ["errReceiverName", "receiverName"];
+    if (!BC.normalizePhone(input.receiverPhone)) return ["errReceiverPhone", "receiverPhone"];
+    if (input.delivery && !input.deliveryAddress) return ["errDelivery", "deliveryAddress"];
     return null;
   }
 
