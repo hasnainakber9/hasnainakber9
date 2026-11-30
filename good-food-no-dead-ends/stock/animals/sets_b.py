@@ -10,7 +10,7 @@ def _nodes(m):
 
 # ---------------------------------------------------------------- snow
 def snow_material(name="snow"):
-    m = kit.plain(name, (0.86, 0.89, 0.94), rough=0.55, sss=0.6)
+    m = kit.plain(name, (0.86, 0.89, 0.94), rough=0.55, sss=0.0)   # SSS on the whole field cost ~3x render time for little gain
     N, L, b = _nodes(m)
     b.inputs["Subsurface Radius"].default_value = (0.35, 0.6, 1.0); b.inputs["Subsurface Scale"].default_value = 0.03
     tc = N.new("ShaderNodeTexCoord")
@@ -162,3 +162,16 @@ def river_world(strength=1.0):
     L.new(wcol.outputs[2], mx.inputs["A"]); L.new(fol.outputs["Color"], mx.inputs["B"])
     bg = N["Background"]; bg.inputs["Strength"].default_value = strength; L.new(mx.outputs[2], bg.inputs["Color"])
     return w
+
+def plumage_fuzz(ob, col, n, length, radius, flow=(0, 1, -0.6), lift=0.18, seed=7, mask=None, name="fuzz"):
+    """Short contour-feather tips over a plumage mesh: strands lying back along the body, coloured from the mesh's
+    per-vertex colour, so silhouettes and surfaces read as feathered instead of smooth plastic."""
+    P, Nn, t = kit.surface_samples(ob, n, seed, mask=mask)
+    me = ob.data; me.calc_loop_triangles()
+    tri = np.empty(len(me.loop_triangles) * 3, np.int64); me.loop_triangles.foreach_get("vertices", tri); tri = tri.reshape(-1, 3)
+    c = np.asarray(col)[tri[t, 0]]
+    f = np.tile(np.asarray(flow, float), (len(P), 1)); f /= np.linalg.norm(f[0])
+    d = kit.comb(P, Nn, f, lift=lift, jitter=0.15, seed=seed)
+    rng = np.random.default_rng(seed); L = length * (0.6 + 0.8 * rng.random(len(P)))
+    m = kit.hair_mat(name + "_mat", rough=0.35, radial=0.4)
+    return kit.strands(name, P - Nn * radius, d, L, radius, m, c * 0.9, segs=3, droop=0.05, tip=0.2)

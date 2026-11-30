@@ -43,7 +43,7 @@ def build(preview=False):
             B.add(C(ft + d * 0.02, tip, 0.016, 0.009), "foot", 0.012)
             B.add(C(tip, tip + d * 0.018 + np.array([0, 0, -0.006]), 0.006, 0.002), "claw", 0.003)
     B.add(E((0, 0.17, 0.06), (0.05, 0.08, 0.026), (-18, 0, 0)), "tail", 0.07)
-    ob, V, N = kit.mesh("penguin", B, voxel=0.006 if preview else 0.0026, smooth=6)
+    ob, V, N = kit.mesh("penguin", B, voxel=0.006 if preview else 0.003, smooth=6)
 
     W = B.labels(V, 0.012); g = lambda k: W.get(k, 0)
     x, y, z = V[:, 0], V[:, 1], V[:, 2]
@@ -85,7 +85,7 @@ def build(preview=False):
     kit.set_colour(ob, col)
     # roughness: plumage soft, bill and claws harder
     kit.set_attr(ob, 0.55 - 0.3 * bill - 0.15 * feet, "rough")
-    m = kit.skin("penguin_plumage", rough=0.55, rough_attr="rough", sss=0.08, sss_radius=(1, 0.8, 0.7), sss_scale=0.01,
+    m = kit.skin("penguin_plumage", rough=0.55, rough_attr="rough", sss=0.0, sss_radius=(1, 0.8, 0.7), sss_scale=0.01,
                  sheen=0.35, sheen_rough=0.35, spec=0.45)
     kit.add_bump(m, "feathers", 170.0, 0.35, 0.0016, stretch=(1, 1, 0.55))
     kit.add_bump(m, "feathers", 55.0, 0.18, 0.0025, stretch=(1, 1, 0.5)); kit.add_bump(m, "noise", 900.0, 0.08, 0.0003)
