@@ -18,6 +18,7 @@ ap.add_argument("glb"); ap.add_argument("out"); ap.add_argument("--preset", requ
 ap.add_argument("--frames", type=int, default=200); ap.add_argument("--res", default="1920x1080")
 ap.add_argument("--samples", type=int, default=96); ap.add_argument("--only", default=None); ap.add_argument("--alpha", action="store_true")
 ap.add_argument("--start-angle", type=float, default=0.0); ap.add_argument("--no-detail", action="store_true")
+ap.add_argument("--env", default="studio", choices=["studio", "outdoor", "leaf"]); ap.add_argument("--exposure", type=float, default=0.0)
 a = ap.parse_args(argv); os.makedirs(a.out, exist_ok=True)
 
 # real height of the subject (m), lens (mm), aperture, camera elevation (deg), framing (fraction of frame height),
@@ -67,6 +68,7 @@ pivot.location = -centre * s; pivot.scale = (s, s, s)
 lift = 0 if P["grounded"] else P["height"] * 0.25
 root.location = (0, 0, lift)
 bpy.context.view_layer.update()
+print('hair strands', detail.grow_hair(root), flush=True)
 size = Vector(((mx.x - mn.x) * s, (mx.y - mn.y) * s, P["height"]))
 R = 0.5 * size.length
 cz = lift + P["height"] / 2
@@ -174,19 +176,41 @@ try:   # Blender 4.4+ layered actions
 except AttributeError:
     pass
 
+# ------------------------------------------------------------------ natural settings: replace the studio, orbit the camera
+if a.env != "studio":
+    import env
+    for nm in ("cyc", "key", "fill", "rim", "top", "rimL", "rimR"):
+        ob = sc.objects.get(nm)
+        if ob: bpy.data.objects.remove(ob, do_unlink=True)
+    root.animation_data_clear(); root.rotation_euler = (0, 0, math.radians(a.start_angle))
+    Hh = P["height"]
+    if a.env == "outdoor":
+        _, (se, sa) = env.sun(elev_deg=30, az_deg=-55, strength=4.2, color=(1.0, 0.93, 0.82))
+        env.sky_world(se, sa, strength=0.14); env.ground(Hh); env.pebbles(Hh); env.grass(Hh)
+    else:
+        env.sun(elev_deg=48, az_deg=-35, strength=3.2, angle_deg=2.5, color=(1.0, 0.97, 0.9))
+        env.foliage_world(strength=0.9); env.leaf(Hh)
+    # natural settings are framed wider and from higher, so the ground or the leaf reads under the subject
+    el2 = math.radians(24 if a.env == "outdoor" else 30); fill2 = 0.40 if a.env == "outdoor" else 0.42
+    d2 = (P["height"] / fill2) / 2 / math.tan(vfov / 2) + R * 0.3
+    cam.location = (0, -d2 * math.cos(el2), cz + d2 * math.sin(el2))
+    cam.rotation_euler = (Vector((0, 0, cz)) - cam.location).to_track_quat("-Z", "Y").to_euler()
+    cam_d.dof.focus_distance = (Vector((0, 0, cz)) - cam.location).length * 0.99; cam_d.clip_end = d2 * 200
+    env.orbit_camera(cam, Vector((0, 0, cz)), a.frames)
+
 # ------------------------------------------------------------------ render settings
 r = sc.render; r.engine = "CYCLES"; r.resolution_x, r.resolution_y = W, H; r.resolution_percentage = 100; r.fps = 25
 c = sc.cycles; c.device = "CPU"; c.samples = a.samples; c.use_adaptive_sampling = True; c.adaptive_threshold = 0.015
 c.use_denoising = True; c.denoiser = "OPENIMAGEDENOISE"; c.max_bounces = 10; c.transmission_bounces = 10; c.transparent_max_bounces = 16
 c.caustics_reflective = False; sc.cycles_curves.shape = "THICK"; sc.cycles_curves.subdivisions = 2; c.caustics_refractive = False; c.blur_glossy = 0.5
-sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"
+sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"; sc.view_settings.exposure = a.exposure
 r.image_settings.file_format = "PNG"; r.image_settings.color_mode = "RGBA" if a.alpha else "RGB"; r.image_settings.color_depth = "8"
 r.use_persistent_data = True; r.threads_mode = "AUTO"
 
 frames = [int(x) for x in a.only.split(",")] if a.only else list(range(1, a.frames + 1))
 import time
 for f in frames:
-    out = os.path.join(a.out, f"{a.preset}_{f:04d}.png")
+    out = os.path.join(a.out, f"{a.preset}_{a.env}_{f:04d}.png")
     if os.path.exists(out): continue
     t0 = time.time(); sc.frame_set(f); r.filepath = out; bpy.ops.render.render(write_still=True)
     print(f"frame {f} {time.time() - t0:.1f}s", flush=True)
