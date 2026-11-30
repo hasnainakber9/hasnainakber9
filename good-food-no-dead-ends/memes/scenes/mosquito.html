@@ -192,7 +192,7 @@ leg([P(0.05, 1.21, 0.09), V(0.12, 1.0, 0.24), V(-0.02, 0.74, 0.34), V(-0.16, 0.7
 const resTex = printTex(0.26, 0.34, (g, w, h) => { g.fillStyle = '#f6f3ea'; g.fillRect(0, 0, w, h); g.fillStyle = '#26282b'; g.textAlign = 'center'; g.font = `800 ${w * 0.13}px Inter`; g.fillText('RÉSUMÉ', w / 2, h * 0.17);
   g.fillStyle = '#3a3d42'; for (let i = 0; i < 9; i++) { const y = h * (0.3 + i * 0.065), l = i % 3 === 0 ? 0.55 : 0.75 - (i % 2) * 0.12; g.fillRect(w * 0.14, y, w * l, h * 0.012); }
   g.fillStyle = 'rgba(150,120,60,0.18)'; g.beginPath(); g.ellipse(w * 0.8, h * 0.85, w * 0.12, h * 0.06, 0.3, 0, Math.PI * 2); g.fill(); }, 2400);
-const res = new THREE.Group(); res.position.set(-0.3, 0.82, 0.44); res.rotation.set(-0.06, -1.25, 0.05); res.scale.setScalar(1.3); mq.add(res);
+const res = new THREE.Group(); res.name = 'resume'; res.position.set(-0.3, 0.82, 0.44); res.rotation.set(-0.06, -1.25, 0.05); res.scale.setScalar(1.3); mq.add(res);
 res.add(K.at(K.box(0.3, 0.36, 0.006, K.mat('#d8b779', { roughness: 0.8 })), 0.0, 0, -0.006));
 const sheet = new THREE.Mesh(new THREE.PlaneGeometry(0.26, 0.34), K.mat('#ffffff', { map: resTex, roughness: 0.85 })); sheet.position.z = 0.0; res.add(sheet);
 res.add(K.at(K.box(0.255, 0.335, 0.004, K.mat('#efe9db', { roughness: 0.9 })), 0.01, -0.006, -0.003));
