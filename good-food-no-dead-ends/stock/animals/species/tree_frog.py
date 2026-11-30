@@ -2,6 +2,7 @@
 Green back with fine pale specks, blue flanks with cream bars, orange toes with sticky pads, red eyes with
 vertical slit pupils, wet translucent skin."""
 import numpy as np
+import bpy
 import kit
 import env   # stock/env.py: leaf, foliage bokeh world, sun
 
@@ -23,12 +24,12 @@ def build(preview=False):
     for sx in (-1, 1):
         B.add(S((sx * 0.0084, -0.0122, 0.0160), 0.0044), "lid", 0.0018)                        # eye bulges
         sh, el, wr = (sx * 0.0085, -0.006, 0.0065), (sx * 0.0135, -0.012, 0.0030), (sx * 0.0105, -0.019, 0.0016)
-        B.tube([sh, el, wr], [0.0029, 0.0021, 0.0016], "arm", 0.003, 0.0012)
+        B.tube([sh, el, wr], [0.0025, 0.0018, 0.0014], "arm", 0.003, 0.0012)
         for k, ang in enumerate(np.radians([-35, -10, 15, 40])):
             d = np.array([sx * np.sin(ang + sx * 0.3), -np.cos(ang + sx * 0.3), -0.05]); L = 0.0040 + 0.0012 * (k in (1, 2))
             tip = np.array(wr) + d * L; tip[2] = 0.0011
-            B.add(C(wr, tip, 0.0009, 0.0007), "toe", 0.0007); B.add(S(tip, 0.00115), "pad", 0.0005)
-        hip, knee, heel = (sx * 0.0085, 0.017, 0.0065), (sx * 0.0158, 0.002, 0.0055), (sx * 0.0135, 0.019, 0.0028)
+            B.add(C(wr, tip, 0.0009, 0.0007), "toe", 0.0007); B.add(S(tip, 0.00095), "pad", 0.0005)
+        hip, knee, heel = (sx * 0.0085, 0.017, 0.0065), (sx * 0.0158, 0.002, 0.0055), (sx * 0.0150, 0.0155, 0.0030)
         B.tube([hip, knee], [0.0048, 0.0034], "thigh", 0.004)
         B.tube([knee, heel], [0.0034, 0.0024], "leg", 0.0013)
         ank = (sx * 0.0172, 0.008, 0.0015)
@@ -36,14 +37,14 @@ def build(preview=False):
         for k, ang in enumerate(np.radians([-50, -25, 0, 25, 50])):
             d = np.array([sx * np.sin(ang + sx * 0.5), -np.cos(ang + sx * 0.5), 0]); L = 0.0040 + 0.0022 * np.sin((k + 0.5) / 5 * np.pi)
             tip = np.array(ank) + d * L; tip[2] = 0.0010
-            B.add(C(ank, tip, 0.0009, 0.0007), "toe", 0.0007); B.add(S(tip, 0.0011), "pad", 0.0005)
+            B.add(C(ank, tip, 0.0009, 0.0007), "toe", 0.0007); B.add(S(tip, 0.0009), "pad", 0.0005)
     B.sub(E((0, -0.0175, 0.0086), (0.0083, 0.0082, 0.00045), (12, 0, 0)), 0.0005)                # mouth line
     ob, V, N = kit.mesh("frog", B, voxel=0.0004 if preview else 0.00022, smooth=6)
 
     W = B.labels(V, 0.0012); g = lambda k: W.get(k, 0)
     x, y, z = V[:, 0], V[:, 1], V[:, 2]
-    green = np.array([0.05, 0.26, 0.03]); lime = np.array([0.20, 0.40, 0.03]); blue = np.array([0.035, 0.09, 0.42])
-    cream = np.array([0.80, 0.72, 0.42]); belly = np.array([0.78, 0.74, 0.60]); orange = np.array([0.85, 0.30, 0.03])
+    green = np.array([0.075, 0.25, 0.035]); lime = np.array([0.20, 0.40, 0.03]); blue = np.array([0.035, 0.09, 0.42])
+    cream = np.array([0.80, 0.72, 0.42]); belly = np.array([0.78, 0.74, 0.60]); orange = np.array([0.80, 0.32, 0.05])
     n1 = kit.vnoise(V, 900, 1)
     col = kit.mix(green, lime, kit.smoothstep(0.3, 0.9, n1) * 0.35)
     # flanks: blue with cream vertical bars, below the green line on the torso sides
@@ -62,14 +63,18 @@ def build(preview=False):
     col = kit.mix(col, np.array([0.10, 0.25, 0.05]), g("lid") * 0.5)
     kit.set_colour(ob, col)
     m = kit.skin("frog_skin", rough=0.38, sss=0.45, sss_radius=(0.5, 1.0, 0.35), sss_scale=0.002, coat=0.4, coat_rough=0.18, spec=0.5)
-    kit.add_bump(m, "pores", 2400, 0.25, 0.00015); kit.add_bump(m, "noise", 900, 0.12, 0.00012, detail=6)
+    kit.add_bump(m, "pores", 2400, 0.3, 0.00015); kit.add_bump(m, "pores", 7000, 0.35, 0.00005); kit.add_bump(m, "noise", 900, 0.15, 0.00012, detail=6)
     ob.data.materials.append(m); kit.subsurf(ob, 1)
     for sx in (-1, 1):   # eyeballs sit in the bulges, looking out and slightly forward
         kit.eye(f"eye{sx}", (sx * 0.0091, -0.0127, 0.0167), 0.0042, (sx * 0.9, -0.35, 0.4),
                 iris=((0.85, 0.03, 0.01), (0.55, 0.01, 0.005)), pupil="vslit", pupil_size=0.42, iris_size=1.15, seed=3 + sx)
+        eo = bpy.data.objects[f"eye{sx}"]; ev = np.array([v.co[:] for v in eo.data.vertices])
+        ca = eo.data.color_attributes["col"]; ec = np.array([c.color[:3] for c in ca.data])
+        net = kit.smoothstep(0.035, 0.0, np.abs(kit.vnoise(ev, 1400, 11 + sx, 2) - 0.5))      # the dark reticulated net in the iris
+        ec = kit.mix(ec, ec * 0.18, net * 0.85 * (ev[:, 1] > 0)); kit.set_colour(eo, ec)
 
     # setting: a broad tropical leaf, green rainforest bokeh, soft high sun
     Hh = 0.03
     env.sun(elev_deg=50, az_deg=-30, strength=3.0, angle_deg=3.0, color=(1.0, 0.97, 0.9))
     env.foliage_world(strength=0.9); env.leaf(Hh, size=10)
-    return dict(centre=(0, -0.002, 0.009), H=0.026, lens=100, fstop=8, elev=24, fill=0.42, exposure=0.2, start=-25)
+    return dict(centre=(0, -0.002, 0.009), H=0.026, lens=100, fstop=16, elev=24, fill=0.42, exposure=0.2, start=-25)
