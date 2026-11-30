@@ -104,3 +104,28 @@ test("monthSummary: fixed costs and break-even volume", () => {
   assert.equal(s.breakEvenKg, 8334);
   assert.equal(BC.monthSummary([], [], costs, "2026-11").breakEvenKg, null);
 });
+
+test("business name round-trips through the message", () => {
+  const p = BC.parseMessage(BC.buildMessage({ ref: "BC-U-261130-BIZ1", dir: "up", business: "Karakoram Traders", name: "Ali", phone: "1", goods: "g", kg: 5, total: 700 }));
+  assert.equal(p.business, "Karakoram Traders");
+  assert.equal(p.name, "Ali");
+  assert.equal(BC.parseMessage("Ref: BC-U-1\nName: A").business, "");
+});
+
+test("customerSummary groups by business, else by person and phone", () => {
+  const bookings = [
+    { created: "2026-11-02", business: "Karakoram Traders", name: "Ali", phone: "0300 1111111", kg: 100, total: 4500, paid: true },
+    { created: "2026-11-09", business: "karakoram traders", name: "Sajid", phone: "0300 2222222", kg: 200, total: 9000, paid: false },
+    { created: "2026-11-10", name: "Zehra", phone: "0300 3333333", kg: 20, total: 900, paid: false, status: "Delivered", cod: 5000 },
+    { created: "2026-11-11", name: "Zehra", phone: "+92 300 3333333", kg: 10, total: 500, paid: true },
+    { created: "2026-10-30", business: "Karakoram Traders", name: "Ali", kg: 999, total: 1 },
+  ];
+  const rows = BC.customerSummary(bookings, "2026-11");
+  assert.equal(rows.length, 2);
+  assert.deepEqual(
+    { label: rows[0].label, bookings: rows[0].bookings, kg: rows[0].kg, sales: rows[0].sales, unpaid: rows[0].unpaid, isBusiness: rows[0].isBusiness },
+    { label: "Karakoram Traders", bookings: 2, kg: 300, sales: 13500, unpaid: 9000, isBusiness: true });
+  assert.equal(rows[1].label, "Zehra");
+  assert.equal(rows[1].bookings, 2);
+  assert.equal(rows[1].codHeld, 5000);
+});

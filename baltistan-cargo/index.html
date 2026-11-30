@@ -23,6 +23,17 @@
     <h1 data-i18n="title">Send goods between Rawalpindi and Skardu</h1>
     <p class="muted" data-i18n="intro">Get your price now, then book on WhatsApp. We collect, load on the next truck and hand over at the other end.</p>
 
+    <section class="card biz">
+      <h2 data-i18n="bizTitle">For shops and businesses</h2>
+      <ul class="ticks">
+        <li data-i18n="biz1">Pickup from your shop or warehouse.</li>
+        <li data-i18n="biz2">We collect cash from your buyers and send it on to you.</li>
+        <li data-i18n="biz3">WhatsApp updates at every step, to you and your receiver.</li>
+      </ul>
+      <p class="small" data-i18n="biz4">Shipping regularly? Ask for a business rate.</p>
+      <a class="btn" id="bizRate" target="_blank" rel="noopener" data-i18n="bizButton">Ask for a business rate</a>
+    </section>
+
     <form id="booking" class="card" novalidate>
       <h2 data-i18n="step1">1. What are you sending?</h2>
       <div class="field">
@@ -54,6 +65,10 @@
       </div>
 
       <h2 data-i18n="step2">2. Your details</h2>
+      <div class="field">
+        <label for="business" data-i18n="business">Shop or business name (optional)</label>
+        <input id="business" name="business" type="text" autocomplete="organization">
+      </div>
       <div class="row">
         <div class="field">
           <label for="name" data-i18n="name">Your name</label>

@@ -51,6 +51,7 @@
       `*${b.brand || "Baltistan Cargo"} booking*`,
       `Ref: ${b.ref}`,
       `Route: ${DIRECTIONS[b.dir].label}`,
+      `Business: ${b.business || ""}`,
       `Name: ${b.name}`,
       `Phone: ${b.phone}`,
       `Receiver: ${b.receiverName || ""}`,
@@ -83,6 +84,7 @@
     return {
       ref,
       dir: /^skardu/i.test(field("Route")) || /^BC-D-/i.test(ref) ? "down" : "up",
+      business: field("Business"),
       name: field("Name"),
       phone: field("Phone"),
       goods: field("Goods"),
@@ -126,7 +128,26 @@
     return t;
   }
 
+  // One row per customer for the month the bookings were created in. A business name groups its bookings
+  // even when different staff send them; otherwise the person's name and phone do.
+  function customerSummary(bookings, month) {
+    const rows = new Map();
+    for (const b of bookings) {
+      if (!String(b.created || "").startsWith(month)) continue;
+      const label = String(b.business || b.name || "No name").trim();
+      const key = b.business ? "b:" + label.toLowerCase() : "p:" + label.toLowerCase() + "|" + normalizePhone(b.phone);
+      const r = rows.get(key) || { label, phone: b.phone || "", isBusiness: !!b.business, bookings: 0, kg: 0, sales: 0, unpaid: 0, codHeld: 0 };
+      r.bookings += 1;
+      r.kg += num(b.kg);
+      r.sales += num(b.total);
+      if (!b.paid) r.unpaid += num(b.total);
+      if (b.status === "Delivered" && !b.codRemitted) r.codHeld += num(b.cod);
+      rows.set(key, r);
+    }
+    return [...rows.values()].sort((a, b) => b.kg - a.kg || b.sales - a.sales);
+  }
+
   const rs = (n) => "Rs " + Math.round(n).toLocaleString("en-PK");
 
-  return { DIRECTIONS, STATUSES, quote, normalizePhone, makeRef, buildMessage, parseMessage, loadPnl, monthSummary, rs, num };
+  return { DIRECTIONS, STATUSES, quote, normalizePhone, makeRef, buildMessage, parseMessage, loadPnl, monthSummary, customerSummary, rs, num };
 });

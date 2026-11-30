@@ -71,7 +71,7 @@
     const term = $("search").value.trim().toLowerCase();
     const list = state.bookings
       .filter((b) => $("filter").value === "all" || isOpen(b))
-      .filter((b) => !term || [b.ref, b.name, b.phone, b.receiverName, b.receiverPhone].some((v) => String(v || "").toLowerCase().includes(term)));
+      .filter((b) => !term || [b.ref, b.business, b.name, b.phone, b.receiverName, b.receiverPhone].some((v) => String(v || "").toLowerCase().includes(term)));
     const box = $("bookingList");
     if (!list.length) {
       box.replaceChildren(h("p", { class: "empty" }, state.bookings.length ? "Nothing matches." : "No bookings yet. Add the first one above."));
@@ -82,7 +82,7 @@
       const update = `${brand} update\nRef: ${b.ref}\nStatus: ${b.status}\nTotal: ${BC.rs(b.total)}${b.paid ? " (paid)" : ""}`;
       return h("div", { class: "item" },
         h("div", { class: "item-head" },
-          h("h3", {}, `${b.name || "No name"} · ${b.kg} kg`),
+          h("h3", {}, `${b.business ? b.business + " (" + (b.name || "no contact") + ")" : b.name || "No name"} · ${b.kg} kg`),
           h("span", { class: "num" }, h("b", {}, BC.rs(b.total)), BC.num(b.cod) ? ` + collect ${BC.rs(b.cod)}` : "")),
         h("div", { class: "small muted" }, `${b.ref} · ${BC.DIRECTIONS[b.dir].label} · ${b.goods || "goods not stated"}`),
         b.pickupAddress && h("div", { class: "small" }, `Pickup: ${b.pickupAddress}`),
@@ -121,6 +121,7 @@
     f.dir.value = p.dir;
     f.ref.value = p.ref;
     f.kg.value = p.kg || "";
+    f.business.value = p.business;
     f.name.value = p.name;
     f.phone.value = p.phone;
     f.goods.value = p.goods;
@@ -142,7 +143,7 @@
       return;
     }
     const b = {
-      ref, dir: d.dir, name: d.name.trim(), phone: d.phone.trim(), goods: d.goods.trim(), kg: BC.num(d.kg), cod: BC.num(d.cod),
+      ref, dir: d.dir, business: d.business.trim(), name: d.name.trim(), phone: d.phone.trim(), goods: d.goods.trim(), kg: BC.num(d.kg), cod: BC.num(d.cod),
       pickupAddress: d.pickupAddress.trim(), deliveryAddress: d.deliveryAddress.trim(), delivery: "delivery" in d,
       receiverName: d.receiverName.trim(), receiverPhone: d.receiverPhone.trim(),
       status: "Booked", loadId: null, paid: false, codRemitted: false, created: today(),
@@ -162,7 +163,7 @@
 
   function manifest(l, bookings) {
     const lines = bookings.map((b, i) =>
-      `${i + 1}. ${b.ref} · from ${b.name} ${b.phone} · to ${b.receiverName || "?"} ${b.receiverPhone || ""} · ${b.goods} · ${b.kg} kg` +
+      `${i + 1}. ${b.ref} · from ${b.business ? b.business + " / " : ""}${b.name} ${b.phone} · to ${b.receiverName || "?"} ${b.receiverPhone || ""} · ${b.goods} · ${b.kg} kg` +
       (isDoor(b) ? ` · deliver: ${b.deliveryAddress}` : " · receiver collects") +
       (BC.num(b.cod) ? ` · COLLECT ${BC.rs(b.cod)}` : "") +
       (b.paid ? "" : ` · freight due ${BC.rs(b.total)}`));
@@ -251,6 +252,19 @@
         : "Break-even shows here once a load in this month has bookings and makes money per kg."),
       h("p", {}, `Freight not yet paid by customers: ${BC.rs(unpaid)}.`),
       h("p", { style: "margin:0" }, `Cash collected for senders and not yet sent to them: ${BC.rs(codHeld)}.`));
+
+    const rows = BC.customerSummary(state.bookings, month);
+    $("customerTable").replaceChildren(rows.length
+      ? h("table", { class: "cust" },
+          h("thead", {}, h("tr", {}, ["Customer", "Bookings", "Kg", "Sales", "Unpaid", "Cash to send"].map((c) => h("th", {}, c)))),
+          h("tbody", {}, rows.map((r) => h("tr", {},
+            h("td", {}, r.isBusiness ? h("b", {}, r.label) : r.label, r.phone ? h("div", { class: "small muted" }, r.phone) : null),
+            h("td", {}, String(r.bookings)),
+            h("td", {}, r.kg.toLocaleString("en-PK")),
+            h("td", {}, BC.rs(r.sales)),
+            h("td", { class: r.unpaid ? "neg" : "" }, BC.rs(r.unpaid)),
+            h("td", {}, BC.rs(r.codHeld))))))
+      : h("p", { class: "empty" }, "No bookings created this month."));
   }
   $("month").addEventListener("change", renderMoney);
 
@@ -283,7 +297,7 @@
   }
   $("exportJson").addEventListener("click", () => download(`baltistan-cargo-${today()}.json`, JSON.stringify(state, null, 2), "application/json"));
   $("exportCsv").addEventListener("click", () => {
-    const cols = ["ref", "created", "dir", "name", "phone", "receiverName", "receiverPhone", "goods", "kg", "total", "cod", "status", "paid", "codRemitted", "loadId", "pickupAddress", "delivery", "deliveryAddress"];
+    const cols = ["ref", "created", "dir", "business", "name", "phone", "receiverName", "receiverPhone", "goods", "kg", "total", "cod", "status", "paid", "codRemitted", "loadId", "pickupAddress", "delivery", "deliveryAddress"];
     // Quote every cell, and neutralise cells a spreadsheet would run as a formula.
     const cell = (v) => {
       let s = String(v ?? "");
