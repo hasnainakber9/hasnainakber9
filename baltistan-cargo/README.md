@@ -14,8 +14,10 @@ The WhatsApp message is the booking record. The operator board reads it back, so
 ## Set it up
 
 1. Put your business WhatsApp number in `config.js` (`whatsappNumber`, digits only, e.g. `923001234567`).
+   It is set to `923484546990`.
 2. Replace the placeholder prices in `config.js` once you have real trucker quotes.
 3. Open `ops.html` → Settings and enter what you actually pay: trucker rates, handling, fixed costs.
+4. In the Vercel project, set `OPS_USER` and `OPS_PASSWORD` for the operator login.
 
 The shipped numbers are planning assumptions, not market rates: Rs 45/kg up and Rs 23/kg down to customers, against Rs 30 and Rs 15 paid to truckers.
 
@@ -38,6 +40,6 @@ node --test
 ## Limits to know about
 
 - **Operator data stays in one browser.** It is saved in that device's local storage. Use Settings → Export backup often, and send the file to the handler at the other end to import. Two people editing at once will not merge.
-- **The operator page is not password protected.** It holds no data on the server, so a visitor sees an empty board, but the default cost figures in `ops.js` are readable by anyone.
+- **The operator page has a simple login.** `middleware.js` asks for a username and password on `/ops` and `ops.js`. The credentials are the `OPS_USER` and `OPS_PASSWORD` environment variables in the Vercel project, never in this repo. To change or revoke access, change `OPS_PASSWORD` in Vercel and redeploy. If either variable is missing, the board stays locked.
 - **No customer tracking page.** Status updates go out as WhatsApp messages from the board.
 - **The quoted price is an estimate.** The board recalculates from the weighed kg.
