@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baltistan Cargo: Rawalpindi ⇄ Skardu</title>
+  <meta name="description" content="Send goods between Rawalpindi and Skardu. Get a price now and book on WhatsApp.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="./">Baltistan<span>Cargo</span></a>
+    <span class="muted small">Rawalpindi ⇄ Skardu</span>
+  </header>
+
+  <main>
+    <h1>Send goods between Rawalpindi and Skardu</h1>
+    <p class="muted">Get your price now, then book on WhatsApp. We collect, load on the next truck and hand over at the other end.</p>
+
+    <form id="booking" class="card" novalidate>
+      <h2>1. What are you sending?</h2>
+      <div class="field">
+        <div class="seg" role="radiogroup" aria-label="Route">
+          <label><input type="radio" name="dir" value="up" checked><span>Rawalpindi → Skardu</span></label>
+          <label><input type="radio" name="dir" value="down"><span>Skardu → Rawalpindi</span></label>
+        </div>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="kg">Weight in kg</label>
+          <input id="kg" name="kg" type="number" inputmode="decimal" min="1" step="any" placeholder="e.g. 50" required>
+        </div>
+        <div class="field">
+          <label for="goods">Goods</label>
+          <input id="goods" name="goods" type="text" placeholder="e.g. 4 cartons dried apricots" required>
+        </div>
+      </div>
+      <label class="check"><input type="checkbox" name="pickup" id="pickup"> <span>Collect from my address (<span id="pickupFee"></span>)</span></label>
+      <div class="field" id="pickupAddressField" hidden>
+        <label for="pickupAddress">Pickup address</label>
+        <input id="pickupAddress" name="pickupAddress" type="text">
+      </div>
+      <label class="check"><input type="checkbox" name="delivery" id="delivery"> <span>Deliver to the receiver's door (<span id="deliveryFee"></span>)</span></label>
+      <div class="field" id="deliveryAddressField" hidden>
+        <label for="deliveryAddress">Delivery address</label>
+        <input id="deliveryAddress" name="deliveryAddress" type="text">
+      </div>
+      <div class="field">
+        <label for="cod">Cash to collect from the receiver, in Rs (optional)</label>
+        <input id="cod" name="cod" type="number" inputmode="numeric" min="0" step="any" placeholder="0">
+        <p class="muted small" id="codNote"></p>
+      </div>
+
+      <h2>2. Your details</h2>
+      <div class="row">
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="phone">Mobile number</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="03xx xxxxxxx" required>
+        </div>
+      </div>
+
+      <div class="quote" aria-live="polite">
+        <h2>Your price</h2>
+        <dl id="quote"></dl>
+      </div>
+      <p class="small" id="error" role="alert" style="color:var(--bad)" hidden></p>
+      <button class="primary block" type="submit">Book on WhatsApp</button>
+      <p class="muted small" style="margin:8px 0 0">This opens WhatsApp with your booking written out. Press send to confirm.</p>
+    </form>
+
+    <section class="card">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li>Send the booking on WhatsApp. We reply with the drop-off point or pickup time.</li>
+        <li>We weigh the goods at handover. The final price uses the weighed kg.</li>
+        <li>You get a WhatsApp update when the truck leaves and when the goods arrive.</li>
+      </ol>
+    </section>
+
+    <section class="card notice small">
+      <b>Good to know.</b> The Skardu road closes at times for landslides and floods. When it does, goods wait safely and we message you with the new date. We do not carry fuel, weapons, live animals or anything illegal.
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="core.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+// Shared logic for the customer page and the operator board. No DOM in here so it can be tested in Node.
+(function (root, factory) {
+  const api = factory();
+  if (typeof module === "object" && module.exports) module.exports = api;
+  else root.BC = api;
+})(typeof self !== "undefined" ? self : this, function () {
+  const DIRECTIONS = {
+    up: { label: "Rawalpindi → Skardu", from: "Rawalpindi", to: "Skardu" },
+    down: { label: "Skardu → Rawalpindi", from: "Skardu", to: "Rawalpindi" },
+  };
+  const STATUSES = ["Booked", "Collected", "Loaded", "In transit", "Arrived", "Delivered"];
+
+  const num = (v) => {
+    const n = Number(String(v ?? "").replace(/,/g, ""));
+    return Number.isFinite(n) && n > 0 ? n : 0;
+  };
+
+  function quote(input, rates) {
+    const kg = num(input.kg);
+    const cod = num(input.cod);
+    const freight = kg ? Math.max(Math.round(kg * rates.perKg[input.dir]), rates.minCharge) : 0;
+    const pickup = kg && input.pickup ? rates.doorPickup : 0;
+    const delivery = kg && input.delivery ? rates.doorDelivery : 0;
+    const codFee = kg && cod ? Math.max(Math.round(cod * rates.codPct), rates.codMin) : 0;
+    return { kg, cod, freight, pickup, delivery, codFee, total: freight + pickup + delivery + codFee };
+  }
+
+  // Pakistani numbers in any common form -> "92XXXXXXXXXX" for wa.me links. Returns "" if unusable.
+  function normalizePhone(raw) {
+    let d = String(raw ?? "").replace(/\D/g, "");
+    if (d.startsWith("0092")) d = d.slice(2);
+    else if (d.startsWith("0")) d = "92" + d.slice(1);
+    else if (d.length === 10 && d.startsWith("3")) d = "92" + d;
+    return d.length >= 11 && d.length <= 13 ? d : "";
+  }
+
+  function makeRef(dir, date = new Date(), rand = Math.random) {
+    const p = (n) => String(n).padStart(2, "0");
+    const stamp = String(date.getFullYear()).slice(2) + p(date.getMonth() + 1) + p(date.getDate());
+    const abc = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+    let tail = "";
+    for (let i = 0; i < 4; i++) tail += abc[Math.floor(rand() * abc.length)];
+    return `BC-${dir === "down" ? "D" : "U"}-${stamp}-${tail}`;
+  }
+
+  const yesNo = (on, address) => (on ? `Yes${address ? " — " + address : ""}` : "No");
+
+  // The WhatsApp message is the booking record: readable by a person, parseable by the operator board.
+  function buildMessage(b) {
+    return [
+      `*${b.brand || "Baltistan Cargo"} booking*`,
+      `Ref: ${b.ref}`,
+      `Route: ${DIRECTIONS[b.dir].label}`,
+      `Name: ${b.name}`,
+      `Phone: ${b.phone}`,
+      `Goods: ${b.goods}`,
+      `Weight (kg): ${b.kg}`,
+      `Door pickup: ${yesNo(b.pickup, b.pickupAddress)}`,
+      `Door delivery: ${yesNo(b.delivery, b.deliveryAddress)}`,
+      `Cash to collect (Rs): ${b.cod || 0}`,
+      `Quoted total (Rs): ${b.total}`,
+    ].join("\n");
+  }
+
+  function parseMessage(text) {
+    const field = (label) => {
+      const safe = label.replace(/[()]/g, "\\$&");
+      const m = String(text ?? "").match(new RegExp(`^\\W*${safe}\\s*:\\s*(.*)$`, "im"));
+      return m ? m[1].replace(/\*/g, "").trim() : "";
+    };
+    const ref = field("Ref");
+    if (!ref) return null;
+    const door = (label) => {
+      const v = field(label);
+      const on = /^yes/i.test(v);
+      return { on, address: on ? v.replace(/^yes\s*[—–-]?\s*/i, "") : "" };
+    };
+    const pickup = door("Door pickup");
+    const delivery = door("Door delivery");
+    return {
+      ref,
+      dir: /^skardu/i.test(field("Route")) || /^BC-D-/i.test(ref) ? "down" : "up",
+      name: field("Name"),
+      phone: field("Phone"),
+      goods: field("Goods"),
+      kg: num(field("Weight (kg)")),
+      pickup: pickup.on,
+      pickupAddress: pickup.address,
+      delivery: delivery.on,
+      deliveryAddress: delivery.address,
+      cod: num(field("Cash to collect (Rs)")),
+      quotedTotal: num(field("Quoted total (Rs)")),
+    };
+  }
+
+  // Profit for one truck load. Cash collected for senders passes through and is not revenue.
+  function loadPnl(bookings, load, costs) {
+    const kg = bookings.reduce((s, b) => s + num(b.kg), 0);
+    const revenue = bookings.reduce((s, b) => s + num(b.total), 0);
+    const trucker = Math.round(kg * num(load.ratePerKg));
+    const handling = Math.round(kg * num(costs.handlingPerKg));
+    const lossAllowance = Math.round(revenue * num(costs.lossPct));
+    const profit = revenue - trucker - handling - lossAllowance;
+    return { kg, count: bookings.length, revenue, trucker, handling, lossAllowance, profit, marginPct: revenue ? profit / revenue : 0 };
+  }
+
+  function monthSummary(loads, bookings, costs, month) {
+    const inMonth = loads.filter((l) => String(l.date || "").startsWith(month));
+    const t = { loads: inMonth.length, kg: 0, revenue: 0, contribution: 0 };
+    for (const l of inMonth) {
+      const p = loadPnl(bookings.filter((b) => b.loadId === l.id), l, costs);
+      t.kg += p.kg;
+      t.revenue += p.revenue;
+      t.contribution += p.profit;
+    }
+    t.fixed = num(costs.fixedMonthly);
+    t.net = t.contribution - t.fixed;
+    t.perKg = t.kg ? t.contribution / t.kg : 0;
+    t.breakEvenKg = t.perKg > 0 ? Math.ceil(t.fixed / t.perKg) : null;
+    return t;
+  }
+
+  const rs = (n) => "Rs " + Math.round(n).toLocaleString("en-PK");
+
+  return { DIRECTIONS, STATUSES, quote, normalizePhone, makeRef, buildMessage, parseMessage, loadPnl, monthSummary, rs, num };
+});

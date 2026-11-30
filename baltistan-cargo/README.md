@@ -1,0 +1,43 @@
+# Baltistan Cargo
+
+A WhatsApp-first booking tool for a small freight consolidator on the Rawalpindi ⇄ Skardu lane. Static files, no backend, no build step.
+
+## What is in it
+
+| Page | Who uses it | What it does |
+|---|---|---|
+| `index.html` | Customers | Shows a price for the weight, pickup, delivery and cash collection, then opens WhatsApp with the booking written out. |
+| `ops.html` | You and your handlers | Paste the WhatsApp booking to save it, group bookings into truck loads, track status and payment, see profit per load and per month. |
+
+The WhatsApp message is the booking record. The operator board reads it back, so nothing is retyped.
+
+## Set it up
+
+1. Put your business WhatsApp number in `config.js` (`whatsappNumber`, digits only, e.g. `923001234567`).
+2. Replace the placeholder prices in `config.js` once you have real trucker quotes.
+3. Open `ops.html` → Settings and enter what you actually pay: trucker rates, handling, fixed costs.
+
+The shipped numbers are planning assumptions, not market rates: Rs 45/kg up and Rs 23/kg down to customers, against Rs 30 and Rs 15 paid to truckers.
+
+## Run it
+
+Open `index.html` in a browser, or serve the folder:
+
+```bash
+npx serve .
+```
+
+To deploy, point a Vercel project at this folder. There is nothing to build.
+
+## Tests
+
+```bash
+node --test
+```
+
+## Limits to know about
+
+- **Operator data stays in one browser.** It is saved in that device's local storage. Use Settings → Export backup often, and send the file to the handler at the other end to import. Two people editing at once will not merge.
+- **The operator page is not password protected.** It holds no data on the server, so a visitor sees an empty board, but the default cost figures in `ops.js` are readable by anyone.
+- **No customer tracking page.** Status updates go out as WhatsApp messages from the board.
+- **The quoted price is an estimate.** The board recalculates from the weighed kg.
