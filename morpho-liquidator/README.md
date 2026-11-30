@@ -5,6 +5,8 @@ go / no-go decision quickly. It watches whitelisted markets, tells you which
 positions are near or past the liquidation threshold, and for each one whether
 liquidating it would actually make money at a small size after realistic costs.
 
+**Research write-up:** [`BRIEF.md`](BRIEF.md), with the code and data in [`study/`](study/).
+
 **It does not trade.** There is no execution code, no signer and no private key in
 this cycle. See [`RULES.md`](RULES.md) for the locked rules and the decision gate,
 and [`ARCHITECTURE.md`](ARCHITECTURE.md) for how it works and why.
