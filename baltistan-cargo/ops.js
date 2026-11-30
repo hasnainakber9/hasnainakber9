@@ -345,6 +345,16 @@
     renderMoney();
   }
 
+  // After one online login the board also opens offline, so a handler can keep working through a shutdown.
+  if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+  const offlineNote = h("div", { class: "card notice small", role: "status", hidden: true },
+    "Offline. The board still works and saves on this device. Paste SMS bookings as usual; WhatsApp buttons will work once you are back online.");
+  document.querySelector("main").prepend(offlineNote);
+  const showConnection = () => { offlineNote.hidden = navigator.onLine !== false; };
+  addEventListener("online", showConnection);
+  addEventListener("offline", showConnection);
+  showConnection();
+
   $("month").value = today().slice(0, 7);
   resetLoadForm();
   fillCosts();

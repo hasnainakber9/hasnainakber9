@@ -103,8 +103,8 @@
     render();
   });
 
-  form.addEventListener("submit", (e) => {
-    e.preventDefault();
+  // Returns the booking ready to send, or null after showing what is missing.
+  function readBooking() {
     const input = read();
     const q = render();
     const problem = validate(input, q);
@@ -112,13 +112,36 @@
       $("error").textContent = t(problem[0]);
       $("error").hidden = false;
       $(problem[1]).focus();
-      return;
+      return null;
     }
+    return { ...input, kg: q.kg, cod: q.cod, total: q.total, brand, ref: BC.makeRef(input.dir) };
+  }
+
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const b = readBooking();
+    if (!b) return;
     // The message stays in English so the operator board can parse it, whatever language the page is in.
-    const message = BC.buildMessage({ ...input, kg: q.kg, cod: q.cod, total: q.total, brand, ref: BC.makeRef(input.dir) });
-    const url = `https://wa.me/${whatsappNumber || ""}?text=${encodeURIComponent(message)}`;
-    window.open(url, "_blank", "noopener");
+    window.open(`https://wa.me/${whatsappNumber || ""}?text=${encodeURIComponent(BC.buildMessage(b))}`, "_blank", "noopener");
   });
+
+  $("bookSms").addEventListener("click", () => {
+    const b = readBooking();
+    if (b) location.href = BC.smsLink(whatsappNumber, BC.buildSms(b));
+  });
+
+  // Offline: say so, and put SMS booking first.
+  function showConnection() {
+    const offline = navigator.onLine === false;
+    $("offlineBanner").hidden = !offline;
+    $("bookButtons").classList.toggle("offline", offline);
+  }
+  addEventListener("online", showConnection);
+  addEventListener("offline", showConnection);
+  showConnection();
+
+  // Keep the page, prices and calculator working with no connection after the first visit.
+  if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 
   applyLang();
 })();
