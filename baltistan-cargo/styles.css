@@ -103,6 +103,9 @@ table.cust th:first-child, table.cust td:first-child { text-align: start; white-
 .book-buttons.offline .book-sms { order: -1; }
 .book-buttons.offline #bookSms { background: var(--brand); color: var(--brand-ink); border-color: var(--brand); font-weight: 700; }
 .offline-banner { font-weight: 600; }
+pre.label { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.95rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; background: var(--bg); border: 1px dashed var(--brand); border-radius: 8px; padding: 12px; margin: 0 0 12px; text-align: left; }
+.code { font-family: ui-monospace, Menlo, Consolas, monospace; font-weight: 700; letter-spacing: 0.12em; }
+.ok { color: var(--good); font-weight: 600; }
 ol.steps li { margin-bottom: 6px; }
 
 /* Operator board */

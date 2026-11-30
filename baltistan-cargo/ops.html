@@ -17,6 +17,7 @@
     <div class="tabs" role="tablist">
       <button role="tab" data-tab="bookings" aria-selected="true">Bookings</button>
       <button role="tab" data-tab="loads" aria-selected="false">Loads</button>
+      <button role="tab" data-tab="hub" aria-selected="false">Pindi hub</button>
       <button role="tab" data-tab="money" aria-selected="false">Money</button>
       <button role="tab" data-tab="settings" aria-selected="false">Settings</button>
     </div>
@@ -81,6 +82,46 @@
       <div id="loadList"></div>
     </section>
 
+    <section id="tab-hub" hidden>
+      <div class="card">
+        <h2>Log a parcel that reached the hub</h2>
+        <form id="parcelForm">
+          <div class="row">
+            <div class="field"><label for="p-shop">Shop (code, phone or name)</label><input id="p-shop" name="shop" type="text" list="shopList" required autocomplete="off"></div>
+            <div class="field"><label for="p-supplier">From supplier</label><input id="p-supplier" name="supplier" type="text"></div>
+          </div>
+          <div class="row">
+            <div class="field"><label for="p-pieces">Pieces</label><input id="p-pieces" name="pieces" type="number" min="1" step="1" value="1"></div>
+            <div class="field"><label for="p-kg">Weight in kg</label><input id="p-kg" name="kg" type="number" min="0" step="any" required></div>
+            <div class="field"><label for="p-note">Note</label><input id="p-note" name="note" type="text" placeholder="e.g. 2 cartons, fragile"></div>
+          </div>
+          <datalist id="shopList"></datalist>
+          <button class="primary" type="submit">Log parcel</button>
+          <span class="small" id="parcelNote" role="status"></span>
+        </form>
+      </div>
+      <h2>Waiting at the hub</h2>
+      <div id="hubList"></div>
+      <details class="card" id="shopsCard">
+        <summary><b>Shops with a Rawalpindi address</b> <span class="muted small" id="shopCount"></span></summary>
+        <div class="field" style="margin-top:12px">
+          <label for="signupPaste">Paste a shop's WhatsApp signup, or fill the form</label>
+          <textarea id="signupPaste" placeholder="*Rawalpindi address signup* ..."></textarea>
+        </div>
+        <form id="shopForm">
+          <div class="row">
+            <div class="field"><label for="s-shopName">Shop name</label><input id="s-shopName" name="shopName" type="text" required></div>
+            <div class="field"><label for="s-ownerName">Owner</label><input id="s-ownerName" name="ownerName" type="text"></div>
+            <div class="field"><label for="s-phone">Mobile</label><input id="s-phone" name="phone" type="tel" required></div>
+            <div class="field"><label for="s-town">Town</label><input id="s-town" name="town" type="text"></div>
+          </div>
+          <button class="primary" type="submit">Save shop</button>
+          <span class="small" id="shopNote" role="status"></span>
+        </form>
+        <div class="table-wrap" id="shopTable" style="margin-top:12px"></div>
+      </details>
+    </section>
+
     <section id="tab-money" hidden>
       <div class="field" style="max-width:220px"><label for="month">Month</label><input id="month" type="month"></div>
       <div class="stats" id="moneyStats"></div>
@@ -105,6 +146,15 @@
         </div>
         <button class="primary" type="submit">Save costs</button>
         <span class="small" id="costNote" role="status"></span>
+      </form>
+      <form class="card" id="secretForm">
+        <h2>Handover code secret</h2>
+        <p class="muted small">Every booking gets a 4-digit code made from its ref and this secret. Use the same secret on the Rawalpindi and Skardu devices (importing a backup copies it). Never give it to drivers. Changing it changes every code, so do it only between trucks.</p>
+        <div class="row">
+          <div class="field"><label for="secret">Secret</label><input id="secret" name="secret" type="text" autocomplete="off" required minlength="6"></div>
+        </div>
+        <button class="primary" type="submit">Save secret</button>
+        <span class="small" id="secretNote" role="status"></span>
       </form>
       <div class="card">
         <h2>Printable SMS booking card</h2>

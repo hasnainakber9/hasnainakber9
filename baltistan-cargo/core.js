@@ -209,7 +209,94 @@
     return [...rows.values()].sort((a, b) => b.kg - a.kg || b.sales - a.sales);
   }
 
+  /* ---------- Rawalpindi hub address for Skardu shops ---------- */
+
+  // A shop's code is its own mobile number, so codes need no central list and never clash.
+  function hubCode(phone) {
+    const d = normalizePhone(phone);
+    if (!/^923\d{9}$/.test(d)) return "";
+    return `BC-${d.slice(2, 5)}-${d.slice(5)}`;
+  }
+
+  const localPhone = (phone) => {
+    const d = normalizePhone(phone);
+    return /^92\d{10}$/.test(d) ? `0${d.slice(2, 5)} ${d.slice(5)}` : String(phone || "");
+  };
+
+  // The text a shop gives its Rawalpindi suppliers.
+  function hubLabel(shop, hubAddress, businessNumber) {
+    return [
+      "Baltistan Cargo – Rawalpindi hub",
+      hubAddress ? hubAddress : `Hub address: ask on WhatsApp ${localPhone(businessNumber)}`,
+      `FOR: ${shop.shopName}${shop.town ? ", " + shop.town : ""}`,
+      `Code: ${hubCode(shop.phone)}`,
+      `Phone: ${localPhone(shop.phone)}`,
+    ].join("\n");
+  }
+
+  function buildHubSignup(shop) {
+    return [
+      "*Rawalpindi address signup*",
+      `Shop: ${shop.shopName}`,
+      `Owner: ${shop.ownerName || ""}`,
+      `Phone: ${shop.phone}`,
+      `Town: ${shop.town || ""}`,
+      `Code: ${hubCode(shop.phone)}`,
+    ].join("\n");
+  }
+
+  function parseHubSignup(text) {
+    const t = String(text ?? "");
+    if (!/Rawalpindi address signup/i.test(t)) return null;
+    const field = (label) => {
+      const m = t.match(new RegExp(`^[^\\w\\n]*${label}[ \\t]*:[ \\t]*(.*)$`, "im"));
+      return m ? m[1].replace(/\*/g, "").trim() : "";
+    };
+    const shop = { shopName: field("Shop"), ownerName: field("Owner"), phone: field("Phone"), town: field("Town") };
+    return shop.shopName && hubCode(shop.phone) ? { ...shop, code: hubCode(shop.phone) } : null;
+  }
+
+  // One booking that carries everything a shop has waiting at the hub up to Skardu.
+  function consolidate(shop, parcels, rates, ref) {
+    const kg = parcels.reduce((s, p) => s + num(p.kg), 0);
+    const pieces = parcels.reduce((s, p) => s + (num(p.pieces) || 1), 0);
+    const suppliers = [...new Set(parcels.map((p) => p.supplier).filter(Boolean))];
+    const b = {
+      ref, dir: "up", business: shop.shopName, name: shop.ownerName || shop.shopName, phone: shop.phone,
+      goods: `Hub consolidation: ${parcels.length} parcels, ${pieces} pieces${suppliers.length ? " from " + suppliers.join(", ") : ""}`,
+      kg, cod: 0, pickupAddress: "", delivery: false, deliveryAddress: "",
+      receiverName: shop.ownerName || shop.shopName, receiverPhone: shop.phone, hubCode: hubCode(shop.phone),
+    };
+    b.total = quote({ dir: "up", kg, cod: 0, pickup: false, delivery: false }, rates).total;
+    return b;
+  }
+
+  /* ---------- Handover code ---------- */
+
+  // 4-digit code from the booking ref and a secret only the two handlers know. Either end can
+  // check it offline without syncing, and it never needs to be written on the manifest.
+  async function handoverCode(ref, secret) {
+    if (!ref || !secret) return null;
+    const subtle = (globalThis.crypto || {}).subtle;
+    if (!subtle) return null;
+    const enc = new TextEncoder();
+    const key = await subtle.importKey("raw", enc.encode(String(secret)), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+    const sig = new DataView(await subtle.sign("HMAC", key, enc.encode(String(ref).trim().toUpperCase())));
+    return String(sig.getUint32(0) % 10000).padStart(4, "0");
+  }
+
+  function handoverMessage(b, code, brandName) {
+    const cash = num(b.cod) ? ` and pay Rs ${num(b.cod).toLocaleString("en-PK")}` : "";
+    const cashUr = num(b.cod) ? ` اور ${num(b.cod).toLocaleString("en-PK")} روپے ادا کریں` : "";
+    return [
+      `${brandName || "Baltistan Cargo"}: your handover code for ${b.ref} is ${code}.`,
+      `Give it to our staff only when you receive your goods${cash}. Never share it before.`,
+      `آپ کا حوالگی کوڈ ${code} ہے۔ یہ کوڈ صرف سامان ملنے پر ہمارے عملے کو دیں${cashUr}۔ اس سے پہلے کسی کو نہ بتائیں۔`,
+    ].join("\n");
+  }
+
   const rs = (n) => "Rs " + Math.round(n).toLocaleString("en-PK");
 
-  return { DIRECTIONS, STATUSES, quote, normalizePhone, makeRef, buildMessage, parseMessage, loadPnl, monthSummary, customerSummary, buildSms, parseSms, parseLooseSms, smsLink, rs, num };
+  return { DIRECTIONS, STATUSES, quote, normalizePhone, makeRef, buildMessage, parseMessage, loadPnl, monthSummary, customerSummary, buildSms, parseSms, parseLooseSms, smsLink,
+    hubCode, localPhone, hubLabel, buildHubSignup, parseHubSignup, consolidate, handoverCode, handoverMessage, rs, num };
 });

@@ -191,3 +191,58 @@ test("hand-typed parser leaves full messages, compact SMS and chatter alone", ()
   assert.equal(BC.parseMessage("BC rate kya hai?"), null);
   assert.equal(BC.parseMessage("salam"), null);
 });
+
+test("hub code is the shop's own number, in any format", () => {
+  assert.equal(BC.hubCode("0345 4546990"), "BC-345-4546990");
+  assert.equal(BC.hubCode("+92 345 4546990"), "BC-345-4546990");
+  assert.equal(BC.hubCode("051 1234567"), "");
+  assert.equal(BC.hubCode(""), "");
+  assert.equal(BC.localPhone("923454546990"), "0345 4546990");
+});
+
+test("hub label and signup message", () => {
+  const shop = { shopName: "Karakoram Traders", ownerName: "Ali", phone: "03454546990", town: "Skardu" };
+  const noAddr = BC.hubLabel(shop, "", "923484546990");
+  assert.match(noAddr, /Hub address: ask on WhatsApp 0348 4546990/);
+  assert.match(noAddr, /FOR: Karakoram Traders, Skardu/);
+  assert.match(noAddr, /Code: BC-345-4546990/);
+  assert.match(BC.hubLabel(shop, "Shop 4, Pir Wadhai Road", "923484546990"), /^Baltistan Cargo – Rawalpindi hub\nShop 4, Pir Wadhai Road/);
+  const parsed = BC.parseHubSignup("hi\n" + BC.buildHubSignup(shop));
+  assert.deepEqual(parsed, { ...shop, code: "BC-345-4546990" });
+  assert.equal(BC.parseHubSignup("Rawalpindi address signup\nShop: X\nPhone: 123"), null);
+  assert.equal(BC.parseHubSignup("hello"), null);
+  // a signup is not mistaken for a booking
+  assert.equal(BC.parseMessage(BC.buildHubSignup(shop)), null);
+});
+
+test("consolidate bundles a shop's parcels into one priced booking", () => {
+  const rates = { perKg: { up: 45, down: 23 }, minCharge: 500, doorPickup: 200, doorDelivery: 200, codPct: 0.03, codMin: 100 };
+  const shop = { shopName: "Karakoram Traders", ownerName: "Ali", phone: "03454546990" };
+  const b = BC.consolidate(shop, [
+    { supplier: "Raja Bazaar Hardware", pieces: 3, kg: 40 },
+    { supplier: "Daraz", pieces: 1, kg: 2 },
+    { supplier: "Raja Bazaar Hardware", pieces: 2, kg: 18 },
+  ], rates, "BC-U-261130-HUB1");
+  assert.equal(b.kg, 60);
+  assert.equal(b.total, 2700);
+  assert.equal(b.dir, "up");
+  assert.equal(b.goods, "Hub consolidation: 3 parcels, 6 pieces from Raja Bazaar Hardware, Daraz");
+  assert.equal(b.receiverPhone, "03454546990");
+  assert.equal(b.hubCode, "BC-345-4546990");
+});
+
+test("handover code is 4 digits, stable for a ref and secret, and changes with either", async () => {
+  const a = await BC.handoverCode("BC-U-261130-AAAA", "pindi-skardu-secret");
+  assert.match(a, /^\d{4}$/);
+  assert.equal(await BC.handoverCode("bc-u-261130-aaaa ", "pindi-skardu-secret"), a);
+  assert.notEqual(await BC.handoverCode("BC-U-261130-AAAB", "pindi-skardu-secret"), a);
+  assert.notEqual(await BC.handoverCode("BC-U-261130-AAAA", "other-secret"), a);
+  assert.equal(await BC.handoverCode("BC-U-261130-AAAA", ""), null);
+});
+
+test("handover message mentions cash only when there is cash to collect", () => {
+  const m1 = BC.handoverMessage({ ref: "BC-U-1", cod: 0 }, "0427", "Baltistan Cargo");
+  assert.match(m1, /code for BC-U-1 is 0427/);
+  assert.doesNotMatch(m1, /pay Rs/);
+  assert.match(BC.handoverMessage({ ref: "BC-U-1", cod: 25000 }, "0427"), /pay Rs 25,000/);
+});

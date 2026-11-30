@@ -1,8 +1,8 @@
 // Offline support. Pages and scripts load from the network when it answers quickly,
 // and from the last saved copy when it does not, so prices and booking keep working
 // through data cuts. Bump VERSION to drop old copies.
-const VERSION = "bc-v1";
-const PRECACHE = ["/", "/styles.css", "/config.js", "/core.js", "/i18n.js", "/app.js", "/manifest.webmanifest", "/icon.svg", "/icon-192.png"];
+const VERSION = "bc-v2";
+const PRECACHE = ["/", "/styles.css", "/config.js", "/core.js", "/i18n.js", "/app.js", "/manifest.webmanifest", "/icon.svg", "/icon-192.png", "/address", "/address.js"];
 const NETWORK_WAIT_MS = 4000; // on a weak 2G signal, fall back to the saved copy instead of hanging
 
 self.addEventListener("install", (e) => {

@@ -5,6 +5,9 @@ window.BC_CONFIG = {
   // Your business WhatsApp number in international format, digits only, e.g. "923001234567".
   // While empty, the booking button opens WhatsApp and lets the customer pick the contact.
   whatsappNumber: "923484546990",
+  // Street address of the Rawalpindi hub where suppliers drop parcels for Skardu shops.
+  // While empty, shop address labels say the address is shared on WhatsApp.
+  hubAddress: "",
   rates: {
     // Customer price per kg by direction. Placeholder values: replace after real trucker quotes.
     perKg: { up: 45, down: 23 },
