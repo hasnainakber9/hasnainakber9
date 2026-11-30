@@ -67,7 +67,9 @@ def _paint(outline, veins, root, outer_from, apex=None, hind=False, seed=0):
             if np.hypot(*(p - root)) < outer_from + 0.1: continue
             nrm = cen - p; nrm /= np.linalg.norm(nrm); c = p + nrm * depth
             r = rad * (0.75 + 0.5 * rng.random())
-            spots = np.maximum(spots, kit.smoothstep(r, r * 0.6, np.hypot(X - c[0], Y - c[1])))
+            r0_, c0_ = int((c[1] - y0) * PX), int((c[0] - x0) * PX); h_ = int(r * PX) + 3
+            sl = (slice(max(0, r0_ - h_), max(0, r0_ + h_)), slice(max(0, c0_ - h_), max(0, c0_ + h_)))
+            spots[sl] = np.maximum(spots[sl], kit.smoothstep(r, r * 0.6, np.hypot(X[sl] - c[0], Y[sl] - c[1])))
     if apex is not None:   # black wing tip with orange and white subapical spots
         ax, ay, ar = apex
         tip = kit.smoothstep(ar + 0.1, ar - 0.1, np.hypot(X - ax, Y - ay)) * inside
@@ -241,7 +243,7 @@ def build(preview=False):
             foot = (sx * reach, yy + back, top - 0.0012 - 0.0006 * k)
             A.tube([hip, kn, foot], [0.00022, 0.00017, 0.00012], "leg", 0.0, 0.0001)
         A.tube([(sx * 0.0011, -0.0032, z0 + 0.0004), (sx * 0.0018, -0.0045, z0 + 0.0002)], [0.0002, 0.00018], "leg", 0.0)   # tucked forelegs
-    ao, Va, Na = kit.mesh("antennae_legs", A, voxel=0.00008 if preview else 0.00004, smooth=3)
+    ao, Va, Na = kit.mesh("antennae_legs", A, voxel=0.00008 if preview else 0.000055, smooth=3)
     Wa = A.labels(Va, 0.0003)
     ca = np.full((len(Va), 3), 0.012); ca = kit.mix(ca, np.array([0.55, 0.53, 0.5]), (kit.vnoise(Va, 6000, 31, 1) > 0.78) * Wa.get("leg", 0) * 0.8)
     ca = kit.mix(ca, np.array([0.30, 0.20, 0.05]), Wa.get("club", 0) * kit.smoothstep(0.0, 1.0, Na[:, 2]) * 0.3)
