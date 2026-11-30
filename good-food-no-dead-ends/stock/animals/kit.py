@@ -114,7 +114,9 @@ def _taubin(V, F, it=8, lam=0.5, mu=-0.53):
 def mesh(name, body, voxel, smooth=8, pad=None, parent=None):
     """Mesh a Body by marching cubes at the given voxel size (metres); returns the object and its vertex positions/normals."""
     from skimage.measure import marching_cubes
-    lo, hi = body.bounds(); pad = pad if pad is not None else voxel * 3; lo = lo - pad; hi = hi + pad
+    lo, hi = body.bounds()
+    pad = pad if pad is not None else voxel * 3 + max([k for op, _, _, k in body.ops] + [0]) * 0.5   # smooth unions bulge past the primitives
+    lo = lo - pad; hi = hi + pad
     shape = np.ceil((hi - lo) / voxel).astype(int) + 1
     xs = [lo[i] + np.arange(shape[i]) * voxel for i in range(3)]
     vol = np.empty(shape, np.float32)
@@ -145,7 +147,9 @@ def set_attr(ob, vals, name):
     a.data.foreach_set("value", np.asarray(vals, np.float32))
 
 def subsurf(ob, levels=1):
-    m = ob.modifiers.new("subsurf", "SUBSURF"); m.levels = levels; m.render_levels = levels; return m
+    m = ob.modifiers.new("subsurf", "SUBSURF"); m.levels = levels; m.render_levels = levels
+    m.use_limit_surface = False   # the limit-surface evaluator costs ~100 kB per vertex on marching-cubes meshes (17k verts -> 1.8 GB)
+    return m
 
 # ====================================================================== noise in numpy (for colour patterns)
 def vnoise(P, scale, seed=0, octaves=3):
@@ -377,7 +381,8 @@ def camera(centre, H, lens=85, fstop=4.0, elev=20.0, fill=0.5, res=(1920, 1080),
 def orbit(cam, centre, frames, start_angle=0.0, degrees=360.0):
     sc = bpy.context.scene
     piv = bpy.data.objects.new("orbit", None); sc.collection.objects.link(piv); piv.location = centre
-    cam.parent = piv; cam.matrix_parent_inverse = piv.matrix_world.inverted()
+    bpy.context.view_layer.update()   # so piv.matrix_world holds the location before it is inverted below
+    cam.parent = piv; cam.matrix_parent_inverse = Matrix.Translation(Vector(centre)).inverted()   # matrix_world is stale until a depsgraph update
     piv.rotation_euler = (0, 0, math.radians(start_angle)); piv.keyframe_insert("rotation_euler", index=2, frame=1)
     piv.rotation_euler = (0, 0, math.radians(start_angle + degrees)); piv.keyframe_insert("rotation_euler", index=2, frame=frames + 1)
     linear(piv); return piv
