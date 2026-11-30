@@ -154,9 +154,9 @@ def river_world(strength=1.0):
     sp = N.new("ShaderNodeMapRange"); sp.inputs["From Min"].default_value = 0.06; sp.inputs["From Max"].default_value = 0.0
     sp.inputs["To Min"].default_value = 0.0; sp.inputs["To Max"].default_value = 6.0; L.new(vo.outputs["Distance"], sp.inputs["Value"])
     wcol = N.new("ShaderNodeMix"); wcol.data_type = "RGBA"; wcol.blend_type = "ADD"
-    wcol.inputs["A"].default_value = (0.05, 0.10, 0.12, 1); wcol.inputs["B"].default_value = (1.0, 0.95, 0.8, 1)
+    wcol.inputs["A"].default_value = (0.09, 0.16, 0.17, 1); wcol.inputs["B"].default_value = (1.0, 0.95, 0.8, 1)
     L.new(sp.outputs["Result"], wcol.inputs["Factor"])
-    hz = N.new("ShaderNodeMapRange"); hz.inputs["From Min"].default_value = -0.04; hz.inputs["From Max"].default_value = 0.02
+    hz = N.new("ShaderNodeMapRange"); hz.inputs["From Min"].default_value = -0.16; hz.inputs["From Max"].default_value = -0.06
     L.new(sep.outputs["Z"], hz.inputs["Value"])
     mx = N.new("ShaderNodeMix"); mx.data_type = "RGBA"; L.new(hz.outputs["Result"], mx.inputs["Factor"])
     L.new(wcol.outputs[2], mx.inputs["A"]); L.new(fol.outputs["Color"], mx.inputs["B"])

@@ -48,7 +48,7 @@ def build(preview=False):
             B.add(C(ank, t2, 0.0035, 0.0018), "foot", 0.003)
             B.add(C(t2, t2 + d * 0.006 + [0, 0, -0.001], 0.0018, 0.0006), "claw", 0.0012)
         B.add(E(ank + np.array([sx * 0.003, -0.022, -0.009]), (0.017, 0.020, 0.0018), (0, 0, sx * 6)), "web", 0.004)
-    ob, V, N = kit.mesh("puffin", B, voxel=0.0012 if preview else 0.0007, smooth=6)
+    ob, V, N = kit.mesh("puffin", B, voxel=0.0012 if preview else 0.0009, smooth=6)
 
     W = B.labels(V, 0.003); g = lambda k: W.get(k, 0)
     x, y, z = V[:, 0], V[:, 1], V[:, 2]; ax = np.abs(x)
@@ -61,10 +61,10 @@ def build(preview=False):
     col = kit.mix(col, white, np.clip(under * (1 - g("wing") * 1.5), 0, 1))
     # face disc: a rounded triangle from the bill base back past the eye; black crown stripe runs to the bill
     hd = g("head") + g("neck") * kit.smoothstep(0.205, 0.215, z)
-    ey = (y + 0.058) / 0.042; ez = (z - 0.236) / 0.032
+    ey = (y + 0.066) / 0.044; ez = (z - 0.236) / 0.033
     disc = kit.smoothstep(1.08, 0.92, np.hypot(ey * (1 + 0.3 * (ez > 0)), ez)) * hd
     disc *= np.maximum(kit.smoothstep(0.006, 0.016, ax), kit.smoothstep(0.252, 0.240, z))     # crown stripe stays black on top
-    cg = kit.mix(np.array([0.76, 0.76, 0.76]), cheek, kit.smoothstep(0.25, 0.212, z) * kit.smoothstep(-0.075, -0.02, y) * 0.8)
+    cg = kit.mix(np.array([0.70, 0.70, 0.71]), cheek, kit.smoothstep(0.25, 0.212, z) * kit.smoothstep(-0.075, -0.02, y) * 0.8)
     col = kit.mix(col, cg, np.clip(disc, 0, 1))
     # eye ring and the grey horny plates above and below the eye
     eyec = np.array([0.039, -0.062, 0.2565])
@@ -96,7 +96,7 @@ def build(preview=False):
     ob.data.materials.append(m)
     # contour-feather tips over the plumage (not on bill, eye ring or feet)
     soft = np.clip(1 - hard - g("claw"), 0, 1)
-    sets_b.plumage_fuzz(ob, col, 12000 if preview else 60000, 0.0045, 0.00012, flow=(0, 1, -0.7), lift=0.12, seed=7,
+    sets_b.plumage_fuzz(ob, col, 12000 if preview else 35000, 0.0045, 0.00012, flow=(0, 1, -0.7), lift=0.12, seed=7,
                         mask=lambda P, Nn: (P[:, 1] > -0.085) * (P[:, 2] > 0.075))
     for sx in (-1, 1):
         kit.eye(f"eye{sx}", (sx * 0.0392, -0.0625, 0.2565), 0.0058, (sx * 0.9, -0.35, 0.05),
@@ -117,9 +117,9 @@ def build(preview=False):
     kit.ground_mesh("cliff_top", 20.0, 200 if preview else 320, hz, turf)
     zfn = lambda bx, by: hz(np.asarray(bx, float), np.asarray(by, float))
     rng = np.random.default_rng(4)
-    sets_b.tufts(0.28, 600 if preview else 2600, 0.06, 6.0, 0.06, [(0.05, 0.13, 0.02), (0.09, 0.18, 0.03), (0.14, 0.22, 0.05), (0.22, 0.22, 0.09)],
+    sets_b.tufts(0.28, 600 if preview else 1800, 0.06, 6.0, 0.06, [(0.05, 0.13, 0.02), (0.09, 0.18, 0.03), (0.14, 0.22, 0.05), (0.22, 0.22, 0.09)],
                  seed=8, per=16, zfn=zfn, radius=0.0012, name="grass")
-    nl = 15000 if preview else 90000; rr_ = 3.2 * np.sqrt(rng.random(nl)); aa = rng.random(nl) * 2 * math.pi
+    nl = 15000 if preview else 50000; rr_ = 2.6 * np.sqrt(rng.random(nl)); aa = rng.random(nl) * 2 * math.pi
     lx, ly = rr_ * np.cos(aa), rr_ * np.sin(aa); lr = np.stack([lx, ly, zfn(lx, ly)], 1)
     ld = np.stack([rng.normal(size=nl) * 0.4, rng.normal(size=nl) * 0.4, np.ones(nl)], 1); ld /= np.linalg.norm(ld, axis=1)[:, None]
     lc = np.array([[0.05, 0.12, 0.02], [0.08, 0.16, 0.03], [0.12, 0.17, 0.05]])[rng.integers(0, 3, nl)] * (0.7 + 0.6 * rng.random((nl, 1)))
