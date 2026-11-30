@@ -1,0 +1,411 @@
+{
+ "countTotal": 3849,
+ "fetched": 3849,
+ "rawFetched": 3849,
+ "sliceSum": 3849,
+ "fetchLog": [],
+ "dupes": 0,
+ "days": 5.535196759259259,
+ "totals": {
+  "repaid": 60400784.8078249,
+  "bonus": 3162459.1357092513
+ },
+ "marketCounts": {
+  "distinct": 38,
+  "whitelisted": 19,
+  "listed": 22,
+  "flagCounts": {
+   "none": 10,
+   "unknown": 7,
+   "svr": 21
+  },
+  "readFailedMarkets": 7
+ },
+ "buckets": [
+  {
+   "name": "oracle: svr",
+   "liquidations": 3293,
+   "repaidUsd": 59172623,
+   "bonusUsd": 3037206
+  },
+  {
+   "name": "oracle: none",
+   "liquidations": 305,
+   "repaidUsd": 595403,
+   "bonusUsd": 45054
+  },
+  {
+   "name": "oracle: unknown",
+   "liquidations": 251,
+   "repaidUsd": 632759,
+   "bonusUsd": 80199
+  },
+  {
+   "name": "whitelisted (config/markets.base.json)",
+   "liquidations": 3824,
+   "repaidUsd": 60373559,
+   "bonusUsd": 3159436
+  },
+  {
+   "name": "API listed, not whitelisted",
+   "liquidations": 4,
+   "repaidUsd": 6808,
+   "bonusUsd": 505
+  },
+  {
+   "name": "neither listed nor whitelisted",
+   "liquidations": 21,
+   "repaidUsd": 20418,
+   "bonusUsd": 2519
+  },
+  {
+   "name": "repaid <$50",
+   "liquidations": 1360,
+   "repaidUsd": 17668,
+   "bonusUsd": 1498
+  },
+  {
+   "name": "repaid $50-$1k",
+   "liquidations": 1008,
+   "repaidUsd": 338001,
+   "bonusUsd": 29986
+  },
+  {
+   "name": "repaid >$1k",
+   "liquidations": 1481,
+   "repaidUsd": 60045116,
+   "bonusUsd": 3130974
+  },
+  {
+   "name": "repaid unpriced",
+   "liquidations": 0,
+   "repaidUsd": 0,
+   "bonusUsd": 0
+  },
+  {
+   "name": "bad-debt liquidations (bonus = seized - repaid)",
+   "liquidations": 2,
+   "repaidUsd": 0,
+   "bonusUsd": 0
+  },
+  {
+   "name": "listed|whitelisted, oracle svr, repaid <$50",
+   "liquidations": 1062,
+   "repaidUsd": 14031,
+   "bonusUsd": 1159
+  },
+  {
+   "name": "listed|whitelisted, oracle svr, repaid $50-$1k",
+   "liquidations": 854,
+   "repaidUsd": 291212,
+   "bonusUsd": 25353
+  },
+  {
+   "name": "listed|whitelisted, oracle svr, repaid >$1k",
+   "liquidations": 1374,
+   "repaidUsd": 58867333,
+   "bonusUsd": 3010691
+  },
+  {
+   "name": "listed|whitelisted, oracle none, repaid <$50",
+   "liquidations": 160,
+   "repaidUsd": 1873,
+   "bonusUsd": 131
+  },
+  {
+   "name": "listed|whitelisted, oracle none, repaid $50-$1k",
+   "liquidations": 69,
+   "repaidUsd": 22199,
+   "bonusUsd": 1570
+  },
+  {
+   "name": "listed|whitelisted, oracle none, repaid >$1k",
+   "liquidations": 63,
+   "repaidUsd": 551077,
+   "bonusUsd": 40842
+  },
+  {
+   "name": "listed|whitelisted, oracle unknown, repaid <$50",
+   "liquidations": 122,
+   "repaidUsd": 1570,
+   "bonusUsd": 199
+  },
+  {
+   "name": "listed|whitelisted, oracle unknown, repaid $50-$1k",
+   "liquidations": 84,
+   "repaidUsd": 24050,
+   "bonusUsd": 3049
+  },
+  {
+   "name": "listed|whitelisted, oracle unknown, repaid >$1k",
+   "liquidations": 40,
+   "repaidUsd": 607022,
+   "bonusUsd": 76946
+  }
+ ],
+ "eligible": {
+  "n": 256,
+  "cappedBonus": 14358.333128406042,
+  "uncappedBonus": 122407.63247636087,
+  "netPositiveOnly": 13036.675300389234,
+  "netRaw": 13036.675300389234,
+  "negativeNetRows": 0,
+  "perDayNet": 2355.2324998350828,
+  "noneOnly": {
+   "n": 132,
+   "cappedBonus": 6239.3517659513755,
+   "net": 5501.24372370909,
+   "perDay": 993.8659749550235
+  },
+  "whitelistedOnly": {
+   "n": 256,
+   "cappedBonus": 14358.333128406042,
+   "net": 13036.675300389234,
+   "perDay": 2355.2324998350828
+  },
+  "byFlag": {
+   "none": 132,
+   "unknown": 124
+  },
+  "cappedFraction": 103
+ },
+ "svr": {
+  "n": 2228,
+  "cappedBonus": 121608.52451590371,
+  "uncappedBonus": 3036043.8293864764,
+  "net": 107202.56112844544
+ },
+ "top": [
+  {
+   "address": "0x9cbb82b990ed997d440db1119d07519777c00005",
+   "n": 1135,
+   "bonus": 1886979.0380207403,
+   "repaid": 36369335.290074594,
+   "eligN": 0,
+   "eligBonus": 0,
+   "codeBytes": 14187
+  },
+  {
+   "address": "0x91d682699cf4dbfb8a5ea4e860bf29f76ede99cd",
+   "n": 709,
+   "bonus": 432656.91575301567,
+   "repaid": 9584636.573435407,
+   "eligN": 0,
+   "eligBonus": 0,
+   "codeBytes": 22750
+  },
+  {
+   "address": "0xd12810b19b596347a3afac206d3ca65d08594b3f",
+   "n": 469,
+   "bonus": 427952.8543531816,
+   "repaid": 6500586.896301766,
+   "eligN": 95,
+   "eligBonus": 6914.871014803929,
+   "codeBytes": 170
+  },
+  {
+   "address": "0x7f4d480e49b5211a217e45766b5add583e2d52cf",
+   "n": 70,
+   "bonus": 231103.44491212073,
+   "repaid": 5039444.227108115,
+   "eligN": 0,
+   "eligBonus": 0,
+   "codeBytes": 16776
+  },
+  {
+   "address": "0xed989ee258ecc93769a8478c9973667b17462dfe",
+   "n": 187,
+   "bonus": 64736.24456783312,
+   "repaid": 1065576.6417096914,
+   "eligN": 17,
+   "eligBonus": 981.2310219457784,
+   "codeBytes": 15733
+  },
+  {
+   "address": "0x5ab72cb36cdc5a17b637b55dbbf41f2f349b3fea",
+   "n": 179,
+   "bonus": 38920.354361505706,
+   "repaid": 551565.8036999111,
+   "eligN": 0,
+   "eligBonus": 0,
+   "codeBytes": 21288
+  },
+  {
+   "address": "0xea26a6fb2b32e79ec86b8a347b2c5999f3ef349c",
+   "n": 34,
+   "bonus": 13502.547914252325,
+   "repaid": 306866.1563750054,
+   "eligN": 2,
+   "eligBonus": 70.87782330170457,
+   "codeBytes": 23649
+  },
+  {
+   "address": "0xf5882a1f487ec2ac46993b8aebc4dff86f335265",
+   "n": 4,
+   "bonus": 7441.339196180325,
+   "repaid": 100404.15640063594,
+   "eligN": 4,
+   "eligBonus": 296.45542427497327,
+   "codeBytes": 3504
+  },
+  {
+   "address": "0x130bc2f5ff175dfe27b6eeca460430ea9a7c6bf1",
+   "n": 2,
+   "bonus": 7111.711815371688,
+   "repaid": 95956.5753639281,
+   "eligN": 2,
+   "eligBonus": 148.22771213748663,
+   "codeBytes": 17865
+  },
+  {
+   "address": "0xbe3daa1f3e9c4387bebe4fc5191323935a137ae3",
+   "n": 7,
+   "bonus": 6596.412265400681,
+   "repaid": 89003.76549402942,
+   "eligN": 7,
+   "eligBonus": 518.7969924812032,
+   "codeBytes": 5536
+  }
+ ],
+ "largest": [
+  {
+   "txHash": "0xebc1ce84dc81d404e1732d52e26e1314b918ab9036cb421db36c51e3d871e0ad",
+   "pair": "cbBTC/USDC",
+   "marketId": "0x9103c3b4e834476c9a62ea009ba2c884ee42e94e6e314a26f04d312434191836",
+   "repaidUsd": 3716651.216791826,
+   "bonusUsd": 162942.95522469335,
+   "oracleFlag": "svr",
+   "liquidator": "0xD12810B19B596347a3AFAC206d3cA65d08594b3f",
+   "listed": true,
+   "whitelisted": true,
+   "badDebt": "repaid*(LIF-1)"
+  },
+  {
+   "txHash": "0x1991f259ce2fae2dc66d468521cb25b289787965aec499d276d9ec0dd363115a",
+   "pair": "cbBTC/USDC",
+   "marketId": "0x9103c3b4e834476c9a62ea009ba2c884ee42e94e6e314a26f04d312434191836",
+   "repaidUsd": 1580408.3240852752,
+   "bonusUsd": 69287.21253818514,
+   "oracleFlag": "svr",
+   "liquidator": "0x7f4D480e49b5211A217e45766b5aDD583e2d52cf",
+   "listed": true,
+   "whitelisted": true,
+   "badDebt": "repaid*(LIF-1)"
+  },
+  {
+   "txHash": "0xcc845ff9a6a6d2094318a4390f138ce1753b3d53373b68f5a3029800a6468c10",
+   "pair": "cbBTC/USDC",
+   "marketId": "0x9103c3b4e834476c9a62ea009ba2c884ee42e94e6e314a26f04d312434191836",
+   "repaidUsd": 1530876.4421328444,
+   "bonusUsd": 67115.6686530055,
+   "oracleFlag": "svr",
+   "liquidator": "0x9cBb82b990ed997d440dB1119D07519777c00005",
+   "listed": true,
+   "whitelisted": true,
+   "badDebt": "repaid*(LIF-1)"
+  },
+  {
+   "txHash": "0x1fce97961779c69792c7852d9a59ec05027208225efd00df91f7eb2b91bc2378",
+   "pair": "cbBTC/USDC",
+   "marketId": "0x9103c3b4e834476c9a62ea009ba2c884ee42e94e6e314a26f04d312434191836",
+   "repaidUsd": 1397909.562745874,
+   "bonusUsd": 61286.22300138469,
+   "oracleFlag": "svr",
+   "liquidator": "0x9cBb82b990ed997d440dB1119D07519777c00005",
+   "listed": true,
+   "whitelisted": true,
+   "badDebt": "repaid*(LIF-1)"
+  },
+  {
+   "txHash": "0xd6dec7bad916dd79855991771e01e6447295758485fd967d4d5172c85fbbb086",
+   "pair": "cbBTC/USDC",
+   "marketId": "0x9103c3b4e834476c9a62ea009ba2c884ee42e94e6e314a26f04d312434191836",
+   "repaidUsd": 1297279.1827554847,
+   "bonusUsd": 56874.452688653655,
+   "oracleFlag": "svr",
+   "liquidator": "0x91D682699CF4dBfb8A5EA4e860BF29f76EdE99CD",
+   "listed": true,
+   "whitelisted": true,
+   "badDebt": "repaid*(LIF-1)"
+  },
+  {
+   "txHash": "0x98d64544f5ee08b7643e35415035a5c03c9f7ff6f729db3bb085af087364f626",
+   "pair": "cbBTC/USDC",
+   "marketId": "0x9103c3b4e834476c9a62ea009ba2c884ee42e94e6e314a26f04d312434191836",
+   "repaidUsd": 1032733.2622804801,
+   "bonusUsd": 45276.406070751604,
+   "oracleFlag": "svr",
+   "liquidator": "0x7f4D480e49b5211A217e45766b5aDD583e2d52cf",
+   "listed": true,
+   "whitelisted": true,
+   "badDebt": "repaid*(LIF-1)"
+  },
+  {
+   "txHash": "0xfcb9aba18caccc705a44f6d18bcf1cc82729941a7a1fe87769e27f24c9dd912d",
+   "pair": "WETH/USDC",
+   "marketId": "0x8793cf302b8ffd655ab97bd1c695dbd967807e8367a65cb2f4edaf1380ba1bda",
+   "repaidUsd": 875782.5240594603,
+   "bonusUsd": 38395.4760026067,
+   "oracleFlag": "svr",
+   "liquidator": "0x91D682699CF4dBfb8A5EA4e860BF29f76EdE99CD",
+   "listed": true,
+   "whitelisted": true,
+   "badDebt": "repaid*(LIF-1)"
+  },
+  {
+   "txHash": "0x9b25f19884e318317e78f9f447f0b47e7f5861eaa404c8f5d1fbef9cf401dabb",
+   "pair": "cbBTC/USDC",
+   "marketId": "0x9103c3b4e834476c9a62ea009ba2c884ee42e94e6e314a26f04d312434191836",
+   "repaidUsd": 773870.48322771,
+   "bonusUsd": 33927.51596614168,
+   "oracleFlag": "svr",
+   "liquidator": "0x9cBb82b990ed997d440dB1119D07519777c00005",
+   "listed": true,
+   "whitelisted": true,
+   "badDebt": "repaid*(LIF-1)"
+  },
+  {
+   "txHash": "0x99e7db646673efa22f66eecf1c4b6c6d66fdb4f5840ccbcfa316ec9c5973c7d5",
+   "pair": "cbBTC/USDC",
+   "marketId": "0x9103c3b4e834476c9a62ea009ba2c884ee42e94e6e314a26f04d312434191836",
+   "repaidUsd": 754230.6444809266,
+   "bonusUsd": 33066.47919436203,
+   "oracleFlag": "svr",
+   "liquidator": "0x9cBb82b990ed997d440dB1119D07519777c00005",
+   "listed": true,
+   "whitelisted": true,
+   "badDebt": "repaid*(LIF-1)"
+  },
+  {
+   "txHash": "0x38a92ecff23a5cae011c161989e3b0e39503b8756f1fda00af253be66618f287",
+   "pair": "cbBTC/USDC",
+   "marketId": "0x9103c3b4e834476c9a62ea009ba2c884ee42e94e6e314a26f04d312434191836",
+   "repaidUsd": 724099.5867499767,
+   "bonusUsd": 31745.493364821436,
+   "oracleFlag": "svr",
+   "liquidator": "0x9cBb82b990ed997d440dB1119D07519777c00005",
+   "listed": true,
+   "whitelisted": true,
+   "badDebt": "repaid*(LIF-1)"
+  }
+ ],
+ "unpriced": {
+  "rows": 0,
+  "pairs": []
+ },
+ "negBonus": {
+  "n": 0,
+  "sum": 0
+ },
+ "lifs": [
+  "1.0262",
+  "1.0438",
+  "1.1268",
+  "1.0741",
+  "1.0060"
+ ],
+ "pricesNull": {
+  "loan": 0,
+  "coll": 0
+ }
+}
