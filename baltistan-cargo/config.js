@@ -4,7 +4,7 @@ window.BC_CONFIG = {
   brand: "Baltistan Cargo",
   // Your business WhatsApp number in international format, digits only, e.g. "923001234567".
   // While empty, the booking button opens WhatsApp and lets the customer pick the contact.
-  whatsappNumber: "",
+  whatsappNumber: "923484546990",
   rates: {
     // Customer price per kg by direction. Placeholder values: replace after real trucker quotes.
     perKg: { up: 45, down: 23 },
