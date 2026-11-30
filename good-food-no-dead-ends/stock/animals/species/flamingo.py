@@ -146,4 +146,4 @@ def build(preview=False):
     lagoon(level=0.05)
     _, (se, sa) = env.sun(elev_deg=13, az_deg=-58, strength=4.2, angle_deg=1.0, color=(1.0, 0.84, 0.66))
     sky(se, sa, strength=0.3, dust=0.4)
-    return dict(centre=(0, -0.02, 0.42), H=1.45, lens=85, fstop=4.0, elev=6, fill=0.5, exposure=-0.3, start=-35)
+    return dict(centre=(0, -0.02, 0.42), H=1.45, lens=85, fstop=4.0, elev=6, focus=(0, -0.21, 1.42), fill=0.5, exposure=-0.3, start=-35)

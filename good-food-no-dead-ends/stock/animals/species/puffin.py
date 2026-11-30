@@ -186,4 +186,4 @@ def build(preview=False):
     sets_b.sea_plane(-45.0)
     kit.sun(38, -40, strength=3.6, angle_deg=1.5, colour=(1.0, 0.96, 0.9))
     sets_b.sky(38, -40, strength=0.3)
-    return dict(centre=(0, -0.01, 0.15), H=0.30, lens=105, fstop=4.0, elev=4, fill=0.62, exposure=-0.15, start=-30)
+    return dict(centre=(0, -0.01, 0.15), H=0.30, lens=105, fstop=5.6, elev=4, focus=(0, -0.058, 0.25), fill=0.62, exposure=-0.15, start=-30)

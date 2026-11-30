@@ -113,4 +113,4 @@ def build(preview=False):
     sets_b.moss(br, 4000 if preview else 22000, 0.0028, seed=5, exclude=lambda P: (np.abs(P[:, 0]) > 0.025) * kit.smoothstep(0.42, 0.55, kit.vnoise(P, 30, 17, 2)))
     sets_b.river_world(strength=0.9)
     kit.sun(35, -35, strength=4.5, angle_deg=1.5, colour=(1.0, 0.95, 0.86))
-    return dict(centre=(0, -0.014, ZB + 0.040), H=0.105, lens=105, fstop=5.6, elev=6, fill=0.55, exposure=0.35, start=-35)
+    return dict(centre=(0, -0.014, ZB + 0.040), H=0.105, lens=105, fstop=7.1, elev=6, focus=tuple(p(0, -0.026, 0.084)), fill=0.55, exposure=0.35, start=-35)

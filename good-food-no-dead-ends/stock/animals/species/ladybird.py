@@ -73,4 +73,4 @@ def build(preview=False):
     Hh = 0.0045
     env.sun(elev_deg=52, az_deg=-30, strength=3.2, angle_deg=3.0, color=(1.0, 0.97, 0.9))
     env.foliage_world(strength=0.9); env.leaf(Hh, size=13)
-    return dict(centre=(0, -0.0003, 0.0013), H=0.0040, lens=100, fstop=16, elev=28, fill=0.34, exposure=0.2, start=-30)
+    return dict(centre=(0, -0.0003, 0.0013), H=0.0040, lens=100, fstop=64, elev=28, focus=(0, -0.0028, 0.0013), fill=0.34, exposure=0.2, start=-30)

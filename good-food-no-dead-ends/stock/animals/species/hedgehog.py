@@ -110,4 +110,4 @@ def build(preview=False):
     sets_a.twigs(H, 5, 1.2, 6, h, avoid=(0, 0.01, 0.06, 0.1), seed=12)
     sets_a.woodland_world(strength=0.9, warm=True)
     kit.sun(16, -65, strength=3.6, angle_deg=2.0, colour=(1.0, 0.80, 0.58))
-    return dict(centre=(0, -0.012, 0.045), H=0.11, lens=85, fstop=4.5, elev=16, fill=0.46, exposure=0.3, start=-30)
+    return dict(centre=(0, -0.012, 0.045), H=0.11, lens=85, fstop=7, elev=16, focus=(0, -0.074, 0.046), fill=0.46, exposure=0.3, start=-30)

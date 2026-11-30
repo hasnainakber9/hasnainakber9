@@ -30,6 +30,9 @@ sc = bpy.context.scene; sc.frame_start, sc.frame_end = 1, a.frames
 cam = kit.camera(shot["centre"], shot["H"], lens=shot.get("lens", 85), fstop=shot.get("fstop", 4), elev=shot.get("elev", 18),
                  fill=shot.get("fill", 0.5), res=(W, H), dist=shot.get("dist"))
 kit.orbit(cam, shot["centre"], a.frames, start_angle=shot.get("start", 0.0), degrees=shot.get("degrees", 360.0))
+if shot.get("focus") is not None:   # keep the focus on a chosen point (the eyes) all the way round the orbit
+    fo = bpy.data.objects.new("focus", None); sc.collection.objects.link(fo); fo.location = shot["focus"]
+    cam.data.dof.focus_object = fo
 if shot.get("animate"): shot["animate"](a.frames)
 kit.render_settings((W, H), a.samples, a.exposure if a.exposure is not None else shot.get("exposure", 0.0))
 frames = [int(x) for x in a.only.split(",")] if a.only else list(range(1, a.frames + 1))

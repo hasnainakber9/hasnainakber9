@@ -58,7 +58,7 @@ def build(preview=False):
     col = kit.mix(col, belly, under * (g("body") + g("head")) * kit.smoothstep(0.006, 0.003, z))
     col = kit.mix(col, orange, np.clip(g("toe") + g("pad"), 0, 1) * kit.smoothstep(0.004, 0.0025, z))
     # fine pale specks on the back, eyelids slightly veined
-    specks = (kit.vnoise(V, 4200, 5, 1) > 0.92) * (N[:, 2] > 0.2)
+    specks = (kit.vnoise(V, 4200, 5, 1) > 0.95) * (N[:, 2] > 0.2)
     col = kit.mix(col, np.array([0.75, 0.85, 0.65]), specks * 0.35)
     col = kit.mix(col, np.array([0.10, 0.25, 0.05]), g("lid") * 0.5)
     kit.set_colour(ob, col)
@@ -77,4 +77,4 @@ def build(preview=False):
     Hh = 0.03
     env.sun(elev_deg=50, az_deg=-30, strength=3.0, angle_deg=3.0, color=(1.0, 0.97, 0.9))
     env.foliage_world(strength=0.9); env.leaf(Hh, size=10)
-    return dict(centre=(0, -0.002, 0.009), H=0.026, lens=100, fstop=16, elev=24, fill=0.42, exposure=0.2, start=-25)
+    return dict(centre=(0, -0.002, 0.009), H=0.026, lens=100, fstop=22, elev=24, focus=(0, -0.013, 0.0155), fill=0.42, exposure=0.2, start=-25)

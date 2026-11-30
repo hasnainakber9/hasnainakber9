@@ -98,4 +98,4 @@ def build(preview=False):
     kit.sun(14, -50, strength=3.6, angle_deg=0.8, colour=(1.0, 0.92, 0.82))
     sets_b.sky(14, -50, strength=0.22)
     sets_b.ice_ridges(seed=3)
-    return dict(centre=(0, 0, 0.56), H=1.12, lens=85, fstop=4.0, elev=6, fill=0.78, exposure=-0.4, start=-20)
+    return dict(centre=(0, 0, 0.56), H=1.12, lens=85, fstop=4.0, elev=6, focus=(0, -0.06, 1.0), fill=0.78, exposure=-0.4, start=-20)
