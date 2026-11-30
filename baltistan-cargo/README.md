@@ -15,6 +15,14 @@ The WhatsApp message is the booking record. The operator board reads it back, so
 
 The customer page has an English/Urdu switch. Share `https://baltistan-cargo.vercel.app/?lang=ur` to open it in Urdu. The WhatsApp message stays in English either way so the board can read it; customers can still type names and goods in Urdu. The operator board is English only.
 
+## Works when the internet doesn't
+
+Gilgit-Baltistan loses mobile data during power cuts and shutdowns (Skardu had 11 days without it in March 2026). So:
+
+- **Offline page.** `sw.js` saves the page, prices and calculator after the first visit. It loads from the network when that answers within 4 seconds, otherwise from the saved copy. It can be added to a phone's home screen (`manifest.webmanifest`).
+- **SMS booking.** "No internet? Book by SMS" sends the same booking as one compact line (`BC1|ref|U|kg|total|...`) to the business number. SMS needs only phone signal, so it still works when data is cut, though not during a full network shutdown. When the page is offline, SMS becomes the main button.
+- **Offline board.** After one online login, the operator board also opens offline. Paste an SMS booking into the same box as WhatsApp ones.
+
 ## Set it up
 
 1. Put your business WhatsApp number in `config.js` (`whatsappNumber`, digits only, e.g. `923001234567`).

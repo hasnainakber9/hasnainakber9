@@ -98,6 +98,11 @@ table.cust { width: 100%; border-collapse: collapse; font-size: 0.9rem; font-var
 table.cust th, table.cust td { padding: 8px 6px; border-bottom: 1px solid var(--line); text-align: end; white-space: nowrap; }
 table.cust th:first-child, table.cust td:first-child { text-align: start; white-space: normal; }
 .table-wrap { overflow-x: auto; }
+.book-buttons { display: flex; flex-direction: column; gap: 12px; }
+.book-buttons p { margin: 6px 0 0; }
+.book-buttons.offline .book-sms { order: -1; }
+.book-buttons.offline #bookSms { background: var(--brand); color: var(--brand-ink); border-color: var(--brand); font-weight: 700; }
+.offline-banner { font-weight: 600; }
 ol.steps li { margin-bottom: 6px; }
 
 /* Operator board */

@@ -129,3 +129,35 @@ test("customerSummary groups by business, else by person and phone", () => {
   assert.equal(rows[1].bookings, 2);
   assert.equal(rows[1].codHeld, 5000);
 });
+
+test("SMS booking round-trips and survives pipes and line breaks in what people type", () => {
+  const b = { ref: "BC-D-261130-SMS1", dir: "down", kg: 120, total: 3710, cod: 25000, name: "Ali | Raza", phone: "0300 1234567",
+    business: "Karakoram Traders", goods: "Apricots\n4 cartons", receiverName: "Sana", receiverPhone: "0312 7654321",
+    delivery: true, deliveryAddress: "Satellite Town, Rawalpindi", pickup: true, pickupAddress: "Hussaini Chowk, Skardu" };
+  const sms = BC.buildSms(b);
+  assert.ok(!sms.includes("\n"));
+  const p = BC.parseMessage("Fwd from +92300...: " + sms);
+  assert.equal(p.viaSms, true);
+  assert.equal(p.ref, b.ref);
+  assert.equal(p.dir, "down");
+  assert.equal(p.kg, 120);
+  assert.equal(p.quotedTotal, 3710);
+  assert.equal(p.cod, 25000);
+  assert.equal(p.name, "Ali Raza");
+  assert.equal(p.goods, "Apricots 4 cartons");
+  assert.equal(p.business, "Karakoram Traders");
+  assert.equal(p.receiverName, "Sana");
+  assert.equal(p.delivery, true);
+  assert.equal(p.deliveryAddress, "Satellite Town, Rawalpindi");
+  assert.equal(p.pickup, true);
+  assert.equal(p.pickupAddress, "Hussaini Chowk, Skardu");
+});
+
+test("SMS is far shorter than the WhatsApp message", () => {
+  const b = { ref: "BC-U-261130-AAAA", dir: "up", kg: 50, total: 2250, name: "Ali", phone: "0300 1234567", goods: "Cloth",
+    receiverName: "Sana", receiverPhone: "0312 7654321" };
+  const sms = BC.buildSms(b);
+  assert.ok(sms.length < 120, sms.length);
+  assert.ok(sms.length < BC.buildMessage(b).length / 2);
+  assert.equal(BC.smsLink("923484546990", "x y"), "sms:+923484546990?&body=x%20y");
+});

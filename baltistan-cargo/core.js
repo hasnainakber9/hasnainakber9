@@ -66,7 +66,37 @@
     ].join("\n");
   }
 
+  // Compact one-line booking for SMS, which still gets through when mobile data is cut.
+  // Order matters: the board reads fields by position.
+  const SMS_FIELDS = ["ref", "dir", "kg", "total", "cod", "name", "phone", "business", "goods",
+    "receiverName", "receiverPhone", "delivery", "deliveryAddress", "pickup", "pickupAddress"];
+  const clean = (v) => String(v ?? "").replace(/[|\r\n]+/g, " ").replace(/\s+/g, " ").trim();
+
+  function buildSms(b) {
+    const v = { ...b, dir: b.dir === "down" ? "D" : "U", delivery: b.delivery ? 1 : 0, pickup: b.pickup ? 1 : 0, cod: b.cod || 0 };
+    return "BC1|" + SMS_FIELDS.map((k) => clean(v[k])).join("|");
+  }
+
+  function parseSms(text) {
+    const m = String(text ?? "").match(/BC1\|[^\r\n]*/);
+    if (!m) return null;
+    const parts = m[0].split("|").slice(1);
+    const v = Object.fromEntries(SMS_FIELDS.map((k, i) => [k, (parts[i] ?? "").trim()]));
+    if (!v.ref) return null;
+    return {
+      ref: v.ref, dir: v.dir === "D" ? "down" : "up", business: v.business, name: v.name, phone: v.phone, goods: v.goods,
+      kg: num(v.kg), pickup: v.pickup === "1", pickupAddress: v.pickupAddress, delivery: v.delivery === "1",
+      deliveryAddress: v.deliveryAddress, receiverName: v.receiverName, receiverPhone: v.receiverPhone,
+      cod: num(v.cod), quotedTotal: num(v.total), viaSms: true,
+    };
+  }
+
+  // "?&body=" is the form both Android and iPhone message apps accept.
+  const smsLink = (number, body) => `sms:${number ? "+" + number : ""}?&body=${encodeURIComponent(body)}`;
+
   function parseMessage(text) {
+    const sms = parseSms(text);
+    if (sms) return sms;
     const field = (label) => {
       const safe = label.replace(/[()]/g, "\\$&");
       const m = String(text ?? "").match(new RegExp(`^[^\\w\\n]*${safe}[ \\t]*:[ \\t]*(.*)$`, "im"));
@@ -149,5 +179,5 @@
 
   const rs = (n) => "Rs " + Math.round(n).toLocaleString("en-PK");
 
-  return { DIRECTIONS, STATUSES, quote, normalizePhone, makeRef, buildMessage, parseMessage, loadPnl, monthSummary, customerSummary, rs, num };
+  return { DIRECTIONS, STATUSES, quote, normalizePhone, makeRef, buildMessage, parseMessage, loadPnl, monthSummary, customerSummary, buildSms, parseSms, smsLink, rs, num };
 });

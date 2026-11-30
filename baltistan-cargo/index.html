@@ -9,6 +9,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap">
   <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <meta name="theme-color" content="#1f5f6b">
 </head>
 <body>
   <header class="top">
@@ -20,6 +24,7 @@
   </header>
 
   <main>
+    <div class="card notice small offline-banner" id="offlineBanner" role="status" hidden data-i18n="offline"></div>
     <h1 data-i18n="title">Send goods between Rawalpindi and Skardu</h1>
     <p class="muted" data-i18n="intro">Get your price now, then book on WhatsApp. We collect, load on the next truck and hand over at the other end.</p>
 
@@ -102,8 +107,16 @@
         <dl id="quote"></dl>
       </div>
       <p class="small" id="error" role="alert" style="color:var(--bad)" hidden></p>
-      <button class="primary block" type="submit" data-i18n="book">Book on WhatsApp</button>
-      <p class="muted small" style="margin:8px 0 0" data-i18n="bookNote">This opens WhatsApp with your booking written out. Press send to confirm.</p>
+      <div class="book-buttons" id="bookButtons">
+        <div class="book-wa">
+          <button class="primary block" type="submit" data-i18n="book">Book on WhatsApp</button>
+          <p class="muted small" data-i18n="bookNote">This opens WhatsApp with your booking written out. Press send to confirm.</p>
+        </div>
+        <div class="book-sms">
+          <button class="block" type="button" id="bookSms" data-i18n="bookSms">No internet? Book by SMS</button>
+          <p class="muted small" data-i18n="bookSmsNote">Sends the same booking as a normal text message.</p>
+        </div>
+      </div>
     </form>
 
     <section class="card">
