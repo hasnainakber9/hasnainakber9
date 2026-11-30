@@ -1,0 +1,85 @@
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const BC = require("../core.js");
+
+const rates = { perKg: { up: 45, down: 23 }, minCharge: 500, doorPickup: 200, doorDelivery: 200, codPct: 0.03, codMin: 100 };
+
+test("quote: per-kg freight plus fees", () => {
+  const q = BC.quote({ dir: "up", kg: 50, pickup: true, delivery: true, cod: 10000 }, rates);
+  assert.deepEqual(q, { kg: 50, cod: 10000, freight: 2250, pickup: 200, delivery: 200, codFee: 300, total: 2950 });
+});
+
+test("quote: minimum charge, minimum COD fee, and direction rate", () => {
+  assert.equal(BC.quote({ dir: "up", kg: 5 }, rates).freight, 500);
+  assert.equal(BC.quote({ dir: "down", kg: 100 }, rates).freight, 2300);
+  assert.equal(BC.quote({ dir: "up", kg: 20, cod: 1000 }, rates).codFee, 100);
+});
+
+test("quote: no weight means nothing is charged", () => {
+  assert.equal(BC.quote({ dir: "up", kg: "", pickup: true, cod: 5000 }, rates).total, 0);
+  assert.equal(BC.quote({ dir: "up", kg: -4 }, rates).total, 0);
+});
+
+test("normalizePhone handles common Pakistani formats", () => {
+  for (const p of ["0300 1234567", "+92 300 1234567", "923001234567", "3001234567", "0092-300-1234567"])
+    assert.equal(BC.normalizePhone(p), "923001234567", p);
+  assert.equal(BC.normalizePhone("12345"), "");
+});
+
+test("makeRef encodes direction and date", () => {
+  assert.equal(BC.makeRef("down", new Date(2026, 10, 30), () => 0), "BC-D-261130-AAAA");
+  assert.match(BC.makeRef("up"), /^BC-U-\d{6}-[A-Z2-9]{4}$/);
+});
+
+test("booking message round-trips through parseMessage", () => {
+  const b = {
+    ref: "BC-D-261130-7K2Q", dir: "down", name: "Ali Raza", phone: "0300 1234567", goods: "Dried apricots: 4 cartons",
+    kg: 120, pickup: true, pickupAddress: "Hussaini Chowk, Skardu", delivery: false, cod: 25000, total: 3710,
+  };
+  const p = BC.parseMessage(BC.buildMessage(b));
+  assert.equal(p.ref, b.ref);
+  assert.equal(p.dir, "down");
+  assert.equal(p.name, b.name);
+  assert.equal(p.goods, b.goods);
+  assert.equal(p.kg, 120);
+  assert.equal(p.pickup, true);
+  assert.equal(p.pickupAddress, "Hussaini Chowk, Skardu");
+  assert.equal(p.delivery, false);
+  assert.equal(p.cod, 25000);
+  assert.equal(p.quotedTotal, 3710);
+});
+
+test("parseMessage rejects text without a ref and tolerates surrounding chatter", () => {
+  assert.equal(BC.parseMessage("salam, rate kya hai?"), null);
+  const p = BC.parseMessage("[10:02, 30/11] Ali: *Baltistan Cargo booking*\nRef: BC-U-261130-ABCD\nRoute: Rawalpindi → Skardu\nWeight (kg): 40\n");
+  assert.equal(p.ref, "BC-U-261130-ABCD");
+  assert.equal(p.dir, "up");
+  assert.equal(p.kg, 40);
+});
+
+test("loadPnl matches the worked model: 30% gross margin keeps about Rs 9 per kg", () => {
+  const bookings = [{ kg: 1000, total: 42857 }];
+  const p = BC.loadPnl(bookings, { ratePerKg: 30 }, { handlingPerKg: 3, lossPct: 0.02 });
+  assert.equal(p.trucker, 30000);
+  assert.equal(p.handling, 3000);
+  assert.equal(p.lossAllowance, 857);
+  assert.equal(p.profit, 9000);
+});
+
+test("monthSummary: fixed costs and break-even volume", () => {
+  const costs = { handlingPerKg: 3, lossPct: 0.02, fixedMonthly: 75000 };
+  const loads = [
+    { id: "L1", date: "2026-11-05", ratePerKg: 30 },
+    { id: "L2", date: "2026-12-01", ratePerKg: 30 },
+  ];
+  const bookings = [
+    { loadId: "L1", kg: 1000, total: 42857 },
+    { loadId: "L2", kg: 9999, total: 1 },
+  ];
+  const s = BC.monthSummary(loads, bookings, costs, "2026-11");
+  assert.equal(s.loads, 1);
+  assert.equal(s.kg, 1000);
+  assert.equal(s.net, 9000 - 75000);
+  assert.equal(s.breakEvenKg, 8334);
+  assert.equal(BC.monthSummary([], [], costs, "2026-11").breakEvenKg, null);
+});

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Operator board · Baltistan Cargo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="./">Baltistan<span>Cargo</span></a>
+    <span class="muted small">Operator board · saved on this device</span>
+  </header>
+
+  <main class="wide">
+    <div class="tabs" role="tablist">
+      <button role="tab" data-tab="bookings" aria-selected="true">Bookings</button>
+      <button role="tab" data-tab="loads" aria-selected="false">Loads</button>
+      <button role="tab" data-tab="money" aria-selected="false">Money</button>
+      <button role="tab" data-tab="settings" aria-selected="false">Settings</button>
+    </div>
+
+    <section id="tab-bookings">
+      <details class="card" id="addBooking">
+        <summary><b>Add a booking</b></summary>
+        <div class="field" style="margin-top:12px">
+          <label for="paste">Paste the customer's WhatsApp booking message</label>
+          <textarea id="paste" placeholder="Paste here, then press Read message"></textarea>
+        </div>
+        <div class="actions"><button type="button" id="readPaste">Read message</button></div>
+        <p class="small" id="pasteNote" role="status"></p>
+        <form id="bookingForm">
+          <div class="row">
+            <div class="field"><label for="b-dir">Route</label>
+              <select id="b-dir" name="dir"><option value="up">Rawalpindi → Skardu</option><option value="down">Skardu → Rawalpindi</option></select></div>
+            <div class="field"><label for="b-ref">Ref (blank = new)</label><input id="b-ref" name="ref" type="text"></div>
+            <div class="field"><label for="b-kg">Weight in kg</label><input id="b-kg" name="kg" type="number" min="0" step="any" required></div>
+          </div>
+          <div class="row">
+            <div class="field"><label for="b-name">Customer name</label><input id="b-name" name="name" type="text" required></div>
+            <div class="field"><label for="b-phone">Phone</label><input id="b-phone" name="phone" type="tel"></div>
+            <div class="field"><label for="b-goods">Goods</label><input id="b-goods" name="goods" type="text"></div>
+          </div>
+          <div class="row">
+            <div class="field"><label for="b-pickupAddress">Pickup address (blank = drop-off)</label><input id="b-pickupAddress" name="pickupAddress" type="text"></div>
+            <div class="field"><label for="b-deliveryAddress">Delivery address (blank = collect)</label><input id="b-deliveryAddress" name="deliveryAddress" type="text"></div>
+            <div class="field"><label for="b-cod">Cash to collect, Rs</label><input id="b-cod" name="cod" type="number" min="0" step="any"></div>
+          </div>
+          <button class="primary" type="submit">Save booking</button>
+        </form>
+      </details>
+
+      <div class="row" style="margin-bottom:12px">
+        <div><label for="filter">Show</label>
+          <select id="filter"><option value="open">Open bookings</option><option value="all">All bookings</option></select></div>
+        <div><label for="search">Search ref, name or phone</label><input id="search" type="text"></div>
+      </div>
+      <div id="bookingList"></div>
+    </section>
+
+    <section id="tab-loads" hidden>
+      <form class="card" id="loadForm">
+        <h2>New truck load</h2>
+        <div class="row">
+          <div class="field"><label for="l-dir">Route</label>
+            <select id="l-dir" name="dir"><option value="up">Rawalpindi → Skardu</option><option value="down">Skardu → Rawalpindi</option></select></div>
+          <div class="field"><label for="l-date">Departure date</label><input id="l-date" name="date" type="date" required></div>
+          <div class="field"><label for="l-trucker">Trucker / vehicle</label><input id="l-trucker" name="trucker" type="text"></div>
+          <div class="field"><label for="l-rate">Rate you pay, Rs per kg</label><input id="l-rate" name="ratePerKg" type="number" min="0" step="any" required></div>
+        </div>
+        <button class="primary" type="submit">Create load</button>
+      </form>
+      <div id="loadList"></div>
+    </section>
+
+    <section id="tab-money" hidden>
+      <div class="field" style="max-width:220px"><label for="month">Month</label><input id="month" type="month"></div>
+      <div class="stats" id="moneyStats"></div>
+      <div class="card small" id="moneyNote"></div>
+    </section>
+
+    <section id="tab-settings" hidden>
+      <form class="card" id="costForm">
+        <h2>Your costs</h2>
+        <p class="muted small">Used for profit figures only. Customer prices are set in <code>config.js</code>.</p>
+        <div class="row">
+          <div class="field"><label for="c-up">Default trucker rate up, Rs/kg</label><input id="c-up" name="up" type="number" min="0" step="any"></div>
+          <div class="field"><label for="c-down">Default trucker rate down, Rs/kg</label><input id="c-down" name="down" type="number" min="0" step="any"></div>
+          <div class="field"><label for="c-handling">Pickup and handling, Rs/kg</label><input id="c-handling" name="handlingPerKg" type="number" min="0" step="any"></div>
+          <div class="field"><label for="c-loss">Loss allowance, % of sales</label><input id="c-loss" name="lossPct" type="number" min="0" step="any"></div>
+          <div class="field"><label for="c-fixed">Fixed costs per month, Rs</label><input id="c-fixed" name="fixedMonthly" type="number" min="0" step="any"></div>
+        </div>
+        <button class="primary" type="submit">Save costs</button>
+        <span class="small" id="costNote" role="status"></span>
+      </form>
+      <div class="card">
+        <h2>Backup and sharing</h2>
+        <p class="muted small">Data lives only in this browser. Export a backup often, and send the file to your partner at the other end so they can import it.</p>
+        <div class="actions">
+          <button type="button" id="exportJson">Export backup</button>
+          <label class="btn" for="importJson">Import backup</label>
+          <input id="importJson" type="file" accept="application/json,.json" hidden>
+          <button type="button" id="exportCsv">Bookings as CSV</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="core.js"></script>
+  <script src="ops.js"></script>
+</body>
+</html>
