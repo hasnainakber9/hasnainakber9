@@ -98,4 +98,4 @@ def build(preview=False):
     sets_b.snow_field(size=2500.0, res=300 if preview else 420, flat_r=0.45)
     kit.sun(14, -50, strength=3.6, angle_deg=0.8, colour=(1.0, 0.92, 0.82))
     sets_b.sky(14, -50, strength=0.22)
-    return dict(centre=(0, 0, 0.56), H=1.12, lens=85, fstop=4.0, elev=6, fill=0.62, exposure=-0.4, start=-20)
+    return dict(centre=(0, 0, 0.56), H=1.12, lens=85, fstop=4.0, elev=6, fill=0.70, exposure=-0.4, start=-20)

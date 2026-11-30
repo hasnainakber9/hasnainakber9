@@ -64,7 +64,7 @@ def build(preview=False):
     kit.set_colour(ob, col)
     m = kit.skin("frog_skin", rough=0.38, sss=0.45, sss_radius=(0.5, 1.0, 0.35), sss_scale=0.002, coat=0.4, coat_rough=0.18, spec=0.5)
     kit.add_bump(m, "pores", 2400, 0.3, 0.00015); kit.add_bump(m, "pores", 7000, 0.35, 0.00005); kit.add_bump(m, "noise", 900, 0.15, 0.00012, detail=6)
-    ob.data.materials.append(m); kit.subsurf(ob, 1)
+    ob.data.materials.append(m)   # no subsurf: fine voxels are smooth enough and subsurf on big meshes exhausts memory
     for sx in (-1, 1):   # eyeballs sit in the bulges, looking out and slightly forward
         kit.eye(f"eye{sx}", (sx * 0.0091, -0.0127, 0.0167), 0.0042, (sx * 0.9, -0.35, 0.4),
                 iris=((0.85, 0.03, 0.01), (0.55, 0.01, 0.005)), pupil="vslit", pupil_size=0.42, iris_size=1.15, seed=3 + sx)

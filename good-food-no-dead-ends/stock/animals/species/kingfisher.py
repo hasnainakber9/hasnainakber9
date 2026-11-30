@@ -110,7 +110,7 @@ def build(preview=False):
     pts = [(-0.30, 0.02, -0.012), (-0.12, 0.004, -0.003), (0.0, 0.0, 0.0), (0.12, -0.006, 0.004), (0.28, -0.03, 0.018)]
     br = sets_b.branch(pts, [0.012, 0.011, 0.0105, 0.0095, 0.008], voxel=0.0009 if preview else 0.0005)
     twig = sets_b.branch([(0.10, -0.004, 0.003), (0.16, 0.04, 0.05), (0.19, 0.07, 0.09)], [0.005, 0.0035, 0.002], voxel=0.0006, name="twig")
-    sets_b.moss(br, 5000 if preview else 30000, 0.004, seed=5, exclude=lambda P: (np.abs(P[:, 0]) > 0.025).astype(float))
+    sets_b.moss(br, 4000 if preview else 22000, 0.0028, seed=5, exclude=lambda P: (np.abs(P[:, 0]) > 0.025) * kit.smoothstep(0.42, 0.55, kit.vnoise(P, 30, 17, 2)))
     sets_b.river_world(strength=0.9)
     kit.sun(35, -35, strength=4.5, angle_deg=1.5, colour=(1.0, 0.95, 0.86))
     return dict(centre=(0, -0.012, ZB + 0.043), H=0.105, lens=105, fstop=5.6, elev=6, fill=0.55, exposure=0.35, start=-35)
