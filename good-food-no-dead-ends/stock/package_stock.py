@@ -13,7 +13,7 @@ os.makedirs(pack, exist_ok=True)
 
 CLIPS = {
     "mosquito_leaf": dict(
-        file="mosquito_on_leaf_macro_orbit_loop_1080p.mp4",
+        file="mosquito_on_leaf_macro_orbit_loop_1080p_10s.mp4",
         title="Mosquito on a green leaf, macro 3D render, seamless 360 orbit loop",
         keywords="mosquito, insect, macro, leaf, green, malaria, anopheles, disease vector, dengue, zika, bug, closeup, wildlife, "
                  "nature, pest, health, epidemic, tropical, biology, entomology, science, 3d render, cgi, seamless loop, orbit, "
@@ -21,7 +21,7 @@ CLIPS = {
                  "medicine, virus, parasite, animation, motion, rotating, studio, realistic, detail, small, close up, education",
         category=1),
     "tortoise_outdoor": dict(
-        file="tortoise_dry_grassland_orbit_loop_1080p.mp4",
+        file="tortoise_dry_grassland_orbit_loop_1080p_10s.mp4",
         title="Tortoise on dry grassland in sunlight, 3D render, seamless 360 orbit loop",
         keywords="tortoise, turtle, reptile, shell, wildlife, animal, nature, grassland, savanna, desert, dry grass, sunlight, "
                  "slow, longevity, old age, patience, conservation, endangered, galapagos, sulcata, africa, 3d render, cgi, "
@@ -45,10 +45,13 @@ for name, c in CLIPS.items():
     steps = [np.abs(a(frames[i]) - a(frames[i + 1])).mean() for i in range(0, len(frames) - 1, max(1, len(frames) // 12))]
     seam = np.abs(a(frames[-1]) - a(frames[0])).mean()
     print(f"{name}: {len(frames)} frames, typical step {np.median(steps):.2f}, loop seam {seam:.2f}")
-    out = os.path.join(pack, c["file"])
     pattern = frames[0][:-8] + "%04d.png"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", "25", "-start_number", "1", "-i", pattern,
-                    "-c:v", "libx264", "-preset", "slow", "-crf", "14", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out], check=True)
+    # upload file: the orbit played twice (10 s) - Adobe Stock needs 5-60 s and iStock at least 6 s; still loops seamlessly.
+    # master: one orbit (5 s), for editors and game/web use that loop it themselves.
+    for out, loops in ((os.path.join(pack, c["file"]), 1), (os.path.join(pack, "masters", c["file"].replace("_10s", "_single_5s")), 0)):
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", str(loops), "-framerate", "25", "-start_number", "1", "-i", pattern,
+                        "-c:v", "libx264", "-preset", "slow", "-crf", "14", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out], check=True)
     rows.append([c["file"], c["title"], c["keywords"], c["category"], ""])
 
 for stem, (fn, title, clip) in STILLS.items():
