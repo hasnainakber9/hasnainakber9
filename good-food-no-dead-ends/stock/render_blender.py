@@ -17,7 +17,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("glb"); ap.add_argument("out"); ap.add_argument("--preset", required=True)
 ap.add_argument("--frames", type=int, default=200); ap.add_argument("--res", default="1920x1080")
 ap.add_argument("--samples", type=int, default=96); ap.add_argument("--only", default=None); ap.add_argument("--alpha", action="store_true")
-ap.add_argument("--start-angle", type=float, default=0.0)
+ap.add_argument("--start-angle", type=float, default=0.0); ap.add_argument("--no-detail", action="store_true")
 a = ap.parse_args(argv); os.makedirs(a.out, exist_ok=True)
 
 # real height of the subject (m), lens (mm), aperture, camera elevation (deg), framing (fraction of frame height),
@@ -35,6 +35,13 @@ bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene
 bpy.ops.import_scene.gltf(filepath=a.glb)
 objs = [o for o in sc.objects if o.type in ("MESH", "CURVE")]
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import detail
+bpy.context.view_layer.update()
+_mn = min((o.matrix_world @ __import__("mathutils").Vector(c)).z for o in objs for c in o.bound_box)
+_mx = max((o.matrix_world @ __import__("mathutils").Vector(c)).z for o in objs for c in o.bound_box)
+if a.preset in detail.DETAILERS and not a.no_detail:
+    detail.DETAILERS[a.preset](_mx - _mn)
 
 # ------------------------------------------------------------------ real size, centred, standing on z = 0
 def bbox():
@@ -169,7 +176,7 @@ except AttributeError:
 r = sc.render; r.engine = "CYCLES"; r.resolution_x, r.resolution_y = W, H; r.resolution_percentage = 100; r.fps = 25
 c = sc.cycles; c.device = "CPU"; c.samples = a.samples; c.use_adaptive_sampling = True; c.adaptive_threshold = 0.015
 c.use_denoising = True; c.denoiser = "OPENIMAGEDENOISE"; c.max_bounces = 10; c.transmission_bounces = 10; c.transparent_max_bounces = 16
-c.caustics_reflective = False; c.caustics_refractive = False; c.blur_glossy = 0.5
+c.caustics_reflective = False; sc.cycles_curves.shape = "THICK"; sc.cycles_curves.subdivisions = 2; c.caustics_refractive = False; c.blur_glossy = 0.5
 sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"
 r.image_settings.file_format = "PNG"; r.image_settings.color_mode = "RGBA" if a.alpha else "RGB"; r.image_settings.color_depth = "8"
 r.use_persistent_data = True; r.threads_mode = "AUTO"
