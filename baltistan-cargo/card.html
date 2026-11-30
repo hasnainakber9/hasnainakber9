@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Booking card · Baltistan Cargo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap">
+  <style>
+    /* Prints on A5. Self-contained so it looks the same printed from any phone or shop. */
+    @page { size: A5; margin: 10mm; }
+    :root { --ink: #1c2a33; --muted: #5d6b74; --brand: #1f5f6b; --accent: #d9822b; --line: #ddd6cb; --bg: #f6f3ee; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.45; }
+    .toolbar { max-width: 148mm; margin: 16px auto 0; padding: 0 16px; display: flex; gap: 8px; align-items: center; justify-content: space-between; }
+    .toolbar button { font: inherit; font-weight: 700; padding: 10px 16px; min-height: 44px; border-radius: 8px; border: 1px solid var(--brand); background: var(--brand); color: #fff; cursor: pointer; }
+    .card { background: #fff; max-width: 148mm; margin: 16px auto; padding: 8mm; border: 1px solid var(--line); border-radius: 12px; }
+    .brand { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; border-bottom: 3px solid var(--brand); padding-bottom: 6px; margin-bottom: 10px; }
+    .logo { font-weight: 800; font-size: 1.35rem; }
+    .logo span { color: var(--accent); }
+    .lane { color: var(--muted); font-weight: 600; }
+    .top { display: grid; grid-template-columns: 1fr 34mm; gap: 12px; align-items: center; }
+    .qr img { width: 34mm; height: 34mm; display: block; }
+    .qr p { font-size: 0.7rem; text-align: center; margin: 2px 0 0; color: var(--muted); }
+    h2 { font-size: 1rem; margin: 10px 0 4px; }
+    p { margin: 0 0 6px; font-size: 0.9rem; }
+    .number { font-size: 1.5rem; font-weight: 800; letter-spacing: 0.02em; color: var(--brand); direction: ltr; unicode-bidi: isolate; }
+    .format { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.85rem; background: var(--bg); border: 1px dashed var(--brand); border-radius: 6px; padding: 6px 8px; margin: 4px 0; direction: ltr; text-align: left; overflow-wrap: anywhere; }
+    .muted { color: var(--muted); font-size: 0.8rem; }
+    .ur { direction: rtl; text-align: right; font-family: "Noto Nastaliq Urdu", serif; line-height: 2.1; border-top: 1px solid var(--line); margin-top: 10px; padding-top: 4px; }
+    .ur h2 { font-size: 1rem; line-height: 2; }
+    .ur p { font-size: 0.85rem; }
+    .ur .format { font-family: "Noto Nastaliq Urdu", serif; direction: rtl; text-align: right; line-height: 2.2; }
+    @media (max-width: 420px) { .top { grid-template-columns: 1fr; } .qr { justify-self: center; } }
+    @media print {
+      body { background: #fff; }
+      .toolbar { display: none; }
+      .card { border: 0; margin: 0; max-width: none; padding: 0; }
+      /* Fit one A5 sheet. */
+      body { font-size: 9pt; }
+      p { font-size: 8.5pt; margin-bottom: 3px; }
+      h2 { font-size: 9.5pt; margin: 6px 0 2px; }
+      .logo { font-size: 15pt; }
+      .number { font-size: 15pt; }
+      .format { font-size: 8pt; padding: 4px 6px; margin: 2px 0; }
+      .muted { font-size: 7.5pt; }
+      .qr img { width: 30mm; height: 30mm; }
+      .top { grid-template-columns: 1fr 30mm; }
+      .ur { line-height: 1.85; margin-top: 6px; }
+      .ur h2 { line-height: 1.8; font-size: 9pt; }
+      .ur p { font-size: 8pt; }
+      .ur .format { line-height: 1.9; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span>Print on A5, or save as PDF to share.</span>
+    <button type="button" onclick="print()">Print</button>
+  </div>
+
+  <article class="card">
+    <div class="brand">
+      <div class="logo">Baltistan<span>Cargo</span></div>
+      <div class="lane">Rawalpindi ⇄ Skardu</div>
+    </div>
+
+    <div class="top">
+      <div>
+        <h2>Book online</h2>
+        <p>Scan the code, get your price and book on WhatsApp. Add it to your home screen: it then opens even without internet.</p>
+        <h2>No internet? Send an SMS to</h2>
+        <div class="number" data-number>0348 4546990</div>
+      </div>
+      <div class="qr">
+        <img src="qr.svg" alt="QR code linking to baltistan-cargo.vercel.app">
+        <p>baltistan-cargo.vercel.app</p>
+      </div>
+    </div>
+
+    <h2>Write your SMS like this</h2>
+    <div class="format">BC [from city] [kg] [goods] / [your name] [phone] / to [receiver name] [phone]</div>
+    <p class="muted">Example:</p>
+    <div class="format">BC Skardu 50kg dried apricots / Ali 03001234567 / to Sana 03127654321</div>
+    <p class="muted">We call you back to confirm the price and the pickup or drop-off point.</p>
+
+    <div class="ur" lang="ur">
+      <h2>آن لائن بکنگ</h2>
+      <p>کوڈ اسکین کریں، کرایہ معلوم کریں اور واٹس ایپ پر بکنگ کریں۔ اسے ہوم اسکرین پر لگا لیں، پھر یہ انٹرنیٹ کے بغیر بھی کھلے گا۔</p>
+      <h2>انٹرنیٹ نہیں؟ اس نمبر پر ایس ایم ایس کریں</h2>
+      <div class="number" data-number>0348 4546990</div>
+      <h2>ایس ایم ایس اس طرح لکھیں</h2>
+      <div class="format">BC [شہر جہاں سے] [وزن کلو] [سامان] / [آپ کا نام] [فون] / وصول کنندہ [نام] [فون]</div>
+      <p>مثال:</p>
+      <div class="format">BC سکردو 50 کلو خشک خوبانی / علی 03001234567 / وصول کنندہ ثنا 03127654321</div>
+      <p>ہم آپ کو فون کر کے کرایہ اور سامان اٹھانے یا چھوڑنے کی جگہ بتائیں گے۔</p>
+    </div>
+  </article>
+
+  <script src="config.js"></script>
+  <script>
+    // Show the business number from config.js as a local number, e.g. 0348 4546990.
+    (function () {
+      var n = (window.BC_CONFIG && window.BC_CONFIG.whatsappNumber) || "";
+      if (!/^92\d{10}$/.test(n)) return;
+      var local = "0" + n.slice(2, 5) + " " + n.slice(5);
+      document.querySelectorAll("[data-number]").forEach(function (el) { el.textContent = local; });
+    })();
+  </script>
+</body>
+</html>
