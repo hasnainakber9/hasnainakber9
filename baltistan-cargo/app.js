@@ -27,6 +27,7 @@
     toggle.textContent = t("switchTo");
     toggle.lang = lang === "ur" ? "en" : "ur";
     toggle.setAttribute("aria-label", t("switchLabel"));
+    $("addrLink").href = `address?lang=${lang}`;
     $("bizRate").href = `https://wa.me/${whatsappNumber || ""}?text=${encodeURIComponent(t("bizRateMsg"))}`;
     $("error").hidden = true;
     render();

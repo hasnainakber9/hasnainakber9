@@ -24,6 +24,14 @@ Gilgit-Baltistan loses mobile data during power cuts and shutdowns (Skardu had 1
 - **Offline board.** After one online login, the operator board also opens offline. Paste an SMS booking into the same box as WhatsApp ones.
 - **Printed card for people who never opened the site.** `card.html` (linked from the board's Settings) prints on A5 in English and Urdu: a QR code to the site, the SMS number, and a hand-typed format, `BC Skardu 50kg apricots / Ali 0300… / to Sana 0312…`. The board reads that format too, flags it for checking, and reminds you to confirm the price, since none was quoted.
 
+## Rawalpindi address for Skardu shops
+
+`address.html` lets a shop get a Rawalpindi address label to give its suppliers. The shop's code is its own mobile number (`BC-345-4546990`), so codes never clash and need no central list. Set the hub's street address in `config.js` (`hubAddress`); until then the label says the address is shared on WhatsApp. The shop registers by sending a signup message, which the board's **Pindi hub** tab reads. Staff log each parcel that arrives, tell the shop, and **Ship together** turns everything waiting for one shop into a single priced booking.
+
+## Handover code
+
+Each booking has a 4-digit code made from its ref and a secret only the two handlers know (Settings → Handover code secret). The board sends it to the receiver by WhatsApp or SMS, and goods and cash are handed over only when the receiver gives it. Either end can check a code offline, and the manifest never shows it. Both devices must use the same secret; importing a backup copies it.
+
 ## Set it up
 
 1. Put your business WhatsApp number in `config.js` (`whatsappNumber`, digits only, e.g. `923001234567`).

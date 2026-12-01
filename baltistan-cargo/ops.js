@@ -4,9 +4,18 @@
   const $ = (id) => document.getElementById(id);
   const today = () => new Date().toLocaleDateString("en-CA"); // YYYY-MM-DD in local time
 
+  const randomSecret = () => {
+    const abc = "abcdefghjkmnpqrstuvwxyz23456789";
+    const bytes = crypto.getRandomValues(new Uint8Array(10));
+    return Array.from(bytes, (b) => abc[b % abc.length]).join("");
+  };
+
   const defaults = () => ({
     bookings: [],
     loads: [],
+    shops: [],
+    parcels: [],
+    handoverSecret: randomSecret(),
     // Placeholder costs from the planning model. Change them in Settings once you have real quotes.
     costs: { buy: { up: 30, down: 15 }, handlingPerKg: 3, lossPct: 0.02, fixedMonthly: 75000 },
   });
@@ -17,6 +26,9 @@
     return {
       bookings: Array.isArray(data.bookings) ? data.bookings : [],
       loads: Array.isArray(data.loads) ? data.loads : [],
+      shops: Array.isArray(data.shops) ? data.shops : [],
+      parcels: Array.isArray(data.parcels) ? data.parcels : [],
+      handoverSecret: typeof data.handoverSecret === "string" && data.handoverSecret.length >= 6 ? data.handoverSecret : base.handoverSecret,
       costs: { ...base.costs, ...(data.costs || {}), buy: { ...base.costs.buy, ...(data.costs?.buy || {}) } },
     };
   }
@@ -67,6 +79,47 @@
 
   /* ---------- Bookings ---------- */
 
+  /* ---------- Handover codes ---------- */
+
+  // Codes are worked out (async) from ref + secret and kept here so rendering stays simple.
+  const codes = new Map();
+  function codeFor(ref) {
+    const key = ref + "|" + state.handoverSecret;
+    if (codes.has(key)) return codes.get(key);
+    codes.set(key, null);
+    BC.handoverCode(ref, state.handoverSecret).then((c) => { codes.set(key, c); renderBookings(); });
+    return null;
+  }
+  const sms = (phone, text) => BC.smsLink(BC.normalizePhone(phone), text);
+
+  function handoverBlock(b) {
+    const code = codeFor(b.ref);
+    if (b.handedOver) return h("div", { class: "small ok", style: "margin-top:8px" }, `Handed over with the code on ${b.handedOver}.`);
+    if (!code) return h("div", { class: "small muted", style: "margin-top:8px" }, "Working out handover code…");
+    const input = h("input", { type: "text", inputmode: "numeric", maxlength: "4", placeholder: "Code", class: "mini", "aria-label": `Code the receiver gives for ${b.ref}` });
+    const result = h("span", { class: "small", role: "status" });
+    const msg = BC.handoverMessage(b, code, brand);
+    const valid = BC.normalizePhone(b.receiverPhone);
+    return h("div", { class: "controls", style: "margin-top:8px" },
+      h("span", { class: "small" }, "Handover code ", h("span", { class: "code" }, code)),
+      valid ? h("a", { class: "btn", href: wa(b.receiverPhone, msg), target: "_blank", rel: "noopener" }, "Send code (WhatsApp)") : h("span", { class: "small muted" }, "No receiver phone for the code"),
+      valid && h("a", { class: "btn", href: sms(b.receiverPhone, msg) }, "Send code (SMS)"),
+      h("span", { class: "check small" }, input,
+        h("button", { type: "button", onclick: () => {
+          const given = input.value.replace(/\D/g, "");
+          if (given === code) {
+            b.status = "Delivered";
+            b.handedOver = today();
+            save();
+          } else {
+            result.textContent = "Wrong code. Do not hand over the goods or take the cash.";
+            result.className = "small neg";
+            input.select();
+          }
+        } }, "Check code and hand over")),
+      result);
+  }
+
   function renderBookings() {
     const term = $("search").value.trim().toLowerCase();
     const list = state.bookings
@@ -98,6 +151,7 @@
             h("input", { type: "checkbox", checked: !!b.paid, onchange: (e) => { b.paid = e.target.checked; save(); } }), "Freight paid"),
           BC.num(b.cod) > 0 && h("label", { class: "check small" },
             h("input", { type: "checkbox", checked: !!b.codRemitted, onchange: (e) => { b.codRemitted = e.target.checked; save(); } }), "Cash sent to sender")),
+        handoverBlock(b),
         h("div", { class: "actions", style: "margin-top:10px" },
           BC.normalizePhone(b.phone)
             ? h("a", { class: "btn", href: wa(b.phone, update), target: "_blank", rel: "noopener" }, "Send update on WhatsApp")
@@ -170,7 +224,8 @@
       (BC.num(b.cod) ? ` · COLLECT ${BC.rs(b.cod)}` : "") +
       (b.paid ? "" : ` · freight due ${BC.rs(b.total)}`));
     const kg = bookings.reduce((s, b) => s + BC.num(b.kg), 0);
-    return [`${brand} manifest: ${BC.DIRECTIONS[l.dir].label}`, `Departs ${l.date}${l.trucker ? " · " + l.trucker : ""}`, `${bookings.length} bookings · ${kg} kg`, "", ...lines].join("\n");
+    return [`${brand} manifest: ${BC.DIRECTIONS[l.dir].label}`, `Departs ${l.date}${l.trucker ? " · " + l.trucker : ""}`, `${bookings.length} bookings · ${kg} kg`,
+      "Hand over goods and take cash only against the receiver's 4-digit code.", "", ...lines].join("\n");
   }
 
   function renderLoads() {
@@ -290,6 +345,111 @@
     $("costNote").textContent = saveFailed ? "" : " Saved.";
   });
 
+  const secretForm = $("secretForm");
+  const fillSecret = () => { secretForm.elements.secret.value = state.handoverSecret; };
+  secretForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const v = secretForm.elements.secret.value.trim();
+    if (v.length < 6) { $("secretNote").textContent = " Use at least 6 characters."; return; }
+    if (v !== state.handoverSecret && !confirm("Changing the secret changes every handover code, including ones already sent to receivers. Continue?")) return;
+    state.handoverSecret = v;
+    save();
+    $("secretNote").textContent = saveFailed ? "" : " Saved.";
+  });
+
+  /* ---------- Pindi hub ---------- */
+
+  const findShop = (text) => {
+    const q = String(text || "").trim().toLowerCase();
+    if (!q) return null;
+    const asCode = BC.hubCode(q) || q.toUpperCase();
+    return state.shops.find((s) => BC.hubCode(s.phone) === asCode || s.shopName.toLowerCase() === q) || null;
+  };
+  const shopLabel = (s) => `${s.shopName}${s.town ? ", " + s.town : ""} · ${BC.hubCode(s.phone)}`;
+
+  function upsertShop(shop) {
+    const code = BC.hubCode(shop.phone);
+    const existing = state.shops.find((s) => BC.hubCode(s.phone) === code);
+    if (existing) Object.assign(existing, shop);
+    else state.shops.push({ ...shop, since: today() });
+    save();
+    return code;
+  }
+
+  $("signupPaste").addEventListener("input", (e) => {
+    const s = BC.parseHubSignup(e.target.value);
+    if (!s) return;
+    const f = $("shopForm").elements;
+    for (const k of ["shopName", "ownerName", "phone", "town"]) f[k].value = s[k];
+    $("shopNote").textContent = ` Read signup for ${s.code}. Check and save.`;
+  });
+  $("shopForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(e.target));
+    const shop = { shopName: d.shopName.trim(), ownerName: d.ownerName.trim(), phone: d.phone.trim(), town: d.town.trim() };
+    if (!BC.hubCode(shop.phone)) { $("shopNote").textContent = " That mobile number is not valid."; return; }
+    const code = upsertShop(shop);
+    e.target.reset();
+    $("signupPaste").value = "";
+    $("shopNote").textContent = ` Saved ${code}.`;
+  });
+
+  $("parcelForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(e.target));
+    const shop = findShop(d.shop.replace(/ · .*$/, "")) || findShop((d.shop.match(/BC-\d{3}-\d{7}/) || [])[0]);
+    if (!shop) { $("parcelNote").textContent = " No shop with that code, phone or name. Save the shop first (below)."; return; }
+    state.parcels.unshift({ id: "P" + Date.now().toString(36), code: BC.hubCode(shop.phone), supplier: d.supplier.trim(),
+      pieces: BC.num(d.pieces) || 1, kg: BC.num(d.kg), note: d.note.trim(), received: today(), status: "At hub", bookingRef: null });
+    e.target.reset();
+    e.target.elements.pieces.value = 1;
+    $("parcelNote").textContent = ` Logged for ${shop.shopName}.`;
+    save();
+  });
+
+  function renderHub() {
+    $("shopList").replaceChildren(...state.shops.map((s) => h("option", { value: shopLabel(s) })));
+    $("shopCount").textContent = `(${state.shops.length})`;
+    $("shopTable").replaceChildren(state.shops.length
+      ? h("table", { class: "cust" },
+          h("thead", {}, h("tr", {}, ["Shop", "Code", "Owner", "Since"].map((c) => h("th", {}, c)))),
+          h("tbody", {}, state.shops.map((s) => h("tr", {},
+            h("td", {}, s.shopName, s.town ? h("div", { class: "small muted" }, s.town) : null),
+            h("td", { class: "code" }, BC.hubCode(s.phone)), h("td", {}, s.ownerName || ""), h("td", {}, s.since || "")))))
+      : h("p", { class: "empty" }, "No shops yet. They sign up on the website's Rawalpindi address page."));
+
+    const waiting = state.parcels.filter((p) => p.status === "At hub");
+    const byShop = new Map();
+    for (const p of waiting) byShop.set(p.code, [...(byShop.get(p.code) || []), p]);
+    const box = $("hubList");
+    if (!byShop.size) { box.replaceChildren(h("p", { class: "empty" }, "Nothing waiting at the hub.")); return; }
+    box.replaceChildren(...[...byShop].map(([code, parcels]) => {
+      const shop = state.shops.find((s) => BC.hubCode(s.phone) === code) || { shopName: code, phone: "" };
+      const kg = parcels.reduce((s, p) => s + BC.num(p.kg), 0);
+      const pieces = parcels.reduce((s, p) => s + (BC.num(p.pieces) || 1), 0);
+      const arrived = `${brand}: ${parcels.length} parcel${parcels.length > 1 ? "s" : ""} (${pieces} pieces, ${kg} kg) for ${shop.shopName} ${parcels.length > 1 ? "are" : "is"} at our Rawalpindi hub` +
+        `${parcels[0].supplier ? ", latest from " + parcels[0].supplier : ""}. We send them up together on the next truck.\n` +
+        `آپ کے ${parcels.length} پارسل (${kg} کلو) ہمارے راولپنڈی ہب پر پہنچ گئے ہیں۔ اگلے ٹرک پر ایک ساتھ بھیجے جائیں گے۔`;
+      return h("div", { class: "item" },
+        h("div", { class: "item-head" }, h("h3", {}, `${shop.shopName} · ${kg} kg`), h("span", { class: "tag code" }, code)),
+        h("ul", { class: "small", style: "margin:6px 0; padding-inline-start:18px" }, parcels.map((p) =>
+          h("li", {}, `${p.received} · ${p.supplier || "supplier not noted"} · ${p.pieces} pc · ${p.kg} kg${p.note ? " · " + p.note : ""} `,
+            h("button", { type: "button", class: "danger", style: "min-height:28px;padding:0 8px", onclick: () => {
+              if (confirm("Remove this parcel from the hub list?")) { state.parcels = state.parcels.filter((x) => x !== p); save(); }
+            } }, "Remove")))),
+        h("div", { class: "actions" },
+          BC.normalizePhone(shop.phone) && h("a", { class: "btn", href: wa(shop.phone, arrived), target: "_blank", rel: "noopener" }, "Tell shop (WhatsApp)"),
+          BC.normalizePhone(shop.phone) && h("a", { class: "btn", href: sms(shop.phone, arrived) }, "Tell shop (SMS)"),
+          h("button", { type: "button", class: "primary", onclick: () => {
+            const b = BC.consolidate(shop, parcels, rates, BC.makeRef("up"));
+            state.bookings.unshift({ ...b, status: "Collected", loadId: null, paid: false, codRemitted: false, created: today() });
+            parcels.forEach((p) => { p.status = "Shipped"; p.bookingRef = b.ref; });
+            save();
+            alert(`Booking ${b.ref} created: ${kg} kg, ${BC.rs(b.total)}. Put it on a truck from the Bookings tab.`);
+          } }, `Ship together (${BC.rs(BC.consolidate(shop, parcels, rates, "").total)})`)));
+    }));
+  }
+
   function download(name, text, type) {
     const a = h("a", { href: URL.createObjectURL(new Blob([text], { type })), download: name });
     document.body.append(a);
@@ -326,6 +486,7 @@
     if (!confirm(`Replace everything on this device with the backup (${data.bookings.length} bookings, ${data.loads.length} loads)?`)) return;
     state = clean(data);
     fillCosts();
+    fillSecret();
     save();
   });
 
@@ -333,7 +494,7 @@
 
   document.querySelectorAll(".tabs button").forEach((btn) => btn.addEventListener("click", () => {
     document.querySelectorAll(".tabs button").forEach((b) => b.setAttribute("aria-selected", String(b === btn)));
-    for (const name of ["bookings", "loads", "money", "settings"]) $("tab-" + name).hidden = name !== btn.dataset.tab;
+    for (const name of ["bookings", "loads", "hub", "money", "settings"]) $("tab-" + name).hidden = name !== btn.dataset.tab;
   }));
 
   const warning = h("div", { class: "card notice small", role: "alert", hidden: true },
@@ -344,6 +505,7 @@
     warning.hidden = !saveFailed;
     renderBookings();
     renderLoads();
+    renderHub();
     renderMoney();
   }
 
@@ -360,5 +522,7 @@
   $("month").value = today().slice(0, 7);
   resetLoadForm();
   fillCosts();
-  render();
+  fillSecret();
+  // Save a first-run secret so it stays the same on this device.
+  save();
 })();
