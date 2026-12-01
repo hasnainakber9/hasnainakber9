@@ -18,8 +18,8 @@ in a natural setting. Nothing is uploaded yet. Uploading is your call.
 
 ## Files
 
-- `<animal>_4k_a.jpg`, `<animal>_4k_b.jpg`: two angles per animal, 3840×2160. These are ready now.
-- `<animal>_orbit_loop_1080p_10s.mp4`: a seamless 360° camera orbit, played twice (10 s, 25 fps). These are added as the renders finish.
+- `<animal>_4k_a.jpg`, `<animal>_4k_b.jpg`: two angles per animal, 3840×2160.
+- `<animal>_orbit_loop_1080p_10s.mp4`: a seamless 360° camera orbit, played twice (10 s, 25 fps).
 - `masters/<animal>_orbit_loop_1080p_single_5s.mp4`: one orbit (5 s), for web/game loops and digital-download packs.
 - `adobe_stock_metadata.csv`: title, keywords (up to 49) and category (Animals) for every file.
 - `00_contact_sheet.jpg`: an overview of all stills, for you only. Don't upload it.
