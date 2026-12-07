@@ -18,6 +18,17 @@ Weekly refresh of the current season: `python3 extract_ee.py todate && python3 a
 re-upload `out/season_now.csv` and `out/season_to_date_history.csv` to the dashboard and point the
 `season_now` and `snow_history` datasets at the new files.
 
+## Update, 4 Dec 2026
+- **Terra stopped collecting data on 1 Dec 2026.** The snow record (MOD10A2) ends with the composite of 17 Nov (at most one more).
+  The NDVI record (MOD13A3) also stops. To continue, build 8-day composites from Aqua's daily `MODIS/061/MYD10A1`,
+  calibrate them against Terra over the overlap years, and plan a VIIRS bridge. Exposure uses Aqua's MYD11A2 and is unaffected for now.
+- Snow cover 1 Oct – late Nov: Gilgit-Baltistan +11.9 points above the 2001–2025 normal, still the highest of 26 winters;
+  records in Diamer, Kharmang, Ghanche, Nagar and Hunza.
+- **ERA5-Land check** (`era5land_pull.py`, `era5land_check.py`, data in `data/era5land_monthly.csv`): October 2026 snowfall was
+  ordinary (38 mm, 16th of 27). Oct–Nov snowfall does not predict Mar–Apr cover (r = −0.02), but Oct–Feb snowfall does (r = 0.53;
+  leave-one-winter-out RMSE 12% below climatology). ERA5-Land snow is unreliable over Karakoram glaciers (April SWE includes
+  metres of permanent "snow"), so use anomalies only.
+
 ## Findings as of 27 Nov 2026
 - Snow cover from 1 Oct to the composite starting 9 Nov 2026 (data to about 16 Nov) is **+12.6 percentage points** above
   normal across Gilgit-Baltistan (81.9% against a 69.3% mean), **the highest of 26 winters** (it was 2nd on 12 Nov).
