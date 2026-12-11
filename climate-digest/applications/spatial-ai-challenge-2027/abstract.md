@@ -1,7 +1,7 @@
 # I-GUIDE Spatial AI Challenge 2027: abstract submission (draft)
 
 Form: https://i-guide.io/spatial-ai-challenge-2027/spatial-ai-challenge-2027-abstract-submission-form/
-Deadline: 15 January 2027. Built on `../../projects/atlas/` and `../../projects/thin-evidence/`.
+Deadline: 15 January 2027, 11:59 pm US Central (checked 11 Dec). Built on `../../projects/atlas/` and `../../projects/thin-evidence/`.
 
 ## Title
 Atlas of the Uncounted: AI-ready district data on women's climate exposure, and a model that shows where it cannot be trusted

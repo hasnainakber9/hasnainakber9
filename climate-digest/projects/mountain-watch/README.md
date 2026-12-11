@@ -61,3 +61,14 @@ re-upload `out/season_now.csv` and `out/season_to_date_history.csv` to the dashb
 - Snow-covered share is a fraction of the land the satellite could see, not of total land.
 - Correlations over 26 years are associations, not proof of cause.
 - GSW ends in 2021. Year-to-year lake coverage varies, so years with less than 60% of the footprint observed are dropped.
+
+## Update, 11 Dec 2026: final Terra composite and the Aqua bridge
+- Terra's last MOD10A2 composite starts 25 Nov 2026; the season-to-date tables in `out/` now end there. Gilgit-Baltistan
+  closes Terra's record at +11.6 points, the highest of 26 winters, with 7 of its 10 districts at their record.
+- `climate-digest/starter/2026-12-11_aqua_bridge_snow_record.py` compares Aqua daily snow (`MODIS/061/MYD10A1`, share of
+  clear views with NDSI snow cover ≥ 10) with the Terra record for 1 Oct–1 Dec, winters 2003–2026: r = 0.92–0.96 in
+  every unit, linear-fit error 1.3–4.1 points, and the same ranking for 2026–27. Aqua to 7 Dec puts Gilgit-Baltistan 2nd
+  of 25 winters.
+- Next: move `extract_ee.py` to Aqua with this calibration; NDVI from MOD13 to MYD13. Suomi NPP VIIRS ended on 2 Nov 2026,
+  so the longer-term bridge is NOAA-20 `VJ110A1` (via `earthaccess`, not in Earth Engine).
+- `MOD10A1F` (gap-filled) keeps producing granules after 1 Dec by carrying old views forward; never use them.
