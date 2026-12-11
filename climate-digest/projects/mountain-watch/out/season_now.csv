@@ -1,13 +1,13 @@
 unit,scf_to_date,window,latest_composite,clim_mean,clim_sd,clim_min,clim_max,rank_low_to_high,n_years,anom_pp,z,water_year,status
-Gilgit-Baltistan,82.80,1 Oct - 17 Nov (8-day composites starting in window),2026-11-17,70.88,7.80,54.91,82.51,26,25,11.92,1.53,2026-27,Well above normal
-Chitral,84.55,1 Oct - 17 Nov (8-day composites starting in window),2026-11-17,74.20,8.10,57.73,90.88,25,25,10.35,1.28,2026-27,Well above normal
-Astore,82.60,1 Oct - 17 Nov (8-day composites starting in window),2026-11-17,65.17,14.80,30.19,88.02,25,25,17.43,1.18,2026-27,Well above normal
-Diamer,70.88,1 Oct - 17 Nov (8-day composites starting in window),2026-11-17,47.62,9.83,28.39,66.31,26,25,23.26,2.37,2026-27,Well above normal
-Ghanche,82.54,1 Oct - 17 Nov (8-day composites starting in window),2026-11-17,68.42,7.86,49.00,78.01,26,25,14.12,1.80,2026-27,Well above normal
-Ghizer,81.49,1 Oct - 17 Nov (8-day composites starting in window),2026-11-17,74.73,8.78,56.61,88.68,19,25,6.76,0.77,2026-27,Above normal
-Gilgit,67.78,1 Oct - 17 Nov (8-day composites starting in window),2026-11-17,53.39,8.40,37.76,67.78,25,25,14.39,1.71,2026-27,Well above normal
-Hunza,93.51,1 Oct - 17 Nov (8-day composites starting in window),2026-11-17,87.27,3.54,80.74,92.18,26,25,6.24,1.76,2026-27,Well above normal
-Kharmang,74.69,1 Oct - 17 Nov (8-day composites starting in window),2026-11-17,55.33,13.76,21.35,74.27,26,25,19.36,1.41,2026-27,Well above normal
-Nagar,85.96,1 Oct - 17 Nov (8-day composites starting in window),2026-11-17,78.26,4.19,71.17,84.67,26,25,7.70,1.84,2026-27,Well above normal
-Shigar,87.71,1 Oct - 17 Nov (8-day composites starting in window),2026-11-17,80.55,4.60,69.35,87.72,25,25,7.16,1.56,2026-27,Well above normal
-Skardu,79.04,1 Oct - 17 Nov (8-day composites starting in window),2026-11-17,61.93,15.35,20.73,82.12,24,25,17.11,1.11,2026-27,Well above normal
+Gilgit-Baltistan,83.91,1 Oct - 25 Nov (8-day composites starting in window),2026-11-25,72.33,7.47,56.34,83.44,26,25,11.58,1.55,2026-27,Well above normal
+Chitral,85.86,1 Oct - 25 Nov (8-day composites starting in window),2026-11-25,76.17,7.79,61.52,91.10,25,25,9.69,1.24,2026-27,Well above normal
+Astore,83.47,1 Oct - 25 Nov (8-day composites starting in window),2026-11-25,67.39,13.84,33.95,88.30,25,25,16.08,1.16,2026-27,Well above normal
+Diamer,72.57,1 Oct - 25 Nov (8-day composites starting in window),2026-11-25,50.17,9.50,30.30,67.78,26,25,22.40,2.36,2026-27,Well above normal
+Ghanche,83.23,1 Oct - 25 Nov (8-day composites starting in window),2026-11-25,69.88,7.31,51.35,78.87,26,25,13.35,1.83,2026-27,Well above normal
+Ghizer,83.35,1 Oct - 25 Nov (8-day composites starting in window),2026-11-25,76.24,8.42,56.82,88.95,22,25,7.11,0.84,2026-27,Above normal
+Gilgit,69.10,1 Oct - 25 Nov (8-day composites starting in window),2026-11-25,55.00,8.38,37.87,68.80,26,25,14.10,1.68,2026-27,Well above normal
+Hunza,93.76,1 Oct - 25 Nov (8-day composites starting in window),2026-11-25,87.58,3.62,80.29,92.84,26,25,6.18,1.71,2026-27,Well above normal
+Kharmang,76.80,1 Oct - 25 Nov (8-day composites starting in window),2026-11-25,58.02,12.77,27.95,75.38,26,25,18.78,1.47,2026-27,Well above normal
+Nagar,86.75,1 Oct - 25 Nov (8-day composites starting in window),2026-11-25,79.20,4.23,71.26,85.76,26,25,7.55,1.78,2026-27,Well above normal
+Shigar,88.43,1 Oct - 25 Nov (8-day composites starting in window),2026-11-25,81.24,4.40,72.09,87.80,26,25,7.19,1.63,2026-27,Well above normal
+Skardu,80.70,1 Oct - 25 Nov (8-day composites starting in window),2026-11-25,64.44,14.07,28.93,82.70,24,25,16.26,1.16,2026-27,Well above normal
