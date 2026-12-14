@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Rawalpindi address · Baltistan Cargo</title>
+  <meta name="description" content="A Rawalpindi address for your Skardu shop. Suppliers deliver to our hub; we send everything up together.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#1f5f6b">
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="./">Baltistan<span>Cargo</span></a>
+    <span class="top-right">
+      <span class="muted small" data-i18n="lane">Rawalpindi ⇄ Skardu</span>
+      <button type="button" id="langToggle" class="lang-toggle"></button>
+    </span>
+  </header>
+
+  <main>
+    <h1 data-i18n="addrTitle">Your own Rawalpindi address</h1>
+    <p class="muted" data-i18n="addrIntro"></p>
+
+    <form id="addrForm" class="card" novalidate>
+      <div class="row">
+        <div class="field">
+          <label for="shopName" data-i18n="addrShop">Shop name</label>
+          <input id="shopName" name="shopName" type="text" autocomplete="organization" required>
+        </div>
+        <div class="field">
+          <label for="ownerName" data-i18n="addrOwner">Your name</label>
+          <input id="ownerName" name="ownerName" type="text" autocomplete="name">
+        </div>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="phone" data-i18n="addrPhone">Your mobile number</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="03xx xxxxxxx" dir="ltr" required>
+        </div>
+        <div class="field">
+          <label for="town" data-i18n="addrTown">Town</label>
+          <input id="town" name="town" type="text">
+        </div>
+      </div>
+      <p class="small" id="error" role="alert" style="color:var(--bad)" hidden></p>
+      <button class="primary block" type="submit" data-i18n="addrGet">Get my address</button>
+    </form>
+
+    <section class="card biz" id="result" hidden aria-live="polite">
+      <h2 data-i18n="addrYours">Your address</h2>
+      <pre class="label" id="label" dir="ltr"></pre>
+      <p class="small" data-i18n="addrGive"></p>
+      <div class="actions">
+        <button type="button" id="copy" data-i18n="addrCopy">Copy</button>
+        <a class="btn" id="share" target="_blank" rel="noopener" data-i18n="addrShare">Send to a supplier on WhatsApp</a>
+        <a class="btn primary" id="register" target="_blank" rel="noopener" data-i18n="addrRegister">Register with us on WhatsApp</a>
+      </div>
+      <p class="muted small" data-i18n="addrRegisterNote" style="margin-top:8px"></p>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="addrHowTitle">How it works</h2>
+      <ol class="steps">
+        <li data-i18n="addrHow1"></li>
+        <li data-i18n="addrHow2"></li>
+        <li data-i18n="addrHow3"></li>
+      </ol>
+    </section>
+    <p><a id="back" href="./" data-i18n="addrBack">Back to booking</a></p>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="core.js"></script>
+  <script src="i18n.js"></script>
+  <script src="address.js"></script>
+</body>
+</html>
