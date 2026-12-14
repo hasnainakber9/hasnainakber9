@@ -5,7 +5,7 @@ Source: https://i-guide.io/spatial-ai-challenge-2027/ (read 7 Dec 2026)
 ## Dates
 | Date | What |
 |---|---|
-| 15 Jan 2027 | Abstract due (form) |
+| 15 Jan 2027, 11:59 pm US Central | Abstract due (form) |
 | 16 Feb 2027 | Kickoff meetings and compute allocations |
 | 1 Mar 2027 | Custom software requests due |
 | 31 Mar 2027 | Runnability check: notebook dry run on the Platform |
@@ -14,8 +14,7 @@ Source: https://i-guide.io/spatial-ai-challenge-2027/ (read 7 Dec 2026)
 | 31 May 2027 | Final version due |
 | 30 Jun 2027 | Winners announced |
 
-The page also lists "Abstract acceptance notification" on 1 Jan 2027, which is before the abstract deadline. Ask the
-organisers (spatial-ai-challenge@i-guide.io) which date is right, or submit before 1 January to be safe.
+**Update, 11 Dec 2026:** the FAQ (https://i-guide.io/spatial-ai-challenge-2027/spatial-ai-challenge-2027-faq/) gives the abstract deadline as 15 Jan 2027, 11:59 pm US Central (10:59 on 16 Jan in Pakistan), and notification on 1 Feb 2027. The "1 Jan" acceptance date came from the page's events widget and looks wrong, so there is no need to submit before 1 January. Open worldwide, independent entrants allowed, no fee, no team-size limit; prizes are certificates and publicity. Fit 4.
 
 ## What is judged
 | Criterion | Weight |
