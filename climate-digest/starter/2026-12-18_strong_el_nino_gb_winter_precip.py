@@ -1,4 +1,4 @@
-# Do strong El Niño winters bring more precipitation to Gilgit-Baltistan and Chitral? 75 winters of ERA5-Land, 1950-51 to 2025-26.
+# Do strong El Niño winters bring more precipitation to Gilgit-Baltistan and Chitral? 76 winters of ERA5-Land, 1950-51 to 2025-26.
 # Pulls monthly ERA5-Land precipitation and snowfall over the Mountain Watch units from Earth Engine, sums Nov-Mar,
 # and compares with the CPC Oceanic Nino Index (Nov-Jan). Anomalies only: ERA5-Land's absolute amounts over the Karakoram are biased.
 # Run from climate-digest/:  python3 starter/2026-12-18_strong_el_nino_gb_winter_precip.py   (needs Earth Engine; ~2 min)
