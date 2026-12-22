@@ -1,0 +1,13 @@
+list,kind,spearman,lo,hi,within_district,top20_damaged,destroyed,displaced
+Radar: flooded land,after the flood,0.585,0.351,0.716,0.452,0.537,0.601,0.562
+Radar: buildings near water,after the flood,0.406,0.172,0.585,0.379,0.433,0.368,0.327
+Radar: people near water,after the flood,0.428,0.161,0.616,0.34,0.439,0.395,0.309
+Population,known before,0.105,-0.077,0.276,0.126,0.327,0.154,0.102
+Flood-hazard map,known before,0.123,-0.152,0.402,0.092,0.25,0.143,0.131
+Low ground,known before,-0.054,-0.285,0.158,-0.208,0.111,-0.066,-0.021
+Close to a large river,known before,0.199,-0.08,0.479,0.257,0.306,0.226,0.193
+Radar x population (added later),after the flood,0.417,0.199,0.544,0.346,0.515,0.472,0.412
+"Model, all inputs (ridge), tested on unseen districts",model,0.428,0.115,0.635,,0.436,,
+"Model, all inputs (boosting), tested on unseen districts",model,0.393,0.151,0.564,,0.462,,
+"Model, known before only (ridge), tested on unseen districts",model,-0.458,-0.629,-0.218,,0.047,,
+"Model, known before only (boosting), tested on unseen districts",model,0.196,0.043,0.332,,0.31,,

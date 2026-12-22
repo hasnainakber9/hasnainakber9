@@ -33,3 +33,11 @@ Not useful: below 0.3. Otherwise: partly useful.
 **Second event.** The same recipe, unchanged, on Round 6 (Balochistan and Khyber Pakhtunkhwa, mid 2024; 122 councils), with images from
 1 Jul to 31 Aug 2024 against 1 Apr – 20 Jun 2024. Flash floods drain within hours, so radar passing every 6 to 12 days is expected to miss
 many of them. This tests where the method stops working.
+
+## Changes made after the first run (22 December 2026)
+
+1. **Population source corrected.** The first run took population from IOM's own village headcounts. Those cover only the villages IOM visited, so
+   they were not known before the flood. The population list now uses WorldPop.
+2. **Gaps filled.** Where a council has no buildings or people in the open layers (1 in Punjab, 5 in the second event), the flooded share of its land is used.
+3. **Added later, exploratory:** how early the list would have been ready (images up to six dates), and a list that multiplies the flooded share by
+   population. Neither was in the plan.
