@@ -17,20 +17,20 @@
 | Theme | 3. Societal Preparedness | 3. Societal Preparedness (or 2. Predictability) |
 | Ask for | Oral | Poster |
 
-## Abstract 1 (311 words)
+## Abstract 1 (296 words)
 **Title:** Could radar have told aid teams where to go first? A test against 5,672 village reports from the 2025 Punjab floods
 
-After a flood, aid teams must choose where to go before they know who was hit. Satellite flood maps could help, but they are usually checked against other maps. We test one against what people on the ground reported.
+After a flood, aid teams must choose where to go before they know who was hit. Satellite flood maps could help, but are usually checked only against other maps. We test one against what villagers reported.
 
 Objective: to find out whether free satellite radar could have told aid teams which communities to reach first after the 2025 floods in Punjab, Pakistan.
 
-Methods: We ranked 172 union councils by the share of land that Sentinel-1 radar saw under new water between 25 August and 20 September 2025. The ranking was compared with the share of houses reported damaged in 5,672 villages, assessed by the International Organization for Migration from 8 September to 31 October. The test and its pass mark were written down before any flood map was computed. The ranking had to beat four things known before the flood: population, a flood-hazard map, low ground and distance to large rivers.
+Methods: We ranked 172 union councils by the share of land that Sentinel-1 radar saw under new water between 25 August and 20 September 2025. The ranking was compared with the share of houses reported damaged in 5,672 villages, assessed by the International Organization for Migration from 8 September to 31 October. The test and its pass mark were fixed before any flood map was computed. The ranking had to beat four things known before the flood: population, a flood-hazard map, low ground and distance to large rivers.
 
 Key findings: The ranking agreed with reported damage (Spearman 0.58, 95% interval 0.35 to 0.72) and beat all four. The first fifth of councils on the list held 54% of all damaged houses. The fifth that teams visited first held 17%. With images up to 6 September, two days before the first visit, the list already held 38%, against 33% for population. A machine-learning model with all seven inputs did worse in districts it had not seen (0.43 at best). In the flash floods of 2024 in Balochistan and Khyber Pakhtunkhwa, the same method found the right districts but not the right councils (0.10 within districts).
 
-Relevance: The work supports Societal Preparedness. It turns observations into a decision that aid teams really face, and measures the value against reported impact. It also shows where the method should not be used. Village assessments are collected after many floods and can serve as an open test for impact-based warnings elsewhere.
+Relevance: The work supports Societal Preparedness. It turns observations into a decision aid teams really face, measures its value against reported impact, and shows where it should not be used. Village assessments follow many floods and can test impact-based warnings elsewhere.
 
-## Abstract 2 (308 words)
+## Abstract 2 (290 words)
 **Title:** A frost alert we chose not to launch: what eight springs of forecasts and one thermometer show in Pakistan's mountain valleys
 
 Late frost can destroy the apricot crop that many families in the mountains of northern Pakistan depend on. Free global forecasts make a frost alert easy to build. We asked whether it would be good enough to send.
@@ -41,9 +41,9 @@ Methods: We used archived NOAA GFS forecasts for February to April 2018 to 2025,
 
 Key findings: Raw forecasts were 9 to 19 °C too cold, because one grid box averages valley floors with high mountains. After correction, a forecast-only alert at Chitral would have caught 27 of 44 frosts, and 48 of its 75 warnings would have been false. Its skill was not clearly above the seasonal average (0.12, interval −0.09 to 0.23). Adding last night's reading from the local thermometer raised next-night skill to 0.22 (0.04 to 0.32) at Chitral and 0.41 (0.26 to 0.64) at Drosh, where false alarms fell from 39 to 18. The ECMWF forecasts were no better at any of the five stations.
 
-We decided not to launch the alert. A pilot with one logging thermometer in each of 10 to 20 villages, together with growers' notes on bloom and damage, would do more for these communities than a better global model.
+We decided not to launch the alert. A pilot with one logging thermometer in each of 10 to 20 villages, plus growers' notes on bloom and damage, would help these communities more.
 
-Relevance: The work supports Societal Preparedness. It shows, for a complex mountain setting, that checking a warning against local records can prevent harm to trust, and that one low-cost observation can add more value than a change of forecast model. The code is open and can be reused in other valleys.
+Relevance: The work supports Societal Preparedness. It shows, for a complex mountain setting, that checking a warning against local records can prevent harm to trust, and that one low-cost observation can add more value than a change of forecast model.
 
 ## Sources
 `projects/flood-first-look/README.md` and `projects/frost-watch/README.md`. "We" is normal in abstracts by one author; change it to "I" if you prefer.
