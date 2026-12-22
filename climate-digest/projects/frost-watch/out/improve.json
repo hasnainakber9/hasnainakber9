@@ -1,0 +1,339 @@
+{
+ "thermometer": [
+  {
+   "station": "Chitral",
+   "lead": 1,
+   "nights": 669,
+   "frost_nights": 42,
+   "forecast": {
+    "mae": 1.61,
+    "caught": 18,
+    "alerts": 47,
+    "false_alarms": 29,
+    "brier_skill_vs_normal": 0.13,
+    "ci": [
+     -0.06,
+     0.23
+    ]
+   },
+   "forecast_plus_thermometer": {
+    "mae": 1.52,
+    "caught": 19,
+    "alerts": 44,
+    "false_alarms": 25,
+    "brier_skill_vs_normal": 0.22,
+    "ci": [
+     0.04,
+     0.32
+    ]
+   }
+  },
+  {
+   "station": "Chitral",
+   "lead": 2,
+   "nights": 658,
+   "frost_nights": 39,
+   "forecast": {
+    "mae": 1.65,
+    "caught": 14,
+    "alerts": 41,
+    "false_alarms": 27,
+    "brier_skill_vs_normal": 0.1,
+    "ci": [
+     -0.08,
+     0.19
+    ]
+   },
+   "forecast_plus_thermometer": {
+    "mae": 1.63,
+    "caught": 16,
+    "alerts": 40,
+    "false_alarms": 24,
+    "brier_skill_vs_normal": 0.12,
+    "ci": [
+     -0.08,
+     0.23
+    ]
+   }
+  },
+  {
+   "station": "Chitral",
+   "lead": 3,
+   "nights": 647,
+   "frost_nights": 38,
+   "forecast": {
+    "mae": 1.63,
+    "caught": 13,
+    "alerts": 34,
+    "false_alarms": 21,
+    "brier_skill_vs_normal": 0.09,
+    "ci": [
+     -0.1,
+     0.19
+    ]
+   },
+   "forecast_plus_thermometer": {
+    "mae": 1.61,
+    "caught": 16,
+    "alerts": 37,
+    "false_alarms": 21,
+    "brier_skill_vs_normal": 0.11,
+    "ci": [
+     -0.07,
+     0.22
+    ]
+   }
+  },
+  {
+   "station": "Drosh",
+   "lead": 1,
+   "nights": 609,
+   "frost_nights": 18,
+   "forecast": {
+    "mae": 1.75,
+    "caught": 8,
+    "alerts": 47,
+    "false_alarms": 39,
+    "brier_skill_vs_normal": 0.01,
+    "ci": [
+     -0.6,
+     0.29
+    ]
+   },
+   "forecast_plus_thermometer": {
+    "mae": 0.96,
+    "caught": 11,
+    "alerts": 29,
+    "false_alarms": 18,
+    "brier_skill_vs_normal": 0.41,
+    "ci": [
+     0.26,
+     0.64
+    ]
+   }
+  },
+  {
+   "station": "Drosh",
+   "lead": 2,
+   "nights": 597,
+   "frost_nights": 17,
+   "forecast": {
+    "mae": 1.66,
+    "caught": 7,
+    "alerts": 42,
+    "false_alarms": 35,
+    "brier_skill_vs_normal": -0.03,
+    "ci": [
+     -0.68,
+     0.24
+    ]
+   },
+   "forecast_plus_thermometer": {
+    "mae": 1.25,
+    "caught": 9,
+    "alerts": 34,
+    "false_alarms": 25,
+    "brier_skill_vs_normal": 0.23,
+    "ci": [
+     0.0,
+     0.53
+    ]
+   }
+  },
+  {
+   "station": "Drosh",
+   "lead": 3,
+   "nights": 586,
+   "frost_nights": 18,
+   "forecast": {
+    "mae": 1.63,
+    "caught": 9,
+    "alerts": 41,
+    "false_alarms": 32,
+    "brier_skill_vs_normal": 0.02,
+    "ci": [
+     -0.67,
+     0.26
+    ]
+   },
+   "forecast_plus_thermometer": {
+    "mae": 1.34,
+    "caught": 9,
+    "alerts": 33,
+    "false_alarms": 24,
+    "brier_skill_vs_normal": 0.23,
+    "ci": [
+     -0.15,
+     0.46
+    ]
+   }
+  }
+ ],
+ "ifs_vs_gfs_2025": [
+  {
+   "station": "Bunji",
+   "lead": 1,
+   "nights": 84,
+   "gfs_bias": -19.3,
+   "ifs_bias": -20.1,
+   "gfs_error_sd": 3.44,
+   "ifs_error_sd": 4.03,
+   "gfs_corr": 0.81,
+   "ifs_corr": 0.67
+  },
+  {
+   "station": "Bunji",
+   "lead": 2,
+   "nights": 83,
+   "gfs_bias": -18.6,
+   "ifs_bias": -20.4,
+   "gfs_error_sd": 3.52,
+   "ifs_error_sd": 4.13,
+   "gfs_corr": 0.82,
+   "ifs_corr": 0.66
+  },
+  {
+   "station": "Bunji",
+   "lead": 3,
+   "nights": 82,
+   "gfs_bias": -18.2,
+   "ifs_bias": -20.3,
+   "gfs_error_sd": 3.44,
+   "ifs_error_sd": 4.02,
+   "gfs_corr": 0.83,
+   "ifs_corr": 0.67
+  },
+  {
+   "station": "Chitral",
+   "lead": 1,
+   "nights": 87,
+   "gfs_bias": -9.8,
+   "ifs_bias": -9.5,
+   "gfs_error_sd": 3.42,
+   "ifs_error_sd": 3.46,
+   "gfs_corr": 0.85,
+   "ifs_corr": 0.76
+  },
+  {
+   "station": "Chitral",
+   "lead": 2,
+   "nights": 86,
+   "gfs_bias": -9.1,
+   "ifs_bias": -9.6,
+   "gfs_error_sd": 3.6,
+   "ifs_error_sd": 3.51,
+   "gfs_corr": 0.84,
+   "ifs_corr": 0.76
+  },
+  {
+   "station": "Chitral",
+   "lead": 3,
+   "nights": 85,
+   "gfs_bias": -8.8,
+   "ifs_bias": -9.5,
+   "gfs_error_sd": 3.66,
+   "ifs_error_sd": 3.44,
+   "gfs_corr": 0.85,
+   "ifs_corr": 0.77
+  },
+  {
+   "station": "Drosh",
+   "lead": 1,
+   "nights": 84,
+   "gfs_bias": -8.7,
+   "ifs_bias": -7.7,
+   "gfs_error_sd": 3.13,
+   "ifs_error_sd": 3.09,
+   "gfs_corr": 0.87,
+   "ifs_corr": 0.85
+  },
+  {
+   "station": "Drosh",
+   "lead": 2,
+   "nights": 83,
+   "gfs_bias": -8.0,
+   "ifs_bias": -7.8,
+   "gfs_error_sd": 3.07,
+   "ifs_error_sd": 3.19,
+   "gfs_corr": 0.89,
+   "ifs_corr": 0.85
+  },
+  {
+   "station": "Drosh",
+   "lead": 3,
+   "nights": 82,
+   "gfs_bias": -7.6,
+   "ifs_bias": -7.7,
+   "gfs_error_sd": 3.3,
+   "ifs_error_sd": 3.17,
+   "gfs_corr": 0.88,
+   "ifs_corr": 0.85
+  },
+  {
+   "station": "Gilgit",
+   "lead": 1,
+   "nights": 84,
+   "gfs_bias": -18.8,
+   "ifs_bias": -20.1,
+   "gfs_error_sd": 2.76,
+   "ifs_error_sd": 2.71,
+   "gfs_corr": 0.88,
+   "ifs_corr": 0.85
+  },
+  {
+   "station": "Gilgit",
+   "lead": 2,
+   "nights": 83,
+   "gfs_bias": -18.3,
+   "ifs_bias": -20.2,
+   "gfs_error_sd": 3.02,
+   "ifs_error_sd": 2.84,
+   "gfs_corr": 0.87,
+   "ifs_corr": 0.83
+  },
+  {
+   "station": "Gilgit",
+   "lead": 3,
+   "nights": 82,
+   "gfs_bias": -17.9,
+   "ifs_bias": -20.3,
+   "gfs_error_sd": 3.13,
+   "ifs_error_sd": 3.0,
+   "gfs_corr": 0.87,
+   "ifs_corr": 0.82
+  },
+  {
+   "station": "Skardu",
+   "lead": 1,
+   "nights": 85,
+   "gfs_bias": -16.4,
+   "ifs_bias": -15.2,
+   "gfs_error_sd": 3.23,
+   "ifs_error_sd": 3.76,
+   "gfs_corr": 0.82,
+   "ifs_corr": 0.72
+  },
+  {
+   "station": "Skardu",
+   "lead": 2,
+   "nights": 84,
+   "gfs_bias": -16.0,
+   "ifs_bias": -15.4,
+   "gfs_error_sd": 3.48,
+   "ifs_error_sd": 3.58,
+   "gfs_corr": 0.83,
+   "ifs_corr": 0.75
+  },
+  {
+   "station": "Skardu",
+   "lead": 3,
+   "nights": 83,
+   "gfs_bias": -15.5,
+   "ifs_bias": -15.6,
+   "gfs_error_sd": 3.58,
+   "ifs_error_sd": 3.76,
+   "gfs_corr": 0.83,
+   "ifs_corr": 0.73
+  }
+ ]
+}
