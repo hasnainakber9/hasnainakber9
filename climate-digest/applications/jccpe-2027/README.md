@@ -6,9 +6,16 @@
 - Full paper 30 Jun 2027; final paper 12 Jan 2028; publication April 2028.
 - Themes include: unequal responsibility and emissions; income, wealth, housing and services; land use; urban planning; labour, informality and social protection; finance and fiscal incidence; intersectionality; municipal power and implementation.
 
+## Status (23 Dec 2026)
+
+Angle 2 was run, widened from two cities to nine: `projects/city-heat-wealth/` (scripts, results, figures).
+The result is not the expected one: on the open wealth map the poorest fifth live in **cooler** places, because at
+2.4 km the wealth index mostly tracks how built-up a cell is. The abstract in [`abstract.md`](abstract.md) (247 words)
+is built on that finding. An unsent draft email with the abstract is in your Gmail drafts. **You review and send.**
+
 ## Fit
 
-The trade and inequality paper is cross-country, not city-level, and the flood-village study is rural. So this needs a new city-level analysis, which the weekly data pipeline can produce in a few weeks. **No results exist yet; nothing below is a finding.**
+The trade and inequality paper is cross-country, not city-level, and the flood-village study is rural. So this needs a new city-level analysis, which the weekly data pipeline can produce in a few weeks. (Written 18 Nov, before any analysis. Results now exist; see Status above.)
 
 ## Candidate angles (pick one)
 
