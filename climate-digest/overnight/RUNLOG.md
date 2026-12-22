@@ -13,3 +13,4 @@ Rules kept: nothing submitted or sent on your behalf (drafts only); no invented 
 
 ## Log
 - 22:35 UTC. **JCCPE analysis done.** New project `projects/city-heat-wealth/`: nine cities, 1,227 urban cells, 38.3 million people. Finding: the poorest fifth live in places 1.47 °C cooler at night (−1.70 to −1.20) than the richest fifth; the open wealth map tracks built-up land (correlation 0.74). Abstract (247 words) in `applications/jccpe-2027/abstract.md`; unsent Gmail draft made.
+- 22:55 UTC. Abstracts written from existing results: EO4Agri (due 9 Jan) in `applications/eo4agri-2027/`, EUPeace (due 10 Feb) in `applications/eupeace-2027/`.
