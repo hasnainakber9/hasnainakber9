@@ -19,3 +19,8 @@ Times are UTC and come from the commit record. (An earlier version of this log h
 - **22:40 GeoSTL Humanitarian Challenge** (4 Jan): full application draft built on the flood test.
 - **22:42 WWRP 2027** (World Meteorological Organization, 15 Jan): two abstracts, flood list and frost alert.
 - **22:50 ISCRAM 2027 paper** (25 Feb): full work-in-progress paper, 3,690 words, 20 checked references. Kept in the private `municipal-qa` repo because review is anonymous.
+- **22:52 IGC expression of interest** (before the January call): answers written. Every IGC team now needs a researcher from the study country, which is you.
+- **23:03 AI-written interviews, six more models** (private `fieldguard`, branch `experiments/cross-model`): the frozen rule caught 206 of 209 fabricators, as planned in advance.
+  53 answers were cut off by my token limit and are being completed as a declared amendment.
+- **23:05 to 23:11 Flood list tested in Sudan, and it failed** (0.16; planned in advance). The map page, README, ISCRAM paper, GeoSTL draft and WWRP abstract
+  now say it worked in Punjab and failed in two other floods.

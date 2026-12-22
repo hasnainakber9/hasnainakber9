@@ -64,7 +64,7 @@ a{color:var(--water)}
 <body>
 <div class="band top"><div class="in">
   <div class="head">
-    <div><h1>Radar could have told flood teams where to go first</h1>
+    <div><h1>In Punjab, radar could have told flood teams where to go first</h1>
       <p>In autumn 2025, aid teams visited 5,672 villages across these 172 union councils in Punjab, Pakistan. We ranked the councils by how much land radar saw under new water, then checked that ranking against the damaged houses villages reported.</p></div>
     <div class="ctl">
       <label for="n">Teams can reach <output id="no" for="n">34</output> councils first</label>
@@ -87,8 +87,8 @@ a{color:var(--water)}
 </div></div>
 
 <div class="band rule"><div class="in two">
-  <div><h2>It works for river floods</h2><p class="big w">0.58</p><p>Agreement between the radar ranking and reported damage in Punjab, on a scale where 0 is chance and 1 is perfect (95% range 0.35 to 0.72). Within single districts it averages 0.45. It beat the four things known before the flood: population, the flood-hazard map, low ground and distance to the river.</p><p>A machine-learning model with all seven inputs did worse than radar alone in districts it had not seen (0.43 at best).</p></div>
-  <div><h2>It doesn’t work for flash floods</h2><p class="big h">0.10</p><p>The same recipe within single districts of Balochistan and Khyber Pakhtunkhwa in 2024. It pointed to the right districts but not the right councils. Hill floods drain in hours, and the radar passes only every few days. Only a fifth of those villages could be matched to a boundary, so this test is weaker.</p><p>It also missed some hard-hit places in Punjab. In Yakki Wali, 5% of the land was under water, yet villages reported 84% of houses damaged.</p></div>
+  <div><h2>It worked in Punjab</h2><p class="big w">0.58</p><p>Agreement between the radar ranking and reported damage in Punjab, on a scale where 0 is chance and 1 is perfect (95% range 0.35 to 0.72). Within single districts it averages 0.45. It beat the four things known before the flood: population, the flood-hazard map, low ground and distance to the river.</p><p>A machine-learning model with all seven inputs did worse than radar alone in districts it had not seen (0.43 at best).</p></div>
+  <div><h2>It failed in two other floods</h2><p class="big h">0.16 and 0.10</p><p><b>Sudan, 2020 (0.16).</b> In the record Nile flood, the same recipe said almost nothing about which of 188 localities had the most damaged houses. We don’t yet know why.</p><p><b>Western Pakistan, 2024 (0.10).</b> In the flash floods of Balochistan and Khyber Pakhtunkhwa it found the right districts but not the right councils. Hill floods drain in hours, and the radar passes only every few days.</p><p>It also missed some hard-hit places in Punjab. In Yakki Wali, 5% of the land was under water, yet villages reported 84% of houses damaged.</p></div>
 </div></div>
 
 <div class="band rule"><div class="in">
@@ -100,7 +100,7 @@ a{color:var(--water)}
   <h2>How it was done</h2>
   <p>The test was written down before any flood map was compared with the reports. Flooded land is ground that turned dark on Sentinel-1 radar between 25 August and 20 September 2025, compared with the same flight path in June to mid-August. Rivers, lakes and slopes are left out.</p>
   <p>Damage comes from IOM’s village assessments (Displacement Tracking Matrix, Round 7), where a small group of residents answers for each village. Villages were matched to council boundaries by name; 88% could be matched. Reports are not surveys of houses, and the teams chose which villages to visit.</p>
-  <p>Sources: IOM DTM Pakistan, Community Needs Identification Round 7 and Round 6; Copernicus Sentinel-1; union council boundaries by Alhasan Systems (2017); JRC flood-hazard map; Natural Earth rivers. <a href="https://github.com/hasnainakber9/hasnainakber9/tree/main/climate-digest/projects/flood-first-look">Code, plan and full results</a>.</p>
+  <p>Sources: IOM DTM Pakistan, Community Needs Identification Round 7 and Round 6; OCHA Sudan flood damage 2020; Copernicus Sentinel-1; union council boundaries by Alhasan Systems (2017); JRC flood-hazard map; Natural Earth rivers. <a href="https://github.com/hasnainakber9/hasnainakber9/tree/main/climate-digest/projects/flood-first-look">Code, plan and full results</a>.</p>
 </div></div>
 <script>
 {

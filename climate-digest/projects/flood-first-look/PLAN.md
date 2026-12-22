@@ -70,3 +70,11 @@ Kordofan, where most floods come down dry valleys within hours.
 **Not useful.** Flooded share of land against damage per 1,000 people: 0.16 (95% interval −0.15 to 0.41) in 188 localities. In the Nile states, where I
 expected the best agreement, it is negative (−0.32). No list known before the flood does well either (closeness to a large river: 0.21).
 The first 20% of localities on the radar list hold 26% of the damaged houses; population gives 38%. Full table: `out/lists_sdn.csv`.
+
+### Looking for the reason (exploratory, after the result)
+
+- **Season of the comparison.** Against the rainy season of 2018 instead of the dry season of 2020, the Nile states change from −0.32 to 0.25, so the
+  dry-season comparison was counting irrigated fields and ordinary rainy-season water as flood. The overall result stays at 0.16 (−0.03 to 0.36).
+- **Size of the areas and the outcome.** In Punjab, merging councils into 20 tehsils still gives 0.52, and using damage per 1,000 people, as in Sudan,
+  gives 0.50. Neither explains the failure.
+- **Not settled.** Rain that destroys mud houses without standing water, floods in dry valleys, and uneven reporting by state remain possible.

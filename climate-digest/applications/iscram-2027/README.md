@@ -5,7 +5,7 @@ loads its dates separately, so check https://iscram2027.com/important-dates.html
 [EasyChair](https://easychair.org/conferences/?conf=iscram2027). Call read 23 Dec 2026: https://iscram2027.com/call-for-papers.html
 
 - Peer-reviewed, open-access proceedings, indexed in Scopus. 3,000 to 6,000 words including references.
-- **The paper is written** (3,690 words, 7 pages, official template). It is not in this public repository, because review is
+- **The paper is written** (about 4,100 words, 8 pages, official template). It is not in this public repository, because review is
   double-blind. It is in the private repository `municipal-qa`, branch `papers/iscram-2027`, folder `papers/iscram-2027`.
 - Track: Emerging Decision-Support Technologies for Emergency Management (track 9). Track 14, on the Indo-Pacific, also fits.
 

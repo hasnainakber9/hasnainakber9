@@ -9,7 +9,7 @@ SIG = sys.argv[1] if len(sys.argv) > 1 else "data/signals_sdn.csv"
 OUT = sys.argv[2] if len(sys.argv) > 2 else "out/lists_sdn.csv"
 NILE = ["Khartoum", "River Nile", "Northern", "Aj Jazirah", "White Nile", "Blue Nile", "Sennar"]
 g = pd.read_csv("data/localities_sdn.csv").merge(pd.read_csv(SIG), on="pcode")
-g = g[g["pop"] > 0].reset_index(drop=True)
+g = g[(g["pop"] > 0) & g.flood_share.notna()].reset_index(drop=True)  # no flight path in both periods: left out
 g["damaged"] = g.destroyed + g.partly
 g["damage"] = 1000 * g.damaged / g["pop"]
 g["population"], g["low_ground"], g["near_river"] = g["pop"], -g.hand_m, -g.river_km

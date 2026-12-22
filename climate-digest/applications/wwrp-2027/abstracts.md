@@ -17,7 +17,7 @@
 | Theme | 3. Societal Preparedness | 3. Societal Preparedness (or 2. Predictability) |
 | Ask for | Oral | Poster |
 
-## Abstract 1 (296 words)
+## Abstract 1 (295 words)
 **Title:** Could radar have told aid teams where to go first? A test against 5,672 village reports from the 2025 Punjab floods
 
 After a flood, aid teams must choose where to go before they know who was hit. Satellite flood maps could help, but are usually checked only against other maps. We test one against what villagers reported.
@@ -26,7 +26,7 @@ Objective: to find out whether free satellite radar could have told aid teams wh
 
 Methods: We ranked 172 union councils by the share of land that Sentinel-1 radar saw under new water between 25 August and 20 September 2025. The ranking was compared with the share of houses reported damaged in 5,672 villages, assessed by the International Organization for Migration from 8 September to 31 October. The test and its pass mark were fixed before any flood map was computed. The ranking had to beat four things known before the flood: population, a flood-hazard map, low ground and distance to large rivers.
 
-Key findings: The ranking agreed with reported damage (Spearman 0.58, 95% interval 0.35 to 0.72) and beat all four. The first fifth of councils on the list held 54% of all damaged houses. The fifth that teams visited first held 17%. With images up to 6 September, two days before the first visit, the list already held 38%, against 33% for population. A machine-learning model with all seven inputs did worse in districts it had not seen (0.43 at best). In the flash floods of 2024 in Balochistan and Khyber Pakhtunkhwa, the same method found the right districts but not the right councils (0.10 within districts).
+Key findings: The ranking agreed with reported damage (Spearman 0.58, 95% interval 0.35 to 0.72) and beat all four. The first fifth of councils on the list held 54% of all damaged houses. The fifth that teams visited first held 17%. With images up to 6 September, two days before the first visit, the list already held 38%, against 33% for population. A machine-learning model with all seven inputs did worse in districts it had not seen (0.43 at best). The same method failed in two other events: Sudan's 2020 Nile flood (0.16 across 188 localities) and western Pakistan's 2024 flash floods (0.10 within districts).
 
 Relevance: The work supports Societal Preparedness. It turns observations into a decision aid teams really face, measures its value against reported impact, and shows where it should not be used. Village assessments follow many floods and can test impact-based warnings elsewhere.
 

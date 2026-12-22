@@ -12,7 +12,8 @@ from extract_ee import ee, flooded, init
 from shapely.geometry import box
 
 XLSX, GEO = sys.argv[1:3]
-BASE, FLOOD, SCALE = ("2020-04-01", "2020-06-16"), ("2020-07-15", "2020-10-16"), 100
+SAME_SEASON = "--same-season" in sys.argv  # exploratory: compare with the rainy season of 2018 instead of the dry season of 2020
+BASE, FLOOD, SCALE = ("2018-07-15", "2018-10-16") if SAME_SEASON else ("2020-04-01", "2020-06-16"), ("2020-07-15", "2020-10-16"), 100
 d = pd.read_excel(XLSX, skiprows=[1])
 d.columns = ["area", "pcode", "state", "locality", "destroyed", "partly", "households", "people", "deaths"]
 d = d.groupby("pcode").agg(state=("state", "first"), locality=("locality", "first"), destroyed=("destroyed", "sum"), partly=("partly", "sum"), people=("people", "sum")).reset_index()
@@ -79,5 +80,5 @@ if "failed" in q:
 s = q.groupby("pcode").sum(numeric_only=True).reset_index()
 s["flood_share"], s["flood_people"], s["seen_share"] = s.flood / s.land, s.pop_flood / s["pop"], s.seen / s["all"]
 s["hazard_share"], s["hand_m"], s["river_km"] = s.hazard / s["all"], s.hand / s["all"], s.river / s["all"]
-s.to_csv("data/signals_sdn.csv", index=False)
+s.to_csv("data/signals_sdn_same_season.csv" if SAME_SEASON else "data/signals_sdn.csv", index=False)
 print("done", len(s))
