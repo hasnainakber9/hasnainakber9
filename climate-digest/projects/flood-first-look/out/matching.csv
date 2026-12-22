@@ -1,0 +1,993 @@
+round,district,tehsil,council,villages,boundary_council,boundary_tehsil,score,margin,accepted
+6,Charsadda,Charsadda,Agra,5,Agra,Charsadda,104.0,29.1,True
+6,Charsadda,Charsadda,Chak Utmanzai,8,Katuzai,Charsadda,62.2,2.1,False
+6,Charsadda,Charsadda,Daulatpura,5,Daulatpura,Charsadda,104.0,42.5,True
+6,Charsadda,Charsadda,Gidder,9,Gandira,Tangi,62.0,7.3,False
+6,Charsadda,Charsadda,Nawan Killi,14,Mandani,Tangi,46.0,7.8,False
+6,Charsadda,Charsadda,Shahi Kolali,4,Rashkai,Charsadda,64.0,1.3,False
+6,Charsadda,Charsadda,Sheikh Killi,5,Sheikhu,Charsadda,76.0,18.7,False
+6,Charsadda,Charsadda,Tarnab,7,Tarnab,Charsadda,104.0,41.3,True
+6,Charsadda,Charsadda,Yasinzai Charsadda-V,10,Hassan Zai,Charsadda,49.1,0.0,False
+6,Charsadda,Shabqadar,Ambhadher,5,Mirza Dher,Tangi,64.0,7.5,False
+6,Charsadda,Shabqadar,Batagram,11,Batgram,Charsadda,96.0,36.0,True
+6,Charsadda,Shabqadar,Hasanzai,6,Hassan Zai,Charsadda,96.5,27.9,True
+6,Charsadda,Shabqadar,Katozai Bala,5,Katuzai,Charsadda,70.0,26.0,False
+6,Charsadda,Shabqadar,Katozai Payan,5,Katuzai,Charsadda,67.9,23.9,False
+6,Charsadda,Shabqadar,Malikabad,3,Mirza Dher,Tangi,42.7,1.8,False
+6,Charsadda,Shabqadar,Merzai,6,Umar Zai,Charsadda,80.4,13.8,False
+6,Charsadda,Shabqadar,Nakai,5,Dakki,Tangi,56.0,0.0,False
+6,Charsadda,Shabqadar,Sreikh,3,Sheikhu,Charsadda,78.2,27.0,False
+6,Charsadda,Tangi,Abazai,11,Aba Zai,Tangi,104.0,50.7,True
+6,Charsadda,Tangi,Dhank Qilla,15,Dakki,Tangi,62.7,10.4,False
+6,Charsadda,Tangi,Janokai,9,Dakki,Tangi,50.0,0.3,False
+6,Charsadda,Tangi,Mirzadher,8,Mirza Dher,Tangi,104.0,42.0,True
+6,Charsadda,Tangi,Station Kiili,7,Sarki Titara,Charsadda,42.1,0.3,False
+6,Chitral - Lower,Chitral,Ayun-1,10,,,0.0,0.0,False
+6,Chitral - Lower,Chitral,Ayun-2,6,,,0.0,0.0,False
+6,Chitral - Lower,Chitral,Barenis,7,,,0.0,0.0,False
+6,Chitral - Lower,Chitral,Beerzeen,7,,,0.0,0.0,False
+6,Chitral - Lower,Chitral,Begusht,5,,,0.0,0.0,False
+6,Chitral - Lower,Chitral,Birir,5,,,0.0,0.0,False
+6,Chitral - Lower,Chitral,Breshgram,12,,,0.0,0.0,False
+6,Chitral - Lower,Chitral,Burnburate,8,,,0.0,0.0,False
+6,Chitral - Lower,Chitral,Danin-1,7,,,0.0,0.0,False
+6,Chitral - Lower,Chitral,Danin-2,6,,,0.0,0.0,False
+6,Chitral - Lower,Chitral,Golain,8,,,0.0,0.0,False
+6,Chitral - Lower,Chitral,Harth,3,,,0.0,0.0,False
+6,Chitral - Lower,Chitral,Jughoor,13,,,0.0,0.0,False
+6,Chitral - Lower,Chitral,Koghuzi,3,,,0.0,0.0,False
+6,Chitral - Lower,Chitral,Kuju,5,,,0.0,0.0,False
+6,Chitral - Lower,Chitral,Mori,2,,,0.0,0.0,False
+6,Chitral - Lower,Chitral,Nc Chitral 1,2,,,0.0,0.0,False
+6,Chitral - Lower,Chitral,Owirk,4,,,0.0,0.0,False
+6,Chitral - Lower,Chitral,Parabeg,11,,,0.0,0.0,False
+6,Chitral - Lower,Chitral,Parsan,6,,,0.0,0.0,False
+6,Chitral - Lower,Chitral,Prayet,3,,,0.0,0.0,False
+6,Chitral - Lower,Chitral,Rumbur,4,,,0.0,0.0,False
+6,Chitral - Lower,Chitral,Susum,1,,,0.0,0.0,False
+6,Chitral - Lower,Drosh,Madakl Sht,3,,,0.0,0.0,False
+6,Chitral - Lower,Drosh,Pursad Shishikuh,10,,,0.0,0.0,False
+6,Chitral - Lower,Drosh,Shishikuh,15,,,0.0,0.0,False
+6,Chitral - Lower,Drosh,Tar Shishikuh,9,,,0.0,0.0,False
+6,Chitral - Upper,Mastuj,Awi,6,,,0.0,0.0,False
+6,Chitral - Upper,Mastuj,Bang,10,,,0.0,0.0,False
+6,Chitral - Upper,Mastuj,Booni-1,8,,,0.0,0.0,False
+6,Chitral - Upper,Mastuj,Booni-2,7,,,0.0,0.0,False
+6,Chitral - Upper,Mastuj,Brep,3,,,0.0,0.0,False
+6,Chitral - Upper,Mastuj,Charun,20,,,0.0,0.0,False
+6,Chitral - Upper,Mastuj,Harchin,11,,,0.0,0.0,False
+6,Chitral - Upper,Mastuj,Khuzh,8,,,0.0,0.0,False
+6,Chitral - Upper,Mastuj,Laspur,10,,,0.0,0.0,False
+6,Chitral - Upper,Mastuj,Mastuj,20,,,0.0,0.0,False
+6,Chitral - Upper,Mastuj,Meragam-2,14,,,0.0,0.0,False
+6,Chitral - Upper,Mastuj,Parkusap,6,,,0.0,0.0,False
+6,Chitral - Upper,Mastuj,Parwak,4,,,0.0,0.0,False
+6,Chitral - Upper,Mastuj,Raman,8,,,0.0,0.0,False
+6,Chitral - Upper,Mastuj,Reshun,13,,,0.0,0.0,False
+6,Chitral - Upper,Mastuj,Sonoghur,8,,,0.0,0.0,False
+6,Chitral - Upper,Mulkhow Torkhow,Barum,5,,,0.0,0.0,False
+6,Chitral - Upper,Mulkhow Torkhow,Drungagh,8,,,0.0,0.0,False
+6,Chitral - Upper,Mulkhow Torkhow,Gohkheer,12,,,0.0,0.0,False
+6,Chitral - Upper,Mulkhow Torkhow,Khot Bala,9,,,0.0,0.0,False
+6,Chitral - Upper,Mulkhow Torkhow,Khot Payeen,8,,,0.0,0.0,False
+6,Chitral - Upper,Mulkhow Torkhow,Kosht,18,,,0.0,0.0,False
+6,Chitral - Upper,Mulkhow Torkhow,Madak,6,,,0.0,0.0,False
+6,Chitral - Upper,Mulkhow Torkhow,Morder,6,,,0.0,0.0,False
+6,Chitral - Upper,Mulkhow Torkhow,Pakhturi,4,,,0.0,0.0,False
+6,Chitral - Upper,Mulkhow Torkhow,Rech,8,,,0.0,0.0,False
+6,Chitral - Upper,Mulkhow Torkhow,Riri,4,,,0.0,0.0,False
+6,Chitral - Upper,Mulkhow Torkhow,Terich Bala,14,,,0.0,0.0,False
+6,Chitral - Upper,Mulkhow Torkhow,Terich Payeen,13,,,0.0,0.0,False
+6,Chitral - Upper,Mulkhow Torkhow,Washich,8,,,0.0,0.0,False
+6,D.I.Khan,D.I. Khan,Budh,2,Lunda Sharif,Dera Ismail Khan,42.7,1.3,False
+6,D.I.Khan,D.I. Khan,Chehkan,6,Chahkan,Dera Ismail Khan,91.4,33.3,True
+6,D.I.Khan,D.I. Khan,Dewala No.1,7,Chaudhawan,Daraban,0.0,0.0,False
+6,D.I.Khan,D.I. Khan,Dewala No.2,5,Chaudhawan,Daraban,0.0,0.0,False
+6,D.I.Khan,D.I. Khan,Dewala No.3,5,Chaudhawan,Daraban,0.0,0.0,False
+6,D.I.Khan,D.I. Khan,Fateh,4,Hathala,Kulachi,46.0,2.7,False
+6,D.I.Khan,D.I. Khan,Haindan,6,Zindani,Dera Ismail Khan,72.9,17.6,False
+6,D.I.Khan,D.I. Khan,Haji Mora 2,3,Chaudhawan,Daraban,0.0,0.0,False
+6,D.I.Khan,D.I. Khan,Haji Mora-1,2,Chaudhawan,Daraban,0.0,0.0,False
+6,D.I.Khan,D.I. Khan,Hissam,18,Kiri Shamozai,Daraban,46.7,5.5,False
+6,D.I.Khan,D.I. Khan,Kech,11,Kech,Dera Ismail Khan,100.0,0.0,False
+6,D.I.Khan,D.I. Khan,Khutti,10,Kot Jai,Paharpur,62.0,16.9,False
+6,D.I.Khan,D.I. Khan,Korai,30,Korai,Dera Ismail Khan,100.0,34.3,True
+6,D.I.Khan,D.I. Khan,Kotla Habib,4,Kotla Saidan,Dera Ismail Khan,64.0,3.6,False
+6,D.I.Khan,D.I. Khan,Kotla Saidan-1,15,Chaudhawan,Daraban,0.0,0.0,False
+6,D.I.Khan,D.I. Khan,Kotla Saidan-2,10,Chaudhawan,Daraban,0.0,0.0,False
+6,D.I.Khan,D.I. Khan,Mandhra,18,Mandhra,Dera Ismail Khan,100.0,23.3,True
+6,D.I.Khan,D.I. Khan,Muryail,30,Muriali,Dera Ismail Khan,82.9,20.9,True
+6,D.I.Khan,D.I. Khan,Pota,1,Paroa,Dera Ismail Khan,60.0,8.0,False
+6,D.I.Khan,D.I. Khan,Ratta Kulachi-1,23,Chaudhawan,Daraban,0.0,0.0,False
+6,D.I.Khan,D.I. Khan,Shero Kohna,3,Shor Kot,Dera Ismail Khan,65.3,15.8,False
+6,D.I.Khan,D.I. Khan,Shero Nau,11,Shor Kot,Dera Ismail Khan,54.9,9.7,False
+6,D.I.Khan,D.I. Khan,Shorkot,15,Shor Kot,Dera Ismail Khan,100.0,49.5,True
+6,D.I.Khan,D.I. Khan,Singhar,3,Zindani,Dera Ismail Khan,45.7,0.0,False
+6,D.I.Khan,D.I. Khan,Yarik,4,Yarik,Dera Ismail Khan,100.0,50.0,True
+6,D.I.Khan,Daraban,Bhukki,4,Band Korai,Dera Ismail Khan,46.9,0.0,False
+6,D.I.Khan,Daraban,Chaudhwan,3,Chaudhawan,Daraban,100.8,33.0,True
+6,D.I.Khan,Daraban,Daraban-1,4,Chaudhawan,Daraban,4.0,0.0,False
+6,D.I.Khan,Daraban,Daraban-2,7,Chaudhawan,Daraban,4.0,0.0,False
+6,D.I.Khan,Daraban,Gandi Aashiq,2,Gara Isa Khan,Daraban,55.3,1.3,False
+6,D.I.Khan,Daraban,Gandi Esab,4,Bigwani Shumali,Paharpur,51.3,1.3,False
+6,D.I.Khan,Daraban,Gandi Umer Khan,7,Gara Isa Khan,Daraban,65.7,13.8,False
+6,D.I.Khan,Daraban,Gara Nahar,2,Gara Isa Khan,Daraban,72.7,18.7,False
+6,D.I.Khan,Daraban,Gara Tarkhoba,2,Gara Isa Khan,Daraban,67.6,15.7,False
+6,D.I.Khan,Daraban,Jandi Babar,3,Mandhra,Dera Ismail Khan,54.9,4.9,False
+6,D.I.Khan,Daraban,Kikri,4,Korai,Dera Ismail Khan,76.0,20.9,False
+6,D.I.Khan,Daraban,Kori Hote,2,Korai,Dera Ismail Khan,68.9,14.1,False
+6,D.I.Khan,Daraban,Kot Essa Khan,1,Kotla Saidan,Dera Ismail Khan,67.3,6.5,False
+6,D.I.Khan,Daraban,Kot Tagga,2,Kat Garh,Paharpur,66.3,5.3,False
+6,D.I.Khan,Daraban,Matt,2,Mahra,Dera Ismail Khan,46.7,0.0,False
+6,D.I.Khan,Daraban,Musazai Sharif,8,Musa Zai Sharif,Daraban,104.0,45.6,True
+6,D.I.Khan,Daraban,Zarkani,3,Gara Isa Khan,Daraban,64.0,5.7,False
+6,D.I.Khan,Kulachi,Bara Khel Urban Kulachi Town 2,9,Luni,Kulachi,4.0,0.0,False
+6,D.I.Khan,Kulachi,Behlol Khel Urban Kulachi Town 1,5,Luni,Kulachi,4.0,0.0,False
+6,D.I.Khan,Kulachi,Gara Guldad,6,Gara Isa Khan,Daraban,44.6,0.6,False
+6,D.I.Khan,Kulachi,Gara Mohabat,1,Daraban,Daraban,51.1,2.4,False
+6,D.I.Khan,Kulachi,Hassan Zai Urban Kulachi Town 1,1,Luni,Kulachi,4.0,0.0,False
+6,D.I.Khan,Kulachi,Hathala,7,Hathala,Kulachi,104.0,52.4,True
+6,D.I.Khan,Kulachi,Kot Attal Sharif,2,Hathala,Kulachi,62.7,1.7,False
+6,D.I.Khan,Kulachi,Kot Daulat,7,Hathala,Kulachi,54.0,2.0,False
+6,D.I.Khan,Kulachi,Looni,5,Luni,Kulachi,84.0,28.0,True
+6,D.I.Khan,Kulachi,Maddi,4,Maddi,Kulachi,104.0,47.3,True
+6,D.I.Khan,Kulachi,Rana Zai Urban Kulachi Town 1,1,Luni,Kulachi,4.0,0.0,False
+6,D.I.Khan,Kulachi,Rori,2,Korai,Dera Ismail Khan,66.7,13.3,False
+6,D.I.Khan,Kulachi,Takwara,2,Korai,Dera Ismail Khan,56.7,8.9,False
+6,D.I.Khan,Paharpur,Awan,3,Chaudhawan,Daraban,57.1,7.8,False
+6,D.I.Khan,Paharpur,Band Korai-1,3,Kot Jai,Paharpur,4.0,0.0,False
+6,D.I.Khan,Paharpur,Band Korai-2,3,Kot Jai,Paharpur,4.0,0.0,False
+6,D.I.Khan,Paharpur,Bigwani Shumail,7,Bigwani Shumali,Paharpur,99.7,42.1,True
+6,D.I.Khan,Paharpur,Fateh Jai,4,Kot Jai,Paharpur,65.0,19.6,False
+6,D.I.Khan,Paharpur,Hafiz Abad,5,Hathala,Kulachi,40.0,0.0,False
+6,D.I.Khan,Paharpur,Kachi Paharpur,6,Kirri Khaisore,Paharpur,48.9,1.1,False
+6,D.I.Khan,Paharpur,Kala Gorh,3,Kat Garh,Paharpur,74.0,10.6,False
+6,D.I.Khan,Paharpur,Kath Garh Gharbi,5,Kat Garh,Paharpur,73.1,26.9,False
+6,D.I.Khan,Paharpur,Kath Garh Sharqi,4,Kat Garh,Paharpur,73.1,17.6,False
+6,D.I.Khan,Paharpur,Khaliq Shah,1,Kirri Khaisore,Paharpur,56.8,9.9,False
+6,D.I.Khan,Paharpur,Khanu Khel,7,Chahkan,Dera Ismail Khan,45.4,0.0,False
+6,D.I.Khan,Paharpur,Kirri Khaisor Kacha Janobi,12,Kirri Khaisore,Paharpur,70.7,21.1,False
+6,D.I.Khan,Paharpur,Kirri Khaisor Kacha Shumali,6,Kirri Khaisore,Paharpur,69.6,14.9,False
+6,D.I.Khan,Paharpur,Kotla Lodlyan,5,Kotla Saidan,Dera Ismail Khan,75.1,26.6,False
+6,D.I.Khan,Paharpur,Laar,9,Lar,Paharpur,95.4,30.7,True
+6,D.I.Khan,Paharpur,Machora,4,Mahra,Dera Ismail Khan,82.0,12.5,True
+6,D.I.Khan,Paharpur,Malli Khel,2,Muriali,Dera Ismail Khan,52.9,6.0,False
+6,D.I.Khan,Paharpur,Mian Wada,1,Mandhra,Dera Ismail Khan,70.0,10.2,False
+6,D.I.Khan,Paharpur,Mithapur,5,Mahra,Dera Ismail Khan,54.4,3.8,False
+6,D.I.Khan,Paharpur,Paharpur-2,12,Kot Jai,Paharpur,4.0,0.0,False
+6,D.I.Khan,Paharpur,Panyala Janubi,4,Paniala Town,Dera Ismail Khan,61.7,18.6,False
+6,D.I.Khan,Paharpur,Rangpur,5,Miran,Dera Ismail Khan,50.0,2.5,False
+6,D.I.Khan,Paharpur,Rodi Khel,2,Yarik,Dera Ismail Khan,50.5,0.2,False
+6,D.I.Khan,Paharpur,Saggu Shumali,6,Dhap Shumali,Paharpur,69.7,2.1,False
+6,D.I.Khan,Paharpur,Saidallian,5,Kotla Saidan,Dera Ismail Khan,58.3,0.1,False
+6,D.I.Khan,Paharpur,Saidu Wali,5,Dewala,Dera Ismail Khan,66.3,14.5,False
+6,D.I.Khan,Paharpur,Shah Dau,2,Kotla Saidan,Dera Ismail Khan,46.7,1.0,False
+6,D.I.Khan,Paharpur,Shah Kot,5,Shor Kot,Dera Ismail Khan,77.1,18.8,False
+6,D.I.Khan,Paharpur,Thathal,4,Hathala,Kulachi,83.4,34.7,True
+6,D.I.Khan,Paharpur,Umer Khel Kacha,2,Ratta Kulachi,Dera Ismail Khan,55.5,5.5,False
+6,D.I.Khan,Paharpur,Umer Khel Pacca,3,Ratta Kulachi,Dera Ismail Khan,50.7,7.7,False
+6,D.I.Khan,Paroa,Adil Sipra,3,Mandhra,Dera Ismail Khan,46.0,0.3,False
+6,D.I.Khan,Paroa,Babbar Kacha,8,Ratta Kulachi,Dera Ismail Khan,58.0,7.3,False
+6,D.I.Khan,Paroa,Daraban Khurd,3,Daraban,Daraban,73.3,18.1,False
+6,D.I.Khan,Paroa,Jatta,4,Hathala,Kulachi,46.0,2.7,False
+6,D.I.Khan,Paroa,Jumma Sharif,6,Mahra,Dera Ismail Khan,44.0,0.0,False
+6,D.I.Khan,Paroa,Kirri Shamozai,19,Kiri Shamozai,Daraban,97.6,36.7,True
+6,D.I.Khan,Paroa,Lunda Sharif,5,Lunda Sharif,Dera Ismail Khan,100.0,28.0,True
+6,D.I.Khan,Paroa,Mahra,5,Mahra,Dera Ismail Khan,100.0,23.3,True
+6,D.I.Khan,Paroa,Malana,18,Malana,Dera Ismail Khan,100.0,40.2,True
+6,D.I.Khan,Paroa,Malehki,3,Muriali,Dera Ismail Khan,61.0,6.6,False
+6,D.I.Khan,Paroa,Miali,4,Muriali,Dera Ismail Khan,82.0,17.3,True
+6,D.I.Khan,Paroa,Miran,15,Miran,Dera Ismail Khan,100.0,32.0,True
+6,D.I.Khan,Paroa,Naivella,11,Naivela,Dera Ismail Khan,96.0,43.6,True
+6,D.I.Khan,Paroa,Paroa,1,Paroa,Dera Ismail Khan,100.0,44.0,True
+6,D.I.Khan,Paroa,Paroa-1,10,Chaudhawan,Daraban,0.0,0.0,False
+6,D.I.Khan,Paroa,Paroa-2,5,Chaudhawan,Daraban,0.0,0.0,False
+6,D.I.Khan,Paroa,Qayyum Nagar,1,Kat Garh,Paharpur,53.3,6.7,False
+6,D.I.Khan,Paroa,Ramak,5,Yarik,Dera Ismail Khan,50.7,0.7,False
+6,D.I.Khan,Paroa,Rangpur Janubi,4,Band Korai,Dera Ismail Khan,39.6,0.0,False
+6,D.I.Khan,Paroa,Rashid,4,Korai,Dera Ismail Khan,48.7,0.5,False
+6,Dir Upper,Kalkot,Barikot,28,,,0.0,0.0,False
+6,Dir Upper,Kalkot,Besho,14,,,0.0,0.0,False
+6,Dir Upper,Kalkot,Beyar,7,,,0.0,0.0,False
+6,Dir Upper,Kalkot,Dilatror Kass,14,,,0.0,0.0,False
+6,Dir Upper,Kalkot,Hajishai,5,,,0.0,0.0,False
+6,Dir Upper,Kalkot,Kalkot,20,,,0.0,0.0,False
+6,Dir Upper,Kalkot,Kumrat,8,,,0.0,0.0,False
+6,Dir Upper,Kalkot,Lamoti,5,,,0.0,0.0,False
+6,Dir Upper,Kalkot,Maidan,5,,,0.0,0.0,False
+6,Dir Upper,Kalkot,Pashrak,7,,,0.0,0.0,False
+6,Dir Upper,Kalkot,Patrak,8,,,0.0,0.0,False
+6,Dir Upper,Kalkot,Shonga,3,,,0.0,0.0,False
+6,Dir Upper,Kalkot,Siasan,3,,,0.0,0.0,False
+6,Dir Upper,Kalkot,Thall,5,,,0.0,0.0,False
+6,Dir Upper,Larjum,Aligasar,6,,,0.0,0.0,False
+6,Dir Upper,Larjum,Almas,5,,,0.0,0.0,False
+6,Dir Upper,Larjum,Barkand,12,,,0.0,0.0,False
+6,Dir Upper,Larjum,Dam,2,,,0.0,0.0,False
+6,Dir Upper,Larjum,Jabbar,19,,,0.0,0.0,False
+6,Dir Upper,Larjum,Kattan Bala,4,,,0.0,0.0,False
+6,Dir Upper,Larjum,Nishan Banda,1,,,0.0,0.0,False
+6,Dir Upper,Larjum,Palam,5,,,0.0,0.0,False
+6,Dir Upper,Larjum,Sadiqa Banda,9,,,0.0,0.0,False
+6,Dir Upper,Larjum,Samkot,7,,,0.0,0.0,False
+6,Dir Upper,Larjum,Tarpatar,7,,,0.0,0.0,False
+6,Dir Upper,Larjum,Usheri Galkore,5,,,0.0,0.0,False
+6,Dir Upper,Sharingal,Badarkani,5,,,0.0,0.0,False
+6,Dir Upper,Sharingal,Bela,5,,,0.0,0.0,False
+6,Dir Upper,Sharingal,Berkalley,15,,,0.0,0.0,False
+6,Dir Upper,Sharingal,Doog Dara Bala,8,,,0.0,0.0,False
+6,Dir Upper,Sharingal,Doog Payeen,5,,,0.0,0.0,False
+6,Dir Upper,Sharingal,Ganshal,2,,,0.0,0.0,False
+6,Dir Upper,Sharingal,Jikot Guryal,1,,,0.0,0.0,False
+6,Dir Upper,Sharingal,Kandaw,4,,,0.0,0.0,False
+6,Dir Upper,Sharingal,Malook Khwar,8,,,0.0,0.0,False
+6,Dir Upper,Sharingal,Miana Doog,7,,,0.0,0.0,False
+6,Dir Upper,Sharingal,Norkoon,5,,,0.0,0.0,False
+6,Dir Upper,Sharingal,Sawni Bala,1,,,0.0,0.0,False
+6,Dir Upper,Sharingal,Shahoor,4,,,0.0,0.0,False
+6,Dir Upper,Sharingal,Sheringal,15,,,0.0,0.0,False
+6,Dir Upper,Sharingal,Shot Kass,5,,,0.0,0.0,False
+6,Dir Upper,Sharingal,Sundrai,2,,,0.0,0.0,False
+6,Jaffarabad,Gandakha,Ahmed Abad,29,Bagh Head,Gandakha,59.3,5.4,False
+6,Jaffarabad,Gandakha,Bagh Head,27,Bagh Head,Gandakha,104.0,54.6,True
+6,Jaffarabad,Gandakha,Gandakha,11,Gandakha,Gandakha,104.0,31.1,True
+6,Jaffarabad,Gandakha,Janan,27,Rojhan,Jhat Pat,64.7,17.8,False
+6,Jaffarabad,Gandakha,Karya Feri,34,Karia Phari,Gandakha,81.9,42.3,False
+6,Jaffarabad,Gandakha,Shahan Palal,2,Sobdarani,Gandakha,45.8,1.7,False
+6,Jaffarabad,Gandakha,Sobdarani-I,22,Sobdarani,Gandakha,100.8,50.2,True
+6,Jaffarabad,Jhatpat,Abdul Ghaffar Khan,36,Sobdarani,Gandakha,51.7,8.6,False
+6,Jaffarabad,Jhatpat,Babar Jamali,19,Sobdarani,Gandakha,46.0,0.8,False
+6,Jaffarabad,Jhatpat,Band Manik,49,Band Mank,Jhat Pat,100.5,41.2,True
+6,Jaffarabad,Jhatpat,Cattle Farm,31,Cattle Farm,Jhat Pat,104.0,70.0,True
+6,Jaffarabad,Jhatpat,Chalgari,19,Ghari,Jhat Pat,67.6,6.3,False
+6,Jaffarabad,Jhatpat,Hafeezabad,31,Hafeezabad,Jhat Pat,104.0,44.4,True
+6,Jaffarabad,Jhatpat,Judair,39,Dirgi,Jhat Pat,63.4,4.0,False
+6,Jaffarabad,Jhatpat,Manjhooti,31,Sanhri,Sohbatpur,43.4,0.4,False
+6,Jaffarabad,Jhatpat,Mc Dera Allah Yar,40,Cattle Farm,Jhat Pat,49.0,8.0,False
+6,Jaffarabad,Jhatpat,Nasirabad,48,Nasirabad,Jhat Pat,104.0,43.8,True
+6,Jaffarabad,Jhatpat,Ramzey Pur,29,Noor Pur,Jhat Pat,60.7,1.4,False
+6,Jaffarabad,Jhatpat,Ranpatani,26,Rojhan,Jhat Pat,48.0,1.2,False
+6,Jaffarabad,Jhatpat,Rojhan Jamali,10,Rojhan,Jhat Pat,70.7,29.3,False
+6,Jaffarabad,Jhatpat,Samo,19,Samoo,Jhat Pat,97.3,57.3,True
+6,Jaffarabad,Jhatpat,Sathi,20,Sanhri,Sohbatpur,59.6,11.6,False
+6,Jaffarabad,Jhatpat,Soorah,25,Sanhri,Sohbatpur,62.0,5.3,False
+6,Jaffarabad,Jhatpat,Tajj Pur,9,Hamid Pur,Sohbatpur,49.8,0.1,False
+6,Jaffarabad,Jhatpat,Uc No 12,1,Dirgi,Jhat Pat,4.0,0.0,False
+6,Jaffarabad,Jhatpat,Yet Garh,29,Ghari,Jhat Pat,60.7,13.0,False
+6,Kachhi,Bagh,Budda 2,1,,,0.0,0.0,False
+6,Kachhi,Bagh,Chalgari,15,,,0.0,0.0,False
+6,Kachhi,Bagh,Hammid Basti,15,,,0.0,0.0,False
+6,Kachhi,Bagh,Jalal Khan,55,,,0.0,0.0,False
+6,Kachhi,Bagh,Mahrum,11,,,0.0,0.0,False
+6,Kachhi,Bagh,Mc Bagh,6,,,0.0,0.0,False
+6,Kachhi,Bagh,Noushehra,23,,,0.0,0.0,False
+6,Kachhi,Bagh,Pahoor,11,,,0.0,0.0,False
+6,Kachhi,Bagh,Sabzal Purr,1,,,0.0,0.0,False
+6,Kachhi,Dhadar,Chandar,26,,,0.0,0.0,False
+6,Kachhi,Dhadar,Ghazi,10,,,0.0,0.0,False
+6,Kachhi,Dhadar,Ghoor,4,,,0.0,0.0,False
+6,Kachhi,Dhadar,Goreeri,6,,,0.0,0.0,False
+6,Kachhi,Dhadar,Hadkari,1,,,0.0,0.0,False
+6,Kachhi,Dhadar,Haji Shahar,16,,,0.0,0.0,False
+6,Kachhi,Dhadar,Kamoai,3,,,0.0,0.0,False
+6,Kachhi,Dhadar,Khattan,11,,,0.0,0.0,False
+6,Kachhi,Dhadar,Khori,3,,,0.0,0.0,False
+6,Kachhi,Dhadar,Kot Rasani,16,,,0.0,0.0,False
+6,Kachhi,Dhadar,Mishkaf,15,,,0.0,0.0,False
+6,Kachhi,Dhadar,Mithri,14,,,0.0,0.0,False
+6,Kachhi,Dhadar,Rindali,1,,,0.0,0.0,False
+6,Kachhi,Dhadar,Salay Abad,1,,,0.0,0.0,False
+6,Kachhi,Mach,Abbe Ghum,6,,,0.0,0.0,False
+6,Kachhi,Mach,Mach Mc,7,,,0.0,0.0,False
+6,Kachhi,Mach,Sardar Satakzai,6,,,0.0,0.0,False
+6,Kachhi,Sanni,Ausbani,8,,,0.0,0.0,False
+6,Kachhi,Sanni,Baghi 2,1,,,0.0,0.0,False
+6,Kachhi,Sanni,Chakar Marri,1,,,0.0,0.0,False
+6,Kachhi,Sanni,Gulam Bolak,1,,,0.0,0.0,False
+6,Kachhi,Sanni,Hadkari,5,,,0.0,0.0,False
+6,Kachhi,Sanni,Hafat Wali,3,,,0.0,0.0,False
+6,Kachhi,Sanni,Kallatizai,1,,,0.0,0.0,False
+6,Kachhi,Sanni,Kot Masri,5,,,0.0,0.0,False
+6,Kachhi,Sanni,Londaw,1,,,0.0,0.0,False
+6,Kachhi,Sanni,Machi,1,,,0.0,0.0,False
+6,Kachhi,Sanni,Masir Shahwani,5,,,0.0,0.0,False
+6,Kachhi,Sanni,Sani,3,,,0.0,0.0,False
+6,Kachhi,Sanni,Shoran,4,,,0.0,0.0,False
+6,Kachhi,Sanni,Tando Gulab,5,,,0.0,0.0,False
+6,Kachhi,Sanni,Tunia,4,,,0.0,0.0,False
+6,Killa Saifullah,Killa Saifullah,MC Killasaifullah,13,Killa Saifullah,Killa Saifullah,96.4,53.3,True
+6,Killa Saifullah,Killa Saifullah,PK21501015,1,Killa Saifullah,Killa Saifullah,4.0,0.0,False
+6,Killa Saifullah,Killa Saifullah,UC  15,9,Killa Saifullah,Killa Saifullah,4.0,0.0,False
+6,Killa Saifullah,Killa Saifullah,UC  17,2,Killa Saifullah,Killa Saifullah,4.0,0.0,False
+6,Killa Saifullah,Killa Saifullah,UC  18,7,Killa Saifullah,Killa Saifullah,4.0,0.0,False
+6,Killa Saifullah,Killa Saifullah,UC  19,9,Killa Saifullah,Killa Saifullah,4.0,0.0,False
+6,Killa Saifullah,Killa Saifullah,UC  20,25,Killa Saifullah,Killa Saifullah,4.0,0.0,False
+6,Killa Saifullah,Killa Saifullah,UC  21,14,Killa Saifullah,Killa Saifullah,4.0,0.0,False
+6,Killa Saifullah,Killa Saifullah,UC  22,5,Killa Saifullah,Killa Saifullah,4.0,0.0,False
+6,Killa Saifullah,Killa Saifullah,UC  8,16,Killa Saifullah,Killa Saifullah,4.0,0.0,False
+6,Killa Saifullah,Killa Saifullah,UC 10,2,Killa Saifullah,Killa Saifullah,4.0,0.0,False
+6,Killa Saifullah,Killa Saifullah,UC 11,1,Killa Saifullah,Killa Saifullah,4.0,0.0,False
+6,Killa Saifullah,Killa Saifullah,UC 12,2,Killa Saifullah,Killa Saifullah,4.0,0.0,False
+6,Killa Saifullah,Killa Saifullah,UC 13,18,Killa Saifullah,Killa Saifullah,4.0,0.0,False
+6,Killa Saifullah,Killa Saifullah,UC 15,1,Killa Saifullah,Killa Saifullah,4.0,0.0,False
+6,Killa Saifullah,Killa Saifullah,UC 21,3,Killa Saifullah,Killa Saifullah,4.0,0.0,False
+6,Killa Saifullah,Killa Saifullah,UC 6,6,Killa Saifullah,Killa Saifullah,4.0,0.0,False
+6,Killa Saifullah,Killa Saifullah,UC 9,3,Killa Saifullah,Killa Saifullah,4.0,0.0,False
+6,Killa Saifullah,Loi Band,UC  2,7,Murgha Faqir Zai,Loi Band,4.0,0.0,False
+6,Killa Saifullah,Muslim Bagh,MC Muslim Bagh,12,Muslim Bagh,Muslim Bagh,92.8,54.2,True
+6,Killa Saifullah,Muslim Bagh,Nisai,2,Nasia,Muslim Bagh,80.0,33.3,False
+6,Killa Saifullah,Muslim Bagh,UC  13,3,Nasia,Muslim Bagh,4.0,0.0,False
+6,Killa Saifullah,Muslim Bagh,UC  23,7,Nasia,Muslim Bagh,4.0,0.0,False
+6,Killa Saifullah,Muslim Bagh,UC  24,15,Nasia,Muslim Bagh,4.0,0.0,False
+6,Killa Saifullah,Muslim Bagh,UC  25,6,Nasia,Muslim Bagh,4.0,0.0,False
+6,Killa Saifullah,Muslim Bagh,UC  28,14,Nasia,Muslim Bagh,4.0,0.0,False
+6,Killa Saifullah,Muslim Bagh,UC  29,14,Nasia,Muslim Bagh,4.0,0.0,False
+6,Killa Saifullah,Muslim Bagh,UC  3,9,Nasia,Muslim Bagh,4.0,0.0,False
+6,Killa Saifullah,Muslim Bagh,UC  32,8,Nasia,Muslim Bagh,4.0,0.0,False
+6,Killa Saifullah,Muslim Bagh,UC 27,3,Nasia,Muslim Bagh,4.0,0.0,False
+6,Killa Saifullah,Muslim Bagh,UC 30,8,Nasia,Muslim Bagh,4.0,0.0,False
+6,Killa Saifullah,Muslim Bagh,UC 31,1,Nasia,Muslim Bagh,4.0,0.0,False
+6,Loralai,Bori,Poonga,24,Poonga,Loralai,100.0,68.8,True
+6,Loralai,Loralai,Asghar Loon,16,Gharbi Looni,Duki,74.8,0.0,False
+6,Loralai,Loralai,Bawar,12,Saddar Bori,Loralai,48.0,4.0,False
+6,Loralai,Loralai,China Alizai,21,China Alizai,Loralai,104.0,44.0,True
+6,Loralai,Loralai,Kach Amaqzai,13,Kach Amaqzai,Loralai,104.0,44.0,True
+6,Loralai,Loralai,Killi Sultan,1,China Alizai,Loralai,41.8,3.6,False
+6,Loralai,Loralai,Lahore,15,Lahore,Loralai,104.0,44.0,True
+6,Loralai,Loralai,Makhter-Ii,16,Tore,Loralai,49.1,1.5,False
+6,Loralai,Loralai,Mc Loralai,32,China Alizai,Loralai,51.8,0.9,False
+6,Loralai,Loralai,Nasar Abad-I,8,Nasirabad,Duki,90.5,32.5,True
+6,Loralai,Loralai,Nasar Abad-Ii,12,Nasirabad,Duki,88.0,31.4,True
+6,Loralai,Loralai,Oryagi Kakaran,17,Gharbi Looni,Duki,41.8,5.0,False
+6,Loralai,Loralai,Oryagi Nasran-I,2,Nasirabad,Duki,47.3,2.3,False
+6,Loralai,Loralai,Palos Kalan,1,Sharqi Looni,Duki,51.9,7.7,False
+6,Loralai,Loralai,Pathan Kot,10,Poonga,Loralai,40.0,0.9,False
+6,Loralai,Loralai,Shabozai/Mulazai,8,China Alizai,Loralai,52.3,1.5,False
+6,Loralai,Loralai,Shah Karez,17,Lahore,Loralai,49.3,2.3,False
+6,Loralai,Loralai,Uc 15,1,Tore,Loralai,4.0,0.0,False
+6,Loralai,Loralai,Zangiwal Kudezai,13,China Alizai,Loralai,51.7,6.7,False
+6,Loralai,Loralai,Zara,19,Nasirabad,Duki,50.5,2.5,False
+6,Loralai,Loralai,Zingiwal Jogezai,4,China Alizai,Loralai,56.3,18.0,False
+6,Loralai,Mekhtar,Aghbarg,13,Gharbi Looni,Duki,42.7,3.5,False
+6,Loralai,Mekhtar,Khana Gull Zara Nali,22,China Alizai,Loralai,50.0,7.7,False
+6,Loralai,Mekhtar,Konak,1,Poonga,Loralai,46.1,6.1,False
+6,Loralai,Mekhtar,Mekhter 1,11,Gharbi Looni,Duki,0.0,0.0,False
+6,Loralai,Mekhtar,Toda Chena,2,China Alizai,Loralai,44.0,3.0,False
+6,Loralai,Mekhtar,Tora Thana,14,Tore,Loralai,54.4,13.3,False
+6,Lower Kohistan,Bankand/Ranulia,Baneel Dubair,1,,,0.0,0.0,False
+6,Lower Kohistan,Bankand/Ranulia,Bar Kally Ranolia,4,,,0.0,0.0,False
+6,Lower Kohistan,Bankand/Ranulia,Bela Dubair,4,,,0.0,0.0,False
+6,Lower Kohistan,Bankand/Ranulia,Dara Domekhel Ranolia,4,,,0.0,0.0,False
+6,Lower Kohistan,Bankand/Ranulia,Dara Shabykhel Ranolia,4,,,0.0,0.0,False
+6,Lower Kohistan,Bankand/Ranulia,Jagg Dubair,1,,,0.0,0.0,False
+6,Lower Kohistan,Bankand/Ranulia,Kass Dubair,12,,,0.0,0.0,False
+6,Lower Kohistan,Bankand/Ranulia,Kuz Kally Ranolia,8,,,0.0,0.0,False
+6,Lower Kohistan,Bankand/Ranulia,Sanagy Dubair,3,,,0.0,0.0,False
+6,Lower Kohistan,Bankand/Ranulia,Shalkai Dubai,2,,,0.0,0.0,False
+6,Lower Kohistan,Bankand/Ranulia,Shongial Dubair,4,,,0.0,0.0,False
+6,Lower Kohistan,Pattan,Baneel Qala,7,,,0.0,0.0,False
+6,Lower Kohistan,Pattan,Bankhel,1,,,0.0,0.0,False
+6,Lower Kohistan,Pattan,Chawa,5,,,0.0,0.0,False
+6,Lower Kohistan,Pattan,Galgan,5,,,0.0,0.0,False
+6,Lower Kohistan,Pattan,Hajdeer,5,,,0.0,0.0,False
+6,Lower Kohistan,Pattan,Harigah Kayal,4,,,0.0,0.0,False
+6,Lower Kohistan,Pattan,Kayal Village,4,,,0.0,0.0,False
+6,Lower Kohistan,Pattan,Kherbeach,5,,,0.0,0.0,False
+6,Lower Kohistan,Pattan,Lajokhel Datra,2,,,0.0,0.0,False
+6,Lower Kohistan,Pattan,Mandraza,6,,,0.0,0.0,False
+6,Lower Kohistan,Pattan,Mankhar No.2,5,,,0.0,0.0,False
+6,Lower Kohistan,Pattan,Mazo Balan,4,,,0.0,0.0,False
+6,Lower Kohistan,Pattan,Sagayoun,9,,,0.0,0.0,False
+6,Lower Kohistan,Pattan,Sanga,5,,,0.0,0.0,False
+6,Lower Kohistan,Pattan,Sawar Steel,4,,,0.0,0.0,False
+6,Lower Kohistan,Pattan,Serto Kayal,4,,,0.0,0.0,False
+6,Lower Kohistan,Pattan,Sheshal Kayal,8,,,0.0,0.0,False
+6,Lower Kohistan,Pattan,Tando (Tengori),2,,,0.0,0.0,False
+6,Lower Kohistan,Pattan,Yanjool,5,,,0.0,0.0,False
+6,Nasirabad,Baba Kot,Baba Kot,10,Kohang Tambo,Baba kot,41.8,3.8,False
+6,Nasirabad,Baba Kot,Ghari Rahman,14,Manjhoo,Baba kot,46.9,0.5,False
+6,Nasirabad,Baba Kot,Kohna Tamboo,3,Kohang Tambo,Baba kot,89.5,47.7,True
+6,Nasirabad,Baba Kot,Sarngwa,4,Gola Wah,Baba kot,49.7,3.7,False
+6,Nasirabad,Chattar,Chattar,11,Chhattar,Chattar,100.0,47.8,True
+6,Nasirabad,Chattar,Doulat Ghari,2,Dolat Ghari,Chattar,101.1,51.9,True
+6,Nasirabad,Chattar,Korar,1,Kharoos Wah,Tamboo,50.7,10.7,False
+6,Nasirabad,Chattar,Mir Hassan Khoso,2,Manjhoo Shori,Tamboo,54.1,2.1,False
+6,Nasirabad,Chattar,Mir Nabi Baksh,1,Manjhoo Shori,Tamboo,41.8,5.1,False
+6,Nasirabad,Chattar,Phuleji,5,Phuliji,Chattar,95.4,66.9,True
+6,Nasirabad,Chattar,Shahpur,2,Shah Pur,Chattar,104.0,62.7,True
+6,Nasirabad,Chattar,Shori Drabi,7,Shah Pur,Chattar,45.2,1.9,False
+6,Nasirabad,Dera Murad Jamali,Bedar Androon Gharbi,8,Bedar,Dera murad jamali,48.5,2.5,False
+6,Nasirabad,Dera Murad Jamali,Bedar Androon Shaqi,5,Bedar,Dera murad jamali,51.3,10.6,False
+6,Nasirabad,Dera Murad Jamali,Dear Murad Jamali,1,Bedar,Dera murad jamali,36.5,4.2,False
+6,Nasirabad,Dera Murad Jamali,Jhuder Gharbi,1,Dolat Ghari,Chattar,54.5,11.6,False
+6,Nasirabad,Dera Murad Jamali,Jhuder Janubi,4,Quba Sher Khan,Dera murad jamali,42.3,6.4,False
+6,Nasirabad,Dera Murad Jamali,Jhuder Sharqi,7,Manjhoo Shori,Tamboo,51.8,2.8,False
+6,Nasirabad,Dera Murad Jamali,Jhuder Shimali,8,Manjhoo Shori,Tamboo,38.5,1.7,False
+6,Nasirabad,Dera Murad Jamali,Manjhoti Gharbi,4,Monjhooti,Dera murad jamali,69.6,1.4,False
+6,Nasirabad,Dera Murad Jamali,Manjhoti Sherki,9,Manjhoo Shori,Tamboo,79.5,9.9,False
+6,Nasirabad,Dera Murad Jamali,Mc Naserabd,6,Manjhoo Shori,Tamboo,48.5,4.9,False
+6,Nasirabad,Dera Murad Jamali,Naseer Khan,2,Quba Sher Khan,Dera murad jamali,76.7,35.6,False
+6,Nasirabad,Dera Murad Jamali,Qabai Shair Khan Gharbe,1,Quba Sher Khan,Dera murad jamali,73.5,25.1,False
+6,Nasirabad,Dera Murad Jamali,Qabai Shair Khan Sharkie,4,Quba Sher Khan,Dera murad jamali,72.4,33.4,False
+6,Nasirabad,Dera Murad Jamali,Quba Sher Khan,10,Quba Sher Khan,Dera murad jamali,104.0,61.0,True
+6,Nasirabad,Dera Murad Jamali,Sakinder Abad,1,Ali Abad,Tamboo,52.4,9.3,False
+6,Nasirabad,Dera Murad Jamali,Shahzad Khan,2,Quba Sher Khan,Dera murad jamali,59.3,21.2,False
+6,Nasirabad,Dera Murad Jamali,Uc No 6,1,Monjhooti,Dera murad jamali,4.0,0.0,False
+6,Nasirabad,Tamboo,Abdullah Bari,9,Allah Abad,Baba kot,64.0,4.0,False
+6,Nasirabad,Tamboo,Aeri,10,Bedar,Dera murad jamali,42.7,3.5,False
+6,Nasirabad,Tamboo,Ali Abad Shumali,15,Ali Abad,Tamboo,73.1,12.7,False
+6,Nasirabad,Tamboo,Aliabad,6,Ali Abad,Tamboo,104.0,19.0,True
+6,Nasirabad,Tamboo,Allah Abad,17,Allah Abad,Baba kot,100.0,11.0,True
+6,Nasirabad,Tamboo,Fateh Muhammad Khan Umrani,37,Manjhoo Shori,Tamboo,38.3,1.7,False
+6,Nasirabad,Tamboo,Gola Wah,14,Gola Wah,Tamboo,104.0,4.0,True
+6,Nasirabad,Tamboo,Kharoosh Wah,9,Kharoos Wah,Tamboo,101.1,59.0,True
+6,Nasirabad,Tamboo,Manjho Shori,32,Manjhoo Shori,Tamboo,101.4,24.7,True
+6,Nasirabad,Tamboo,Mir Behram Khan,6,Quba Sher Khan,Dera murad jamali,58.2,22.2,False
+6,Nasirabad,Tamboo,Mir Wah,15,Kharoos Wah,Tamboo,56.9,11.8,False
+6,Nasirabad,Tamboo,Noor Pur,1,Shah Pur,Chattar,48.6,1.5,False
+6,Nasirabad,Tamboo,Qardirabad,15,Ali Abad,Tamboo,62.4,14.8,False
+6,Nasirabad,Tamboo,Shorey,6,Shah Pur,Chattar,59.7,6.2,False
+6,Nasirabad,Tamboo,Tohi Abad,2,Ali Abad,Tamboo,66.9,8.7,False
+6,Nowshera,Jehangira,Adam Zai,2,Adam Zai,Nowshera,100.0,45.7,True
+6,Nowshera,Jehangira,Akora Khattak 2,3,Adam Zai,Nowshera,0.0,0.0,False
+6,Nowshera,Jehangira,Akora Khattak 3,3,Adam Zai,Nowshera,0.0,0.0,False
+6,Nowshera,Jehangira,Akora Khattak 4,4,Adam Zai,Nowshera,0.0,0.0,False
+6,Nowshera,Jehangira,Ali Muhammad Mishak,3,Adam Zai,Nowshera,54.1,9.9,False
+6,Nowshera,Jehangira,Dang Dang,3,Dagai,Pabbi,56.9,6.9,False
+6,Nowshera,Jehangira,Dheri Khattak 1,4,Adam Zai,Nowshera,0.0,0.0,False
+6,Nowshera,Jehangira,Dheri Khattak 2,4,Adam Zai,Nowshera,0.0,0.0,False
+6,Nowshera,Jehangira,Eid Gah Akora Khattam 1,3,Adam Zai,Nowshera,0.0,0.0,False
+6,Nowshera,Jehangira,Issori/Chashmai,4,Rashaki,Nowshera,52.1,7.2,False
+6,Nowshera,Jehangira,Kati Miana,4,Zara Miana,Nowshera,60.0,9.5,False
+6,Nowshera,Jehangira,Khairabad,5,Khairabad,Nowshera,100.0,33.3,True
+6,Nowshera,Jehangira,Khawrai,3,Khairabad,Nowshera,60.4,3.7,False
+6,Nowshera,Jehangira,Marahatti Banda (Misri Banda),3,Misri Banda,Nowshera,62.0,9.3,False
+6,Nowshera,Jehangira,Mera Misri Banda,2,Misri Banda,Nowshera,84.3,23.1,True
+6,Nowshera,Jehangira,Mian Essa,4,Zara Miana,Nowshera,58.2,3.8,False
+6,Nowshera,Jehangira,Misri Banda,4,Misri Banda,Nowshera,100.0,33.0,True
+6,Nowshera,Jehangira,Mughalkai,4,Mughalki,Nowshera,96.5,39.3,True
+6,Nowshera,Jehangira,Nandark,6,Ganderi,Nowshera,64.3,0.0,False
+6,Nowshera,Jehangira,Narri Nodeh,3,Bara Banda,Nowshera,51.9,3.7,False
+6,Nowshera,Jehangira,Shaidu-1,4,Adam Zai,Nowshera,0.0,0.0,False
+6,Nowshera,Jehangira,Shaidu-2,4,Adam Zai,Nowshera,0.0,0.0,False
+6,Nowshera,Jehangira,Shaidu-3,3,Adam Zai,Nowshera,0.0,0.0,False
+6,Nowshera,Nowshera,Allahyar Khel,8,Pahari Kati Khel,Nowshera,62.7,5.6,False
+6,Nowshera,Nowshera,Aman Garh,9,M.c. Jehangera,Nowshera,64.7,2.0,False
+6,Nowshera,Nowshera,Ashor Abad,9,Khairabad,Nowshera,70.7,2.7,False
+6,Nowshera,Nowshera,Bara Khel,8,Pahari Kati Khel,Nowshera,66.2,4.7,False
+6,Nowshera,Nowshera,Behram Khan Khel,3,Dheri Katti Khel,Nowshera,62.9,0.0,False
+6,Nowshera,Nowshera,Dagi Khel,4,Dheri Katti Khel,Nowshera,66.2,2.6,False
+6,Nowshera,Nowshera,Dheri Katti Khel,3,Dheri Katti Khel,Nowshera,104.0,19.5,True
+6,Nowshera,Nowshera,Kabul River,14,Kabul River,Nowshera,104.0,45.3,True
+6,Nowshera,Nowshera,Kander,12,Ganderi,Nowshera,80.2,9.2,False
+6,Nowshera,Nowshera,Khalil Abad,5,Khairabad,Nowshera,84.5,28.0,True
+6,Nowshera,Nowshera,Khat Killi (Nowshera Khurd),1,Nowshera Kalan,Nowshera,57.1,6.3,False
+6,Nowshera,Nowshera,Kheshgi Bala 1 Batakzai,5,Adam Zai,Nowshera,4.0,0.0,False
+6,Nowshera,Nowshera,Kheshgi Bala 2 Duran Abad,6,Adam Zai,Nowshera,4.0,0.0,False
+6,Nowshera,Nowshera,Kheshgi Bala 3 Tareen Aabad,3,Adam Zai,Nowshera,4.0,0.0,False
+6,Nowshera,Nowshera,Kheshgi Bala 5 Ahmed Nagar,4,Adam Zai,Nowshera,4.0,0.0,False
+6,Nowshera,Nowshera,Kheshgi Payan 1,10,Adam Zai,Nowshera,4.0,0.0,False
+6,Nowshera,Nowshera,Kheshgi Payan Saddat Abad (3) / Hamza Rashakai,5,Adam Zai,Nowshera,4.0,0.0,False
+6,Nowshera,Nowshera,Koshgi Bala 4 Babaji Killi,3,Adam Zai,Nowshera,4.0,0.0,False
+6,Nowshera,Nowshera,Mana Khel,5,Manki Sharif,Nowshera,75.2,16.5,False
+6,Nowshera,Nowshera,Nawan Kali,6,Nowshera Kalan,Nowshera,63.4,5.1,False
+6,Nowshera,Nowshera,Pir Piai 1,5,Adam Zai,Nowshera,4.0,0.0,False
+6,Nowshera,Nowshera,Pir Piai 2,4,Adam Zai,Nowshera,4.0,0.0,False
+6,Nowshera,Nowshera,Pir Piai 3,5,Adam Zai,Nowshera,4.0,0.0,False
+6,Nowshera,Nowshera,Pirsabaq 1,5,Adam Zai,Nowshera,4.0,0.0,False
+6,Nowshera,Nowshera,Pirsabaq 2,5,Adam Zai,Nowshera,4.0,0.0,False
+6,Nowshera,Nowshera,Shamer Garhi,3,Nazampur Garu,Nowshera,68.6,13.6,False
+6,Nowshera,Nowshera,Turlandi,10,Bara Banda,Nowshera,56.2,2.5,False
+6,Nowshera,Nowshera,Zando Banda,6,Bara Banda,Nowshera,63.7,3.0,False
+6,Nowshera,Nowshera,Zara Miana,10,Zara Miana,Nowshera,104.0,42.2,True
+6,Nowshera,Pabbi,Aman Kot 1,4,DAG BAISUD,Pabbi,4.0,0.0,False
+6,Nowshera,Pabbi,Aman Kot 2,4,DAG BAISUD,Pabbi,4.0,0.0,False
+6,Nowshera,Pabbi,Aman Kot 3,1,DAG BAISUD,Pabbi,4.0,0.0,False
+6,Nowshera,Pabbi,Banda Muhib,8,BANDA MOHIB,Pabbi,98.0,40.2,True
+6,Nowshera,Pabbi,Banda Mullahan,7,BANDA MOHIB,Pabbi,69.6,20.5,False
+6,Nowshera,Pabbi,Banda Nabi 1,3,DAG BAISUD,Pabbi,4.0,0.0,False
+6,Nowshera,Pabbi,Banda Nabi 2,3,DAG BAISUD,Pabbi,4.0,0.0,False
+6,Nowshera,Pabbi,Banda Sheikh Ismail,7,BANDA MOHIB,Pabbi,59.7,6.1,False
+6,Nowshera,Pabbi,Chowki Drub,4,Chouki Mamrez,Pabbi,58.5,9.3,False
+6,Nowshera,Pabbi,Dagai 1,4,DAG BAISUD,Pabbi,4.0,0.0,False
+6,Nowshera,Pabbi,Dagai 2,4,DAG BAISUD,Pabbi,4.0,0.0,False
+6,Nowshera,Pabbi,Dagai 3,2,DAG BAISUD,Pabbi,4.0,0.0,False
+6,Nowshera,Pabbi,Garhi Momin,6,Zara Miana,Nowshera,61.6,13.3,False
+6,Nowshera,Pabbi,Jaba Daudzai,6,Badrashi,Nowshera,61.6,1.6,False
+6,Nowshera,Pabbi,Kurvi,6,KURVI,Pabbi,104.0,45.3,True
+6,Nowshera,Pabbi,Pushtoon Ghari,6,Kuderzai Khan Sher Garhi,Pabbi,48.7,2.9,False
+6,Nowshera,Pabbi,Zakhai,7,Rashaki,Nowshera,68.9,13.6,False
+6,Pishin,Barshore,Bagh,17,Bagh,Barshore,104.0,56.7,True
+6,Pishin,Barshore,Barshore,9,Barshore,Barshore,104.0,50.7,True
+6,Pishin,Barshore,PK22501002,1,Bagh,Barshore,4.0,0.0,False
+6,Pishin,Barshore,PK22501003,1,Bagh,Barshore,4.0,0.0,False
+6,Pishin,Barshore,Ziarat,4,Ziarat,Barshore,104.0,49.6,True
+6,Pishin,Hurramzai,Alizai,1,Alizai,Pishin,100.0,27.2,True
+6,Pishin,Hurramzai,Badizai,7,Mando Zai,Barshore,62.9,3.4,False
+6,Pishin,Hurramzai,Gangalzai,4,Gangalzai,Pishin,100.0,40.0,True
+6,Pishin,Hurramzai,Ghozai,1,Gangalzai,Pishin,54.9,1.9,False
+6,Pishin,Hurramzai,Hajian Shakarzai,8,Hajian Shaka,Pishin,84.1,31.8,True
+6,Pishin,Hurramzai,Huramzai,2,Huram Zai,Pishin,100.0,40.0,True
+6,Pishin,Hurramzai,Killi Selazai,1,Kaza Viala,Barshore,55.2,1.9,False
+6,Pishin,Hurramzai,Kuz Kakozaj,1,Khanzai,Karezat,48.2,2.2,False
+6,Pishin,Hurramzai,Kuz Shinghari,4,Pishin Bazar,Pishin,53.1,1.5,False
+6,Pishin,Hurramzai,Robin Khan,1,Behram Khan,Barshore,55.6,0.0,False
+6,Pishin,Hurramzai,Shagi Shinghari,4,Pishin Bazar,Pishin,53.6,5.7,False
+6,Pishin,Hurramzai,Torkhail Badizai,5,Alizai,Pishin,50.3,1.5,False
+6,Pishin,Karizat,Bostan,11,Bostan,Karezat,104.0,53.5,True
+6,Pishin,Karizat,Gwall,1,Gangalzai,Pishin,45.7,5.7,False
+6,Pishin,Karizat,Mc Khanozai,10,Khanzai,Karezat,87.7,11.0,True
+6,Pishin,Karizat,Mughtian,9,Machan,Pishin,57.1,7.4,False
+6,Pishin,Karizat,Murgha Zakarazei,20,Manzari,Pishin,54.5,6.6,False
+6,Pishin,Karizat,Poti Nasaran,5,Saranan,Pishin,60.0,0.6,False
+6,Pishin,Karizat,Yaro 1,8,Khanzai,Karezat,4.0,0.0,False
+6,Pishin,Karizat,Yaro 2,6,Khanzai,Karezat,4.0,0.0,False
+6,Pishin,Pishin,Batazai,8,Malazai,Pishin,60.2,0.9,False
+6,Pishin,Pishin,Behram Khan (Alizai),3,Behram Khan,Barshore,79.5,11.9,False
+6,Pishin,Pishin,Bela,7,Karbala,Pishin,63.4,13.4,False
+6,Pishin,Pishin,Dilsora/Churmian,8,Dilsora,Karezat,64.8,11.8,False
+6,Pishin,Pishin,Dub Khanzai,2,Dub Khanzai,Pishin,104.0,24.6,True
+6,Pishin,Pishin,Faizabad,7,Alizai,Pishin,49.7,10.2,False
+6,Pishin,Pishin,Ghaljai,8,Gangalzai,Pishin,61.5,7.2,False
+6,Pishin,Pishin,Gharshinan,7,Saranan,Pishin,62.2,10.4,False
+6,Pishin,Pishin,Ibrahimzai,4,Huram Zai,Pishin,70.7,14.1,False
+6,Pishin,Pishin,Kamalzai,5,Malazai,Pishin,86.3,16.6,True
+6,Pishin,Pishin,Karbala-Ii,5,Karbala,Pishin,96.5,43.2,True
+6,Pishin,Pishin,Karbala-Iii,8,Karbala,Pishin,93.4,41.8,True
+6,Pishin,Pishin,Kaza Viala,9,Kaza Viala,Barshore,100.0,38.5,True
+6,Pishin,Pishin,Khanai(Gowal),6,Kaza Viala,Barshore,62.7,2.7,False
+6,Pishin,Pishin,Kurbala-I,10,Karbala,Pishin,92.0,40.5,True
+6,Pishin,Pishin,Kut,8,Kutt,Barshore,91.4,62.1,True
+6,Pishin,Pishin,Malikyar-I,9,Malik Yar,Pishin,100.5,36.1,True
+6,Pishin,Pishin,Malizai,5,Malazai,Pishin,95.4,9.4,True
+6,Pishin,Pishin,Mandozai,12,Mando Zai,Barshore,100.0,18.0,True
+6,Pishin,Pishin,Manzaki,9,Manzari,Pishin,85.4,7.4,True
+6,Pishin,Pishin,Mc Pishin,16,Machan,Pishin,68.3,4.6,False
+6,Pishin,Pishin,Nali Yaseenzai,5,Alizai,Pishin,61.9,1.2,False
+6,Pishin,Pishin,Narain,15,Saranan,Pishin,67.6,3.8,False
+6,Pishin,Pishin,Qila Askan Khan (Shekhalzai),1,Gangalzai,Pishin,45.2,0.1,False
+6,Pishin,Pishin,Rodh Mallazai,14,Rod Mallzai,Karezat,94.5,16.3,True
+6,Pishin,Pishin,Saimzai,3,Huram Zai,Pishin,66.9,1.9,False
+6,Pishin,Pishin,Sar Khanzai,3,Khanzai,Karezat,79.4,3.1,False
+6,Pishin,Pishin,Shekhalzi,2,Khanzai,Karezat,60.4,1.5,False
+6,Pishin,Pishin,Surila,2,Saranan,Pishin,58.4,3.8,False
+6,Pishin,Pishin,Tora Shah,4,Ajram Shahiz,Pishin,61.9,12.5,False
+6,Sibi,Lehri,Bakhtiarabad,2,Theri Brahmani,Lehri,48.0,3.4,False
+6,Sibi,Lehri,Katbar,5,Babar Kach,Kut Mandai,52.0,0.0,False
+6,Sibi,Lehri,Khairwah,8,Kurak,Sibi,54.4,12.9,False
+6,Sibi,Lehri,Lehri,1,Lehri,Lehri,104.0,60.0,True
+6,Sibi,Lehri,Theri Birhmani,4,Theri Brahmani,Lehri,99.4,55.4,True
+6,Sibi,Lehri,Trihar,7,Tunia,Lehri,56.7,1.1,False
+6,Sibi,Sibi,Babar Kach,6,Babar Kach,Sibi,104.0,4.0,True
+6,Sibi,Sibi,Dehpal,21,Mall,Sibi,44.0,2.2,False
+6,Sibi,Sibi,Khajjak,5,Kurak,Sibi,60.7,22.7,False
+6,Sibi,Sibi,Kot Mundai,4,Tunia,Lehri,57.1,13.5,False
+6,Sibi,Sibi,Kurak,6,Kurak,Sibi,104.0,60.0,True
+6,Sibi,Sibi,MC Sibi,20,Marghzani,Sibi,37.8,8.4,False
+6,Sibi,Sibi,Mall,5,Mall,Sibi,104.0,40.0,True
+6,Sibi,Sibi,Marghazani,18,Marghzani,Sibi,100.8,60.2,True
+6,Sibi,Sibi,Sultan Kot,1,Kurak,Sibi,38.6,1.5,False
+6,Sibi,Sibi,Talli,8,Talli,Sibi,104.0,40.0,True
+6,Sohbat pur,Fareedabad,Dhanda,2,,,0.0,0.0,False
+6,Sohbat pur,Fareedabad,Dirghee,26,,,0.0,0.0,False
+6,Sohbat pur,Fareedabad,Dodaaika,34,,,0.0,0.0,False
+6,Sohbat pur,Fareedabad,Ghuri,45,,,0.0,0.0,False
+6,Sohbat pur,Fareedabad,Noor Pur,88,,,0.0,0.0,False
+6,Sohbat pur,Fareedabad,Roopa,26,,,0.0,0.0,False
+6,Sohbat pur,Fareedabad,Shah Way,9,,,0.0,0.0,False
+6,Sohbat pur,Hair Din,Gandar,32,,,0.0,0.0,False
+6,Sohbat pur,Hair Din,Hamid Pur,78,,,0.0,0.0,False
+6,Sohbat pur,Hair Din,Mazoi,19,,,0.0,0.0,False
+6,Sohbat pur,Manjhi Pur,Bithi,3,,,0.0,0.0,False
+6,Sohbat pur,Manjhi Pur,Goranari,25,,,0.0,0.0,False
+6,Sohbat pur,Manjhi Pur,Khudaidad,38,,,0.0,0.0,False
+6,Sohbat pur,Manjhi Pur,Manjhipur,14,,,0.0,0.0,False
+6,Sohbat pur,Manjhi Pur,Manjhipur City,2,,,0.0,0.0,False
+6,Sohbat pur,Manjhi Pur,Sanhri,3,,,0.0,0.0,False
+6,Sohbat pur,Sohbat Pur,Kandarni,5,,,0.0,0.0,False
+6,Sohbat pur,Sohbat Pur,Mc Sohbatpur,11,,,0.0,0.0,False
+6,Sohbat pur,Sohbat Pur,Noz Band,33,,,0.0,0.0,False
+6,Sohbat pur,Sohbat Pur,Saddar Sohbatpur,39,,,0.0,0.0,False
+6,Swat,Babozai,Amankot 1,1,Aka Maruf Bami Khel,Babuzai,4.0,0.0,False
+6,Swat,Babozai,Dangram,8,Odigram,Babuzai,78.9,6.3,False
+6,Swat,Babozai,Naway Kalay,14,Kalakalay,Kabal,64.2,6.0,False
+6,Swat,Babozai,Odigram 1,8,Aka Maruf Bami Khel,Babuzai,4.0,0.0,False
+6,Swat,Babozai,Odigram 2,6,Aka Maruf Bami Khel,Babuzai,4.0,0.0,False
+6,Swat,Babozai,Qambar 1,7,Aka Maruf Bami Khel,Babuzai,4.0,0.0,False
+6,Swat,Babozai,Qambar 2,5,Aka Maruf Bami Khel,Babuzai,4.0,0.0,False
+6,Swat,Babozai,Sangota,12,Dangram Sangota,Babuzai,68.6,18.6,False
+6,Swat,Babozai,Shahdara 1,10,Aka Maruf Bami Khel,Babuzai,4.0,0.0,False
+6,Swat,Babozai,Shahdara 2,9,Aka Maruf Bami Khel,Babuzai,4.0,0.0,False
+6,Swat,Babozai,Tindodag,2,Tindodag,Babuzai,104.0,52.0,True
+6,Swat,Bahrain,Ayeen,11,Madyan,Bahrain,52.7,2.5,False
+6,Swat,Bahrain,Bahrain,12,Bahrain,Bahrain,104.0,26.9,True
+6,Swat,Bahrain,Balakot,2,Balakot,Bahrain,104.0,31.1,True
+6,Swat,Bahrain,Bashigram,15,Bashigram,Bahrain,104.0,37.6,True
+6,Swat,Bahrain,Kalam,8,Kalam,Kalam,100.0,40.2,True
+6,Swat,Bahrain,Madyan 1,10,Bahrain,Bahrain,4.0,0.0,False
+6,Swat,Bahrain,Madyan 2,16,Bahrain,Bahrain,4.0,0.0,False
+6,Swat,Bahrain,Mankyal,12,Mankial,Bahrain,95.4,31.6,True
+6,Swat,Bahrain,Utroor,11,Utrur,Kalam,83.6,31.2,True
+6,Swat,Barikot,Barikot Gharbi,6,Barikot,Barikot,75.1,19.9,False
+6,Swat,Barikot,Barikot Sharqi,8,Barikot,Barikot,75.1,19.9,False
+6,Swat,Barikot,Chungai,2,Charbagh,Charbagh,46.9,3.4,False
+6,Swat,Barikot,Ghalegay,10,Ghaligay,Barikot,96.5,29.8,True
+6,Swat,Barikot,Ghari Shamozai,5,Shamozi,Barikot,76.0,24.7,False
+6,Swat,Barikot,Khazana,10,Kotanai,Khwazakhela,61.0,1.0,False
+6,Swat,Barikot,Kota Gharbi,9,Kotanai,Khwazakhela,62.4,1.2,False
+6,Swat,Barikot,Parrai,19,Kokarai,Babuzai,56.9,4.0,False
+6,Swat,Barikot,Terang,7,Tindodag,Babuzai,55.7,0.1,False
+6,Swat,Barikot,Zarakhela,7,Khwazakhela,Khwazakhela,68.7,6.0,False
+6,Swat,Charbagh,Charbagh 1,10,Kashora,Charbagh,4.0,0.0,False
+6,Swat,Charbagh,Charbagh 2,8,Kashora,Charbagh,4.0,0.0,False
+6,Swat,Charbagh,Gulibagh,26,Gulibagh,Charbagh,104.0,39.7,True
+6,Swat,Kabal,Aligrama,6,Taligram,Charbagh,84.5,18.1,True
+6,Swat,Kabal,Bara Bandai-1,3,Barabandi,Kabal,4.0,0.0,False
+6,Swat,Kabal,Bara Bandai-2,6,Barabandi,Kabal,4.0,0.0,False
+6,Swat,Kabal,Damghar,5,Qambar,Babuzai,56.9,2.9,False
+6,Swat,Kabal,Dherai,8,Shahderi,Kabal,70.3,5.6,False
+6,Swat,Kabal,Dogay/ Akhun Kalay,8,Kalakalay,Kabal,63.0,9.9,False
+6,Swat,Kabal,Gadi,5,Shahderi,Kabal,50.0,3.3,False
+6,Swat,Kabal,Ghwareja/Imam Dherai,4,Gowalari,Matta Sebujni,49.5,1.8,False
+6,Swat,Kabal,Gul Jaba,4,Gulibagh,Charbagh,70.0,23.1,False
+6,Swat,Kabal,Hazara/Maloch,10,Hazara,Kabal,70.7,26.0,False
+6,Swat,Kabal,Kabal Chindakhwara,14,Kalakalay,Kabal,54.8,0.2,False
+6,Swat,Kabal,Kanju 1,6,Barabandi,Kabal,4.0,0.0,False
+6,Swat,Kabal,Kanju 2,8,Barabandi,Kabal,4.0,0.0,False
+6,Swat,Kabal,Kotlai,8,Kota,Barikot,80.0,7.2,False
+6,Swat,Kabal,Kuza Bandai 1,12,Barabandi,Kabal,4.0,0.0,False
+6,Swat,Kabal,Kuza Bandai 2,7,Barabandi,Kabal,4.0,0.0,False
+6,Swat,Kabal,Kuza Bandai 3,8,Barabandi,Kabal,4.0,0.0,False
+6,Swat,Kabal,Ningolai,6,Gowalari,Matta Sebujni,60.4,5.5,False
+6,Swat,Kabal,Sirsinai,9,Shin,Khwazakhela,56.7,7.3,False
+6,Swat,Khwaza Khela,Asala,3,Ashari,Matta Khararai,59.4,4.8,False
+6,Swat,Khwaza Khela,Chalyar,3,Charbagh,Charbagh,54.9,0.0,False
+6,Swat,Khwaza Khela,Farhat Abad,1,Barabandi,Kabal,61.9,8.8,False
+6,Swat,Khwaza Khela,Fatehpur,5,Fatehpur,Khwazakhela,104.0,53.5,True
+6,Swat,Khwaza Khela,Gharshin,3,Shin,Khwazakhela,70.7,15.8,False
+6,Swat,Khwaza Khela,Khwaza Khela Barkalay,9,Khwazakhela,Khwazakhela,76.6,9.5,False
+6,Swat,Khwaza Khela,Khwaza Khela Koz Kalay,5,Khwazakhela,Khwazakhela,76.6,13.0,False
+6,Swat,Khwaza Khela,Kotanai,8,Kotanai,Khwazakhela,104.0,28.4,True
+6,Swat,Khwaza Khela,Landay Kas,2,Miandam,Khwazakhela,51.8,4.0,False
+6,Swat,Khwaza Khela,Samshin,2,Shin,Khwazakhela,74.3,5.7,False
+6,Swat,Matta Shamozi,Arkot,9,Arkot,Matta Sebujni,100.0,20.0,True
+6,Swat,Matta Shamozi,Asharay,7,Ashari,Matta Khararai,86.2,16.6,True
+6,Swat,Matta Shamozi,Baidara,22,Baydara,Matta Khararai,91.4,30.5,True
+6,Swat,Matta Shamozi,Bara Drushkhela,7,Dorishkhela,Matta Khararai,76.5,18.0,False
+6,Swat,Matta Shamozi,Barthana,4,Bartana,Matta Sebujni,96.0,21.7,True
+6,Swat,Matta Shamozi,Beha,10,Beha,Matta Sebujni,100.0,55.8,True
+6,Swat,Matta Shamozi,Chinglalai,1,Manglawar,Babuzai,55.6,2.2,False
+6,Swat,Matta Shamozi,Chuprial 1,8,Aka Maruf Bami Khel,Babuzai,0.0,0.0,False
+6,Swat,Matta Shamozi,Darmai,8,Darmi,Matta Khararai,94.5,31.0,True
+6,Swat,Matta Shamozi,Doghaigai,1,Ghaligay,Barikot,58.4,3.5,False
+6,Swat,Matta Shamozi,Fazil Banda (Beha),6,Kozabandi,Kabal,52.8,6.7,False
+6,Swat,Matta Shamozi,Gwalerai,7,Gowalari,Matta Sebujni,85.0,32.1,True
+6,Swat,Matta Shamozi,Landai Gahrrai,8,Odigram,Babuzai,54.0,1.4,False
+6,Swat,Matta Shamozi,Matta Kharrarai,22,Matta Kharari,Matta Khararai,95.4,40.1,True
+6,Swat,Matta Shamozi,Nokhara,5,Kokarai,Babuzai,74.9,11.3,False
+6,Swat,Matta Shamozi,Peochar,6,Charbagh,Charbagh,54.9,8.0,False
+6,Swat,Matta Shamozi,Pirkalay,5,Pir Kalay,Matta Sebujni,100.0,40.0,True
+6,Swat,Matta Shamozi,Sakhra,10,Sakhra,Matta Khararai,100.0,36.4,True
+6,Swat,Matta Shamozi,Sharkadara,1,Sakhra,Matta Khararai,67.5,4.2,False
+6,Swat,Matta Shamozi,Shawar 1,5,Aka Maruf Bami Khel,Babuzai,0.0,0.0,False
+6,Swat,Matta Shamozi,Shawar 2,6,Aka Maruf Bami Khel,Babuzai,0.0,0.0,False
+6,Swat,Matta Shamozi,Shawar 3,3,Aka Maruf Bami Khel,Babuzai,0.0,0.0,False
+6,Swat,Matta Shamozi,Shokhdara,3,Sakhra,Matta Khararai,74.3,4.7,False
+6,Swat,Matta Shamozi,Venai,3,Kotanai,Khwazakhela,46.0,6.0,False
+6,Tank,Tank,Abizar,1,Dabrah,Tank,56.9,14.4,False
+6,Tank,Tank,Bara Khel,6,Ama Khel,Tank,72.0,10.9,False
+6,Tank,Tank,Budha,2,Dabrah,Tank,41.8,10.7,False
+6,Tank,Tank,Daraki,1,Dabrah,Tank,70.7,27.5,False
+6,Tank,Tank,Fateh Chadrar,3,Jatataar,Tank,54.0,7.5,False
+6,Tank,Tank,Gara Baloch,4,Ghara Baloch,Tank,101.1,49.4,True
+6,Tank,Tank,Gullmam,8,Gul Imam,Tank,95.4,34.8,True
+6,Tank,Tank,Gulshan Colony,2,Ghara Baloch,Tank,49.0,0.5,False
+6,Tank,Tank,Hayat,6,Tatta,Tank,54.7,7.0,False
+6,Tank,Tank,Kaho,4,Ama Khel,Tank,35.8,3.2,False
+6,Tank,Tank,Kauro Khan,4,Tank Urban,Tank,61.3,11.3,False
+6,Tank,Tank,Kirri Ahmad Shah,3,Mulla Zai,Tank,40.4,4.5,False
+6,Tank,Tank,Manji Khel,9,Ama Khel,Tank,75.7,26.0,False
+6,Tank,Tank,Mithu,2,Tatta,Tank,42.7,4.2,False
+6,Tank,Tank,Mohalla Barki Abad,4,Mulla Zai,Tank,50.0,6.0,False
+6,Tank,Tank,Mohalla Civil Line,6,Mulla Zai,Tank,46.8,7.9,False
+6,Tank,Tank,Mohalla Dr. Rabnawaz,2,Ranwal,Tank,50.1,0.3,False
+6,Tank,Tank,Mohalla Elahiabad,4,Mulla Zai,Tank,56.9,12.0,False
+6,Tank,Tank,Mohalla Khudrianwala,2,Ranwal,Tank,59.5,12.4,False
+6,Tank,Tank,Mohalla Maidan,2,Mulla Zai,Tank,58.3,5.7,False
+6,Tank,Tank,Mohalla Qaizian Wala,2,Mulla Zai,Tank,55.7,4.9,False
+6,Tank,Tank,Mohalla Sabirabad,3,Mulla Zai,Tank,58.0,14.0,False
+6,Tank,Tank,Mohalla Sheikhan Wala,2,Mulla Zai,Tank,50.2,0.4,False
+6,Tank,Tank,Muhammad Akbar,3,Dabrah,Tank,59.3,13.5,False
+6,Tank,Tank,Nandoor,2,Dabrah,Tank,49.1,4.9,False
+6,Tank,Tank,Pai (Chaki Khel),4,Ama Khel,Tank,61.9,22.5,False
+6,Tank,Tank,Pai (Taju Khel),4,Ama Khel,Tank,61.8,21.9,False
+6,Tank,Tank,Pathar,5,Utar,Tank,66.7,1.7,False
+6,Tank,Tank,Qutab Colony,2,Tank Urban,Tank,48.0,7.6,False
+6,Tank,Tank,Ranwal,5,Ranwal,Tank,104.0,54.0,True
+6,Tank,Tank,Shah Alam,16,Shah Alam,Tank,104.0,49.3,True
+6,Tank,Tank,Shahbaz,5,Shah Alam,Tank,57.3,7.3,False
+6,Tank,Tank,Sheikh Sultan,3,Shah Alam,Tank,51.8,11.4,False
+6,Tank,Tank,Sheikh Uttar,8,Utar,Tank,58.9,6.7,False
+6,Tank,Tank,Sher Ali,3,Shah Alam,Tank,62.7,8.1,False
+6,Tank,Tank,Tajori,2,Utar,Tank,66.7,10.3,False
+6,Tank,Tank,Tatoor,3,Utar,Tank,72.0,1.7,False
+6,Tank,Tank,Wandazalo,1,Ranwal,Tank,53.8,8.6,False
+6,Tank,Tank,Yaqoob Colony,2,Tank Urban,Tank,41.1,1.7,False
+6,Upper Kohistan,Dassu,Bar Gaheen,8,,,0.0,0.0,False
+6,Upper Kohistan,Dassu,Bariyar,12,,,0.0,0.0,False
+6,Upper Kohistan,Dassu,Charto,1,,,0.0,0.0,False
+6,Upper Kohistan,Dassu,Chuchand,4,,,0.0,0.0,False
+6,Upper Kohistan,Dassu,Dassu,11,,,0.0,0.0,False
+6,Upper Kohistan,Dassu,Jahmra,12,,,0.0,0.0,False
+6,Upper Kohistan,Dassu,Kuz Gaheen,7,,,0.0,0.0,False
+6,Upper Kohistan,Dassu,Kuzjalkot,19,,,0.0,0.0,False
+6,Upper Kohistan,Dassu,Lohi,4,,,0.0,0.0,False
+6,Upper Kohistan,Dassu,Mir Shahi,1,,,0.0,0.0,False
+6,Upper Kohistan,Dassu,Pashot Jalkot,1,,,0.0,0.0,False
+6,Upper Kohistan,Dassu,Roi Baik,1,,,0.0,0.0,False
+6,Upper Kohistan,Dassu,Uchar,5,,,0.0,0.0,False
+6,Upper Kohistan,Harban Basha,Sazeen,13,,,0.0,0.0,False
+6,Upper Kohistan,Harban Basha,Shuri Nalla,2,,,0.0,0.0,False
+6,Upper Kohistan,Harban Basha,Sumer Nala,5,,,0.0,0.0,False
+6,Upper Kohistan,Khandia,Aleel,4,,,0.0,0.0,False
+6,Upper Kohistan,Khandia,Dong,1,,,0.0,0.0,False
+6,Upper Kohistan,Khandia,Gabral Molakhel,18,,,0.0,0.0,False
+6,Upper Kohistan,Khandia,Jashoi,3,,,0.0,0.0,False
+6,Upper Kohistan,Khandia,Kafar Banda,5,,,0.0,0.0,False
+6,Upper Kohistan,Khandia,Karang,21,,,0.0,0.0,False
+6,Upper Kohistan,Khandia,Kareen,9,,,0.0,0.0,False
+6,Upper Kohistan,Khandia,Sair Gari,1,,,0.0,0.0,False
+6,Upper Kohistan,Khandia,Serto,5,,,0.0,0.0,False
+6,Upper Kohistan,Khandia,Seyal,5,,,0.0,0.0,False
+6,Upper Kohistan,Khandia,Thoti,5,,,0.0,0.0,False
+6,Upper Kohistan,Seo,Ashial,6,,,0.0,0.0,False
+6,Upper Kohistan,Seo,Chawal,3,,,0.0,0.0,False
+6,Upper Kohistan,Seo,Chechar Kuz,7,,,0.0,0.0,False
+6,Upper Kohistan,Seo,Dair Gatto,1,,,0.0,0.0,False
+6,Upper Kohistan,Seo,Gaider,2,,,0.0,0.0,False
+6,Upper Kohistan,Seo,Komila,17,,,0.0,0.0,False
+6,Upper Kohistan,Seo,Kuz Purwa,5,,,0.0,0.0,False
+6,Upper Kohistan,Seo,Razika Lodhair,4,,,0.0,0.0,False
+6,Upper Kohistan,Seo,Seo Gaon,9,,,0.0,0.0,False
+6,Upper Kohistan,Seo,Sigal Rando Komela,6,,,0.0,0.0,False
+6,Upper Kohistan,Seo,Sigloo,4,,,0.0,0.0,False
+6,Usta Muhammad,Gandakha,Noshki Jadeed,9,,,0.0,0.0,False
+6,Usta Muhammad,Gandakha,Shahan Palal,24,,,0.0,0.0,False
+6,Usta Muhammad,Gandakha,Sibi Jaded,27,,,0.0,0.0,False
+6,Usta Muhammad,Usta Muhammad,Bakhirera,12,,,0.0,0.0,False
+6,Usta Muhammad,Usta Muhammad,Faizabad,21,,,0.0,0.0,False
+6,Usta Muhammad,Usta Muhammad,Hadeero,36,,,0.0,0.0,False
+6,Usta Muhammad,Usta Muhammad,Hazar Wah,15,,,0.0,0.0,False
+6,Usta Muhammad,Usta Muhammad,Khan Pur,33,,,0.0,0.0,False
+6,Usta Muhammad,Usta Muhammad,Mc Usta Muhammad,33,,,0.0,0.0,False
+6,Usta Muhammad,Usta Muhammad,Mehrab Pur,21,,,0.0,0.0,False
+6,Usta Muhammad,Usta Muhammad,Peeral Abad,2,,,0.0,0.0,False
+6,Usta Muhammad,Usta Muhammad,Qaboola,25,,,0.0,0.0,False
+6,Usta Muhammad,Usta Muhammad,Sameji,23,,,0.0,0.0,False
+6,Usta Muhammad,Usta Muhammad,Sobdarani-Ii,23,,,0.0,0.0,False
+7,Bhakkar,Bhakkar,Badyani,1,Darya Khan No.i,Darya Khan,58.2,2.0,False
+7,Bhakkar,Bhakkar,Bait Boggha,3,Barranga,Darya Khan,46.7,5.2,False
+7,Bhakkar,Bhakkar,Behal,22,Behal,Bhakkar,104.0,39.3,True
+7,Bhakkar,Bhakkar,Dhandala,28,Dhandala,Bhakkar,104.0,40.0,True
+7,Bhakkar,Bhakkar,Dulaat Wala,7,Mullan Wali,Bhakkar,64.0,6.2,False
+7,Bhakkar,Bhakkar,Gadola,58,Gadola,Bhakkar,104.0,42.9,True
+7,Bhakkar,Bhakkar,Hammu Wala,4,Mullan Wali,Bhakkar,62.2,2.2,False
+7,Bhakkar,Bhakkar,Kachi Shahni,47,Kachi Shahani,Bhakkar,101.4,50.7,True
+7,Bhakkar,Bhakkar,Makkal,1,Maibal,Kalur Kot,66.7,6.9,False
+7,Bhakkar,Bhakkar,Mullan Wali,6,Mullan Wali,Bhakkar,104.0,49.1,True
+7,Bhakkar,Bhakkar,Noon Daggar,7,Angra Daggar,Darya Khan,69.1,0.6,False
+7,Bhakkar,Bhakkar,Peera Sahib,1,Pir Ashab,Bhakkar,84.0,41.0,True
+7,Bhakkar,Bhakkar,Sial,32,Sial,Bhakkar,104.0,45.3,True
+7,Bhakkar,Bhakkar,Yousaf Shah,18,Yousaf Shah,Bhakkar,104.0,62.7,True
+7,Bhakkar,Darya Khan,Angra Dagger,74,Angra Daggar,Darya Khan,98.5,33.9,True
+7,Bhakkar,Darya Khan,Darya Khan No.1,6,Barranga,Darya Khan,4.0,0.0,False
+7,Bhakkar,Darya Khan,Kohawar Kalan,40,Kohawar Kalan,Darya Khan,104.0,48.0,True
+7,Bhakkar,Darya Khan,Panjgran,27,Panjgran,Darya Khan,104.0,37.1,True
+7,Bhakkar,Kalur Kot,Kanjan,37,Kanjan,Kalur Kot,104.0,37.1,True
+7,Bhakkar,Kalur Kot,Maibal,20,Maibal,Kalur Kot,104.0,39.3,True
+7,Bhakkar,Kalur Kot,Maliana Daggar,26,Maliana Daggar,Kalur Kot,104.0,34.4,True
+7,Chiniot,Bhawana,Bhawana,1,Bhawana,Bhawana,104.0,31.2,True
+7,Chiniot,Bhawana,Idiana,26,Idiana,Bhawana,104.0,58.0,True
+7,Chiniot,Bhawana,Mangini,9,Mangini,Bhawana,104.0,58.2,True
+7,Chiniot,Bhawana,Muhammadi Shareef,11,Mohallah Dar,Chiniot,56.7,1.6,False
+7,Chiniot,Bhawana,Suleman,3,Sumandar,Bhawana,70.7,16.3,False
+7,Chiniot,Bhawana,Sumandar,36,Sumandar,Bhawana,104.0,45.8,True
+7,Chiniot,Bhawana,Tahli,4,Lalian,Chiniot,52.7,0.7,False
+7,Chiniot,Bhawana,Thata Muhammad Shah,8,Thatta Muham,Bhawana,73.5,27.7,False
+7,Chiniot,Chiniot,Ahmadabad,4,Ahmad Abad,Chiniot,104.0,31.8,True
+7,Chiniot,Chiniot,Chak 125,10,Chak 125,Chiniot,104.0,100.0,True
+7,Chiniot,Chiniot,Chak 13,4,Chak 13,Chiniot,104.0,100.0,True
+7,Chiniot,Chiniot,Chanab Nagar,11,Chanab Nagar,Chiniot,104.0,48.9,True
+7,Chiniot,Chiniot,Chiniot,1,Chanab Nagar,Chiniot,41.8,3.3,False
+7,Chiniot,Chiniot,Hast Khiwa,34,Hast Khiwa,Chiniot,104.0,55.8,True
+7,Chiniot,Chiniot,Jhabana,25,Jhabana,Chiniot,104.0,34.5,True
+7,Chiniot,Chiniot,Kanven Wala,3,Kanven Wala,Chiniot,104.0,30.9,True
+7,Chiniot,Chiniot,Kerseh Sheik,11,Kerseh Sheik,Chiniot,104.0,58.2,True
+7,Chiniot,Chiniot,Langar Makhd,16,Langar Makhd,Chiniot,104.0,50.9,True
+7,Chiniot,Chiniot,Mathruma,8,Mathruma,Chiniot,104.0,52.1,True
+7,Chiniot,Chiniot,Salara,19,Salara,Chiniot,104.0,44.6,True
+7,Chiniot,Lalian,Ahmad Nagar,1,Ahmad Pura,Chiniot,67.0,1.0,False
+7,Chiniot,Lalian,Bahiwal,1,Wallah,Lalian,63.7,2.7,False
+7,Chiniot,Lalian,Barana,12,Barana,Lalian,104.0,31.2,True
+7,Chiniot,Lalian,Dawar,3,Sumandar,Bhawana,47.7,0.0,False
+7,Chiniot,Lalian,Kalri,45,Kalri,Lalian,104.0,44.6,True
+7,Chiniot,Lalian,Kot Amir,18,Kot Amir,Lalian,104.0,47.1,True
+7,Chiniot,Lalian,Pir Panja,33,Pir Panja,Lalian,104.0,44.2,True
+7,Chiniot,Lalian,Wallah,14,Wallah,Lalian,104.0,48.7,True
+7,Dera Ghazi Khan,Dera Ghazi Khan,Chabri,29,Chabri,Dera Ghazi Khan,104.0,45.6,True
+7,Dera Ghazi Khan,Dera Ghazi Khan,Chorota,25,Chorota,Dera Ghazi Khan,104.0,39.6,True
+7,Dera Ghazi Khan,Dera Ghazi Khan,Drahma,26,Drahma,Dera Ghazi Khan,104.0,37.1,True
+7,Dera Ghazi Khan,Dera Ghazi Khan,Ghazi Gharbi,23,Haji Ghazi Gharbi,Dera Ghazi Khan,88.1,26.3,True
+7,Dera Ghazi Khan,Dera Ghazi Khan,Ghousabad,29,Ghousabad,Dera Ghazi Khan,104.0,47.6,True
+7,Dera Ghazi Khan,Dera Ghazi Khan,Jakar Imam Shah,37,Jakar Imam Shah,Dera Ghazi Khan,104.0,50.5,True
+7,Dera Ghazi Khan,Dera Ghazi Khan,Jhok Utra,13,Jhok Utra,Dera Ghazi Khan,104.0,49.3,True
+7,Dera Ghazi Khan,Dera Ghazi Khan,Kala,40,Kala,Dera Ghazi Khan,104.0,49.3,True
+7,Dera Ghazi Khan,Dera Ghazi Khan,Khakhi,36,Khakhi,Dera Ghazi Khan,104.0,47.1,True
+7,Dera Ghazi Khan,Dera Ghazi Khan,Kot Mubarak,29,Kot Mubarak,Dera Ghazi Khan,104.0,29.6,True
+7,Dera Ghazi Khan,Dera Ghazi Khan,Pir Adil,11,Pir Adil,Dera Ghazi Khan,104.0,56.7,True
+7,Dera Ghazi Khan,Dera Ghazi Khan,Ranman,23,Ranman,Dera Ghazi Khan,104.0,37.1,True
+7,Dera Ghazi Khan,Dera Ghazi Khan,Shah Sahar Din,50,Shah Sadar Din,Dera Ghazi Khan,94.6,38.0,True
+7,Dera Ghazi Khan,Dera Ghazi Khan,Smena,28,Smena,Dera Ghazi Khan,104.0,43.3,True
+7,Dera Ghazi Khan,Taunsa,Fateh Khan,24,Fateh Khan,Taunsa,104.0,39.6,True
+7,Dera Ghazi Khan,Taunsa,Hairosharqi,80,Hairosharqi,Taunsa,104.0,51.7,True
+7,Dera Ghazi Khan,Taunsa,Jallowali,38,Jallowali,Taunsa,104.0,36.5,True
+7,Dera Ghazi Khan,Taunsa,Makwal Kalan 2,116,Unknown_2,Dera Ghazi Khan,45.3,41.3,False
+7,Dera Ghazi Khan,Taunsa,Morjhangi,18,Morjhangi,Taunsa,104.0,49.3,True
+7,Dera Ghazi Khan,Taunsa,Narri Shumali,44,Narri Shumali,Taunsa,104.0,52.7,True
+7,Dera Ghazi Khan,Taunsa,Tibi Qaisarani,21,Tibi Qaisarani,Taunsa,104.0,18.7,True
+7,Jhang,Ahmedpur Sial,Ahmed Pur Sial Tc,5,Ahmed Pur Sial Tc,Ahmedpur Sial,104.0,48.9,True
+7,Jhang,Ahmedpur Sial,Bangla Yasmeen,15,Bangla Yasmeen,Ahmedpur Sial,104.0,55.4,True
+7,Jhang,Ahmedpur Sial,Garh Mahraja Tc,2,Garh Mahraja Tc,Ahmedpur Sial,104.0,48.9,True
+7,Jhang,Ahmedpur Sial,Gudara,32,Gudara,Ahmedpur Sial,104.0,57.1,True
+7,Jhang,Ahmedpur Sial,Hassu Belal,31,Hassu Belal,Ahmedpur Sial,104.0,43.2,True
+7,Jhang,Ahmedpur Sial,Hazrat Sultan Bahu,21,Hazrat Sultan Bahu,Ahmedpur Sial,104.0,45.0,True
+7,Jhang,Ahmedpur Sial,Jaiwain,48,Jaiwain,Ahmedpur Sial,104.0,43.0,True
+7,Jhang,Ahmedpur Sial,Kot Bahadar Shah,38,Kot Bahadar Shah,Ahmedpur Sial,104.0,36.8,True
+7,Jhang,Ahmedpur Sial,Kot Mapal,16,Kot Mapal,Ahmedpur Sial,104.0,42.5,True
+7,Jhang,Ahmedpur Sial,Meer Muhammad,5,Kot Murad,Jhang,50.7,7.1,False
+7,Jhang,Ahmedpur Sial,Mehmood Shah,1,Dosa,Jhang,56.0,5.4,False
+7,Jhang,Ahmedpur Sial,Pir Abdul Rahman,10,Pir Abdul Rahman,Ahmedpur Sial,104.0,47.1,True
+7,Jhang,Ahmedpur Sial,Ranjeet Kot,25,Ranjeet Kot,Ahmedpur Sial,104.0,56.0,True
+7,Jhang,Ahmedpur Sial,Samandoana,51,Samandoana,Ahmedpur Sial,104.0,48.4,True
+7,Jhang,Ahmedpur Sial,Sharif Abad,37,Ashaba,Jhang,62.7,4.4,False
+7,Jhang,Jhang,18 Hazari,34,18-hazari,Jhang,104.0,100.0,True
+7,Jhang,Jhang,Chak Rasalpur,40,Chak Rasulpur,Jhang,99.0,34.0,True
+7,Jhang,Jhang,Chhatta,30,Chhatta,Jhang,104.0,56.7,True
+7,Jhang,Jhang,Civil Station 15,3,Chak No.220/jb,Jhang,4.0,0.0,False
+7,Jhang,Jhang,Dhoriwala,28,Dhoriwala,Jhang,104.0,27.6,True
+7,Jhang,Jhang,Dosa,53,Dosa,Jhang,104.0,54.3,True
+7,Jhang,Jhang,Hasnanah,46,Hasnanah,Jhang,104.0,34.7,True
+7,Jhang,Jhang,Haveli Bahadur Shah,2,Haveli Bahadar Shah,Shorkot,96.5,33.1,True
+7,Jhang,Jhang,Haveli Sheikh Raju,26,Haveli Sheikh Raju,Jhang,104.0,42.4,True
+7,Jhang,Jhang,Husan Khan,31,Husan Khan,Jhang,104.0,34.7,True
+7,Jhang,Jhang,Kariwala,16,Kariwala,Jhang,104.0,27.6,True
+7,Jhang,Jhang,Khewa,1,Pukkewala,Jhang,65.0,6.6,False
+7,Jhang,Jhang,Kot Murad Shah,31,Kot Murad,Jhang,88.4,20.2,True
+7,Jhang,Jhang,Kot Shakir,8,Kot Shakir,Jhang,104.0,40.0,True
+7,Jhang,Jhang,Malhuana,50,Malhuana,Jhang,104.0,35.8,True
+7,Jhang,Jhang,Massan,1,Hasnanah,Jhang,65.0,0.0,False
+7,Jhang,Jhang,Pabbar Wala,32,Pabbar Wala,Jhang,104.0,33.3,True
+7,Jhang,Jhang,Pir Kot Sadhana,74,Pir Kot Sadhana,Jhang,104.0,40.0,True
+7,Jhang,Jhang,Pukkewala,69,Pukkewala,Jhang,104.0,34.7,True
+7,Jhang,Jhang,Rashid Pur,30,Rashidpur,Jhang,104.0,39.0,True
+7,Jhang,Jhang,Ratta Matta,23,Ratta Matta,Jhang,104.0,54.9,True
+7,Jhang,Jhang,Satiana,20,Satiana,Jhang,104.0,25.7,True
+7,Jhang,Jhang,Shah Jeewana,23,Shah Jeewana,Jhang,104.0,43.0,True
+7,Jhang,Jhang,Sheikh Chhuhar,37,Sheikh Chhuhar,Jhang,104.0,49.2,True
+7,Jhang,Jhang,Sultanpur,39,Sultanpur,Jhang,104.0,19.4,True
+7,Jhang,Jhang,Wasu Aastana,23,Wasu Aastana,Jhang,104.0,25.7,True
+7,Jhang,Shorkot,Allahyar Jotta,21,Allahyar Jotta,Shorkot,104.0,54.9,True
+7,Jhang,Shorkot,Binda Surbana,27,Binda Surbana,Shorkot,104.0,32.7,True
+7,Jhang,Shorkot,Dab Kalan,33,Dab Kalan,Shorkot,104.0,46.6,True
+7,Jhang,Shorkot,Haveli Bahadur Shah,37,Haveli Bahadar Shah,Shorkot,100.5,37.1,True
+7,Jhang,Shorkot,Qaim Bharwana,37,Qaim Bharwana,Shorkot,104.0,44.0,True
+7,Jhang,Shorkot,Shah Sadiq,23,Shah Sadiq Nahang,Shorkot,104.0,45.0,True
+7,Leiah,Karor Lal Esan,Basira,40,Basira,Karor Lal Esan,104.0,43.0,True
+7,Leiah,Karor Lal Esan,Kotla Haji Shah,2,Kotla Haji Shah,Layyah,100.0,38.2,True
+7,Leiah,Karor Lal Esan,Sanu Wala,44,Sanu Wala,Karor Lal Esan,104.0,46.7,True
+7,Leiah,Karor Lal Esan,Shah Pur,13,Shah Pur,Karor Lal Esan,104.0,37.1,True
+7,Leiah,Karor Lal Esan,Sumita,6,Sumita,Karor Lal Esan,104.0,51.8,True
+7,Leiah,Karor Lal Esan,Warah Serah,47,Warah Serah,Karor Lal Esan,104.0,47.1,True
+7,Leiah,Layyah,Bait Waswa Shumal,54,Bait Wasawa Shumali,Layyah,100.2,47.8,True
+7,Leiah,Layyah,Basti Shadoo Khan,28,Basti Shadoo Khan,Layyah,104.0,42.3,True
+7,Leiah,Layyah,Bokhari Ahmed Khan,39,Bokhari Ahmed Khan,Layyah,104.0,42.3,True
+7,Leiah,Layyah,Jaman Shah,4,Jaman Shah,Layyah,104.0,49.5,True
+7,Leiah,Layyah,Jhakhar,64,Jhakhar,Layyah,104.0,52.9,True
+7,Leiah,Layyah,Kotla Haji Shah,51,Kotla Haji Shah,Layyah,104.0,46.2,True
+7,Leiah,Layyah,Ladhana 1,11,Layyah Thal Kalan,Layyah,4.0,0.0,False
+7,Leiah,Layyah,Layyah Thal Jandi,7,Layyah Thal Jandi,Layyah,104.0,25.3,True
+7,Leiah,Layyah,Lohanch Nasheb,82,Lohanch Nasheb,Layyah,104.0,52.2,True
+7,Leiah,Layyah,Pahar Pur,2,Pahar Pur,Layyah,104.0,41.1,True
+7,Leiah,Layyah,Sarishtah Thal,14,Sarishtah Thal,Layyah,104.0,50.4,True
+7,Leiah,Layyah,Shadu Khan,25,Basti Shadoo Khan,Layyah,104.0,42.3,True
+7,Muzaffargarh,Alipur,Bait Mulla Wali,52,Bait Mullan Wali,Alipur,98.7,27.0,True
+7,Muzaffargarh,Alipur,Baz Wala,38,Baz Wala,Alipur,104.0,29.0,True
+7,Muzaffargarh,Alipur,Dammar Wala Janubi I,21,Damarwala Shumali,Jatoi,65.0,1.2,False
+7,Muzaffargarh,Alipur,Fateh Pur Janubi,55,Fateh Pur Janubi,Alipur,104.0,30.5,True
+7,Muzaffargarh,Alipur,Ghalwan Doym,11,Ghalwan,Alipur,82.7,27.4,True
+7,Muzaffargarh,Alipur,Khair Pur Sadat,17,Khair Pur Sadat,Alipur,104.0,45.6,True
+7,Muzaffargarh,Alipur,Khan Garh Doima,1,Khangarh Doma,Alipur,101.6,23.9,True
+7,Muzaffargarh,Alipur,Khangarh Doma,68,Khangarh Doma,Alipur,104.0,24.0,True
+7,Muzaffargarh,Alipur,Langar Wah,62,Langar Wah,Alipur,104.0,35.0,True
+7,Muzaffargarh,Alipur,Latti,11,Latkaran,Muzaffargarh,50.5,3.2,False
+7,Muzaffargarh,Alipur,Madd Wala,9,Madd Wala,Alipur,104.0,35.0,True
+7,Muzaffargarh,Alipur,Missan Kot Bhowa,22,Manka Bhatta,Muzaffargarh,60.3,11.8,False
+7,Muzaffargarh,Alipur,Murad Pur Janubi,6,Murad Pur Janubi,Alipur,104.0,20.1,True
+7,Muzaffargarh,Alipur,Seetpur,86,Seetpur,Alipur,104.0,30.5,True
+7,Muzaffargarh,Alipur,Sultan Pur,32,Sultan Pur,Alipur,104.0,30.5,True
+7,Muzaffargarh,Alipur,Yakki Wali,5,Yakey Wali,Alipur,90.7,21.7,True
+7,Muzaffargarh,Jatoi,Bair Bund,20,Bair Bund,Jatoi,104.0,49.7,True
+7,Muzaffargarh,Jatoi,Bakaeni,7,Bakaeni,Jatoi,104.0,50.9,True
+7,Muzaffargarh,Jatoi,Bandah Ishaq,50,Bandah Ishaq,Jatoi,104.0,50.7,True
+7,Muzaffargarh,Jatoi,Bet Mir Hazar Khan,17,Bet Mir Hazar Khan,Jatoi,104.0,48.8,True
+7,Muzaffargarh,Jatoi,Jhuggi Wala,12,Jhuggi Wala,Jatoi,104.0,38.7,True
+7,Muzaffargarh,Jatoi,Kotla Lal Shah,8,Kotla Gamun,Jatoi,60.7,8.9,False
+7,Muzaffargarh,Jatoi,Ram Pur,34,Ram Pur,Jatoi,104.0,31.2,True
+7,Muzaffargarh,Jatoi,Shehar Sultan City,17,Shehar Sultan City,Jatoi,104.0,52.3,True
+7,Muzaffargarh,Kot Addu,Alu Rid,60,Alu Rid,Kot Addu,104.0,44.2,True
+7,Muzaffargarh,Kot Addu,Bait Qaim Wala,43,Bait Qaim Wala,Kot Addu,104.0,36.3,True
+7,Muzaffargarh,Kot Addu,Dogar Kalasra,64,Dogar Kalasra,Kot Addu,104.0,48.4,True
+7,Muzaffargarh,Kot Addu,Ehsan Pur 1,10,Pattal Kot Addu,Kot Addu,4.0,0.0,False
+7,Muzaffargarh,Kot Addu,Ghazi Ghat,42,Ghazi Ghat,Kot Addu,104.0,46.9,True
+7,Muzaffargarh,Kot Addu,Gujrat,54,Gujrat,Kot Addu,104.0,54.3,True
+7,Muzaffargarh,Kot Addu,Hinjraee,72,Hinjraee,Kot Addu,104.0,51.1,True
+7,Muzaffargarh,Kot Addu,Pattal Kot Addu,43,Pattal Kot Addu,Kot Addu,104.0,38.3,True
+7,Muzaffargarh,Kot Addu,Sheikh Umar,52,Sheikh Umar,Kot Addu,104.0,43.2,True
+7,Muzaffargarh,Kot Addu,Thatha Gurmani,59,Thatta Gurmani,Kot Addu,99.4,40.1,True
+7,Muzaffargarh,Kot Addu,Unknown 16,4,Unknown_16,Kot Addu,104.0,100.0,True
+7,Muzaffargarh,Kot Addu,Unknown 40,2,Unknown_40,Kot Addu,104.0,100.0,True
+7,Muzaffargarh,Kot Addu,Unknown 41,13,Unknown_41,Kot Addu,104.0,100.0,True
+7,Muzaffargarh,Muzaffargarh,Ahmad Muhana,22,Ahmad Muhana,Muzaffargarh,104.0,45.8,True
+7,Muzaffargarh,Muzaffargarh,Braham Wali,17,Braham Wali,Muzaffargarh,104.0,34.0,True
+7,Muzaffargarh,Muzaffargarh,Chak Farazi,43,Chak Farazi,Muzaffargarh,104.0,46.7,True
+7,Muzaffargarh,Muzaffargarh,Darain,20,Darain,Muzaffargarh,104.0,39.4,True
+7,Muzaffargarh,Muzaffargarh,Ganga,37,Ganga,Muzaffargarh,104.0,40.2,True
+7,Muzaffargarh,Muzaffargarh,Jagat Pur,35,Jagat Pur,Muzaffargarh,104.0,36.0,True
+7,Muzaffargarh,Muzaffargarh,Karimdad,33,Karimdad Qureshi,Muzaffargarh,104.0,39.6,True
+7,Muzaffargarh,Muzaffargarh,Langar Wah,1,Langar Wah,Alipur,100.0,27.0,True
+7,Muzaffargarh,Muzaffargarh,Mochi Wali,1,Braham Wali,Muzaffargarh,62.2,2.1,False
+7,Muzaffargarh,Muzaffargarh,Muradabad,62,Muradabad,Muzaffargarh,104.0,42.9,True
+7,Muzaffargarh,Muzaffargarh,Rang Pur,13,Rangpur,Muzaffargarh,104.0,31.2,True
+7,Muzaffargarh,Muzaffargarh,Rangpur,51,Rangpur,Muzaffargarh,104.0,31.2,True
+7,Muzaffargarh,Muzaffargarh,Sandaila,23,Utra Sandaila,Muzaffargarh,81.1,18.7,False
+7,Muzaffargarh,Muzaffargarh,Shah Jamal,16,Shah Jamal,Muzaffargarh,104.0,44.3,True
+7,Muzaffargarh,Muzaffargarh,Sharif Chhjrah,41,Sharif Chhajrah,Muzaffargarh,100.0,45.1,True
+7,Muzaffargarh,Muzaffargarh,Talairi,88,Talairi,Muzaffargarh,104.0,43.6,True
+7,Muzaffargarh,Muzaffargarh,Thatha Qureshi,67,Thatha Qureshi,Muzaffargarh,104.0,39.6,True
+7,Muzaffargarh,Muzaffargarh,Umarpur Janubi,49,Umarpur Janubi,Muzaffargarh,104.0,20.1,True
+7,Muzaffargarh,Muzaffargarh,Usman Koria,34,Usman Koria,Muzaffargarh,104.0,37.6,True
+7,Rajanpur,Jampur,Basti Rindan,18,Basti  Rindan,Jampur,104.0,0.0,False
+7,Rajanpur,Jampur,Hero,29,Harand,Jampur,54.7,7.0,False
+7,Rajanpur,Jampur,Kotla Dewan,46,Kotla Dewan,Jampur,104.0,30.7,True
+7,Rajanpur,Jampur,Kotla Mughlan,20,Kotla Mughlan,Jampur,104.0,37.2,True
+7,Rajanpur,Jampur,Mohammad Pur,45,Mohammad Pur,Jampur,104.0,45.8,True
+7,Rajanpur,Rajanpur,Aizad Abad,3,Sabzani,Rojhan,40.3,0.7,False
+7,Rajanpur,Rajanpur,Bait Ghazlani,21,Sabzani,Rojhan,55.6,1.0,False
+7,Rajanpur,Rajanpur,Bait Sontra,23,Basti  Rindan,Jampur,58.9,0.0,False
+7,Rajanpur,Rajanpur,Chak Mat,50,Kot Mithan,Rajanpur,53.2,7.2,False
+7,Rajanpur,Rajanpur,Kot Mithan,3,Kot Mithan,Rajanpur,104.0,36.0,True
+7,Rajanpur,Rajanpur,Kotla Isan,43,Kotla Isan,Rajanpur,104.0,30.7,True
+7,Rajanpur,Rajanpur,Murghai,76,Murghai,Rajanpur,104.0,56.4,True
+7,Rajanpur,Rajanpur,Noor Pur,88,Noor Pur,Rajanpur,104.0,38.0,True
+7,Rajanpur,Rajanpur,Pir Bux Sharqi,44,Pir Bux Sharqi,Rajanpur,104.0,56.7,True
+7,Rajanpur,Rajanpur,Rakh Bait Sontra,1,Rakh Fazil Pur,Rajanpur,57.6,2.9,False
+7,Rajanpur,Rajanpur,Rakh Kot Mithan,8,Kot Mithan,Rajanpur,89.5,30.9,True
+7,Rajanpur,Rajanpur,Sahan Wala,42,Sahan Wala,Rajanpur,104.0,16.4,True
+7,Rajanpur,Rajanpur,Shikar Pur,28,Shikar Pur,Rajanpur,104.0,43.3,True
+7,Rajanpur,Rajanpur,Sikhani Wala,26,Sikhani Wala,Rajanpur,104.0,16.4,True
+7,Rajanpur,Rajanpur,Wah Machka,1,Wah Lushari,Jampur,41.6,0.9,False
+7,Rajanpur,Rajanpur,Wang,47,Wang,Rajanpur,104.0,60.5,True
+7,Rajanpur,Rojhan,Baly Shah,15,Wah Lushari,Jampur,56.2,6.7,False
+7,Rajanpur,Rojhan,Chak Mat,32,Kacha Mianwali,Rojhan,50.0,0.8,False
+7,Rajanpur,Rojhan,Dera Dildar,45,Tribal Area,De-excluded Area Rajanpur,51.8,6.1,False
+7,Rajanpur,Rojhan,Gada Naar,20,Jahanpur,Rajanpur,50.0,4.7,False
+7,Rajanpur,Rojhan,Kacha Chohan,41,Kacha Mianwali,Rojhan,65.7,15.7,False
+7,Rajanpur,Rojhan,Kacha Razi,42,Kacha Mianwali,Rojhan,58.2,7.1,False
+7,Rajanpur,Rojhan,Kin Khas,37,Kotla Nasir,Rajanpur,52.2,4.5,False
+7,Rajanpur,Rojhan,Miranpur,85,Miranpur,Rojhan,104.0,39.8,True
+7,Rajanpur,Rojhan,Rojhan,3,Rojhan,Rojhan,104.0,46.9,True
+7,Rajanpur,Rojhan,Rojhan Sharqi (Tower Chowk),27,Rojhan Sharqi (tower Chowk)uc,Rojhan,104.0,58.3,True
+7,Rajanpur,Rojhan,Sabzani,127,Sabzani,Rojhan,104.0,54.0,True
+7,Rajanpur,Rojhan,Shahwali,54,Sahan Wala,Rajanpur,76.6,8.7,False
+7,Rajanpur,Rojhan,Soonmiani,35,Sabzani,Rojhan,54.0,2.9,False
+7,Rajanpur,Rojhan,Umer Kot,20,Umer Kot,Rojhan,104.0,60.0,True
