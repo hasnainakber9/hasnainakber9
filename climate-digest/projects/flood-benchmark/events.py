@@ -34,6 +34,7 @@ def us():
         b, e = g.b.min(), g.e.max()
         homes = d.damagedZipCode.str[:5].value_counts()
         a = rel[rel.GEOID.isin(g.fipsStateCode.str.zfill(2) + g.fipsCountyCode.str.zfill(3))][["ZCTA5", "GEOID", "ZPOP", "ZHU"]].rename(columns={"ZCTA5": "area", "GEOID": "parent", "ZPOP": "census_people", "ZHU": "census_homes"})
+        a["name"] = "ZIP " + a.area
         a["homes"] = a.area.map(homes).fillna(0).astype(int)
         a["before"] = a.area.map(past[past.b < b].groupby("zipCode").n.sum()).fillna(0)
         ev = f"US{n}"
@@ -54,7 +55,7 @@ def br():
             continue
         best = max(g.date.unique(), key=lambda s: g[g.date.between(s, s + pd.Timedelta(days=20))].homes.sum())
         g = g[g.date.between(best, best + pd.Timedelta(days=20))]
-        a = g.groupby("area").agg(homes=("homes", "sum"), parent=("Sigla_UF", "first")).reset_index()
+        a = g.groupby("area").agg(homes=("homes", "sum"), parent=("Sigla_UF", "first"), name=("Nome_Municipio", "first")).reset_index()
         a["before"] = a.area.map(d[d.date < g.date.min()].groupby("area").homes.sum()).fillna(0)
         uf, ev = g.Sigla_UF.iloc[0], f"BR{g.Sigla_UF.iloc[0]}{g.date.min():%Y%m%d}"
         EV.append(dict(event=ev, country="BRA", state=uf, type={"12100": "Flood", "12200": "Flash flood", "12300": "Urban flood", "13214": "Heavy rain"}[g.groupby("code").homes.sum().idxmax()], title=f"{uf} {g.date.min():%b %Y}", begin=g.date.min(), end=g.date.max(), homes_all=int(g.homes.sum()), homes=int(a.homes.sum()), areas=len(a), hit=int((a.homes > 0).sum())))

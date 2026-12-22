@@ -41,7 +41,7 @@ def items(bbox, a, b):
         for f in r["features"]:
             p, s = f["properties"], f["assets"]
             if "ensemble_flood_extent" in s:
-                out.append(dict(id=f["id"], bbox=tuple(p["proj:bbox"]), wkt=p["proj:wkt2"], flood=s["ensemble_flood_extent"]["href"], mask=s["exclusion_mask"]["href"], when=f["properties"]["datetime"]))
+                out.append(dict(id=f["id"], bbox=tuple(p["proj:bbox"]), wkt=p["proj:wkt2"], flood=s["ensemble_flood_extent"]["href"], mask=s.get("exclusion_mask", {}).get("href"), when=f["properties"]["datetime"]))
         nxt = [x for x in r.get("links", []) if x["rel"] == "next"]
         url, body = (nxt[0]["href"], nxt[0].get("body")) if nxt and r["features"] else (None, None)
     return out
@@ -85,7 +85,7 @@ def one(ev, geo):
                 wet |= a == 1
                 dry |= a == 0
                 used += 1
-            tracks = {i["when"][11:15]: i for i in mine}.values()  # the mask hardly changes: one image per time of day is enough
+            tracks = {i["when"][11:15]: i for i in mine if i["mask"]}.values()  # the mask hardly changes: one image per time of day is enough
             free, any_ = np.zeros(ids.shape, bool), np.zeros(ids.shape, bool)
             for a in ex.map(lambda i: read(i["mask"]), tracks):
                 if a is not None:
@@ -102,7 +102,10 @@ def one(ev, geo):
 if __name__ == "__main__":
     events, areas = pd.read_csv("data/events.csv"), pd.read_csv("data/areas.csv", dtype={"area": str})
     geo = {c: gpd.read_parquet(f).rename(columns={"area": "area_id"}) for c, f in (("USA", sys.argv[1]), ("BRA", sys.argv[2]))}
-    for ev in events[events.keep].sort_values("areas").itertuples():
+    part = int(sys.argv[3]) if len(sys.argv) > 3 else None  # 0 or 1: half of the floods, to run two at once
+    for i, ev in enumerate(events[events.keep].sort_values("areas").itertuples()):
+        if part is not None and i % 2 != part:
+            continue
         try:
             one(ev, geo[ev.country])
         except Exception as x:  # noqa: BLE001

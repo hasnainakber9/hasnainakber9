@@ -24,3 +24,9 @@ Times are UTC and come from the commit record. (An earlier version of this log h
   53 answers were cut off by my token limit and are being completed as a declared amendment.
 - **23:05 to 23:11 Flood list tested in Sudan, and it failed** (0.16; planned in advance). The map page, README, ISCRAM paper, GeoSTL draft and WWRP abstract
   now say it worked in Punjab and failed in two other floods.
+- **23:46 AI-written interviews finished** (private `fieldguard`, PR 4, merged): with the cut-off answers completed, the frozen rule caught 255 of 258. On real surveys it still
+  catches 6%. The two-page IC2S2 abstract (due 12 Feb) makes that gap its point.
+- **23:20 to now, the big test of the night: `projects/flood-benchmark/`.** The Punjab flood recipe, unchanged, on every flood since 2016 with open damage records in the United States and Brazil
+  (about 136 floods and 20,000 areas). Planned in writing first (23:20). After 66 floods the radar list was close to useless (0.06), so the official Copernicus flood map is
+  being tested the same way (written down at 23:50, before any of its numbers).
+- **23:42 Constellations Fellowship** (3 Jan, $1,000, remote): M&E and GIS roles that fit. AI-written letters are banned, so the folder has facts only.
