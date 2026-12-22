@@ -21,7 +21,7 @@ EVENTS = {7: dict(base=("2025-06-01", "2025-08-16"), flood=("2025-08-25", "2025-
 SCALE = 30
 
 
-def flooded(region, base, flood, until=None):
+def flooded(region, base, flood, until=None, drop=3, vh_max=-20, vv_max=-15):
     """1 where any image in the flood window shows new open water, against the same flight path before the flood."""
     s1 = ee.ImageCollection("COPERNICUS/S1_GRD").filterBounds(region).filter(ee.Filter.eq("instrumentMode", "IW")).filter(ee.Filter.listContains("transmitterReceiverPolarisation", "VH")).select(["VV", "VH"])
     before, during = s1.filterDate(*base), s1.filterDate(flood[0], until or flood[1])
@@ -34,8 +34,8 @@ def flooded(region, base, flood, until=None):
         def test(img):
             x = img.focal_median(50, "circle", "meters")
             d = ref.subtract(x)
-            vh = d.select("VH").gte(3).And(x.select("VH").lt(-20))
-            vv = d.select("VV").gte(3).And(x.select("VV").lt(-15))
+            vh = d.select("VH").gte(drop).And(x.select("VH").lt(vh_max))
+            vv = d.select("VV").gte(drop).And(x.select("VV").lt(vv_max))
             return vh.Or(vv).rename("flood").toByte().copyProperties(img, ["system:time_start"])
 
         return ee.Algorithms.If(before.filter(f).size().gt(1), during.filter(f).map(test).max(), ee.Image(0).rename("flood").toByte().updateMask(0))

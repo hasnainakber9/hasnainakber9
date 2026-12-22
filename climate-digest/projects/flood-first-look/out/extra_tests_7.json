@@ -1,0 +1,85 @@
+{
+ "near_river": {
+  "rank_gap": 0.39,
+  "rank_ci": [
+   0.0,
+   0.7
+  ],
+  "top20_gap": 0.23,
+  "top20_ci": [
+   -0.02,
+   0.39
+  ]
+ },
+ "hazard_share": {
+  "rank_gap": 0.46,
+  "rank_ci": [
+   0.11,
+   0.76
+  ],
+  "top20_gap": 0.29,
+  "top20_ci": [
+   0.04,
+   0.42
+  ]
+ },
+ "population": {
+  "rank_gap": 0.48,
+  "rank_ci": [
+   0.2,
+   0.7
+  ],
+  "top20_gap": 0.21,
+  "top20_ci": [
+   0.0,
+   0.31
+  ]
+ },
+ "low_ground": {
+  "rank_gap": 0.64,
+  "rank_ci": [
+   0.35,
+   0.86
+  ],
+  "top20_gap": 0.43,
+  "top20_ci": [
+   0.21,
+   0.51
+  ]
+ },
+ "radar_top20_ci": [
+  0.35,
+  0.64
+ ],
+ "councils_with_5+_villages": {
+  "n": 161,
+  "spearman": 0.57,
+  "top20": 0.54
+ },
+ "councils_with_10+_villages": {
+  "n": 150,
+  "spearman": 0.63,
+  "top20": 0.53
+ },
+ "councils_with_20+_villages": {
+  "n": 123,
+  "spearman": 0.66,
+  "top20": 0.57
+ },
+ "thresholds: VV only": {
+  "spearman": 0.69,
+  "top20": 0.53
+ },
+ "thresholds: bigger change only (5 dB)": {
+  "spearman": 0.63,
+  "top20": 0.53
+ },
+ "thresholds: looser (2 dB, -18/-13)": {
+  "spearman": 0.51,
+  "top20": 0.51
+ },
+ "thresholds: stricter (4 dB, -22/-17)": {
+  "spearman": 0.64,
+  "top20": 0.54
+ }
+}
