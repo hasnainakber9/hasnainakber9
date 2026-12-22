@@ -64,3 +64,9 @@ In the states along the Nile (Khartoum, River Nile, Northern, Aj Jazirah, White 
 Kordofan, where most floods come down dry valleys within hours.
 
 **Reading rule.** Unchanged: useful at 0.5 or more with a lower bound above 0.3 and better than every list known before the flood; not useful below 0.3.
+
+### Result of the third event, as planned
+
+**Not useful.** Flooded share of land against damage per 1,000 people: 0.16 (95% interval −0.15 to 0.41) in 188 localities. In the Nile states, where I
+expected the best agreement, it is negative (−0.32). No list known before the flood does well either (closeness to a large river: 0.21).
+The first 20% of localities on the radar list hold 26% of the damaged houses; population gives 38%. Full table: `out/lists_sdn.csv`.
