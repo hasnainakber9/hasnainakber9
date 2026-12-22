@@ -42,3 +42,25 @@ many of them. This tests where the method stops working.
 2. **Gaps filled.** Where a council has no buildings or people in the open layers (1 in Punjab, 5 in the second event), the flooded share of its land is used.
 3. **Added later, exploratory:** how early the list would have been ready (images up to six dates), and a list that multiplies the flooded share by
    population. Neither was in the plan.
+
+## Third event: Sudan, the record Nile flood of 2020 (written before any radar number for Sudan was computed)
+
+**Why.** The Punjab result comes from one flood. Sudan 2020 is another large river flood with public damage counts for every locality.
+
+**Ground truth.** OCHA Sudan, "Sudan flood affected localities", 10 November 2020: houses destroyed and partly destroyed in 190 localities (99 with
+damage, 177,096 houses). The table has no total number of houses, so the outcome is damaged and destroyed houses per 1,000 people (WorldPop 2020).
+Boundaries: OCHA COD-AB, joined by official code.
+
+**Same recipe**, with three forced changes, fixed now:
+1. Images from 15 July to 15 October 2020, against 1 April to 15 June 2020 (dry season, same flight path).
+2. Sampling at 100 m instead of 30 m, because localities are on average about 100 times larger than Punjab's councils.
+3. Buildings are left out (they add little and are slow at this scale).
+
+**Comparisons.** Population, flood-hazard map, low ground, closeness to a large river, as before.
+
+**What I expect.** Localities are huge and mostly empty, so the share of land under water should be a weaker guide than in Punjab. The share of
+people near new water (`flood_people`) should do better. The primary predictor stays `flood_share`, so that the recipe is not chosen after the fact.
+In the states along the Nile (Khartoum, River Nile, Northern, Aj Jazirah, White Nile, Blue Nile, Sennar) agreement should be higher than in Darfur and
+Kordofan, where most floods come down dry valleys within hours.
+
+**Reading rule.** Unchanged: useful at 0.5 or more with a lower bound above 0.3 and better than every list known before the flood; not useful below 0.3.
