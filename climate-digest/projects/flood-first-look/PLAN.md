@@ -36,6 +36,7 @@ many of them. This tests where the method stops working.
 
 ## Changes made after the first run (22 December 2026)
 
+0. **Time corrected.** The time in the first line was a guess. The plan was committed at 22:28 UTC (commit 09352d3d) and the flood extraction started after that.
 1. **Population source corrected.** The first run took population from IOM's own village headcounts. Those cover only the villages IOM visited, so
    they were not known before the flood. The population list now uses WorldPop.
 2. **Gaps filled.** Where a council has no buildings or people in the open layers (1 in Punjab, 5 in the second event), the flooded share of its land is used.
