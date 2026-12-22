@@ -21,15 +21,18 @@ Status key: 🔎 found · ✍️ drafting · 📤 ready for you to submit · ✅
 | Deadline | What | Where | You do |
 |---|---|---|---|
 | **31 Dec** | FEL grant for Balti (up to $1,000) | Your Drive, "Part 1: closing by 31 Dec", item 8 | Join FEL free (Solidarity membership), sign, email both Word files |
+| **3 Jan** 11:59 pm US Eastern | Constellations Fellowship: remote, 12–14 weeks, $1,000. M&E role at Trillion Trees, GIS role at Oorja | `applications/constellations-2027/` | Write a one-page CV and a letter yourself (AI text is banned) |
 | **4 Jan** (send by the 3rd) | GeoSTL Humanitarian Challenge | `applications/geostl-humanitarian-2027/` | Register, paste, share the map page |
 | **Before the January call** | IGC expression of interest | `applications/igc-eoi-2026/` | 10-minute form; an institution is required |
 | **9 Jan** | EO4Agri abstract | `applications/eo4agri-2027/` | Submit |
 | **13 Jan** | SPAR Spring 2027 | `applications/spar-2027/` | Write the essays from the notes |
+| **15 Jan** 11:59 pm US Central | I-GUIDE Spatial AI Challenge abstract | `applications/spatial-ai-challenge-2027/` | Read, paste into the form |
 | **15 Jan** | WWRP 2027 (WMO), two abstracts | `applications/wwrp-2027/` | Submit in Oxford Abstracts |
 | **15 Jan** | JCCPE special issue | Gmail draft | Check and send |
 | **15 Jan** | AOGS abstract | `applications/aogs2027/` | Decide if SGD 85 is worth it |
 | **22 Jan** | Copernicus Digital Earth | `applications/cde-2027/` | Write nine short answers yourself |
 | **31 Jan** | IASFM21 abstract | `applications/iasfm21/` | Submit |
+| **1 Feb** | Australian Disaster Resilience Conference 2027 (Brisbane, 1–2 Sep): abstract | Not drafted yet | Decide if you can travel; the page mentions no online talks |
 | **10 Feb** | EUPeace abstract | `applications/eupeace-2027/` | Submit |
 | **25 Feb** | ISCRAM paper (finished draft) | `applications/iscram-2027/`; paper in the private repo | Read, edit, submit |
 

@@ -21,7 +21,8 @@ def stack(region, base, flood, country):
     f0 = f.unmask(0)
     near = f0.focal_max(100, "circle", "meters")
     pop = ee.ImageCollection("WorldPop/GP/100m/pop").filter(ee.Filter.eq("country", country)).filter(ee.Filter.eq("year", 2020)).first().select("population").unmask(0)
-    haz = ee.ImageCollection("JRC/CEMS_GLOFAS/FloodHazard/v2_1").filterBounds(region).mosaic().select("RP100_depth").unmask(0).gt(0)
+    none = ee.ImageCollection([ee.Image(0).rename("RP100_depth").toFloat().updateMask(0)])  # the hazard map leaves out Hawaii
+    haz = ee.ImageCollection("JRC/CEMS_GLOFAS/FloodHazard/v2_1").filterBounds(region).select(["RP100_depth"]).merge(none).mosaic().unmask(0).gt(0)
     m = ee.Image("MERIT/Hydro/v1_0_1")
     km2 = ee.Image.pixelArea().divide(1e6)
     cover = ee.ImageCollection("ESA/WorldCover/v200").first()

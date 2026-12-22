@@ -61,7 +61,8 @@ def br():
         AR.append(a.assign(event=ev))
 
 
-us()
+if "BR" not in sys.argv:
+    us()
 br()
 ev, ar = pd.DataFrame(EV), pd.concat(AR)
 ev["days"] = (ev.end - ev.begin).dt.days + 1
@@ -69,7 +70,7 @@ ev["keep"] = (ev.homes >= 300) & (ev.areas >= 30) & (ev.hit >= 20) & (ev.days <=
 # storms: named storms share a name; other floods in one country that begin within three days of each other are resampled together
 ev = ev.sort_values(["country", "begin"]).reset_index(drop=True)
 ev["storm"] = ev.country + (ev.groupby("country").begin.diff().dt.days.fillna(99) > 3).groupby(ev.country).cumsum().astype(str)
-name = ev.title.str.extract(r"((?:Hurricane|Tropical Storm|Tropical Depression) \w+)", expand=False) + " " + ev.begin.dt.year.astype(str)
+name = ev.title.str.extract(r"(?:Hurricane|Tropical Storm|Tropical Depression) (\w+)", expand=False) + " " + ev.begin.dt.year.astype(str)
 ev["storm"] = name.fillna(ev.storm)
 Path("data").mkdir(exist_ok=True)
 ev.to_csv("data/events.csv", index=False)

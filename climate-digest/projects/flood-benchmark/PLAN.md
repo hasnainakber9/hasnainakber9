@@ -91,3 +91,16 @@ on flat, open land. Rain and earlier damage should be strong. The model should r
 
 FEMA counts homes of people who applied and were inspected. Richer and insured households apply less. Brazilian counts are declared by municipalities, and small ones report less. Damage from rain, wind-driven
 rain and landslides is mixed into some counts. ZIP codes and municipalities differ in size by a factor of a thousand.
+
+## Amendment 1 (22 December 2026, 23:50 UTC): the same test with the official Copernicus flood map
+
+**Why.** I looked at the first 66 floods before writing this. The radar list was close to useless (average agreement 0.06). A fair objection is that my simple rule is the problem and
+not satellites. So the test is repeated with the product that aid agencies use: Global Flood Monitoring (GFM) of the Copernicus Emergency Management Service, which combines three flood
+algorithms on every Sentinel-1 image. No GFM number had been compared with damage when this was written.
+
+- **Map:** GFM ensemble flood extent (EODC archive), every image from the first day of the flood to 12 days after the last. A pixel is flooded if any image shows flood. Read at 80 m.
+- `gfm_share`: flooded share of the pixels that were observed. Judged exactly like `flood_share`: agreement with damage per 1,000 people, and `gfm_share` × people as a count list.
+- `blind_share`: share of pixels that the GFM exclusion mask leaves out in every image (towns, dense plants, steep or very flat dry ground). The mask is the official statement of where this radar cannot see
+  a flood.
+- **Reading rule:** as for the radar list. If GFM also stays below 0.3, the poor result is not caused by my rule.
+- **Second question:** in areas where the mask leaves out less than half of the ground, is the agreement higher?

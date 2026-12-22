@@ -40,7 +40,8 @@ def flooded(region, base, flood, until=None, drop=3, vh_max=-20, vv_max=-15):
 
         return ee.Algorithms.If(before.filter(f).size().gt(1), during.filter(f).map(test).max(), ee.Image(0).rename("flood").toByte().updateMask(0))
 
-    img = ee.ImageCollection(orbits.map(one)).max()
+    none = ee.Image(0).rename("flood").toByte().updateMask(0)  # so that a place without any pass counts as unseen
+    img = ee.ImageCollection(orbits.map(one)).merge(ee.ImageCollection([none])).max()
     water = ee.Image("JRC/GSW1_4/GlobalSurfaceWater").select("occurrence").unmask(0).gt(25)
     slope = ee.Terrain.slope(ee.ImageCollection("COPERNICUS/DEM/GLO30").select("DEM").filterBounds(region).mosaic().setDefaultProjection("EPSG:4326", None, 30))
     return img.updateMask(water.Not()).updateMask(slope.lt(5)), img.mask()
