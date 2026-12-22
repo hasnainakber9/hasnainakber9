@@ -29,7 +29,7 @@ Within days of a flood, First Look ranks communities by how much of their land i
 ## The problem (about 130 words)
 After a flood, aid teams must decide where to go before they know who was hit. In Pakistan's Punjab province in 2025, it took teams from
 8 September to 31 October to assess 6,528 villages. The order of the visits had almost nothing to do with the damage. The first fifth of
-councils they reached held 17% of the damaged houses, which is what a random order would find.
+councils they reached held 17% of the damaged houses, about what a random order would find.
 
 Families in the worst places waited longer for tents, clean water and medical help because nobody had told anyone they were there.
 Satellite flood maps exist, but they are almost always checked against other maps. Aid workers have no way to know whether a map would send
@@ -86,7 +86,7 @@ If a step doesn't beat the simple list, the simple list stays.
 
 ## About me (about 90 words)
 I'm a monitoring and evaluation professional and researcher in Pakistan, from Gilgit-Baltistan. I work in monitoring and evaluation at The Dawood Foundation.
-I studied business analytics (master's programme completed, award pending) and international relations. I have led more than 40 field interviews in
+I studied business analytics (master's programme completed, award pending) and international relations. I have done more than 40 field interviews in
 Urdu and Balti, and founded Young Shapers, which has reached more than 600 young people in Gilgit-Baltistan and Chitral. My job is to check whether programmes
 do what they claim, and I built this project the same way. I work with AI coding tools and check their output against real data.
 
