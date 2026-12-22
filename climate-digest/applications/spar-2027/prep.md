@@ -5,7 +5,7 @@ Deadline: Wednesday 13 Jan 2027, end of day Anywhere on Earth. The FAQ says this
 Decisions: 1 Feb 2027 by email. Mentors may ask earlier for an interview, a short task or one or two references.
 AI policy: every free-text answer must be written by the applicant, with no AI writing, rewriting or polishing. This file holds facts and pointers only; write the answers yourself.
 
-Sources, all read on 22–23 Dec 2026: sparai.org (home page and FAQ), sparai.org/projects/sp27/ (185 projects), sparai.org/advice/, sparai.org/apply/advisor, sparai.org/senior-fellows/, and the application form at forms.sparai.org/spar/mentee-app (read only; nothing typed, saved or submitted).
+Sources, all read on 22–23 Dec 2026: sparai.org (home page and FAQ), sparai.org/projects/sp27/ (185 projects), sparai.org/advice/, sparai.org/apply/advisor, sparai.org/senior-fellows/, and the application form at forms.sparai.org/spar/mentee-app (opened without signing in; two projects were added in a throwaway session only to see the per-project fields; nothing typed, nothing submitted).
 
 ## What the official pages say
 
@@ -54,7 +54,7 @@ Considered, not ranked (relevant topic, wrong requirement):
 - Replicating and stress testing critical AI safety research (Yixiong Hao, Zephaniah Roe): needs "Experience running and/or fine-tuning open-weight models" and "ARENA (chapter 0 and 1) equivalent technical knowledge".
 - Multi-Agent System Evaluation (Institute for Security and Technology team): minimum includes "Familiar with PyTorch and working with open-weight models".
 - Risk-Averse AIs: Measuring and Training Risk Aversion in AI Agents (Elliott Thornley): needs large fine-tuning runs (27B+ parameters) and "a first-author paper at an ML conference".
-- Also skipped for hours: Designing and Testing Prediction Markets for Free-form Text (David Duvenaud; 20 h minimum, 2 fellows) and Evals for human understanding under AI advice (Alex Csaky, Sharif Kazemi; domain fellows must "work full time (35h+)").
+- Also skipped for hours: Designing and Testing Prediction Markets for Free-form Text (David Duvenaud; 20 h minimum, 2 fellows) and Evals for human understanding under AI advice (Alex Csaky, Sharif Kazemi; listed minimum is 10 h, but domain fellows must be "Able to work full time (35h+)").
 - Decide for yourself: Technically verifying the public safety claims of frontier AI labs (Tony O'Halloran; 15 h) lists "Supports an AI pause or slowdown" as a requirement. Apply only if that is your own view.
 
 ### Facts per project (write the answers yourself)
@@ -71,7 +71,7 @@ For questions that ask for an idea, a critique or an experiment design, this fil
 **2. Testing for Epistemic Sycophancy in LLMs (Benjamin Henke, Elizaveta Tennant)**
 - Team of 2: one philosophical fellow, one technical fellow. "Detailed Guidance (2+ hr/week/mentee)". No stipend shown. The technical role is the one that fits.
 - Asked for, technical role: "Experience running LLM evaluation experiments — design, data collection, analysis. More is better; this is the single thing we weight most heavily."; "High proficiency in Python, including asynchronous code."; "Applied statistics at roughly the level of regression. You need not have fitted a mixed-effects model before". Helpful: LLM-as-judge pipelines, "R (ordinal, lme4)". "Neither role requires ML training or fine-tuning, interpretability, or a CS degree."
-- Why it fits: four evaluation studies run end to end in two months. The calibration benchmark (4,253 regional statistics; five models' 80% intervals held the truth 16–51% of the time) and "'Likely' becomes 'did'" (certainty drift) are both about how models handle the strength of evidence. You use R and regression.
+- Why it fits: four evaluation studies since Nov 2026. The calibration benchmark (4,253 regional statistics; five models' 80% intervals held the truth 16–51% of the time) and "'Likely' becomes 'did'" (certainty drift) are both about how models handle the strength of evidence. You use R and regression.
 - What you lack: asynchronous Python (confirm what your harness does); mixed-effects models; a validated LLM judge. A Google DeepMind co-mentor means many applicants.
 - Reading named on the page (no links): Tennant et al. 2026, "Reasoning or Rationalization? Moral Robustness as a Frontier for Non-Verifiable Reasoning in LLMs" (NeurIPS 2026), which this project copies in design; BayesBench (Samanta et al. 2026); Cho and Son 2026; Giannouris et al. 2026.
 - Questions ("about 20 minutes", "no credit for length"): Q2, technical role, 250 words: how you would run 10,000 four-turn conversations against three model APIs with different rate limits in about 20 hours on a $1,000 pilot budget (concurrency, failures and retries, what you save and when, where the money goes). Q3, optional, 150 words: one LLM evaluation you were personally part of: "What broke, how did you find out, and what did you change as a result?", with one concrete detail.
@@ -125,7 +125,7 @@ For questions that ask for an idea, a critique or an experiment design, this fil
 - Team of 2, "Detailed Guidance (2+ hr/week/mentee)". Two online experiments through Prolific, about 2,700 participants, preregistered. Each fellow leads one paper as first author.
 - Stipend, as stated by SIRA: "SIRA projects do not currently come with a guaranteed stipend. We are fundraising and may be able to offer stipends to selected fellows". No amount shown.
 - Asked for: "training in behavioral or social science (e.g., psychology, behavioral economics, marketing or consumer research, HCI, or economics) who have designed or analyzed at least one experiment or survey, and who are comfortable with statistics (regression, power analysis)"; one fellow should build "a survey experiment in Qualtrics with a chat window that calls an LLM API"; "Clear academic writing in English is essential."
-- Why it fits: survey design and M&E are your day job; "When the Curbstoner Has a Chatbot" fixed its rule on separate surveys before testing, which is the same habit as preregistration; econometrics covers the regression.
+- Why it fits: M&E is your day job and survey design is on your CV; "When the Curbstoner Has a Chatbot" fixed its rule on separate surveys before testing, which is the same habit as preregistration; econometrics covers the regression.
 - What you lack: a paid online experiment with human participants; Qualtrics or JavaScript; power analysis (confirm). A first-author paper in 12 weeks at 12 h/week is a heavy load.
 - Reading listed: arXiv 2502.07663, 2603.25326, 2604.04263; Greubel, Guhling and Herweg (2026), CESifo Working Paper 12925; Gallegos et al. (2026), PNAS Nexus.
 - Questions: Q1, max 200 words: one experiment or survey you designed or analysed, one thing that went wrong or surprised you, what you would do differently. Q2, max 200 words: an example of an assistant that says only true things yet steers users to a worse product, and how you would measure harm. Q3, max 100 words: workstream A or B, and what you would add to the chat platform.
@@ -135,7 +135,7 @@ For questions that ask for an idea, a critique or an experiment design, this fil
 Free-text boxes take up to 2,000 characters and accept Markdown. The form suggests drafting in another document and pasting in.
 
 1. "Briefly describe your career interests. How does SPAR contribute to them?" (required; "Three to five sentences is plenty!")
-   - Your own plan. Facts: M&E role now; MS Business Analytics; four AI-evaluation studies since Nov 2026; Apart flagged one for follow-on funding; you have not yet worked with a research mentor on AI safety.
+   - Your own plan. Facts: M&E role now; MS Business Analytics; four AI-evaluation studies since Nov 2026; Apart flagged one for follow-on funding.
 2. "Are there relevant skills or experience you'd like us to know about that your resume and LinkedIn don't show?" (optional; two to five sentences or bullets)
    - Python (pandas), R, Stata; fixed effects and System GMM; running several models through APIs with rate limits; building a labelled simulation of coding agents; survey design and data validation from M&E; 40+ research interviews in Urdu and Balti. State plainly: no PyTorch, no fine-tuning, no mechanistic interpretability.
 3. "How have you engaged with the field of AI safety ... so far?" (required; "Be specific"; bullets are fine; links welcome)
