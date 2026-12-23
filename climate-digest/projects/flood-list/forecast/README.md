@@ -10,7 +10,7 @@ The first test in [`PLAN_PARAGUAY.md`](../PLAN_PARAGUAY.md) looked back. This on
 - **B, people:** people living on flood-prone land
 - **C, both:** the average of the two orders
 
-**My main bet is C.** The first version of this file, pushed at 04:59 UTC, named B, because B did best in the first test (0.77 against 0.66 for A). I changed it at 05:05 UTC, before any new report, for one reason that can be seen on the map: most districts that are high on B and not yet reported lie in the Chaco or on the Paraná, away from the Paraguay river. All three lists are unchanged and all three will be scored.
+**My main bet is C.** The first version of this file, pushed at 04:59 UTC, named B, because B did best in the first test (0.77 against 0.66 for A). I changed it minutes later, before any new report, for one reason that can be seen on the map: most districts that are high on B and not yet reported lie in the Chaco or on the Paraná, away from the Paraguay river. All three lists are unchanged and all three will be scored.
 
 **How it is scored.** The next reports of the same author, from 23 December to 10 January, matched with the same script. A district counts as reported if at least one place in it has published effects in that time.
 

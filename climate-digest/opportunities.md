@@ -26,6 +26,7 @@ Status key: 🔎 found · ✍️ drafting · 📤 ready for you to submit · ✅
 | **Before the January call** | IGC expression of interest | `applications/igc-eoi-2026/` | 10-minute form; an institution is required |
 | **9 Jan** | EO4Agri abstract | `applications/eo4agri-2027/` | Submit |
 | **13 Jan** | SPAR Spring 2027 | `applications/spar-2027/` | Write the essays from the notes |
+| **15 Jan** | **Language Legacies grant for Balti** (USD 1,988, Endangered Language Fund) | `applications/language-legacies-2027/` | Ask one person from the community for a letter this week, open a portal account, upload two PDFs |
 | **15 Jan** 11:59 pm US Central | I-GUIDE Spatial AI Challenge abstract | `applications/spatial-ai-challenge-2027/abstract-floods.md` (new, recommended) | Read, paste into the form |
 | **15 Jan** | WWRP 2027 (WMO), two abstracts | `applications/wwrp-2027/` | Submit in Oxford Abstracts |
 | **15 Jan** | JCCPE special issue | Gmail draft | Check and send |
