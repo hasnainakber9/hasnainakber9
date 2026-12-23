@@ -17,12 +17,12 @@ I work in monitoring and evaluation in Karachi. I read your Flood fusion analysi
 
 First, I compared the Copernicus GFM flood maps with counts of damaged homes in 137 floods in the United States and Brazil. The maps say very little about where most homes were damaged. On the Indus plain in Pakistan they work well. The main difference is how much ground the GFM exclusion mask hides.
 
-Secondly, I joined that mask with population for the whole world. On Pakistan's flood plains only 15% of the ground around people is hidden. In the Philippines it is 67% and in Nigeria 69%. The table is open. It could be shown next to any estimate of people affected.
+Secondly, I joined that mask with population for the whole world. On Pakistan's flood plains only 15% of the ground around people is hidden. In the Philippines it is 67% and in Nigeria 69%. The table is open and uses the UN district codes, so it joins your own data. It could be shown next to any estimate of people affected.
 
 Test on damaged homes: https://github.com/hasnainakber9/hasnainakber9/tree/main/climate-digest/projects/flood-benchmark
 Atlas and table: https://github.com/hasnainakber9/hasnainakber9/tree/main/climate-digest/projects/radar-blind
 
-I used an AI assistant for the code and the analysis, and all steps are in the repository. Would someone on the flood team be open to a short call in January? A second table uses the UN district codes, so it joins your own data.
+I used an AI assistant for the code and the analysis, and all steps are in the repository. Would someone on the flood team be open to a short call in January?
 
 Should you have any questions, please let me know!
 

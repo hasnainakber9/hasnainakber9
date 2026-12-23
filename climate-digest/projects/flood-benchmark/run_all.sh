@@ -7,5 +7,5 @@ for s in analyse trust official model checks; do echo "== $s"; python3 -W ignore
 python3 -W ignore page/build_data.py "$1" "$2" "$3"
 python3 page/build.py
 python3 -W ignore paper/figures.py "$1" "$2"
-python3 paper/build_paper.py
+PYTHONPATH=. python3 -W ignore paper/build_paper.py
 soffice --headless --convert-to pdf --outdir paper paper/paper.docx

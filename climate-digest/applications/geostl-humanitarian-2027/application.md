@@ -53,7 +53,7 @@ Every test was planned in writing before I saw the results. The page shows all f
 So the honest state is this. We can already say when a map should not be trusted. We cannot yet say well enough where to go instead. That second part is where your support matters.
 
 ## What AI and computing would add (about 190 words)
-The benchmark is ready: 20,826 areas with damage counts, and a fair test on storms and countries left out of training. Each step has a pass mark.
+The benchmark is ready: 13,713 areas with damage counts, and a fair test on storms and countries left out of training. Each step has a pass mark.
 1. **See the blind places.** Fine-tune an open Earth-observation foundation model on the 137 floods, with terrain, streams, buildings, hourly rain and radar together, to predict damage where radar is blind.
    *Pass mark: 0.45 on storms it has not seen, from 0.31 today.*
 2. **Travel to a new country.** Train on some countries and test on others. *Pass mark: better than earlier damage or population in a country it has not seen. Today it is not.*

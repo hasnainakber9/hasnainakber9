@@ -31,6 +31,7 @@ Status key: 🔎 found · ✍️ drafting · 📤 ready for you to submit · ✅
 | **15 Jan** | JCCPE special issue | Gmail draft | Check and send |
 | **15 Jan** | AOGS abstract | `applications/aogs2027/` | Decide if SGD 85 is worth it |
 | **22 Jan** | Copernicus Digital Earth | `applications/cde-2027/` | Write nine short answers yourself |
+| **31 Jan** 23:59 | **Asia House Fellowship 2027/28**: £24,000, 12 months, fully remote, any nationality | `applications/asia-house-2027/`, CV in the chat | Read, add two referees, upload three files |
 | **31 Jan** | IASFM21 abstract | `applications/iasfm21/` | Submit |
 | **1 Feb** | Australian Disaster Resilience Conference 2027 (Brisbane, 1–2 Sep): abstract | Not drafted yet | Decide if you can travel; the page mentions no online talks |
 | **10 Feb** | EUPeace abstract | `applications/eupeace-2027/` | Submit |

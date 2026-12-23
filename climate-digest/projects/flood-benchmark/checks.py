@@ -69,5 +69,20 @@ def main():
     print(o.groupby("event").apply(lambda x: pd.Series(dict(areas=len(x), radar=rho(x.flood_share, x.rate), official=rho(x.gfm_share, x.rate), blind=np.average(x.blind_share[x.blind_share.notna()], weights=x["pop"][x.blind_share.notna()]), masked=x.blind_share.notna().mean(), new_water=x.flood.sum() / x.land.sum(), found_official=found(x.assign(n=x.gfm_share.fillna(0) * x["pop"]), "n"), found_radar=found(x, "n_radar"), found_people=found(x, "pop")))).round(3).to_string())
 
 
+def ties():
+    """The official map × people, with the areas without water ordered by population instead of sharing the bottom of the list. -> out/ties.csv"""
+    ev, d = load()
+    ok = set(pd.read_csv("out/events.csv").query("seen").event)
+    g = pd.concat([pd.read_csv(f, dtype={"area": str}).assign(event=f.stem) for f in sorted(Path("data/gfm").glob("*.csv"))])
+    d = d[d.event.isin(ok) & d.seen].merge(g[["event", "area", "gfm_share"]].dropna(), on=["event", "area"])
+    d["shared"], d["by_people"] = d.gfm_share * d["pop"], (d.gfm_share + 1e-9) * d["pop"]
+    t = pd.DataFrame([dict(event=k, storm=x.storm.iloc[0], shared=found(x, "shared"), by_people=found(x, "by_people"), people=found(x, "pop")) for k, x in d.groupby("event") if len(x) >= 30])
+    t["less_than_people"] = t.people - t.by_people
+    b = boot(t, ["shared", "by_people", "people", "less_than_people"]).assign(floods=len(t))
+    b.rename_axis("list").to_csv("out/ties.csv")
+    print(b.round(3).to_string())
+
+
 if __name__ == "__main__":
     main()
+    ties()

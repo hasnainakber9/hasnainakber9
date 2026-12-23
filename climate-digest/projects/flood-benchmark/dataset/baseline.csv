@@ -1,0 +1,16 @@
+task,list or model,agreement mean,agreement low,agreement high,found mean,found low,found high
+1 storms not seen,population only,0.0,0.0,0.0,0.462,0.425,0.5
+1 storms not seen,simple radar rule,0.053,0.015,0.093,0.405,0.367,0.444
+1 storms not seen,flood zone,0.055,0.017,0.091,0.407,0.368,0.447
+1 storms not seen,Copernicus flood map,0.092,0.052,0.133,0.41,0.367,0.452
+1 storms not seen,rain,0.16,0.116,0.203,0.471,0.435,0.51
+1 storms not seen,homes damaged before,0.264,0.222,0.304,0.497,0.455,0.539
+1 storms not seen,gradient boosting,0.332,0.297,0.367,0.518,0.485,0.552
+"2 trained on BRA, tested on USA",gradient boosting,0.144,0.115,0.174,0.469,0.433,0.501
+"2 trained on USA, tested on BRA",gradient boosting,0.217,0.158,0.275,0.568,0.438,0.695
+3 Pakistan and Sudan,population only,0.0,0.0,0.0,0.299,0.211,0.361
+3 Pakistan and Sudan,flood zone,0.112,0.039,0.167,0.325,0.242,0.438
+3 Pakistan and Sudan,rain,0.217,0.164,0.292,0.362,0.346,0.394
+3 Pakistan and Sudan,gradient boosting,0.373,0.264,0.508,0.406,0.315,0.497
+3 Pakistan and Sudan,simple radar rule,0.432,0.259,0.552,0.379,0.296,0.515
+3 Pakistan and Sudan,Copernicus flood map,0.482,0.345,0.618,0.435,0.318,0.559
