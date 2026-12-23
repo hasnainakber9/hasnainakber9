@@ -20,6 +20,7 @@ Flood maps from radar satellites against official counts of damaged homes, in ev
 - **Flood maps are a poor guide to damage in general.** By the rule fixed in advance, both maps fall far below the bar (0.3 for "poor", 0.5 for "good").
 - **The radar is blind where most people live.** The Copernicus exclusion mask covers 75% of the ground in the area where the average person lives. In the five floods where it covers less than half,
   the official map reaches 0.39.
+  How common such ground is in the rest of the world, district by district: [`../radar-blind/`](../radar-blind/).
 - **On the Indus plain the map works.** Punjab 2025: 0.69, and 0.67 with images from before the first village visit. Sindh 2022: 0.55 (0.11 to 0.86, only 23 districts). The mask covers 8% and 25% there.
   Khyber Pakhtunkhwa and Balochistan 2024: 0.40. Sudan 2020: 0.30.
 - **A trained model gains little** (+0.05 over earlier damage) and does not carry over from one country to the other.

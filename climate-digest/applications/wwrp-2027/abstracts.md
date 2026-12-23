@@ -8,27 +8,27 @@
 - No fee to submit is mentioned. If you attend in person: USD 300, or **USD 200 for early-career professionals**. Streaming is free for registered participants.
 - The call encourages early-career people and people from developing countries. Details on financial support are to follow on the conference site.
 - **Up to two abstracts as first author, one of them oral.** You must be the presenter.
-- 300 words at most, text only, no links. State objectives, methods, findings and relevance to a theme.
+- 300 words at most, text only, no links. (The older version of abstract 1, on Punjab alone, is in the history of this file.) State objectives, methods, findings and relevance to a theme.
 - You need to travel to China to present in person. Presenting online is not promised.
 
 | | Abstract 1 | Abstract 2 |
 |---|---|---|
-| Topic | Flood list tested against village reports | Frost alert tested and not launched |
-| Theme | 3. Societal Preparedness | 3. Societal Preparedness (or 2. Predictability) |
+| Topic | Satellite flood maps tested against damaged homes in 137 floods | Frost alert tested and not launched |
+| Theme | 1. Observations: Physical and Societal Systems (or 3. Societal Preparedness) | 3. Societal Preparedness (or 2. Predictability) |
 | Ask for | Oral | Poster |
 
-## Abstract 1 (295 words)
-**Title:** Could radar have told aid teams where to go first? A test against 5,672 village reports from the 2025 Punjab floods
+## Abstract 1 (299 words, rewritten 23 December)
+**Title:** When can relief teams trust a satellite flood map? A test against damaged homes in 137 floods
 
-After a flood, aid teams must choose where to go before they know who was hit. Satellite flood maps could help, but are usually checked only against other maps. We test one against what villagers reported.
+Satellite flood maps are often the first picture relief teams receive. They are usually checked against other maps, and rarely against what happened to people. We test whether they show where homes were damaged.
 
-Objective: to find out whether free satellite radar could have told aid teams which communities to reach first after the 2025 floods in Punjab, Pakistan.
+Objective: to find out when a satellite flood map can guide relief, and when it cannot.
 
-Methods: We ranked 172 union councils by the share of land that Sentinel-1 radar saw under new water between 25 August and 20 September 2025. The ranking was compared with the share of houses reported damaged in 5,672 villages, assessed by the International Organization for Migration from 8 September to 31 October. The test and its pass mark were fixed before any flood map was computed. The ranking had to beat four things known before the flood: population, a flood-hazard map, low ground and distance to large rivers.
+Methods: We compared flood maps from Sentinel-1 radar with official counts of damaged homes in 137 floods since 2016, 108 in the United States and 29 in Brazil, with 1.5 million damaged homes in 20,826 small areas. We tested a simple radar rule and the official Copernicus Global Flood Monitoring map, next to rain, a flood-hazard map, population and damage in earlier disasters. Questions and pass marks were fixed in advance. Four floods in Pakistan and Sudan were added.
 
-Key findings: The ranking agreed with reported damage (Spearman 0.58, 95% interval 0.35 to 0.72) and beat all four. The first fifth of councils on the list held 54% of all damaged houses. The fifth that teams visited first held 17%. With images up to 6 September, two days before the first visit, the list already held 38%, against 33% for population. A machine-learning model with all seven inputs did worse in districts it had not seen (0.43 at best). The same method failed in two other events: Sudan's 2020 Nile flood (0.16 across 188 localities) and western Pakistan's 2024 flash floods (0.10 within districts).
+Key findings: In the 122 floods with enough images, the maps say almost nothing about where damage is most severe. Rank agreement with damaged homes per person is 0.10 for the Copernicus map (95% interval 0.06 to 0.14) and 0.05 for the simple rule. Rain reaches 0.16 and damage in earlier disasters 0.26. One reason is that radar cannot see water among buildings and trees: the Copernicus exclusion mask covers 75% of the ground where the average person lives. On the open Indus plain the same map works. It reaches 0.69 in Punjab in 2025, and 0.67 with images from before the first village assessment. In Sindh in 2022 it reaches 0.55. A model trained on many floods gains little and does not carry over between countries.
 
-Relevance: The work supports Societal Preparedness. It turns observations into a decision aid teams really face, measures its value against reported impact, and shows where it should not be used. Village assessments follow many floods and can test impact-based warnings elsewhere.
+Relevance: The work supports Observations and Societal Preparedness. It uses reported impact to test an operational product, shows where it should be trusted, and suggests two cheap steps: show the exclusion mask on every flood map, and keep damage records for small areas.
 
 ## Abstract 2 (290 words)
 **Title:** A frost alert we chose not to launch: what eight springs of forecasts and one thermometer show in Pakistan's mountain valleys
@@ -46,4 +46,4 @@ We decided not to launch the alert. A pilot with one logging thermometer in each
 Relevance: The work supports Societal Preparedness. It shows, for a complex mountain setting, that checking a warning against local records can prevent harm to trust, and that one low-cost observation can add more value than a change of forecast model.
 
 ## Sources
-`projects/flood-first-look/README.md` and `projects/frost-watch/README.md`. "We" is normal in abstracts by one author; change it to "I" if you prefer.
+`projects/flood-benchmark/README.md` and `projects/frost-watch/README.md`. "We" is normal in abstracts by one author; change it to "I" if you prefer.

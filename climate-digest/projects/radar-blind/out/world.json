@@ -1,0 +1,13 @@
+{
+ "people": 7737206879.059395,
+ "people_covered": 7516544313.833834,
+ "hidden_where_people_live": 0.6359823225004158,
+ "hidden_in_flood_zone": 0.42838140451992895,
+ "hidden_ground": 0.7100587874162662,
+ "flood_zone_people": 1324342475.4390266,
+ "people_outside_districts": 104022902.40841983,
+ "people_in_districts_mostly_hidden": 0.709466322439982,
+ "districts": 49349,
+ "districts_with_value": 46137,
+ "tiles": 3418
+}
