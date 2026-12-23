@@ -1,5 +1,7 @@
 # Copernicus Master in Digital Earth (CDE, Erasmus Mundus), edition 4: checklist
 
+> **23 Dec 2026:** answers are checked for AI-written text. See `facts-for-the-nine-questions.md`.
+
 **Deadline: Friday 22 January 2027, 23:59 CET** (= 23 Jan, 03:59 Pakistan time). Call open since 2 Nov 2026.
 Application form (Mobility Online, University of Salzburg):
 https://www.service4mobility.com/mobility/BewerbungServlet?identifier=SALZBUR01&kz_bew_pers=S&kz_bew_art=IN&aust_prog=EMJMD&sprache=en

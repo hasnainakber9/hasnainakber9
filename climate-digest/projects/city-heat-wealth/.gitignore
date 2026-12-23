@@ -1,0 +1,4 @@
+# Meta's Relative Wealth Index is downloaded by hand (see README); cell-level files that carry it are not stored here.
+data/ind_pak_rwi.csv
+data/cells.csv
+out/urban_cells.csv

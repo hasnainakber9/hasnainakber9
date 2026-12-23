@@ -55,7 +55,7 @@ base = td[(td.water_year >= BASE[0]) & (td.water_year <= BASE[1])]
 st = base.groupby("unit").scf_to_date.agg(["mean", "std", "min", "max"])
 now = td[td.water_year == cur_wy].set_index("unit")[["scf_to_date", "window", "latest_composite"]].join(st)
 now["rank_low_to_high"] = [int((base[base.unit == u].scf_to_date < v).sum()) + 1 for u, v in now.scf_to_date.items()]
-now["n_years"] = BASE[1] - BASE[0] + 1
+now["n_years"] = base.groupby("unit").size()  # winters in the baseline (Aqua record starts 2002-03)
 now["anom_pp"] = now.scf_to_date - now["mean"]
 now["z"] = now.anom_pp / now["std"]
 now["water_year"] = f"{cur_wy-1}-{str(cur_wy)[2:]}"

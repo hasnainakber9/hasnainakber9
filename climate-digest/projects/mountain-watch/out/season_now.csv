@@ -1,13 +1,13 @@
 unit,scf_to_date,window,latest_composite,clim_mean,clim_sd,clim_min,clim_max,rank_low_to_high,n_years,anom_pp,z,water_year,status
-Gilgit-Baltistan,83.91,1 Oct - 25 Nov (8-day composites starting in window),2026-11-25,72.33,7.47,56.34,83.44,26,25,11.58,1.55,2026-27,Well above normal
-Chitral,85.86,1 Oct - 25 Nov (8-day composites starting in window),2026-11-25,76.17,7.79,61.52,91.10,25,25,9.69,1.24,2026-27,Well above normal
-Astore,83.47,1 Oct - 25 Nov (8-day composites starting in window),2026-11-25,67.39,13.84,33.95,88.30,25,25,16.08,1.16,2026-27,Well above normal
-Diamer,72.57,1 Oct - 25 Nov (8-day composites starting in window),2026-11-25,50.17,9.50,30.30,67.78,26,25,22.40,2.36,2026-27,Well above normal
-Ghanche,83.23,1 Oct - 25 Nov (8-day composites starting in window),2026-11-25,69.88,7.31,51.35,78.87,26,25,13.35,1.83,2026-27,Well above normal
-Ghizer,83.35,1 Oct - 25 Nov (8-day composites starting in window),2026-11-25,76.24,8.42,56.82,88.95,22,25,7.11,0.84,2026-27,Above normal
-Gilgit,69.10,1 Oct - 25 Nov (8-day composites starting in window),2026-11-25,55.00,8.38,37.87,68.80,26,25,14.10,1.68,2026-27,Well above normal
-Hunza,93.76,1 Oct - 25 Nov (8-day composites starting in window),2026-11-25,87.58,3.62,80.29,92.84,26,25,6.18,1.71,2026-27,Well above normal
-Kharmang,76.80,1 Oct - 25 Nov (8-day composites starting in window),2026-11-25,58.02,12.77,27.95,75.38,26,25,18.78,1.47,2026-27,Well above normal
-Nagar,86.75,1 Oct - 25 Nov (8-day composites starting in window),2026-11-25,79.20,4.23,71.26,85.76,26,25,7.55,1.78,2026-27,Well above normal
-Shigar,88.43,1 Oct - 25 Nov (8-day composites starting in window),2026-11-25,81.24,4.40,72.09,87.80,26,25,7.19,1.63,2026-27,Well above normal
-Skardu,80.70,1 Oct - 25 Nov (8-day composites starting in window),2026-11-25,64.44,14.07,28.93,82.70,24,25,16.26,1.16,2026-27,Well above normal
+Gilgit-Baltistan,76.48,"1 Oct - 17 Dec (Aqua MYD10A1 daily, share of clear views with snow)",2026-12-17,64.23,7.66,51.87,78.50,23,23,12.25,1.60,2026-27,Well above normal
+Chitral,75.23,"1 Oct - 17 Dec (Aqua MYD10A1 daily, share of clear views with snow)",2026-12-17,65.56,7.83,52.05,79.59,21,23,9.67,1.23,2026-27,Well above normal
+Astore,69.20,"1 Oct - 17 Dec (Aqua MYD10A1 daily, share of clear views with snow)",2026-12-17,56.67,13.22,32.09,79.73,21,23,12.53,0.95,2026-27,Above normal
+Diamer,63.19,"1 Oct - 17 Dec (Aqua MYD10A1 daily, share of clear views with snow)",2026-12-17,42.46,9.17,23.76,61.49,24,23,20.73,2.26,2026-27,Well above normal
+Ghanche,77.45,"1 Oct - 17 Dec (Aqua MYD10A1 daily, share of clear views with snow)",2026-12-17,62.36,7.02,48.66,75.21,24,23,15.09,2.15,2026-27,Well above normal
+Ghizer,77.56,"1 Oct - 17 Dec (Aqua MYD10A1 daily, share of clear views with snow)",2026-12-17,67.58,8.81,49.36,83.20,22,23,9.98,1.13,2026-27,Well above normal
+Gilgit,66.16,"1 Oct - 17 Dec (Aqua MYD10A1 daily, share of clear views with snow)",2026-12-17,49.26,8.62,29.95,65.85,24,23,16.90,1.96,2026-27,Well above normal
+Hunza,86.62,"1 Oct - 17 Dec (Aqua MYD10A1 daily, share of clear views with snow)",2026-12-17,79.13,4.49,71.73,86.86,23,23,7.49,1.67,2026-27,Well above normal
+Kharmang,71.06,"1 Oct - 17 Dec (Aqua MYD10A1 daily, share of clear views with snow)",2026-12-17,50.43,11.61,27.97,68.18,24,23,20.63,1.78,2026-27,Well above normal
+Nagar,81.69,"1 Oct - 17 Dec (Aqua MYD10A1 daily, share of clear views with snow)",2026-12-17,72.82,4.71,63.62,82.53,23,23,8.87,1.88,2026-27,Well above normal
+Shigar,83.67,"1 Oct - 17 Dec (Aqua MYD10A1 daily, share of clear views with snow)",2026-12-17,75.86,4.67,67.25,84.29,23,23,7.81,1.67,2026-27,Well above normal
+Skardu,69.88,"1 Oct - 17 Dec (Aqua MYD10A1 daily, share of clear views with snow)",2026-12-17,54.15,12.96,29.42,74.93,22,23,15.73,1.21,2026-27,Well above normal

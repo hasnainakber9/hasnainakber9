@@ -147,6 +147,37 @@ def pull_snow_to_date():
     print("snow to date done", flush=True)
 
 
+aqua_ic = ee.ImageCollection("MODIS/061/MYD10A1").select("NDSI_Snow_Cover")
+
+
+def pull_snow_to_date_aqua():
+    """Season to date from Aqua daily snow (MYD10A1 v061), used since Terra stopped on 1 Dec 2026.
+    For every winter from 2002-03: share of clear daytime land views between 1 Oct and the latest Aqua
+    day that saw snow (NDSI_Snow_Cover >= 10; values > 100 are cloud/night/flags and are skipped).
+    Tracks Terra's 8-day record at r = 0.92-0.96 per unit (starter/2026-12-11_aqua_bridge_snow_record.py).
+    Terra's final to-date table is kept in data/snow_to_date_terra_final.csv."""
+    last = pd.Timestamp(retry(lambda: ee.Date(aqua_ic.aggregate_max("system:time_start")).format("YYYY-MM-dd").getInfo()))
+    wy_now = last.year + (1 if last.month >= 10 else 0)
+    imgs = []
+    for wy in range(2003, wy_now + 1):
+        start = pd.Timestamp(wy - 1, 10, 1)
+        end = pd.Timestamp(wy - 1 if last.month >= 10 else wy, last.month, last.day) + pd.Timedelta(days=1)
+        m = aqua_ic.filterDate(start.strftime("%Y-%m-%d"), end.strftime("%Y-%m-%d"))
+        snow = m.map(lambda i: i.gte(10).And(i.lte(100))).sum()
+        valid = m.map(lambda i: i.lte(100)).sum()
+        imgs.append(snow.divide(valid).multiply(100).updateMask(valid.gt(0)).rename(f"wy{wy}"))
+    fc = ee.Image.cat(imgs).reduceRegions(units, ee.Reducer.mean(), scale=1000, tileScale=8)
+    rows = []
+    for f in retry(lambda: fc.getInfo()["features"]):
+        for wy in range(2003, wy_now + 1):
+            rows.append({"water_year": wy, "unit": f["properties"]["unit"], "scf_to_date": f["properties"].get(f"wy{wy}")})
+    df = pd.DataFrame(rows)
+    df["window"] = f"1 Oct - {last.strftime('%d %b')} (Aqua MYD10A1 daily, share of clear views with snow)"
+    df["latest_composite"] = last.strftime("%Y-%m-%d")
+    df.to_csv(os.path.join(HERE, "data", "snow_to_date.csv"), index=False, float_format="%.2f")
+    print("snow to date (Aqua) done", flush=True)
+
+
 def save_units():
     g = units.map(lambda f: f.setGeometry(f.geometry().simplify(1500)))
     with open(os.path.join(HERE, "data", "units.geojson"), "w") as fh:
@@ -157,4 +188,4 @@ if __name__ == "__main__":
     os.makedirs(os.path.join(HERE, "data"), exist_ok=True)
     which = sys.argv[1:] or ["units", "ndvi", "snow", "lakes"]
     for w in which:
-        {"units": save_units, "ndvi": pull_ndvi, "snow": pull_snow, "lakes": pull_lakes, "todate": pull_snow_to_date}[w]()
+        {"units": save_units, "ndvi": pull_ndvi, "snow": pull_snow, "lakes": pull_lakes, "todate": pull_snow_to_date, "todate_aqua": pull_snow_to_date_aqua}[w]()

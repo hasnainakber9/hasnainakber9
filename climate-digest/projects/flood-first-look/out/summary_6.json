@@ -1,0 +1,11 @@
+{
+ "best_possible": 0.733,
+ "best_by_rate": 0.436,
+ "chance": 0.2,
+ "actual_first_visits": 0.24,
+ "visit_order_vs_damage": -0.002,
+ "councils": 113,
+ "villages": 1279,
+ "houses": 171472,
+ "damaged": 12082
+}

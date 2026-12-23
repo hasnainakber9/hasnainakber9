@@ -72,3 +72,14 @@ re-upload `out/season_now.csv` and `out/season_to_date_history.csv` to the dashb
 - Next: move `extract_ee.py` to Aqua with this calibration; NDVI from MOD13 to MYD13. Suomi NPP VIIRS ended on 2 Nov 2026,
   so the longer-term bridge is NOAA-20 `VJ110A1` (via `earthaccess`, not in Earth Engine).
 - `MOD10A1F` (gap-filled) keeps producing granules after 1 Dec by carrying old views forward; never use them.
+
+## Update, 18 Dec 2026: season-to-date feed now on Aqua
+- `extract_ee.py --mode todate_aqua` pulls Aqua daily snow (`MODIS/061/MYD10A1`, share of clear views with NDSI snow
+  cover ≥ 10) for 1 Oct to the latest Aqua day, winters 2003 onward. The normal is now 2003–2025 (23 winters) and the
+  current winter is ranked among 24. Terra's final table is kept in `data/snow_to_date_terra_final.csv`.
+- To 15 Dec: Gilgit-Baltistan 76.2% of clear views snowy (+12.3 points, 2nd highest of 24); records in Diamer, Ghanche,
+  Gilgit and Kharmang. The dashboard text now says "2003–2025" and "daily MODIS Aqua images".
+- NOAA-20 `VJ110A1` arrived in Earth Engine on 15 Dec (`NASA/VIIRS/002/VJ110A1`), so the next bridge can be built there
+  rather than with `earthaccess`. The monthly and whole-winter charts and the NDVI pull still use Terra; switch them next.
+- ENSO link extended: `climate-digest/starter/2026-12-18_strong_el_nino_gb_winter_precip.py` finds r = 0.28 between the
+  Nov–Jan ONI and Nov–Mar ERA5-Land precipitation over Gilgit-Baltistan across 76 winters (0.35 for Chitral).

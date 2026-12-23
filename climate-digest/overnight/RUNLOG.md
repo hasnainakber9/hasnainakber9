@@ -1,0 +1,36 @@
+# Overnight run, 22–23 Dec 2026
+
+Started 21:35 UTC on 22 Dec (02:35 in Pakistan on 23 Dec). Target: about 12 hours, unattended.
+Rules kept: nothing submitted or sent on your behalf (drafts only); no invented results; no contact details in the repo.
+Times are UTC and come from the commit record. (An earlier version of this log had times up to two hours too late.)
+
+## Log
+- **21:45 City heat and wealth.** `projects/city-heat-wealth/`: nine cities, 1,227 urban cells, 38.3 million people. The poorest fifth live in places 1.47 °C
+  cooler at night (−1.70 to −1.20) than the richest fifth. JCCPE abstract (due 15 Jan) and an unsent Gmail draft.
+- **21:46 Two abstracts from existing results.** EO4Agri (9 Jan) and EUPeace (10 Feb).
+- **21:48 SPAR Spring 2027** (13 Jan): prep notes. SPAR rejects AI-written answers, so the essays are yours.
+- **21:54 Frost alert tested, not shipped.** `projects/frost-watch/`: a forecast-only alert misses many frosts and most alarms are false. Opportunity scan: 26 new items.
+- **22:22 FieldGuard Lite built and merged** (private `fieldguard` repo, PR 3). A one-file browser version that checks a survey export offline.
+  Same numbers as the Python program on five test surveys. Private page: https://claude.ai/artifact/VcyX49bJeJnDqfBhqfwiwW
+- **22:31 AOGS abstract refreshed** (15 Jan). Aqua data to 17 Dec; the main claim holds on a second satellite. New: each abstract costs SGD 85, not refundable.
+- **22:36 Copernicus Digital Earth** (22 Jan): the form asks nine short questions and is checked for AI-written text. Facts sheet made, no letters.
+- **22:39 Flood first look.** `projects/flood-first-look/`: a radar list of councils tested against 5,672 village reports from Punjab 2025. The first fifth
+  of the list holds 54% of damaged houses; the councils visited first held 17%. Fails for flash floods. Private page: https://claude.ai/artifact/Kff3K5tMo9XCkyBCGnqATo
+- **22:40 GeoSTL Humanitarian Challenge** (4 Jan): full application draft built on the flood test.
+- **22:42 WWRP 2027** (World Meteorological Organization, 15 Jan): two abstracts, flood list and frost alert.
+- **22:50 ISCRAM 2027 paper** (25 Feb): full work-in-progress paper, 3,690 words, 20 checked references. Kept in the private `municipal-qa` repo because review is anonymous.
+- **22:52 IGC expression of interest** (before the January call): answers written. Every IGC team now needs a researcher from the study country, which is you.
+- **23:03 AI-written interviews, six more models** (private `fieldguard`, branch `experiments/cross-model`): the frozen rule caught 206 of 209 fabricators, as planned in advance.
+  53 answers were cut off by my token limit and are being completed as a declared amendment.
+- **23:05 to 23:11 Flood list tested in Sudan, and it failed** (0.16; planned in advance). The map page, README, ISCRAM paper, GeoSTL draft and WWRP abstract
+  now say it worked in Punjab and failed in two other floods.
+- **23:46 AI-written interviews finished** (private `fieldguard`, PR 4, merged): with the cut-off answers completed, the frozen rule caught 255 of 258. On real surveys it still
+  catches 6%. The two-page IC2S2 abstract (due 12 Feb) makes that gap its point.
+- **23:20 to now, the big test of the night: `projects/flood-benchmark/`.** The Punjab flood recipe, unchanged, on every flood since 2016 with open damage records in the United States and Brazil
+  (about 136 floods and 20,000 areas). Planned in writing first (23:20). After 66 floods the radar list was close to useless (0.06), so the official Copernicus flood map is
+  being tested the same way (written down at 23:50, before any of its numbers).
+- **23:42 Constellations Fellowship** (3 Jan, $1,000, remote): M&E and GIS roles that fit. AI-written letters are banned, so the folder has facts only.
+- **00:52 Flood benchmark finished: 137 floods, 1.5 million damaged homes.** Satellite flood maps say almost nothing about where homes were damaged: 0.05 for my rule, 0.10 for the official Copernicus map.
+  Where homes were damaged before is a better guide (0.26). The radar cannot see most places where people live. On the Indus plain the official map works: 0.69 in Punjab 2025, 0.55 in Sindh 2022.
+  Paper: `projects/flood-benchmark/paper/paper.pdf`. Private page: https://claude.ai/artifact/XT7GoJVTGYi2bRhtNabbzF
+- **00:55 GeoSTL application rewritten** (4 Jan). It now opens with St. Louis itself: 11,360 damaged homes in July 2022, and flood water on the official map in 2 of 76 ZIP codes.

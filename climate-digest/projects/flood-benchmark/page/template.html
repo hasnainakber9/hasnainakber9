@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Flood maps and damaged homes</title>
+<meta name="claude:search" content="Interactive test of satellite flood maps against official damage records in floods since 2016 in the United States and Brazil, plus Pakistan and Sudan. Pick a flood to see where the satellite saw water and where homes were damaged. Shows how well radar, rain, flood-hazard maps, earlier damage and a trained model point to the worst-hit places.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--sea:light-dark(#dbe7ea,#0b1a20);--land:light-dark(#fbfbf7,#182c35);--page:light-dark(#fbfbf7,#0b1a20);--ink:light-dark(#13242e,#eef5f5);--soft:light-dark(#4a5d68,#a9bcc4);--line:light-dark(#cfd8d4,#2c4552);--water:light-dark(#0a5f94,#6cc6f2);--hurt:light-dark(#c40f6c,#ff6db4);--other:light-dark(#7d8d94,#7d949e);--none:light-dark(#d5dbd8,#2b3d45)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--page);color:var(--ink);font:17px/1.5 Overpass,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,54px) max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+.top{background:var(--sea)}
+h1{font-weight:800;font-size:clamp(31px,4.6vw,54px);line-height:1.05;letter-spacing:-.02em;margin:0 0 14px;max-width:18ch;text-wrap:balance}
+h2{font-weight:800;font-size:clamp(23px,2.6vw,30px);line-height:1.15;margin:0 0 10px;letter-spacing:-.01em;text-wrap:balance}
+p{margin:0 0 12px;max-width:66ch}
+.head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px 56px;align-items:end}
+.pick label{display:block;font-weight:600;margin-bottom:6px}
+.pick .r{display:flex;gap:8px}
+select,button{font:600 16px Overpass,sans-serif;min-height:44px;border:1.5px solid var(--ink);border-radius:6px;background:var(--page);color:var(--ink)}
+select{flex:1;padding:0 10px;width:100%}
+button{padding:0 16px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--page)}
+.r2{display:flex;gap:12px;align-items:center;margin-top:12px;font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:4px 22px;margin:12px 0 0;font-size:16px}
+.facts b{font-variant-numeric:tabular-nums}
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:12px 36px;margin-top:26px}
+figure{margin:0}
+figcaption{font-weight:600;display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:space-between;align-items:center;margin-bottom:8px}
+.key{display:inline-flex;gap:8px;align-items:center;font-weight:400;font-size:14px;font-variant-numeric:tabular-nums}
+.key i{width:84px;height:10px;border-radius:2px}
+.k1{background:linear-gradient(90deg,color-mix(in srgb,var(--water) 7%,var(--land)),var(--water))}.k2{background:linear-gradient(90deg,color-mix(in srgb,var(--hurt) 7%,var(--land)),var(--hurt))}
+svg{display:block;width:100%;height:auto;overflow:visible}
+.map svg{max-height:560px}
+.c{stroke:var(--sea);stroke-width:.6;cursor:pointer}
+.c.hot{stroke:var(--ink);stroke-width:2.6}
+.say{min-height:3.1em;margin-top:12px;font-size:16px;max-width:none}
+.tog{display:inline-flex;gap:0}.tog button{min-height:36px;font-size:14px;padding:0 11px;border-width:1.5px}.tog button:first-child{border-radius:6px 0 0 6px}.tog button:last-child{border-radius:0 6px 6px 0;border-left:0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:30px 56px;align-items:start}
+.rule{border-top:1px solid var(--line)}
+text{font:400 14px Overpass,sans-serif;fill:var(--ink)}
+.ax{fill:var(--soft);font-size:13px}.g{stroke:var(--line);stroke-width:1}.g0{stroke:var(--soft);stroke-width:1.2}
+.lb{font-weight:600;font-size:15px}
+.d{fill:var(--other);opacity:.42;cursor:pointer}.d.on{fill:var(--hurt);opacity:1;stroke:var(--page);stroke-width:1.5}
+.m{stroke:var(--ink);stroke-width:3;stroke-linecap:round}.mm{fill:var(--ink)}
+.pk{fill:var(--water);stroke:var(--page);stroke-width:1.5;cursor:pointer}
+.bars{display:grid;gap:10px;margin-top:6px}
+.b{display:grid;grid-template-columns:minmax(0,17em) 1fr 3.2em;gap:12px;align-items:center;font-size:16px;line-height:1.25}
+.b div{height:18px;background:color-mix(in srgb,var(--ink) 8%,transparent);border-radius:0 4px 4px 0}
+.b i{display:block;height:100%;background:var(--other);border-radius:0 4px 4px 0}
+.b.r{font-weight:600}.b.r i{background:var(--water)}
+.b.best i{background:repeating-linear-gradient(135deg,var(--other) 0 2px,transparent 2px 6px)}
+.b b{text-align:right;font-variant-numeric:tabular-nums}
+ol{margin:0;padding-left:1.3em;max-width:66ch}li{margin-bottom:10px}
+.scroll{overflow:auto;max-height:460px;margin-top:14px;border-top:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 14px 8px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;white-space:nowrap}
+td:first-child{white-space:normal;min-width:15em}
+thead th{position:sticky;top:0;background:var(--page);font-weight:600}
+th button{border:0;min-height:0;padding:4px 0;background:none;font-size:15px;text-align:inherit}
+td.n,th.n{text-align:right}
+td button{border:0;background:none;min-height:0;padding:0;font-weight:400;text-align:left;color:var(--water);text-decoration:underline;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--hurt);outline-offset:2px}
+a{color:var(--water)}
+.small{font-size:15px;color:var(--soft)}
+@media(max-width:860px){.head,.two{grid-template-columns:1fr}}
+@media(max-width:620px){.maps{grid-template-columns:1fr}.b{grid-template-columns:1fr 3em;row-gap:3px}.b div{grid-column:1/3;grid-row:2}.pick .r{flex-wrap:wrap}select{flex:1 0 100%}}
+@media(prefers-reduced-motion:no-preference){.c{transition:fill .25s}}
+</style>
+</head>
+<body>
+<div class="band top"><div class="in">
+  <div class="head">
+    <div><h1>Satellite flood maps rarely show where homes were damaged</h1>
+      <p>After a flood, relief teams often start from a satellite map. We checked those maps against damage records from {{n_floods}} floods in the United States and Brazil since 2016: {{n_homes}} damaged homes in {{n_areas}} ZIP codes and municipalities. On average the maps said almost nothing about which places were hit hardest.</p></div>
+    <div class="pick"><label for="f">Pick a flood</label>
+      <div class="r"><select id="f"></select><button id="pv" aria-label="Previous flood">←</button><button id="nx" aria-label="Next flood">→</button></div>
+      <div class="r2"><span>Satellite map</span><span class="tog" role="group" aria-label="Which satellite map"><button id="t1" aria-pressed="true">Copernicus</button><button id="t2" aria-pressed="false">Our radar rule</button></span></div>
+      <div class="facts" id="facts" aria-live="polite"></div></div>
+  </div>
+  <div class="maps">
+    <figure class="map"><figcaption><span>Land the satellite saw under water</span><span class="key">0%<i class="k1"></i><span id="c1"></span></span></figcaption><svg id="m1" role="img"></svg></figure>
+    <figure class="map"><figcaption><span>Homes damaged, per 1,000 people</span><span class="key">0<i class="k2"></i><span id="c2"></span></span></figcaption><svg id="m2" role="img"></svg></figure>
+  </div>
+  <p class="say" id="say"></p>
+</div></div>
+
+<div class="band"><div class="in">
+  <h2>How well each list points to the worst-hit places</h2>
+  <p>Each dot is one flood. At 1, the list puts places in the same order as the damage. At 0, there is no link. The large mark is the average, with its range of uncertainty. The pink dot is the flood you picked. Blue diamonds are four floods in Pakistan and Sudan.</p>
+  <svg id="strip" role="img" aria-label="Agreement of each list with the damage, one dot per flood"></svg>
+</div></div>
+
+<div class="band rule"><div class="in two">
+  <div><h2>The radar cannot see most of these places</h2>
+    <p>Flood maps like these come from radar satellites, which see water well on open ground. Among buildings and trees the water is hidden. Copernicus publishes a mask of the ground where its own radar cannot find a flood.</p>
+    <p>In these floods the mask covers {{blind}} of the ground in the area where the average person lives, and {{homes_blind}} of the damaged homes were in areas where it covers more than half.</p>
+    <p>Where the ground is open, the map does better. In the {{n_clear}} floods where the mask covers less than half of the ground where people live, agreement rises to {{rho_clear}}. Those floods are the exception.</p></div>
+  <svg id="sc" role="img" aria-label="Share of ground hidden from radar against agreement with damage, one dot per flood"></svg>
+</div></div>
+
+<div class="band rule"><div class="in two">
+  <div><h2>On the Indus plain the map worked</h2>
+    <p>In the 2025 floods in Punjab, Pakistan, the Copernicus map agrees with the damaged houses at {{pk_rho}}. The first fifth of union councils on it held {{pk_found}} of the damaged houses. Where the average person lives, the mask covers only {{pk_blind}} of the ground.</p>
+    <p>The land there is mostly open farmland, and the rivers spread far across it: the map shows {{pk_wet}} of the land under water. It was also early: with images up to 6 September, two days before the first village visit, agreement was already {{pk_early}}.</p>
+    <p>In Sindh in 2022, where about 2.1 million houses were damaged, the map agrees with the damage by district at {{sd_rho}}. With {{sd_n}} districts that number is uncertain ({{sd_low}} to {{sd_high}}). Open farmland is where a satellite map earns its place.</p></div>
+  <div><h2>If you can reach one area in five</h2>
+    <p>Share of all damaged homes found in the first fifth of areas on each list, average of {{n_seen}} floods.</p>
+    <div class="bars" id="bars"></div></div>
+</div></div>
+
+<div class="band rule"><div class="in two">
+  <div><h2>What this means for a relief team</h2>
+    <ol><li><b>Look at the mask before the map.</b> If it covers the places you serve, a blank flood map tells you nothing about them.</li>
+    <li><b>Keep damage records.</b> A list of where homes were damaged in earlier disasters beat every satellite list, and it needs no satellite. We know of few countries that publish one for small areas.</li>
+    <li><b>Do not rank towns by water seen from space.</b> Start from where people live, the rain and earlier damage.</li></ol></div>
+  <div><h2>A model does a little better</h2>
+    <p>We trained one model on all the signals and tested it on storms it had not seen. It reaches {{model}}, against {{before}} for the list of earlier damage. It does not find more damaged homes than that list, and it does not carry over: trained on Brazil and tested on the United States, it falls to {{model_br_us}}.</p>
+    <p>{{n_missed}} of the {{n_floods}} floods could not be tested at all, because there were too few radar images of the area before or during the flood. Most of them came after one of the two satellites failed in December 2021.</p></div>
+</div></div>
+
+<div class="band rule"><div class="in">
+  <h2>All floods</h2>
+  <div class="scroll"><table><thead><tr id="th"></tr></thead><tbody id="tb"></tbody></table></div>
+</div></div>
+
+<div class="band rule"><div class="in two">
+  <div><h2>How it was done</h2>
+    <p>The questions, the radar rule, the choice of floods and how to read the result were written down before any radar number was computed for these floods. The test with the Copernicus map was added after the first 66 floods, before any of its numbers were seen.</p>
+    <p>Damage: homes where FEMA inspectors found flood damage, by ZIP code, and homes reported damaged or destroyed by Brazilian municipalities. Floods with at least 300 damaged homes and 30 areas are included. Agreement is Spearman's rank correlation with damaged homes per 1,000 people. Averages give each flood the same weight.</p>
+    <p><a href="https://github.com/hasnainakber9/hasnainakber9/tree/main/climate-digest/projects/flood-benchmark">Plan, code and all results</a></p></div>
+  <div><h2>What to keep in mind</h2>
+    <p>FEMA counts homes of people who applied for help, and Brazilian towns report their own numbers, so the records have gaps. Some homes were damaged by rain, sewers or landslides, which no flood map shows. Only free radar maps were tested. Commercial satellites that pass more often may do better.</p>
+    <p class="small">Data: FEMA OpenFEMA, Atlas Digital de Desastres no Brasil (via Zenodo), IOM Displacement Tracking Matrix, PDMA Sindh, OCHA, Copernicus Sentinel-1 and Global Flood Monitoring, JRC flood hazard map, NASA IMERG, WorldPop. This page uses the FEMA OpenFEMA API, but is not endorsed by FEMA.</p></div>
+</div></div>
+<script id="data" type="application/json">{{DATA}}</script>
+<script>
+const {floods:F,found:FD,strip:ST}=JSON.parse(document.getElementById('data').textContent);
+const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg',el=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);p&&p.append(e);return e};
+const num=n=>n.toLocaleString('en-US'),sg=v=>v==null?'–':(v<0?'−':'')+Math.abs(v).toFixed(2);
+const mon=d=>new Date(d+'T00:00:00Z').toLocaleDateString('en-GB',{month:'short',year:'numeric',timeZone:'UTC'});
+let cur=0,use=0,cells=[];
+const name=f=>f.label;
+const q=(a,p)=>{a=a.filter(v=>v!=null).sort((x,y)=>x-y);return a.length?a[Math.min(a.length-1,Math.floor(p*a.length))]:0};
+const nice=v=>{const s=[1,2,5,10,15,20,30,40,60,80,100,150,200,300,500,800,1000];return s.find(x=>x>=v)||Math.ceil(v)};
+function draw(){
+  const f=F[cur],sat=f.areas.map(a=>use?a[3]:a[4]),rate=f.areas.map(a=>a[2]?1000*a[1]/a[2]:0);
+  const c1=nice(Math.max(1,q(sat,.95))),c2=nice(Math.max(1,q(rate,.95)));
+  $('c1').textContent=c1+'% or more';$('c2').textContent=c2+' or more';
+  for(const [id,v,c,k] of [['m1',sat,c1,'water'],['m2',rate,c2,'hurt']]){
+    const s=$(id);s.replaceChildren();s.setAttribute('viewBox',`-2 -2 ${f.w+4} ${f.h+4}`);
+    s.setAttribute('aria-label',(id=='m1'?'Map of land under water seen by satellite: ':'Map of damaged homes per 1,000 people: ')+name(f));
+    f.areas.forEach((a,i)=>{const p=el('path',{d:a[5],class:'c'},s);p.style.fill=v[i]==null?'var(--none)':`color-mix(in srgb,var(--${k}) ${Math.round(7+93*Math.min(1,v[i]/c))}%,var(--land))`;p.dataset.i=i});
+  }
+  const r=use?f.rho.radar:f.rho.official;
+  $('facts').innerHTML=`<span><b>${num(f.homes)}</b> damaged homes</span><span>Agreement <b>${sg(r)}</b></span><span>Hidden from radar where people live <b>${f.blind==null?'–':Math.round(100*f.blind)+'%'}</b></span>`;
+  tell(-1);document.querySelectorAll('.d.on').forEach(e=>e.classList.remove('on'));
+  document.querySelectorAll(`[data-f="${cur}"]`).forEach(e=>{e.classList.add('on');e.parentNode.append(e)});
+  $('f').value=cur;$('t1').setAttribute('aria-pressed',!use);$('t2').setAttribute('aria-pressed',!!use);
+}
+function tell(i){
+  const f=F[cur];document.querySelectorAll('.c.hot').forEach(e=>e.classList.remove('hot'));
+  if(i<0){const r=use?f.rho.radar:f.rho.official;$('say').textContent=(f.seen?r==null?'Too little of this flood was seen to compare the two maps.':Math.abs(r)<.1?'The two maps have almost nothing in common.':r<0?'Places with more water on the map tend to have less damage.':r<.3?'The two maps agree only a little.':r<.5?'The two maps agree in part.':'The two maps agree well.':'No radar image covered enough of this flood in time.')+' Point at a place, or tap it, to read its numbers.';return}
+  const a=f.areas[i];document.querySelectorAll(`.c[data-i="${i}"]`).forEach(e=>{e.classList.add('hot');e.parentNode.append(e)});
+  const v=use?a[3]:a[4];$('say').innerHTML=`<b>${a[0]}</b>: ${num(a[1])} damaged ${a[1]==1?'home':'homes'}, ${a[2]?(1000*a[1]/a[2]).toFixed(1):'–'} per 1,000 people. The satellite ${v==null?'did not see this place':v==0?'saw no flood water':'saw '+v+'% of the land under water'}.`;
+}
+for(const id of ['m1','m2'])for(const e of ['pointermove','click'])$(id).addEventListener(e,x=>{const i=x.target.dataset&&x.target.dataset.i;if(i!=null&&!x.target.classList.contains('hot'))tell(+i)});
+const groups={USA:'United States',BRA:'Brazil',PAK:'Pakistan',SDN:'Sudan'};
+for(const k in groups){const g=document.createElement('optgroup');g.label=groups[k];F.forEach((f,i)=>{if(f.country==k){const o=document.createElement('option');o.value=i;o.textContent=name(f);g.append(o)}});$('f').append(g)}
+const go=i=>{cur=(i+F.length)%F.length;draw()};
+$('f').onchange=e=>go(+e.target.value);$('nx').onclick=()=>go(cur+1);$('pv').onclick=()=>go(cur-1);
+$('t1').onclick=()=>{use=0;draw()};$('t2').onclick=()=>{use=1;draw()};
+// strip plot
+function strip(){
+  const s=$('strip'),small=s.clientWidth<640,W=small?380:1180,L=small?8:270,R=W-(small?10:14),H=small?88:58,X=v=>L+(R-L)*(v+.6)/1.6;s.replaceChildren();s.setAttribute('viewBox',`0 0 ${W} ${ST.length*H+40}`);
+  for(const v of [-.5,0,.5,1]){el('line',{x1:X(v),x2:X(v),y1:6,y2:ST.length*H+8,class:v?'g':'g0'},s);el('text',{x:X(v),y:ST.length*H+28,'text-anchor':v==1?'end':'middle',class:'ax'},s).textContent=v==0?'0, no link':v==1?(small?'1':'1, same order'):sg(v)}
+  ST.forEach((r,j)=>{const y=j*H+(small?58:34);el('text',{x:small?L:0,y:small?y-37:y+5,class:'lb'},s).textContent=r.name;
+    const lane={};F.forEach((f,i)=>{const v=f.rho[r.key];if(v==null)return;const b=Math.round(v*40);const n=lane[b]=(lane[b]||0)+1;const dy=(n%2?1:-1)*Math.floor(n/2)*4.6;
+      if(f.early){const x=X(v);el('path',{d:`M${x} ${y-9}l9 9-9 9-9-9z`,class:'pk','data-f':i},s)}else el('circle',{cx:X(v),cy:y+Math.max(-17,Math.min(17,dy)),r:small?4:5,class:'d','data-f':i},s)});
+    el('line',{x1:X(r.low),x2:X(r.high),y1:y,y2:y,class:'m'},s);el('circle',{cx:X(r.mean),cy:y,r:7,class:'mm'},s);
+    const t=el('text',{x:X(r.mean),y:y-(small?14:15),'text-anchor':'middle','font-weight':600},s);t.textContent=sg(r.mean);t.style.cssText='paint-order:stroke;stroke:var(--page);stroke-width:4px'});
+}
+function scatter(){
+  const s=$('sc'),W=s.clientWidth<480?380:600,H=W<500?320:400,L=44,T=16,B=H-46,X=v=>L+(W-L-14)*v,Y=v=>B-(B-T)*(v+.4)/1.2;s.replaceChildren();s.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  for(const v of [-.4,0,.4,.8]){el('line',{x1:L,x2:W-14,y1:Y(v),y2:Y(v),class:v?'g':'g0'},s);el('text',{x:L-8,y:Y(v)+5,'text-anchor':'end',class:'ax'},s).textContent=sg(v).replace(/0$/,'')}
+  for(const v of [0,.25,.5,.75,1])el('text',{x:X(v),y:B+20,'text-anchor':v==1?'end':'middle',class:'ax'},s).textContent=v*100+'%';
+  el('text',{x:X(.5),y:H-6,'text-anchor':'middle',class:'ax'},s).textContent='Ground hidden from radar where the average person lives';
+  el('text',{x:L,y:T-3,class:'ax'},s).textContent='Agreement of the Copernicus map with damage';
+  F.forEach((f,i)=>{if(f.blind==null||f.rho.official==null)return;const x=X(f.blind),y=Y(f.rho.official);if(f.early){el('path',{d:`M${x} ${y-9}l9 9-9 9-9-9z`,class:'pk','data-f':i},s);const nm={PK2025:'Punjab 2025',SINDH2022:'Sindh 2022'}[f.id];if(nm){const t=el('text',{x:x+14,y:y+5,class:'lb'},s);t.textContent=nm;t.style.cssText='paint-order:stroke;stroke:var(--page);stroke-width:4px'}}else el('circle',{cx:x,cy:y,r:5.5,class:'d','data-f':i},s)});
+}
+for(const id of ['strip','sc'])$(id).addEventListener('click',e=>{if(e.target.dataset.f)go(+e.target.dataset.f)});
+for(const id of ['strip','sc'])$(id).addEventListener('pointerover',e=>{const i=e.target.dataset.f;if(i!=null&&!e.target.firstChild){el('title',{},e.target).textContent=name(F[i])}});
+$('bars').innerHTML=FD.map(b=>`<div class="b ${b.cls||''}"><span>${b.name}</span><div><i style="width:${100*b.v}%"></i></div><b>${Math.round(100*b.v)}%</b></div>`).join('');
+// table
+const COL=[['Flood',f=>f.label,0],['Damaged homes',f=>f.homes,1],['Hidden from radar',f=>f.blind,1],['Copernicus map',f=>f.rho.official,1],['Our radar rule',f=>f.rho.radar,1],['Rain',f=>f.rho.rain,1],['Earlier damage',f=>f.rho.before,1],['Model',f=>f.rho.model,1]];
+let by=1,dir=-1;
+function table(){
+  const o=F.map((f,i)=>i).sort((a,b)=>{const x=COL[by][1](F[a]),y=COL[by][1](F[b]);if(x==null)return 1;if(y==null)return -1;return (x<y?-1:x>y?1:0)*dir});
+  $('th').innerHTML=COL.map((c,i)=>`<th class="${c[2]?'n':''}" aria-sort="${i==by?dir>0?'ascending':'descending':'none'}"><button data-c="${i}">${c[0]}${i==by?dir>0?' ↑':' ↓':''}</button></th>`).join('');
+  $('tb').innerHTML=o.map(i=>'<tr>'+COL.map((c,k)=>{const v=c[1](F[i]);return k==0?`<td><button data-f2="${i}">${v}</button></td>`:`<td class="n">${v==null?'–':k==1?num(v):k==2?Math.round(100*v)+'%':sg(v)}</td>`}).join('')+'</tr>').join('')}
+$('th').onclick=e=>{const c=e.target.dataset.c;if(c==null)return;dir=+c==by?-dir:+c==0?1:-1;by=+c;table()};
+$('tb').onclick=e=>{const i=e.target.dataset.f2;if(i!=null){go(+i);scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}};
+strip();scatter();table();draw();let w=innerWidth;addEventListener('resize',()=>{if(Math.abs(innerWidth-w)>40){w=innerWidth;strip();scatter();draw()}});
+</script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # Terra stopped on 1 Dec 2026. Can Aqua (MYD10A1, daily) carry Mountain Watch's 26-winter snow record?
 # Compares each winter's 1 Oct - 1 Dec snow-cover share from Aqua daily data with the Terra MOD10A2 record
-# (projects/mountain-watch/data/snow_to_date.csv), then ranks this winter within Aqua's own record to the latest day.
+# (projects/mountain-watch/data/snow_to_date_terra_final.csv), then ranks this winter within Aqua's own record to the latest day.
 # Run from climate-digest/:  python3 starter/2026-12-11_aqua_bridge_snow_record.py   (needs Earth Engine; ~5 min)
 import json, sys, numpy as np, pandas as pd
 sys.path.insert(0, "tools"); import ee_auth; ee = ee_auth.init()
@@ -15,7 +15,7 @@ def pull(end_md, years):
     fc = ee.Image.cat([season(y, end_md) for y in years]).reduceRegions(units, ee.Reducer.mean(), scale=1000, tileScale=8).getInfo()
     return pd.DataFrame([{"unit": f["properties"]["unit"], "water_year": y, "aqua": f["properties"].get(f"wy{y}")} for f in fc["features"] for y in years])
 a = pull("12-01", range(2003, 2028))                                                  # same window Terra covered
-t = pd.read_csv("projects/mountain-watch/data/snow_to_date.csv")[["unit", "water_year", "scf_to_date"]]
+t = pd.read_csv("projects/mountain-watch/data/snow_to_date_terra_final.csv")[["unit", "water_year", "scf_to_date"]]
 d = a.merge(t, on=["unit", "water_year"]).dropna()
 rows = []
 for u, g in d.groupby("unit"):

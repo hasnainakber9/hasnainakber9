@@ -1,3 +1,5 @@
+> **Changed 23 Dec 2026:** the form has nine short questions (1,000 characters each) and is checked for AI-written text. Use `facts-for-the-nine-questions.md` and write the answers yourself.
+
 # CDE edition 4: cover letter + motivation letter outline (GeoData Science & AI4EO track)
 
 The CDE form asks for **two texts**: (A) a **cover letter on your geospatial expertise** and (B) a **personal
