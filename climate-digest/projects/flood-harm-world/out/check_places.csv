@@ -1,0 +1,411 @@
+event,country,place,match,km_from_gdacs_area
+1101294,FR,Bricqueville-sur-Mer,b,0.0
+1102974,IN,Bengaluru,a,0.0
+1101167,DZ,Mazouna,b,187.5
+1101167,DZ,Chaïba,a,0.0
+1101167,DZ,Bologhine,b,0.0
+1102472,EC,San Jacinto de Bua,a,164.4
+1102472,EC,Puerto Ayora,b,0.0
+1102472,EC,Milagro,b,48.3
+1104099,MX,Amelitos II,a,0.0
+1104099,MX,Burócrata Federal,a,0.0
+1104099,MX,Tuxtla,a,0.0
+1104099,MX,Tultitlán de Mariano Escobedo,a,0.0
+1104099,MX,Tlalnepantla,a,0.0
+1104099,MX,Tláhuac,a,25.7
+1104099,MX,Tepalcingo,a,0.0
+1104099,MX,El Sótano,a,1.1
+1104099,MX,San Bartolo Tutotepec,a,0.0
+1104099,MX,Papantla de Olarte,a,0.0
+1104099,MX,Pánuco,a,0.0
+1104099,MX,Heroica Matamoros,a,0.0
+1104099,MX,Ecatepec de Morelos,a,6.2
+1104099,MX,Coyutla,a,0.0
+1104099,MX,Coatzacoalcos,a,0.0
+1104099,MX,Ciudad Madero,a,0.0
+1104099,MX,Acapulco de Juárez,a,0.0
+1104099,MX,Miguel Alemán (La Doce),a,0.0
+1104099,MX,Zapotlanejo,a,0.0
+1104099,MX,Zapopan,a,0.0
+1104099,MX,Tlaquepaque,a,0.0
+1104099,MX,Tlahualilo de Zaragoza,a,0.0
+1104099,MX,Tepic,a,0.0
+1104099,MX,Talpa de Allende,a,0.0
+1104099,MX,Soyopa,a,0.0
+1104099,MX,San José del Cabo,a,0.0
+1104099,MX,Orranteño,a,0.0
+1104099,MX,Petacalco,a,0.0
+1104099,MX,Pesqueira,a,0.0
+1104099,MX,Morelia,a,0.0
+1104099,MX,Mazatlán,a,0.0
+1104099,MX,La Paz,a,0.0
+1104099,MX,Hermosillo,a,0.0
+1104099,MX,Heroica Guaymas,a,0.0
+1104099,MX,Guanaceví,a,0.0
+1104099,MX,Guadalajara,a,0.0
+1104099,MX,Guadalajara,a,0.0
+1104099,MX,Gómez Palacio,a,0.0
+1104099,MX,Ensenada,a,0.0
+1104099,MX,Empalme,a,0.0
+1104099,MX,Culiacán,a,0.0
+1104099,MX,Coyuca de Benítez,a,0.0
+1104099,MX,Lerdo,a,0.0
+1104099,MX,Ciudad Juárez,a,0.0
+1104099,MX,Ciudad Juárez,a,0.0
+1104099,MX,Chihuahua,b,0.0
+1104099,MX,Ciudad Lázaro Cárdenas,a,0.0
+1104099,MX,San José del Valle,a,0.0
+1104099,MX,Oxpantla,a,13.0
+1104272,IQ,Erbil,a,0.0
+1102399,MY,Johor Bahru,b,0.0
+1102399,MY,Pasir Mas,a,0.0
+1102399,MY,Kota Bharu,a,0.0
+1102560,CD,Dibaya-Lubwe,b,0.0
+1102410,BE,Geraardsbergen,b,0.0
+1102410,BE,Couvin,b,0.0
+1104303,BO,Puna,a,0.0
+1104303,BO,Sucre,a,0.0
+1104303,BO,Santa Cruz de la Sierra,b,0.0
+1104303,BO,Rurrenabaque,a,0.0
+1102228,KM,Ntsaouéni,b,0.0
+1101936,NG,Shagamu,b,0.0
+1101532,NZ,Somerfield,a,0.0
+1103248,CA,Fort Albany,a,6.1
+1103248,CA,Kashechewan,a,0.0
+1101883,GH,Accra,b,0.0
+1103793,AR,Gran China,a,10.8
+1103793,AR,Rivadavia,a,443.9
+1103793,AR,Malargüe,a,0.0
+1103793,AR,Luján de Cuyo,a,0.0
+1103793,AR,Lamadrid,a,0.0
+1103793,AR,Godoy Cruz,a,0.0
+1104089,LA,Pakse,b,209.6
+1104089,LA,Ban Muang-Nan,a,0.0
+1103328,DE,Paderborn,b,0.0
+1102413,DE,Windehausen,b,0.0
+1102413,DE,Lilienthal,b,0.0
+1103217,AO,Cuilo,b,0.0
+1104315,EC,Piedras,a,27.3
+1104315,EC,Machala,a,31.4
+1104315,EC,Hacienda El Pongo,a,0.5
+1101610,CO,El Carmen de Atrato,a,0.0
+1101610,CO,Yarumal,a,0.0
+1101610,CO,Cartagena,a,0.0
+1101610,CO,Caldas,b,24.2
+1101610,CO,Betulia,a,0.0
+1101610,CO,Barrancabermeja,a,0.0
+1100974,TR,Arhavi,a,0.0
+1102518,BO,La Paz,b,0.0
+1102842,HR,Glina,b,0.0
+1102842,HR,Daruvar,b,0.0
+1103463,YE,Aden,b,365.8
+1103463,YE,Ku‘aydinah,b,0.0
+1103863,DZ,Djidiouia,b,17.6
+1103863,DZ,Bordj Bou Arreridj,b,0.0
+1103863,DZ,Ammi Moussa,b,0.0
+1101608,DO,Jarabacoa,b,0.0
+1103658,AR,San José de Feliciano,a,0.0
+1103651,BG,Sozopol,b,0.0
+1103651,BG,Burgas,b,19.0
+1102278,TZ,Muleba,b,0.0
+1104011,MM,Zalun,b,14.1
+1104011,MM,Nyaungdon,a,9.7
+1104011,MM,Tanintharyi,a,0.0
+1104011,MM,Bago,b,38.1
+1104011,MM,Pantanaw,b,0.0
+1104011,MM,Hpa-An,b,0.0
+1104011,MM,Hpa-An,b,0.0
+1104011,MM,Nyaung-U,a,0.0
+1104011,MM,Myawaddy,b,0.0
+1104011,MM,Myanaung,b,1.0
+1104011,MM,Möng Hsu,a,0.0
+1104011,MM,Madaya,a,0.0
+1104011,MM,Lemyethna,b,0.0
+1104011,MM,Lemyethna,b,0.0
+1104011,MM,Launglon,a,0.0
+1104011,MM,Lashio,b,0.0
+1104011,MM,Kyonpyaw,b,9.0
+1104011,MM,Kyauktaw,b,0.0
+1104011,MM,Kalemyo,b,0.0
+1104011,MM,Kalaw,b,0.0
+1104011,MM,Ingabu,b,18.4
+1104011,MM,Hpākān,b,0.0
+1104011,MM,Hpākān,b,0.0
+1104011,MM,Hinthada,b,3.3
+1104011,MM,Bilin,a,0.0
+1104011,MM,Amarapura,a,0.0
+1104011,MM,Kyaung Kone,b,0.0
+1104011,MM,Kyaung Kone,b,0.0
+1104011,MM,Tamwe,b,0.0
+1104294,CO,Pradera,a,0.0
+1104294,CO,Candelaria,a,0.0
+1104294,CO,Cali,a,0.0
+1104294,CO,Llanaditas,a,0.0
+1102475,MG,Fenoarivo Be,b,351.0
+1101196,MY,Kampung Simpang Pulai,a,116.0
+1103607,FR,Valence,b,0.0
+1103607,FR,Saint-Vincent-de-Barrès,b,0.0
+1103607,FR,Fréterive,b,0.0
+1103314,ES,Valladolid,b,0.0
+1101541,BY,Homyel',b,0.0
+1103747,MA,Ksar El Kebir,b,0.0
+1103449,MK,Ljubojno,b,0.0
+1100621,US,Orange Beach,a,0.0
+1100621,US,Houston,a,0.0
+1103257,PK,Karak,b,0.0
+1100709,EC,Gualaceo,b,0.0
+1100709,EC,Chordeleg,b,0.0
+1102562,ZA,Centurion,b,221.4
+1102562,ZA,Margate,b,0.0
+1101660,CA,Montréal,a,0.0
+1103144,IN,Pithorāgarh,a,0.0
+1103144,IN,Kulu,a,0.0
+1103144,IN,Kangra,a,69.0
+1103809,ES,Teror,b,0.0
+1103809,ES,Santa Cruz de Tenerife,b,0.0
+1103809,ES,Puerto de la Cruz,b,0.0
+1104228,PA,Chilibre,a,0.0
+1100368,PE,Luyando,a,0.0
+1100368,PE,Vilcanchos,b,490.4
+1100368,PE,Sandia,b,27.2
+1100368,PE,Pisac,b,228.5
+1100368,PE,Limbani,b,0.0
+1102353,TH,Surat Thani,b,0.0
+1102353,TH,Nakhon Si Thammarat,b,0.0
+1102353,TH,Chumphon,b,0.0
+1102353,TH,Songkhla,b,0.0
+1102353,TH,Phatthalung,b,0.0
+1103634,MY,Sepang,a,0.0
+1103634,MY,Kangar,b,294.4
+1101413,NG,Damaturu,b,0.0
+1103251,SK,Hrabovčík,b,0.0
+1103251,SK,Chotča,b,0.0
+1103752,DZ,Bordj Emir Khaled,b,0.0
+1103752,DZ,Barbouche,b,21.6
+1102186,CM,Douala,b,0.0
+1103439,BR,Itapororoca,a,0.0
+1103439,BR,São Lourenço do Sul,a,0.0
+1103590,UG,Kampala,b,0.0
+1102224,ID,Medan,a,12.8
+1102224,ID,Malinau,a,0.0
+1102224,ID,Donggala,a,0.0
+1101968,US,Hallowell,a,0.0
+1101968,US,Skowhegan,a,0.0
+1101968,US,University Heights,a,0.0
+1103585,CU,Jiguaní,b,0.0
+1103308,BD,Bāndarban,b,0.0
+1103308,BD,Cox’s Bāzār,b,13.9
+1103308,BD,Golapganj,b,118.7
+1102041,JP,Hiromi,a,0.0
+1100588,PK,Karachi,b,0.0
+1100588,PK,Shangla,b,0.0
+1100588,PK,Swat,b,0.0
+1101852,US,Royse City,a,0.0
+1101852,US,Charleston,a,0.0
+1101852,US,Sedona,a,0.0
+1101852,US,Watsonville,a,0.0
+1101852,US,Mount Gay-Shamrock,a,0.0
+1103458,VN,Na Mèo,a,14.4
+1100498,NG,Ilorin,b,206.7
+1100498,NG,Eket,b,0.0
+1101769,AO,Huambo,b,0.0
+1101769,AO,Catumbela,b,139.4
+1102740,VE,Cumanacoa,a,0.0
+1102137,MA,Moulay Brahim,b,0.0
+1103949,GT,Santa Lucía Utatlán,b,0.0
+1103949,GT,Santa Lucía Cotzumalguapa,b,0.0
+1103949,GT,Puerto San José,a,33.9
+1103949,GT,Nueva Concepción,b,13.1
+1103949,GT,Chichicastenango,b,0.0
+1103949,GT,La Máquina,b,0.0
+1104057,AR,Santo Tomé,a,0.0
+1104057,AR,Río Gallegos,a,0.0
+1104057,AR,Plottier,a,0.3
+1101483,RU,Zubova Shchel’,a,0.0
+1101518,UA,Lviv,a,0.0
+1102782,CN,Yisuhe,a,0.0
+1102782,CN,Wuhai,a,0.0
+1102782,CN,Dongying,a,0.0
+1102782,CN,Dalian,a,0.0
+1102782,CN,Linjiang,a,0.0
+1102274,CO,Turbo,a,0.0
+1102274,CO,Mocoa,a,0.0
+1102274,CO,Liborina,a,0.0
+1102274,CO,Granada,a,0.0
+1102274,CO,Bagadó,a,0.0
+1102274,CO,Santa Genoveva de Docordó,a,0.0
+1101912,MX,Álvaro Obregón,a,0.0
+1101912,MX,San Pedro y San Pablo Ayutla,a,0.0
+1101912,MX,Ciudad Victoria,a,0.0
+1100937,RO,Poiana Sărată,a,20.2
+1100937,RO,Nereju,a,0.0
+1100937,RO,Biliești,b,58.3
+1103714,CD,Walikale,b,0.0
+1103748,CA,Courtenay,a,0.0
+1102659,ZA,Cederberg,b,196.0
+1100464,SO,Mogadishu,b,0.0
+1103567,DZ,Messaad,b,0.0
+1103567,DZ,Bouteldja,b,0.0
+1104184,MY,Gua Musang,a,0.0
+1104184,MY,Bentong Town,a,0.0
+1100848,PE,Ambo,b,0.0
+1102912,DZ,Amoura,a,1.6
+1102530,IQ,Erbil,b,72.3
+1102530,IQ,Dihok,b,0.0
+1104121,IN,Pāunsiā,a,92.0
+1104121,IN,Vidisha,a,100.0
+1104121,IN,Varanasi,a,0.0
+1104121,IN,Sītāpur,a,0.0
+1104121,IN,Sārangpur,a,0.0
+1104121,IN,Rewa,a,0.0
+1104121,IN,Nal Khera,a,0.0
+1104121,IN,Nāhan,a,0.0
+1104121,IN,Meerut,a,0.0
+1104121,IN,Mauganj,a,0.0
+1104121,IN,Lucknow,a,0.0
+1104121,IN,Coonoor,a,0.0
+1104121,IN,Balasore,a,0.0
+1104121,IN,Prayagraj,a,0.0
+1104121,IN,Agartala,a,0.0
+1104121,IN,Thalisain,a,13.4
+1103399,YE,Ibb,b,0.0
+1100870,IR,Ardakān,a,0.0
+1100870,IR,Golbāf,a,0.0
+1103569,CR,Bahía Ballena,a,0.0
+1100655,PH,Mapun,b,1069.0
+1104129,LB,Tripoli,b,0.0
+1103028,BR,Turmalina,a,0.0
+1103028,BR,Salvador,a,0.0
+1103028,BR,Pouso Alegre,a,0.0
+1103028,BR,Além Paraíba,a,0.0
+1102380,SI,Mozirje,b,0.0
+1101261,PE,Paracas,b,819.5
+1103325,ES,Letux,b,0.0
+1103325,ES,Azuara,b,0.0
+1102050,CF,Ndélé,b,0.0
+1102142,AF,Jalrēz,b,0.0
+1100735,ZW,Chiredzi,b,0.0
+1100525,BR,Nova Prata,a,21.4
+1103303,NG,Mokwa,b,0.0
+1101449,MX,Zapopan,a,0.0
+1100627,MM,Hpākān,b,0.0
+1103956,FR,Ville-sur-Ancre,b,0.0
+1103956,FR,Solesmes,a,0.0
+1103956,FR,Moriez,a,0.0
+1103956,FR,Le Monêtier-les-Bains,b,0.0
+1103956,FR,Dernancourt,b,0.4
+1102914,TN,Metlaoui,b,0.0
+1102104,ZA,Cederberg,b,15.9
+1101595,IE,New Ross,a,0.0
+1103100,IT,Messina,a,666.9
+1103100,IT,Marcellinara,a,671.7
+1103100,IT,Furci Siculo,a,676.5
+1103100,IT,Florence,b,0.0
+1103100,IT,Busalla,a,0.0
+1103100,IT,Altavilla Vicentina,a,0.0
+1103100,IT,Orero,a,0.0
+1102124,IT,Villa di Serio,a,0.0
+1101632,SN,Dakar,b,0.0
+1103945,TN,Sakiet Sidi Youssef,b,0.0
+1102276,GT,Poptún,b,0.0
+1102276,GT,La Libertad,a,0.0
+1102276,GT,El Chal,a,1.8
+1101019,TW,Kaohsiung,b,11.2
+1102349,ME,Rožaje,b,143.9
+1100995,BD,Cox’s Bāzār,b,0.0
+1103952,CO,Segovia,a,0.0
+1101460,US,Birmingham,a,0.0
+1101460,US,Gadsden,a,0.0
+1101460,US,Arlington,a,0.0
+1101460,US,Wileyville,a,0.0
+1101460,US,Wauconda,a,0.0
+1103453,CF,Bangui,b,0.0
+1102766,SD,Aroma,b,0.0
+1102408,FR,Quernes,b,0.0
+1102408,FR,Nantes,b,0.0
+1102408,FR,Lumbres,b,0.0
+1102408,FR,Delettes,b,0.0
+1102408,FR,Blendecques,b,0.0
+1102408,FR,Auchy-lès-Hesdin,b,0.0
+1102408,FR,Aire-sur-la-Lys,b,0.0
+1103014,TR,Çayeli,a,0.0
+1100849,CO,Anserma,a,34.2
+1100849,CO,Orocué,a,496.1
+1100849,CO,Melgar,a,151.7
+1100849,CO,Medellín,a,148.5
+1100849,CO,La Virginia,a,0.0
+1100849,CO,La Montañita,a,379.0
+1100849,CO,Cúcuta,a,492.7
+1100849,CO,Barbacoas,a,436.3
+1100849,CO,San José del Guaviare,a,437.5
+1104144,IN,Dinapore,a,14.9
+1104144,PL,Trzebcz,a,24.4
+1101752,IT,Bosa,a,0.0
+1103842,NZ,Porirua,b,0.0
+1103633,ID,Padang Sidempuan,a,0.0
+1103633,ID,Sibolga,a,0.0
+1103633,ID,Langsa,a,0.0
+1103633,ID,Binjai,a,0.0
+1103633,ID,Tegal,a,0.0
+1103633,ID,Solok,a,0.0
+1103633,ID,Pasuruan,a,0.0
+1103633,ID,Padarincang,a,0.0
+1103633,ID,Moutong,a,0.0
+1103633,ID,Kuak,a,0.0
+1103633,ID,Denpasar,a,6.1
+1103633,ID,Campalagian,a,1.6
+1103633,ID,Bolo Satu,a,0.0
+1103633,ID,Banjarbaru,a,0.0
+1103633,ID,Angkona,a,225.4
+1103633,ID,Pujut,a,0.0
+1103633,ID,Manggis,a,26.8
+1103633,ID,South Tangerang,a,0.0
+1103633,ID,Woha,a,0.0
+1101374,BR,Barbalha,a,5.6
+1101374,BR,São Gonçalo,a,0.0
+1101374,BR,Rio de Janeiro,a,10.0
+1100432,CD,Uvira,b,0.0
+1101915,AF,Dilārām,b,185.7
+1101915,AF,Charikar,b,278.7
+1103816,IQ,Laylān,a,78.0
+1103816,IQ,Al Fallūjah,b,24.9
+1103816,IQ,Al ‘Amārah,b,401.9
+1100869,KG,Kara-Kulja,b,0.0
+1102351,GR,Alexandroupoli,b,0.0
+1103554,CF,Bossangoa,b,0.0
+1103101,BR,Vicência,a,0.0
+1103101,BR,Maceió,a,0.0
+1103101,BR,Maratá,a,0.0
+1103101,BR,Guaratuba,a,0.0
+1103101,BR,Porto Velho,a,0.0
+1103101,BR,Manaus,a,0.0
+1100909,CO,Santo Domingo,a,0.0
+1100909,CO,Liborina,a,0.0
+1100909,CO,Cisneros,a,0.0
+1100909,CO,Campamento,a,0.0
+1103859,SO,Degmada Dayniile,a,0.0
+1102471,IT,Zoagli,a,0.0
+1102471,IT,Castellammare di Stabia,a,0.0
+1103719,PH,Tacloban,a,0.7
+1103719,PH,Matnog,a,178.4
+1103750,CD,Kindu,b,0.0
+1102885,MX,San Fernando,a,0.0
+1102885,MX,Tlacoachistlahuaca,a,0.0
+1102885,MX,San Luis Ayucan,a,0.0
+1102885,MX,Malinaltepec,a,0.0
+1102885,MX,Las Choapas,a,0.0
+1102885,MX,Cihuatlán,a,0.0
+1102885,MX,Zapopan,a,0.0
+1102885,MX,Ciudad Juárez,a,0.0
+1101726,LC,Monchy,b,923.2
+1103785,DO,Yásica Arriba,a,0.0
+1102830,NG,Katsina,b,0.0
+1102260,GB,Inveraray,b,0.0
+1102609,CO,Montebello,a,0.0
+1102609,CO,Guachucal,a,0.0
+1102609,CO,Dosquebradas,a,0.0
+1102609,CO,Cumbal,a,0.0
+1102159,KH,Srae Ambel,b,0.0
+1103966,RO,Marghita,b,0.0
+1101282,HN,Tela,b,0.0
+1101282,HN,Arizona,b,8.2

@@ -1,0 +1,7 @@
+comparison,measure,district_years,share_equal_within_rounding,share_within_5pct,correlation
+"PBS portal vs PBS book, 1982-2009",area_000ha,2590,0.992,0.992,1.0
+"PBS portal vs PBS book, 1982-2009",production_000t,2590,0.98,0.979,0.9955
+"PBS portal vs AMIS pages, 2008-2014",area_000ha,680,0.965,0.966,1.0
+"PBS portal vs AMIS pages, 2008-2014",production_000t,680,0.959,0.962,1.0
+"PBS portal vs CRS Punjab final estimate, 2024-2025",area_000ha,74,0.959,1.0,1.0
+"PBS portal vs CRS Punjab final estimate, 2024-2025",production_000t,74,1.0,1.0,1.0

@@ -1,0 +1,125 @@
+{
+ "122 floods": {
+  "people": [
+   46.8,
+   43.1,
+   50.6
+  ],
+  "two rounds": [
+   52.0,
+   48.4,
+   55.5
+  ],
+  "two rounds, first to learn": [
+   53.5,
+   49.7,
+   57.3
+  ],
+  "ten rounds": [
+   59.3,
+   55.7,
+   62.7
+  ],
+  "ten rounds, first to learn": [
+   59.6,
+   56.1,
+   62.9
+  ],
+  "perfect": [
+   84.1,
+   82.2,
+   86.1
+  ]
+ },
+ "minus people": {
+  "two rounds": [
+   5.2,
+   3.0,
+   7.4
+  ],
+  "two rounds, first to learn": [
+   6.6,
+   4.5,
+   8.9
+  ],
+  "ten rounds": [
+   12.5,
+   9.4,
+   15.6
+  ],
+  "ten rounds, first to learn": [
+   12.7,
+   9.8,
+   15.8
+  ],
+  "perfect": [
+   37.3,
+   33.6,
+   41.2
+  ]
+ },
+ "minus people, by country": {
+  "BRA": {
+   "two rounds": 0.2,
+   "two rounds, first to learn": -0.6,
+   "ten rounds": 4.4,
+   "ten rounds, first to learn": 4.4,
+   "perfect": 36.1
+  },
+  "USA": {
+   "two rounds": 6.2,
+   "two rounds, first to learn": 8.2,
+   "ten rounds": 14.1,
+   "ten rounds, first to learn": 14.5,
+   "perfect": 37.5
+  }
+ },
+ "never seen": {
+  "PUNJAB VILLAGES": {
+   "people": 51.8,
+   "two rounds": 65.6,
+   "two rounds, first to learn": 65.1,
+   "ten rounds": 66.6,
+   "ten rounds, first to learn": 67.0,
+   "perfect": 87.5,
+   "real order of visits": 32.1,
+   "places": 5672
+  },
+  "PK2024": {
+   "people": 16.7,
+   "two rounds": 25.5,
+   "two rounds, first to learn": 32.5,
+   "ten rounds": 30.7,
+   "ten rounds, first to learn": 30.7,
+   "perfect": 73.3,
+   "places": 113
+  },
+  "PK2025": {
+   "people": 34.8,
+   "two rounds": 31.4,
+   "two rounds, first to learn": 45.3,
+   "ten rounds": 53.6,
+   "ten rounds, first to learn": 40.0,
+   "perfect": 73.3,
+   "places": 172
+  },
+  "SD2020": {
+   "people": 37.7,
+   "two rounds": 37.7,
+   "two rounds, first to learn": 37.7,
+   "ten rounds": 37.8,
+   "ten rounds, first to learn": 37.8,
+   "perfect": 79.1,
+   "places": 188
+  },
+  "SINDH2022": {
+   "people": 32.9,
+   "two rounds": 34.6,
+   "two rounds, first to learn": 34.6,
+   "ten rounds": 34.6,
+   "ten rounds, first to learn": 34.6,
+   "perfect": 42.0,
+   "places": 23
+  }
+ }
+}

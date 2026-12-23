@@ -1,0 +1,6 @@
+run_date,forecast_date,road,estimate,window_from,window_to,basis,lean,m1_shift_days,m3_shift_days,m4_shift_days
+2026-12-23,23 Dec,babusar,7 Jun,15 May,23 Jun,usual window,later,1.0,13.6,5.0
+2026-12-23,23 Dec,deosai,9 Jun,25 May,22 Jun,usual window,later,0.3,13.6,12.9
+2026-12-23,23 Dec,shandur,2 May,14 Apr,14 May,usual window,later,0.1,20.9,8.3
+2026-12-23,23 Dec,burzil,27 Jun,13 Jun,17 Jul,usual window,later,0.8,10.6,13.4
+2026-12-23,23 Dec,khunjerab,28 May,27 Apr,18 Jun,usual window,mixed,-2.8,-7.4,3.2

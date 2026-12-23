@@ -59,7 +59,7 @@ SECTIONS = [
         "June 2027: word list with the linguist, training day in Skardu, two test sessions. July and August: recording, two weeks for each valley. September to December: cutting, transcription, translation, checks. January to March 2028: word cards in schools, families receive their recordings, public files. April and May 2028: report to the Fund and to the community.",
     ]),
     ("Who does the work", [
-        "I am a native speaker of Balti from Gilgit-Baltistan, and I work in monitoring and evaluation. As a research fellow with Equitech Futures in 2024, I carried out more than 40 interviews in Urdu and Balti in the region. In 2020 I founded Young Shapers, a youth organisation that has worked with more than 600 young people in Gilgit-Baltistan and Chitral, and ran 19 local campaigns in eight districts in six weeks. The assistants will be chosen from its members. I am not a phonetician, so the word list and the phonetic transcription are checked by a linguist, who is in the budget.",
+        "I am a native speaker of Balti from Gilgit-Baltistan, and I work in monitoring and evaluation. As a research fellow with Equitech Futures in 2024, I carried out more than 40 interviews in Urdu and Balti in the region. I founded the youth organisation Young Shapers and led it from 2019 to 2022. It reached more than 600 young people in Gilgit-Baltistan and Chitral and supported 19 local projects in eight districts. The assistants will be found through this network. I am not a phonetician, so the word list and the phonetic transcription are checked by a linguist, who is in the budget.",
     ]),
 ]
 REFS = [

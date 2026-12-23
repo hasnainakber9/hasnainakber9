@@ -1,0 +1,36 @@
+set,area,model,years,rmse_baseline_pct,rmse_model_pct,skill,lo95,hi95,corr
+Pakistan (4 provinces),Balochistan,D3 ONI + Oct-Dec rain,25,9.0286,8.9926,0.004,-0.1066,0.063,0.1106
+Pakistan (4 provinces),Khyber Pakhtunkhwa,D3 ONI + Oct-Dec rain,25,7.7134,7.5672,0.019,-0.0669,0.125,0.2043
+Pakistan (4 provinces),Punjab,D3 ONI + Oct-Dec rain,25,4.5358,5.0259,-0.1081,-0.229,0.046,-0.2453
+Pakistan (4 provinces),Sindh,D3 ONI + Oct-Dec rain,25,11.8984,11.948,-0.0042,-0.0491,0.0321,0.0289
+Pakistan (4 provinces),Balochistan,M3 ONI + rain + NDVI + Feb heat,25,9.0286,9.0547,-0.0029,-0.1462,0.0447,0.1028
+Pakistan (4 provinces),Khyber Pakhtunkhwa,M3 ONI + rain + NDVI + Feb heat,25,7.7134,7.3972,0.041,-0.215,0.2033,0.3059
+Pakistan (4 provinces),Punjab,M3 ONI + rain + NDVI + Feb heat,25,4.5358,5.1548,-0.1365,-0.2593,0.0254,-0.1254
+Pakistan (4 provinces),Sindh,M3 ONI + rain + NDVI + Feb heat,25,11.8984,11.4664,0.0363,-0.0299,0.0957,0.2935
+Pakistan (4 provinces),Balochistan,M2 rain + NDVI + Feb heat,25,9.0286,9.4029,-0.0415,-0.1624,-0.0024,-0.2768
+Pakistan (4 provinces),Khyber Pakhtunkhwa,M2 rain + NDVI + Feb heat,25,7.7134,7.2788,0.0563,-0.1961,0.2183,0.3412
+Pakistan (4 provinces),Punjab,M2 rain + NDVI + Feb heat,25,4.5358,4.8398,-0.067,-0.2054,0.0399,-0.133
+Pakistan (4 provinces),Sindh,M2 rain + NDVI + Feb heat,25,11.8984,11.7531,0.0122,-0.0275,0.0479,0.1655
+Pakistan (4 provinces),Balochistan,M1 NDVI,25,9.0286,9.0537,-0.0028,-0.0309,0.0282,-0.0241
+Pakistan (4 provinces),Khyber Pakhtunkhwa,M1 NDVI,25,7.7134,7.4785,0.0305,-0.1944,0.1733,0.2616
+Pakistan (4 provinces),Punjab,M1 NDVI,25,4.5358,4.4655,0.0155,-0.0487,0.0639,0.1804
+Pakistan (4 provinces),Sindh,M1 NDVI,25,11.8984,11.8308,0.0057,-0.0107,0.0233,0.1528
+Pakistan (4 provinces),Balochistan,D1 ONI,25,9.0286,8.8653,0.0181,-0.0819,0.0871,0.196
+Pakistan (4 provinces),Khyber Pakhtunkhwa,D1 ONI,25,7.7134,7.5113,0.0262,-0.0303,0.1137,0.2283
+Pakistan (4 provinces),Punjab,D1 ONI,25,4.5358,4.8894,-0.078,-0.1958,0.0663,-0.1604
+Pakistan (4 provinces),Sindh,D1 ONI,25,11.8984,11.8242,0.0062,-0.0338,0.0406,0.1113
+Pakistan (4 provinces),whole set,D3 ONI + Oct-Dec rain,25,3.729,4.188,-0.1231,-0.2581,0.0449,-0.2386
+Pakistan (4 provinces),whole set,M3 ONI + rain + NDVI + Feb heat,25,3.729,4.1569,-0.1147,-0.273,0.0797,0.0091
+Pakistan (4 provinces),whole set,M2 rain + NDVI + Feb heat,25,3.729,3.9511,-0.0596,-0.225,0.0658,-0.0304
+Pakistan (4 provinces),whole set,M1 NDVI,25,3.729,3.6218,0.0287,-0.0451,0.0933,0.2477
+Pakistan (4 provinces),whole set,D1 ONI,25,3.729,4.038,-0.0829,-0.219,0.0672,-0.1281
+Punjab,Punjab,D3 ONI + Oct-Dec rain,25,4.5358,5.0137,-0.1054,-0.1867,-0.038,-0.4453
+Punjab,Punjab,M3 ONI + rain + NDVI + Feb heat,25,4.5358,5.3286,-0.1748,-0.3021,-0.0555,-0.2992
+Punjab,Punjab,M2 rain + NDVI + Feb heat,25,4.5358,5.0532,-0.1141,-0.2777,0.0337,-0.1502
+Punjab,Punjab,M1 NDVI,25,4.5358,4.6176,-0.018,-0.1846,0.1079,0.1005
+Punjab,Punjab,D1 ONI,25,4.5358,4.8675,-0.0731,-0.1158,-0.0321,-0.6788
+Punjab,whole set,D3 ONI + Oct-Dec rain,25,4.5358,5.0137,-0.1054,-0.1867,-0.038,-0.4453
+Punjab,whole set,M3 ONI + rain + NDVI + Feb heat,25,4.5358,5.3286,-0.1748,-0.3021,-0.0555,-0.2992
+Punjab,whole set,M2 rain + NDVI + Feb heat,25,4.5358,5.0532,-0.1141,-0.2777,0.0337,-0.1502
+Punjab,whole set,M1 NDVI,25,4.5358,4.6176,-0.018,-0.1846,0.1079,0.1005
+Punjab,whole set,D1 ONI,25,4.5358,4.8675,-0.0731,-0.1158,-0.0321,-0.6788

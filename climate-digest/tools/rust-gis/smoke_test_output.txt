@@ -1,0 +1,106 @@
+Rust GIS toolbox smoke test
+run on 2026-12-23 10:32 UTC
+
+== 1. Versions
+  python whitebox 2.3.6
+  python richdem-rs 0.2.1
+  python rustgis 0.12.0
+  python shapely 2.2.0
+  python rasterio 1.5.2
+  python pyproj 3.8.0
+  rustc 1.97.0 (2d8144b78 2026-07-07)
+  cargo 1.97.0 (c980f4866 2026-06-30)
+  cargo install: martin v1.14.0
+  cargo install: tileserver v0.1.0
+  crate geo 0.34.0
+  crate geo-algos 0.1.0
+  crate richdem 0.2.1
+
+== 2. Elevation tile (Copernicus GLO-30, Skardu)
+  using cached data/skardu_glo30_utm43n.tif
+  763 x 929 cells of 30 m, EPSG:32643, 2.3 MB, 638 km2
+  elevation min / median / max: 2154.4 / 2736.4 / 5291.8 m
+  [PASS] tile is in UTM 43N with 30 m cells
+  [PASS] no empty cells
+  [PASS] elevation range fits the Karakoram
+  [PASS] Skardu town is near 2,230 m: 2243.6 m
+
+== 3. WhiteboxTools: fill, flow accumulation, slope, height above nearest drainage
+  5 steps in 0.7 s, outputs in data/wbt/
+  fill: 45,052 cells raised, largest raise 53.8 m
+  [PASS] filled surface is never below the input: min change 0.0000 m
+  flow accumulation: 1 to 665,900 cells (599 km2 of the 638 km2 tile)
+  largest value at 75.4999 E, 35.4112 N, elevation 2177.6 m, on the west edge where the Indus leaves the tile
+  the 709 cells with the most flow: median elevation 2180.5 m, highest 2189.6 m (tile median 2736.4 m)
+  main stem, east to west: 54k at 2203 m -> 90k at 2194 m -> 415k at 2181 m -> 580k at 2177 m -> 666k at 2178 m
+  [PASS] every cell has a flow value of 1 or more
+  [PASS] the outlet is the lowest point of the filled surface: outlet 2177.6 m, lowest 2177.6 m
+  [PASS] the Indus valley floor has the highest flow accumulation: top flow cells all below 2190 m; 10th percentile of the tile is 2198 m
+  [PASS] the outlet is on the tile edge
+  slope min / median / max: 0.0 / 26.3 / 78.2 degrees
+  [PASS] slope stays between 0 and 90 degrees
+  streams: 14,831 cells with 1000+ cells upstream
+  height above nearest drainage: 0 to 2041 m, median 140 m; 9,500 cells have no value (they leave the tile before reaching a stream)
+    below  5 m:  116.9 km2 (18.6% of cells with a value)
+    below 10 m:  147.7 km2 (23.5% of cells with a value)
+    below 20 m:  182.9 km2 (29.1% of cells with a value)
+  median slope where height is below 10 m: 1.3 degrees; elsewhere 33.0 degrees
+  Skardu town: elevation 2243.6 m, height above nearest drainage 24.9 m, slope 2.2 degrees
+  [PASS] height above drainage is 0 on stream cells
+  [PASS] height above drainage is never negative
+  [PASS] low ground is flat ground
+
+== 4. richdem-rs (pure Rust port of RichDEM) against WhiteboxTools
+  fill, D8 flow accumulation and slope in 0.4 s
+  [PASS] richdem-rs fill equals a plain priority-flood fill written in Python: largest difference 0.000000 m
+  fill against WhiteboxTools: 195 of 708,827 cells differ by more than 1 cm, largest difference 1.13 m, all within 17 cells of the tile edge
+    (WhiteboxTools also raises some low cells on the edge itself; the plain method never does)
+  [PASS] the two fills agree away from the tile edge: 0.028% of cells differ
+  flow accumulation: largest value 660,787 cells (WhiteboxTools 665,900)
+  [PASS] both tools put the outlet in the same place: 4 cells (120 m) apart on the same edge
+  [PASS] largest flow accumulation agrees within 1%: ratio 0.9923
+  slope medians: richdem-rs 26.21, WhiteboxTools 26.38, Horn formula in numpy 26.21 degrees
+  WhiteboxTools against the Horn formula: median difference 0.35 degrees, correlation 0.9992 (it fits a 5 x 5 window, so small differences are expected)
+  [PASS] richdem-rs slope equals the Horn (1981) formula: largest difference 3.8e-06 degrees
+  [PASS] WhiteboxTools slope follows the same pattern
+
+== 5. Rust crates geo and geo-algos against shapely and pyproj
+  polygon: valley floor (below 10 m above drainage), 870 vertices, 156.70 km2
+  measure                                            geo (Rust)   shapely / pyproj   difference
+  area (m2)                                       156701250.000      156701250.000     0.00e+00
+  perimeter (m)                                      267637.628         267637.628     3.39e-04
+  centroid x (m)                                     557116.507         557116.507    -8.59e-05
+  centroid y (m)                                    3911047.748        3911047.748     3.66e-04
+  convex hull area (m2)                           388108350.000      388108350.000     0.00e+00
+  overlap with 5 km circle at Skardu (m2)          42763750.578       42763750.584    -6.00e-03
+  outline length after simplify 100 m (m)            256023.832         256004.052     1.98e+01
+  Skardu to Gilgit, geodesic (m)                     138089.424         138089.424    -3.87e-05
+  [PASS] geo agrees with shapely and pyproj on area, perimeter, centroid, hull, overlap and distance: largest relative difference 1.3e-09
+  [PASS] simplify (Douglas-Peucker, 100 m) gives nearly the same line: vertices: geo 530, shapely 530; length differs by 19.8 m
+  [PASS] point in polygon agrees (geo, geo-algos, shapely): Skardu town inside the valley floor polygon: False
+  [PASS] geodesic distance agrees with pyproj within 1 mm
+  [PASS] geo-algos Vincenty agrees with the geodesic within 1 cm: 138089.424 m; haversine gives 137933 m
+  richdem crate 0.2.1 on a synthetic 65,536-cell terrain: 17,941 cells raised, largest flow accumulation 13,387 cells
+  [PASS] richdem crate removes every depression
+
+== 6. RustGIS (Python package): buffer, zonal statistics, PMTiles export
+  session: 646 commands, 53 built-in tools
+  5 km buffer around Skardu: 78.45 km2 (a circle would be 78.54 km2)
+  height above drainage in the buffer: RustGIS mean 121.08 m over 87,173 cells; numpy mean 121.08 m over 87,173 cells
+  [PASS] buffer area is close to a 5 km circle
+  [PASS] zonal mean agrees with numpy within 1%
+  [PASS] zonal cell count agrees with numpy within 1%
+  [PASS] PMTiles archive written (zoom 8 to 12): data/tiles/skardu_hand.pmtiles, 560 kB
+
+== 7. Tile servers: tileserver and martin, one tile each with curl
+  [PASS] tileserver starts and answers /health
+  [PASS] tileserver serves a PNG tile from the Skardu PMTiles archive: /skardu_hand/11/1454/809.png -> HTTP 200, image/png, 41557 bytes, 256 x 256 px, 76% of pixels drawn
+  [PASS] tileserver serves a PNG tile from a demo MBTiles archive: /grid-mb/2/1/1.png -> HTTP 200, image/png, 1171 bytes, 256 x 256 px, 100% of pixels drawn
+  [PASS] tileserver stopped (process ended)
+  [PASS] martin starts and answers /health
+  [PASS] martin serves a PNG tile from the Skardu PMTiles archive: /skardu_hand/11/1454/809 -> HTTP 200, image/png, 41557 bytes, 256 x 256 px, 76% of pixels drawn
+  [PASS] martin serves a PNG tile from a demo MBTiles archive: /grid-mb/2/1/1 -> HTTP 200, image/png, 1171 bytes, 256 x 256 px, 100% of pixels drawn
+  [PASS] martin stopped (process ended)
+
+== Summary
+  37 passed, 0 failed, 0 skipped

@@ -1,0 +1,28 @@
+set,group,model,n,years,rmse_baseline,rmse_model,skill,lo95,hi95,share_boot_above_0,mae_skill,corr,verdict_rule
+Punjab 1983-2025 (1982 borders),rain-fed,D1 ONI,129,43,22.8996,22.8269,0.0032,-0.0656,0.0679,0.551,0.0068,0.1252,not useful
+Punjab 1983-2025 (1982 borders),rain-fed,D2 Oct-Dec rain,129,43,22.8996,20.9177,0.0865,-0.0365,0.1975,0.917,0.0947,0.4085,not useful
+Punjab 1983-2025 (1982 borders),rain-fed,D3 ONI + Oct-Dec rain,129,43,22.8996,21.5056,0.0609,-0.0629,0.1739,0.843,0.0691,0.3572,not useful
+Punjab 1983-2025 (1982 borders),rain-fed,D2b Oct-Nov rain,129,43,22.8996,21.8368,0.0464,-0.0581,0.1282,0.8242,0.0188,0.308,not useful
+Punjab 1983-2025 (1982 borders),rain-fed,D3b ONI + Oct-Nov rain,129,43,22.8996,22.319,0.0254,-0.0804,0.1127,0.6918,-0.0001,0.2542,not useful
+Punjab 1983-2025 (1982 borders),rain-fed,D1r RONI,129,43,22.8996,22.6622,0.0104,-0.055,0.076,0.6348,0.0253,0.1614,not useful
+Punjab 1983-2025 (1982 borders),rain-fed,D3r RONI + Oct-Dec rain,129,43,22.8996,21.4246,0.0644,-0.0605,0.175,0.855,0.0701,0.3635,not useful
+Punjab 1983-2025 (1982 borders),rain-fed,L2 Nov-Feb rain + Feb heat (no NDVI),129,43,22.8996,21.6314,0.0554,-0.0539,0.168,0.8356,0.0796,0.3352,not useful
+Punjab 1983-2025 (1982 borders),rain-fed,L3 ONI + Nov-Feb rain + Feb heat (no NDVI),129,43,22.8996,22.1986,0.0306,-0.088,0.1542,0.703,0.0515,0.2838,not useful
+Punjab 1983-2025 (1982 borders),irrigated,D1 ONI,1032,43,9.5448,9.653,-0.0113,-0.0183,-0.0058,0.0,-0.013,-0.3362,not useful
+Punjab 1983-2025 (1982 borders),irrigated,D2 Oct-Dec rain,1032,43,9.5448,9.5966,-0.0054,-0.0129,0.001,0.0578,-0.0063,-0.0893,not useful
+Punjab 1983-2025 (1982 borders),irrigated,D3 ONI + Oct-Dec rain,1032,43,9.5448,9.6897,-0.0152,-0.0272,-0.0054,0.0004,-0.019,-0.1912,not useful
+Punjab 1983-2025 (1982 borders),irrigated,D2b Oct-Nov rain,1032,43,9.5448,9.6071,-0.0065,-0.0156,-0.0015,0.0,-0.0082,-0.1133,not useful
+Punjab 1983-2025 (1982 borders),irrigated,D3b ONI + Oct-Nov rain,1032,43,9.5448,9.7072,-0.017,-0.0292,-0.0083,0.0,-0.0213,-0.2416,not useful
+Punjab 1983-2025 (1982 borders),irrigated,D1r RONI,1032,43,9.5448,9.6464,-0.0106,-0.0151,-0.0066,0.0,-0.0113,-0.4542,not useful
+Punjab 1983-2025 (1982 borders),irrigated,D3r RONI + Oct-Dec rain,1032,43,9.5448,9.687,-0.0149,-0.0246,-0.0068,0.0002,-0.0179,-0.2268,not useful
+Punjab 1983-2025 (1982 borders),irrigated,L2 Nov-Feb rain + Feb heat (no NDVI),1032,43,9.5448,9.6759,-0.0137,-0.0401,0.0071,0.1146,-0.0174,-0.0601,not useful
+Punjab 1983-2025 (1982 borders),irrigated,L3 ONI + Nov-Feb rain + Feb heat (no NDVI),1032,43,9.5448,9.7763,-0.0243,-0.0532,-0.0012,0.0192,-0.0299,-0.1293,not useful
+Punjab 1983-2025 (1982 borders),all,D1 ONI,1161,43,11.8002,11.8627,-0.0053,-0.0335,0.0198,0.3566,-0.0082,0.0362,not useful
+Punjab 1983-2025 (1982 borders),all,D2 Oct-Dec rain,1161,43,11.8002,11.4227,0.032,-0.0193,0.0815,0.8924,0.0183,0.2536,not useful
+Punjab 1983-2025 (1982 borders),all,D3 ONI + Oct-Dec rain,1161,43,11.8002,11.6123,0.0159,-0.0351,0.0653,0.737,0.0025,0.2024,not useful
+Punjab 1983-2025 (1982 borders),all,D2b Oct-Nov rain,1161,43,11.8002,11.62,0.0153,-0.0236,0.051,0.7828,-0.0016,0.1842,not useful
+Punjab 1983-2025 (1982 borders),all,D3b ONI + Oct-Nov rain,1161,43,11.8002,11.7944,0.0005,-0.0387,0.0371,0.512,-0.0161,0.1257,not useful
+Punjab 1983-2025 (1982 borders),all,D1r RONI,1161,43,11.8002,11.8228,-0.0019,-0.0296,0.0241,0.448,-0.0023,0.0639,not useful
+Punjab 1983-2025 (1982 borders),all,D3r RONI + Oct-Dec rain,1161,43,11.8002,11.5937,0.0175,-0.0342,0.0666,0.7546,0.0036,0.2063,not useful
+Punjab 1983-2025 (1982 borders),all,L2 Nov-Feb rain + Feb heat (no NDVI),1161,43,11.8002,11.628,0.0146,-0.0362,0.0647,0.72,0.0062,0.1905,not useful
+Punjab 1983-2025 (1982 borders),all,L3 ONI + Nov-Feb rain + Feb heat (no NDVI),1161,43,11.8002,11.8198,-0.0017,-0.0562,0.0525,0.4894,-0.0101,0.1402,not useful

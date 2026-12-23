@@ -23,8 +23,8 @@ I work in monitoring and evaluation in Karachi. My research asks one question in
 
 ### Before
 
-- MS Business Analytics, Karachi School of Business and Leadership (degree to be conferred). BS International Relations, National Defence University, Islamabad.
-- Founder of Young Shapers, a youth organisation for Gilgit-Baltistan and Chitral, more than 600 young people since 2020.
+- MS Business Analytics, Karachi School of Business and Leadership. BS International Relations, National Defence University, Islamabad.
+- Founder of Young Shapers (2019 to 2022), a youth organisation for Gilgit-Baltistan and Chitral that reached more than 600 young people.
 
 [LinkedIn](https://www.linkedin.com/in/guleakbar)
 

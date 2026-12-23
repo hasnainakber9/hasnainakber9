@@ -1,0 +1,4 @@
+road,n_years,years,mean_report_minus_D1,median_report_minus_D1,sd_D1,mean_abs_D1,corr_D1,rank_corr_D1,mean_report_minus_D2,median_report_minus_D2,sd_D2,mean_abs_D2,corr_D2,rank_corr_D2,mean_report_minus_D3,median_report_minus_D3,sd_D3,mean_abs_D3,corr_D3,rank_corr_D3,rule_met_8_years_and_corr_0.5
+babusar,8,2018 2019 2021 2022 2023 2024 2025 2026,-2.2,-1.0,9.3,8.0,0.91,0.9,8.5,11.0,8.3,10.5,0.82,0.77,-21.2,-21.0,6.8,21.2,0.94,1.0,True
+deosai,1,2026,-23.0,-23.0,,23.0,,,-21.0,-21.0,,21.0,,,-29.0,-29.0,,29.0,,,False
+shandur,2,2019 2023,-21.5,-21.5,10.6,21.5,,,-18.5,-18.5,9.2,18.5,,,-33.0,-33.0,17.0,33.0,,,False

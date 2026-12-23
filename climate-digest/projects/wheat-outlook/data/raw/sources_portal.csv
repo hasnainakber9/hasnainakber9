@@ -1,0 +1,5 @@
+table,url,page,publisher
+"district wheat area, production, yield, 1981-82 to 2024-25","https://na.data.gov.pk/Crops/GetYearly (POST level=14, area=<district id>, crop=4) and https://na.data.gov.pk/Crops/GetMap (POST level=13, crop=4, year=<fiscal year>)",https://na.data.gov.pk/crops/home,Pakistan Bureau of Statistics
+"province and national wheat, 1981-82 to 2024-25","https://na.data.gov.pk/Crops/GetYearly (POST level=12 or 11, crop=4)",https://na.data.gov.pk/crops/home,Pakistan Bureau of Statistics
+provincial wheat area 1947-48 to 2022-23,http://www.amis.pk/Agristatistics/Data/HTML%20Final/Wheat/Area.html,http://www.amis.pk/Agristatistics/Statistics.aspx,"AMIS Punjab, citing Agricultural Statistics of Pakistan"
+provincial wheat production 1947-48 to 2022-23,http://www.amis.pk/Agristatistics/Data/HTML%20Final/Wheat/Production.html,http://www.amis.pk/Agristatistics/Statistics.aspx,"AMIS Punjab, citing Agricultural Statistics of Pakistan"

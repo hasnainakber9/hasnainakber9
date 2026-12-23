@@ -1,0 +1,6 @@
+area,units,rainfed_units,area_mean_2021_2025_000ha,trend_yield_2027_t_ha_weighted,past_anomaly_p10_pct,past_anomaly_p90_pct,past_anomaly_rmse_pct,one_percent_of_trend_production_000t,share_of_trend_production_rainfed,rain_oct_nov_pct_of_normal_chirps3_cropweighted,rain_oct_nov_pct_of_normal_chirps2_cropweighted
+Balochistan,24,2,504.0,2.68,-7.3,8.2,9.0,14.0,0.015,55.0,91.0
+Khyber Pakhtunkhwa,29,17,748.0,2.0,-7.1,7.0,7.7,15.0,0.499,179.0,136.0
+Punjab,35,5,6684.0,3.31,-5.6,6.2,4.5,221.0,0.053,317.0,195.0
+Sindh,15,0,1249.0,3.55,-19.6,13.8,11.9,44.0,0.0,65.0,84.0
+Pakistan (4 provinces),103,24,9185.0,3.2,-4.4,5.8,3.7,294.0,0.066,257.0,169.0
