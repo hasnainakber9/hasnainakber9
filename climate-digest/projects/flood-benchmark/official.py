@@ -17,8 +17,11 @@ def main():
     rows = []
     for e, x in d.groupby("event"):
         s = x[x.gfm_share.notna()]
-        r = dict(event=e, storm=x.storm.iloc[0], country=x.country.iloc[0], areas=len(x), observed=len(s), homes=x.homes.sum(), blind=np.average(x.blind_share.fillna(x.blind_share.mean()), weights=x["all"]) if x.blind_share.notna().any() else np.nan)
-        r["homes in blind areas"] = x[x.blind_share > 0.5].homes.sum() / x[x.blind_share.notna()].homes.sum() if x.blind_share.notna().any() else np.nan
+        k = x[x.blind_share.notna()]
+        r = dict(event=e, storm=x.storm.iloc[0], country=x.country.iloc[0], areas=len(x), observed=len(s), masked=len(k), homes=x.homes.sum())
+        r["blind"] = np.average(k.blind_share, weights=k["pop"]) if len(k) >= 0.7 * len(x) else np.nan  # where the average person lives
+        r["blind ground"] = np.average(k.blind_share, weights=k["all"]) if len(k) >= 0.7 * len(x) else np.nan
+        r["homes in blind areas"] = k[k.blind_share > 0.5].homes.sum() / k.homes.sum() if len(k) >= 0.7 * len(x) and k.homes.sum() else np.nan
         if len(s) >= 30 and len(s) >= 0.7 * len(x):
             r |= {"rho official map": rho(s.gfm_share, s.rate), "rho my rule": rho(s.flood_share, s.rate), "rho both maps": rho(s.gfm_share, s.flood_share), "found official map": found(s, "n_gfm"), "found my rule": found(s, "n_radar"), "found population": found(s, "pop")}
             r["gain official map"] = r["found official map"] - r["found population"]
@@ -35,7 +38,7 @@ def main():
         parts.append(b)
         print("\n", name, len(x), "floods\n", b[["mean", "low", "high"]].round(3).to_string())
     pd.concat(parts).rename_axis("measure").to_csv(OUT / "official.csv")
-    print("\nblind share of the flood zone against agreement:", {c: round(spearmanr(u.blind, u[c], nan_policy="omit").statistic, 2) for c in ("rho official map", "rho my rule")})
+    print("\nwhat the radar cannot see, where people live, against agreement:", {c: round(spearmanr(u.blind, u[c], nan_policy="omit").statistic, 2) for c in ("rho official map", "rho my rule")})
     all_ = d[d.blind_share.notna()]
     print("damaged homes in areas where the mask leaves out more than half:", round(all_[all_.blind_share > 0.5].homes.sum() / all_.homes.sum(), 3), "of", int(all_.homes.sum()))
     if "rho official map, open areas" in u:

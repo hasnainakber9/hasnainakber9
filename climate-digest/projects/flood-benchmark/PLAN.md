@@ -104,3 +104,15 @@ algorithms on every Sentinel-1 image. No GFM number had been compared with damag
   a flood.
 - **Reading rule:** as for the radar list. If GFM also stays below 0.3, the poor result is not caused by my rule.
 - **Second question:** in areas where the mask leaves out less than half of the ground, is the agreement higher?
+
+## Amendment 2 (23 December 2026, 00:50 UTC): a second test in Pakistan, the 2022 floods in Sindh
+
+**Why.** The official map did very well in Punjab in 2025 (0.69, exploratory). One flood is not enough to recommend it for the Indus plain. Sindh in 2022 is the largest flood in
+Pakistan's records of damaged homes, on similar land. No flood number for Sindh had been computed when this was written.
+
+- **Damage:** houses partly and fully damaged by district, from the final report of the provincial disaster authority ("Flood 2022 in Sindh", PDMA Sindh, 2023). Check: the later government survey, by district, as
+  printed in The Nation on 31 October 2024. Karachi is left out (its districts are city wards with almost no damage). About 23 districts, so intervals will be wide.
+- **Outcome:** damaged houses per 1,000 people (WorldPop 2020). Boundaries: district shapes from the tehsil file used for Punjab.
+- **Images:** 1 July to 30 September 2022. Signals and lists as before, without earlier damage. Intervals from resampling districts.
+- **Reading:** same rule. Useful at 0.5 or more with a lower bound above 0.3.
+- **What I expect:** 0.4 to 0.6. The land is open, so the radar can see it. But rain itself destroyed many mud houses, also where no water stood.

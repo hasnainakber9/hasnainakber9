@@ -196,59 +196,61 @@ US4788,USA,AR,Severe Storm,"Severe Storms, Straight-Line Winds, Tornadoes, And F
 US4796,USA,IA,Severe Storm,"Severe Storms, Flooding, Straight-Line Winds, And Tornadoes",2024-06-16,2024-07-23,5667,5646,163,107,38,True,USA79
 US4797,USA,MN,Flood,Severe Storms And Flooding,2024-06-16,2024-07-04,2621,2617,222,157,19,True,USA79
 US4807,USA,SD,Flood,"Severe Storms, Straight-Line Winds, And Flooding",2024-06-16,2024-07-08,981,968,24,24,23,False,USA79
-US4810,USA,VT,Severe Storm,"Severe Storm, Flooding, Landslides, And Mudslides",2024-07-09,2024-07-11,1576,1560,116,80,3,True,USA80
-US4819,USA,IL,Flood,"Severe Storms, Tornadoes, Straight-Line Winds, And Floodng",2024-07-13,2024-07-16,25605,25579,286,222,4,True,USA81
-US4842,USA,SD,Severe Storm,"Severe Storm, Straight-Line Winds, And Flooding",2024-07-13,2024-07-14,3,0,0,0,2,False,USA81
-US4826,USA,VT,Flood,"Severe Storms, Flooding, Landslides, And Mudslides",2024-07-29,2024-07-31,210,207,50,24,3,False,USA82
+US4798,USA,TX,Hurricane,Hurricane Beryl,2024-07-05,2024-07-09,4246,4242,339,264,5,True,Beryl 2024
+US4810,USA,VT,Severe Storm,"Severe Storm, Flooding, Landslides, And Mudslides",2024-07-09,2024-07-11,1576,1560,116,80,3,True,USA81
+US4819,USA,IL,Flood,"Severe Storms, Tornadoes, Straight-Line Winds, And Floodng",2024-07-13,2024-07-16,25605,25579,286,222,4,True,USA82
+US4842,USA,SD,Severe Storm,"Severe Storm, Straight-Line Winds, And Flooding",2024-07-13,2024-07-14,3,0,0,0,2,False,USA82
+US4826,USA,VT,Flood,"Severe Storms, Flooding, Landslides, And Mudslides",2024-07-29,2024-07-31,210,207,50,24,3,False,USA83
 US4806,USA,FL,Tropical Storm,Hurricane Debby,2024-08-01,2024-08-27,3307,3296,221,181,27,True,Debby 2024
 US4821,USA,GA,Tropical Storm,Tropical Storm Debby,2024-08-04,2024-08-20,587,584,44,32,17,True,Debby 2024
-US4847,USA,MT,Severe Storm,Severe Storm And Straight-Line Winds,2024-08-06,2024-08-06,5,0,0,0,1,False,USA82
-US4818,USA,NY,Tropical Storm,Severe Storm And Flooding,2024-08-08,2024-08-10,111,0,0,0,3,False,USA82
+US4847,USA,MT,Severe Storm,Severe Storm And Straight-Line Winds,2024-08-06,2024-08-06,5,0,0,0,1,False,USA83
+US4818,USA,NY,Tropical Storm,Severe Storm And Flooding,2024-08-08,2024-08-10,111,0,0,0,3,False,USA83
 US4815,USA,PA,Tropical Storm,Tropical Storm Debby,2024-08-09,2024-08-10,777,776,62,36,2,True,Debby 2024
-US4820,USA,CT,Severe Storm,"Severe Storm, Flooding, Landslides, And Mudslides",2024-08-18,2024-08-19,1486,1486,127,63,2,True,USA83
-US4840,USA,AZ,Flood,Flooding,2024-08-22,2024-08-23,23,0,0,0,2,False,USA84
+US4820,USA,CT,Severe Storm,"Severe Storm, Flooding, Landslides, And Mudslides",2024-08-18,2024-08-19,1486,1486,127,63,2,True,USA84
+US4840,USA,AZ,Flood,Flooding,2024-08-22,2024-08-23,23,0,0,0,2,False,USA85
 US4817,USA,LA,Hurricane,Hurricane Francine,2024-09-09,2024-09-12,2392,2388,79,68,4,True,Francine 2024
 US4828,USA,FL,Hurricane,Hurricane Helene,2024-09-23,2024-10-07,57363,57277,405,349,15,True,Helene 2024
 US4830,USA,GA,Hurricane,Hurricane Helene,2024-09-24,2024-10-30,2069,2063,298,208,37,True,Helene 2024
 US4827,USA,NC,Tropical Storm,Tropical Storm Helene,2024-09-25,2024-12-18,28418,28368,306,246,85,False,Helene 2024
+US4829,USA,SC,Hurricane,Hurricane Helene,2024-09-25,2024-10-07,3958,3951,275,229,13,True,Helene 2024
 US4831,USA,VA,Tropical Storm,Tropical Storm Helene,2024-09-25,2024-10-03,1415,1413,131,89,9,True,Helene 2024
 US4851,USA,WV,Tropical Storm,Post-Tropical Storm Helene,2024-09-25,2024-09-28,234,222,17,9,4,False,Helene 2024
 US4832,USA,TN,Tropical Storm,Tropical Storm Helene,2024-09-26,2024-09-30,2307,2304,46,40,5,True,Helene 2024
 US4844,USA,FL,Hurricane,Hurricane Milton,2024-10-05,2024-11-02,0,0,0,0,29,False,Milton 2024
-US4843,USA,NM,Flood,Severe Storm And Flooding,2024-10-19,2024-10-20,1586,1586,5,5,2,False,USA88
-US4860,USA,KY,Severe Storm,"Severe Storms, Straight-Line Winds, Flooding, Landslides, And Mudslides",2025-02-14,2025-03-07,6130,6075,217,202,22,True,USA89
-US4861,USA,WV,Severe Storm,"Severe Storm, Straight-Line Winds, Flooding, Landslides, And Mudslides",2025-02-15,2025-02-18,3469,3353,183,150,4,True,USA89
-US4865,USA,AR,Severe Storm,Severe Storms And Tornadoes,2025-03-14,2025-03-15,1,1,78,1,2,False,USA90
-US4867,USA,MO,Severe Storm,"Severe Storms, Straight-Line Winds, Tornadoes, And Wildfires",2025-03-14,2025-03-15,19,19,192,14,2,False,USA90
-US4874,USA,MS,Severe Storm,"Severe Storms, Straight-Line Winds, Tornadoes, And Flooding",2025-03-14,2025-03-15,628,614,45,26,2,True,USA90
-US4871,USA,TX,Flood,Severe Storms And Flooding,2025-03-26,2025-03-28,8537,8346,57,47,3,True,USA91
-US4872,USA,MO,Severe Storm,"Severe Storms, Straight-Line Winds, Tornadoes, And Flooding",2025-03-30,2025-04-08,97,97,171,41,10,False,USA92
-US4864,USA,KY,Severe Storm,"Severe Storms, Straight-Line Winds, Tornadoes, Flooding, Landslides, And Mudslides",2025-04-02,2025-05-16,3055,3034,240,172,45,True,USA92
-US4873,USA,AR,Flood,"Severe Storms, Tornadoes, And Flooding",2025-04-02,2025-04-22,1166,1160,152,80,21,True,USA92
-US4878,USA,TN,Severe Storm,"Severe Storms, Straight-Line Winds, Tornadoes, And Flooding",2025-04-02,2025-04-24,392,352,87,34,23,True,USA92
-US4875,USA,KY,Severe Storm,"Severe Storms, Straight-Line Winds, And Tornadoes",2025-05-16,2025-05-17,4,4,23,3,2,False,USA93
-US4877,USA,MO,Severe Storm,"Severe Storms, Straight-Line Winds, Tornadoes, And Flooding",2025-05-16,2025-05-16,944,944,74,43,1,True,USA93
-US4890,USA,SD,Flood,Severe Storm And Flooding,2025-06-12,2025-06-16,295,0,0,0,5,False,USA94
-US4884,USA,WV,Flood,"Severe Storms, Straight-Line Winds, Flooding, Landslides, And Mudslides",2025-06-14,2025-06-15,813,811,18,13,2,False,USA94
-US4894,USA,MN,Straight-Line Winds,Severe Storms And Straight-Line Winds,2025-06-21,2025-06-21,1,0,0,0,1,False,USA95
-US4886,USA,NM,Flood,"Severe Storms, Flooding, And Landslides",2025-06-23,2025-08-05,551,551,41,17,44,False,USA95
-US4879,USA,TX,Flood,"Severe Storms, Straight-Line Winds, And Flooding",2025-07-02,2025-07-18,2925,2885,113,71,17,True,USA96
-US4892,USA,WI,Flood,"Severe Storms, Straight-Line Winds, Flooding, And Mudslides",2025-08-09,2025-08-12,30132,30123,73,67,4,True,USA97
-US4911,USA,AZ,Severe Storm,Severe Storms And Flooding,2025-10-10,2025-10-13,38,0,0,0,4,False,USA98
-US4906,USA,WA,Flood,"Severe Storms, Straight-Line Winds, Flooding, Landslides, And Mudslides",2025-12-05,2025-12-19,1455,1446,275,129,15,True,USA99
-US4915,USA,MT,Straight-Line Winds,Severe Winter Storm And Straight-Line Winds,2025-12-17,2025-12-19,0,0,0,0,3,False,USA100
-US4909,USA,HI,Flood,"Severe Storms, Flooding, Landslides, And Mudslides",2026-03-10,2026-03-24,1230,1230,77,55,15,True,USA101
-US4925,USA,MI,Flood,"Severe Storms, Tornadoes, And Flooding",2026-04-10,2026-04-21,6026,5994,248,146,12,True,USA102
-US4923,USA,WI,Flood,"Severe Storms, Tornadoes, And Flooding",2026-04-13,2026-04-23,12827,12823,257,141,11,True,USA102
-US4922,USA,MS,Severe Storm,"Severe Storms, Straight-Line Winds, Tornadoes, And Flooding",2026-05-06,2026-05-07,99,99,18,15,2,False,USA103
-US4941,USA,SD,Severe Storm,"Severe Storms, Straight-Line Winds, And Flooding",2026-06-02,2026-06-04,83,0,0,0,3,False,USA104
+US4843,USA,NM,Flood,Severe Storm And Flooding,2024-10-19,2024-10-20,1586,1586,5,5,2,False,USA89
+US4860,USA,KY,Severe Storm,"Severe Storms, Straight-Line Winds, Flooding, Landslides, And Mudslides",2025-02-14,2025-03-07,6130,6075,217,202,22,True,USA90
+US4861,USA,WV,Severe Storm,"Severe Storm, Straight-Line Winds, Flooding, Landslides, And Mudslides",2025-02-15,2025-02-18,3469,3353,183,150,4,True,USA90
+US4865,USA,AR,Severe Storm,Severe Storms And Tornadoes,2025-03-14,2025-03-15,1,1,78,1,2,False,USA91
+US4867,USA,MO,Severe Storm,"Severe Storms, Straight-Line Winds, Tornadoes, And Wildfires",2025-03-14,2025-03-15,19,19,192,14,2,False,USA91
+US4874,USA,MS,Severe Storm,"Severe Storms, Straight-Line Winds, Tornadoes, And Flooding",2025-03-14,2025-03-15,628,614,45,26,2,True,USA91
+US4871,USA,TX,Flood,Severe Storms And Flooding,2025-03-26,2025-03-28,8537,8346,57,47,3,True,USA92
+US4872,USA,MO,Severe Storm,"Severe Storms, Straight-Line Winds, Tornadoes, And Flooding",2025-03-30,2025-04-08,97,97,171,41,10,False,USA93
+US4864,USA,KY,Severe Storm,"Severe Storms, Straight-Line Winds, Tornadoes, Flooding, Landslides, And Mudslides",2025-04-02,2025-05-16,3055,3034,240,172,45,True,USA93
+US4873,USA,AR,Flood,"Severe Storms, Tornadoes, And Flooding",2025-04-02,2025-04-22,1166,1160,152,80,21,True,USA93
+US4878,USA,TN,Severe Storm,"Severe Storms, Straight-Line Winds, Tornadoes, And Flooding",2025-04-02,2025-04-24,392,352,87,34,23,True,USA93
+US4875,USA,KY,Severe Storm,"Severe Storms, Straight-Line Winds, And Tornadoes",2025-05-16,2025-05-17,4,4,23,3,2,False,USA94
+US4877,USA,MO,Severe Storm,"Severe Storms, Straight-Line Winds, Tornadoes, And Flooding",2025-05-16,2025-05-16,944,944,74,43,1,True,USA94
+US4890,USA,SD,Flood,Severe Storm And Flooding,2025-06-12,2025-06-16,295,0,0,0,5,False,USA95
+US4884,USA,WV,Flood,"Severe Storms, Straight-Line Winds, Flooding, Landslides, And Mudslides",2025-06-14,2025-06-15,813,811,18,13,2,False,USA95
+US4894,USA,MN,Straight-Line Winds,Severe Storms And Straight-Line Winds,2025-06-21,2025-06-21,1,0,0,0,1,False,USA96
+US4886,USA,NM,Flood,"Severe Storms, Flooding, And Landslides",2025-06-23,2025-08-05,551,551,41,17,44,False,USA96
+US4879,USA,TX,Flood,"Severe Storms, Straight-Line Winds, And Flooding",2025-07-02,2025-07-18,2925,2885,113,71,17,True,USA97
+US4892,USA,WI,Flood,"Severe Storms, Straight-Line Winds, Flooding, And Mudslides",2025-08-09,2025-08-12,30132,30123,73,67,4,True,USA98
+US4911,USA,AZ,Severe Storm,Severe Storms And Flooding,2025-10-10,2025-10-13,38,0,0,0,4,False,USA99
+US4906,USA,WA,Flood,"Severe Storms, Straight-Line Winds, Flooding, Landslides, And Mudslides",2025-12-05,2025-12-19,1455,1446,275,129,15,True,USA100
+US4915,USA,MT,Straight-Line Winds,Severe Winter Storm And Straight-Line Winds,2025-12-17,2025-12-19,0,0,0,0,3,False,USA101
+US4909,USA,HI,Flood,"Severe Storms, Flooding, Landslides, And Mudslides",2026-03-10,2026-03-24,1230,1230,77,55,15,True,USA102
+US4925,USA,MI,Flood,"Severe Storms, Tornadoes, And Flooding",2026-04-10,2026-04-21,6026,5994,248,146,12,True,USA103
+US4923,USA,WI,Flood,"Severe Storms, Tornadoes, And Flooding",2026-04-13,2026-04-23,12827,12823,257,141,11,True,USA103
+US4922,USA,MS,Severe Storm,"Severe Storms, Straight-Line Winds, Tornadoes, And Flooding",2026-05-06,2026-05-07,99,99,18,15,2,False,USA104
+US4941,USA,SD,Severe Storm,"Severe Storms, Straight-Line Winds, And Flooding",2026-06-02,2026-06-04,83,0,0,0,3,False,USA105
 US4927,USA,LA,Tropical Storm,Tropical Storm Arthur,2026-06-17,2026-06-24,2148,2133,75,55,8,True,Arthur 2026
 US4930,USA,MS,Tropical Storm,Tropical Storm Arthur,2026-06-18,2026-06-20,1085,1080,22,20,3,False,Arthur 2026
-US4935,USA,TX,Flood,"Severe Storms, Straight-Line Winds, Tornadoes, And Flooding",2026-07-12,2026-08-04,1464,1464,145,50,24,True,USA106
-US4954,USA,NM,Flood,Severe Storms And Flooding,2026-07-16,2026-07-21,57,0,0,0,6,False,USA107
-US4932,USA,WV,Flood,"Severe Storm, Straight-Line Winds, Tornadoes, Flooding, Landslides, And Mudslides",2026-07-21,2026-07-22,1313,1300,27,18,2,False,USA108
-US4949,USA,WI,Tornado,Severe Storms And Tornadoes,2026-07-27,2026-07-27,1,1,45,1,1,False,USA109
-US4945,USA,OH,Flood,"Severe Storms, Straight-Line Winds, Tornadoes, Flooding, And Landslides",2026-08-10,2026-08-23,1533,1516,159,94,14,True,USA110
-US4933,USA,IN,Flood,"Severe Storms, Straight-Line Winds, Tornadoes, And Flooding",2026-08-11,2026-08-24,16796,16791,240,183,14,True,USA110
-US4960,USA,SD,Severe Storm,Severe Storm And Straight-Line Winds,2026-08-11,2026-08-12,0,0,0,0,2,False,USA110
-US4953,USA,WV,Severe Storm,Severe Storms And Flooding,2026-08-14,2026-08-18,388,359,98,47,5,True,USA110
+US4935,USA,TX,Flood,"Severe Storms, Straight-Line Winds, Tornadoes, And Flooding",2026-07-12,2026-08-04,1464,1464,145,50,24,True,USA107
+US4954,USA,NM,Flood,Severe Storms And Flooding,2026-07-16,2026-07-21,57,0,0,0,6,False,USA108
+US4932,USA,WV,Flood,"Severe Storm, Straight-Line Winds, Tornadoes, Flooding, Landslides, And Mudslides",2026-07-21,2026-07-22,1313,1300,27,18,2,False,USA109
+US4949,USA,WI,Tornado,Severe Storms And Tornadoes,2026-07-27,2026-07-27,1,1,45,1,1,False,USA110
+US4945,USA,OH,Flood,"Severe Storms, Straight-Line Winds, Tornadoes, Flooding, And Landslides",2026-08-10,2026-08-23,1533,1516,159,94,14,True,USA111
+US4933,USA,IN,Flood,"Severe Storms, Straight-Line Winds, Tornadoes, And Flooding",2026-08-11,2026-08-24,16796,16791,240,183,14,True,USA111
+US4960,USA,SD,Severe Storm,Severe Storm And Straight-Line Winds,2026-08-11,2026-08-12,0,0,0,0,2,False,USA111
+US4953,USA,WV,Severe Storm,Severe Storms And Flooding,2026-08-14,2026-08-18,388,359,98,47,5,True,USA111

@@ -54,7 +54,7 @@ def main():
     i = pd.read_csv("data/iom_areas.csv", dtype={"area": str})
     o = prepare(i.merge(pd.read_csv("data/iom_sig.csv", dtype={"area": str}), on=["event", "area"])).merge(g, on=["event", "area"], how="left")
     o = o[o.seen]
-    print(o.groupby("event").apply(lambda x: pd.Series(dict(areas=len(x), radar=rho(x.flood_share, x.rate), official=rho(x.gfm_share, x.rate), blind=np.average(x.blind_share.fillna(1), weights=x["all"]), new_water=x.flood.sum() / x.land.sum(), found_official=found(x.assign(n=x.gfm_share.fillna(0) * x["pop"]), "n"), found_radar=found(x, "n_radar"), found_people=found(x, "pop")))).round(3).to_string())
+    print(o.groupby("event").apply(lambda x: pd.Series(dict(areas=len(x), radar=rho(x.flood_share, x.rate), official=rho(x.gfm_share, x.rate), blind=np.average(x.blind_share[x.blind_share.notna()], weights=x["pop"][x.blind_share.notna()]), masked=x.blind_share.notna().mean(), new_water=x.flood.sum() / x.land.sum(), found_official=found(x.assign(n=x.gfm_share.fillna(0) * x["pop"]), "n"), found_radar=found(x, "n_radar"), found_people=found(x, "pop")))).round(3).to_string())
 
 
 if __name__ == "__main__":

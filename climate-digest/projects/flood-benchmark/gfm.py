@@ -85,12 +85,16 @@ def one(ev, geo):
                 wet |= a == 1
                 dry |= a == 0
                 used += 1
-            tracks = {i["when"][11:15]: i for i in mine if i["mask"]}.values()  # the mask hardly changes: one image per time of day is enough
+            # the mask hardly changes, so masks are read only until every observed pixel has one
             free, any_ = np.zeros(ids.shape, bool), np.zeros(ids.shape, bool)
-            for a in ex.map(lambda i: read(i["mask"]), tracks):
-                if a is not None:
-                    free |= a == 0
-                    any_ |= a != 255
+            need = (wet | dry) & (ids > 0)
+            left = sorted((i for i in mine if i["mask"]), key=lambda i: i["when"])
+            while left and (need & ~any_).sum() > 0.005 * max(need.sum(), 1):
+                now, left = left[:12], left[12:]
+                for a in ex.map(lambda i: read(i["mask"]), now):
+                    if a is not None:
+                        free |= a == 0
+                        any_ |= a != 255
         c = lambda m: np.bincount(ids[m], minlength=n + 1)  # noqa: E731
         flood, seen, blind, looked = flood + c(wet), seen + c(wet | dry), blind + c(any_ & ~free), looked + c(any_)
     with np.errstate(divide="ignore", invalid="ignore"):
@@ -102,9 +106,9 @@ def one(ev, geo):
 if __name__ == "__main__":
     events, areas = pd.read_csv("data/events.csv"), pd.read_csv("data/areas.csv", dtype={"area": str})
     geo = {c: gpd.read_parquet(f).rename(columns={"area": "area_id"}) for c, f in (("USA", sys.argv[1]), ("BRA", sys.argv[2]))}
-    part = int(sys.argv[3]) if len(sys.argv) > 3 else None  # 0 or 1: half of the floods, to run two at once
+    part = int(sys.argv[3]) if len(sys.argv) > 3 else None  # 0, 1 or 2: a third of the floods, to run three at once
     for i, ev in enumerate(events[events.keep].sort_values("areas").itertuples()):
-        if part is not None and i % 2 != part:
+        if part is not None and i % 3 != part:
             continue
         try:
             one(ev, geo[ev.country])

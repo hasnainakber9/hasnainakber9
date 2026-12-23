@@ -1,0 +1,9 @@
+#!/bin/sh
+# Rebuild every result, the page and the paper from data/ (no satellite access needed).
+# sh run_all.sh ZCTA.parquet MUNICIPALITIES.parquet SDN_ADMIN2.geojson
+set -e
+for s in analyse trust official model checks; do echo "== $s"; python3 -W ignore $s.py; done
+python3 -W ignore page/build_data.py "$1" "$2" "$3"
+python3 page/build.py
+python3 -W ignore paper/figures.py "$1" "$2"
+python3 paper/build_paper.py

@@ -1,0 +1,760 @@
+[
+ {
+  "doi": "10.1038/s41586-021-03695-w",
+  "authors": [
+   [
+    "Tellman",
+    "B."
+   ],
+   [
+    "Sullivan",
+    "J. A."
+   ],
+   [
+    "Kuhn",
+    "C."
+   ],
+   [
+    "Kettner",
+    "A. J."
+   ],
+   [
+    "Doyle",
+    "C. S."
+   ],
+   [
+    "Brakenridge",
+    "G. R."
+   ],
+   [
+    "Erickson",
+    "T. A."
+   ],
+   [
+    "Slayback",
+    "D. A."
+   ]
+  ],
+  "year": 2021,
+  "title": "Satellite imaging reveals increased proportion of population exposed to floods",
+  "journal": "Nature",
+  "vol": "596",
+  "issue": "7870",
+  "page": "80-86"
+ },
+ {
+  "doi": "10.1109/IGARSS47720.2021.9554214",
+  "authors": [
+   [
+    "Salamon",
+    "Peter"
+   ],
+   [
+    "Mctlormick",
+    "Niall"
+   ],
+   [
+    "Reimer",
+    "Christopher"
+   ],
+   [
+    "Clarke",
+    "Tom"
+   ],
+   [
+    "Bauer-Marschallinger",
+    "Bernhard"
+   ],
+   [
+    "Wagner",
+    "Wolfgang"
+   ],
+   [
+    "Martinis",
+    "Sandro"
+   ],
+   [
+    "Chow",
+    "Candace"
+   ],
+   [
+    "Bohnke",
+    "Christian"
+   ],
+   [
+    "Matgen",
+    "Patrick"
+   ],
+   [
+    "Chini",
+    "Marco"
+   ],
+   [
+    "Hostache",
+    "Renaud"
+   ],
+   [
+    "Molini",
+    "Luca"
+   ],
+   [
+    "Fiori",
+    "Elisabetta"
+   ],
+   [
+    "Walli",
+    "Andreas"
+   ]
+  ],
+  "year": 2021,
+  "title": "The New, Systematic Global Flood Monitoring Product of the Copernicus Emergency Management Service",
+  "journal": "2021 IEEE International Geoscience and Remote Sensing Symposium IGARSS",
+  "vol": null,
+  "issue": null,
+  "page": "1053-1056"
+ },
+ {
+  "doi": "10.1109/JSTARS.2023.3292350",
+  "authors": [
+   [
+    "Krullikowski",
+    "Christian"
+   ],
+   [
+    "Chow",
+    "Candace"
+   ],
+   [
+    "Wieland",
+    "Marc"
+   ],
+   [
+    "Martinis",
+    "Sandro"
+   ],
+   [
+    "Bauer-Marschallinger",
+    "Bernhard"
+   ],
+   [
+    "Roth",
+    "Florian"
+   ],
+   [
+    "Matgen",
+    "Patrick"
+   ],
+   [
+    "Chini",
+    "Marco"
+   ],
+   [
+    "Hostache",
+    "Renaud"
+   ],
+   [
+    "Li",
+    "Yu"
+   ],
+   [
+    "Salamon",
+    "Peter"
+   ]
+  ],
+  "year": 2023,
+  "title": "Estimating Ensemble Likelihoods for the Sentinel-1-Based Global Flood Monitoring Product of the Copernicus Emergency Management Service",
+  "journal": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+  "vol": "16",
+  "issue": null,
+  "page": "6917-6930"
+ },
+ {
+  "doi": "10.1175/BAMS-D-21-0082.1",
+  "authors": [
+   [
+    "Yang",
+    "Qing"
+   ],
+   [
+    "Shen",
+    "Xinyi"
+   ],
+   [
+    "Yang",
+    "Feifei"
+   ],
+   [
+    "Anagnostou",
+    "Emmanouil N."
+   ],
+   [
+    "He",
+    "Kang"
+   ],
+   [
+    "Mo",
+    "Chongxun"
+   ],
+   [
+    "Seyyedi",
+    "Hojjat"
+   ],
+   [
+    "Kettner",
+    "Albert J."
+   ],
+   [
+    "Zhang",
+    "Qingyuan"
+   ]
+  ],
+  "year": 2022,
+  "title": "Predicting Flood Property Insurance Claims over CONUS, Fusing Big Earth Observation Data",
+  "journal": "Bulletin of the American Meteorological Society",
+  "vol": "103",
+  "issue": "3",
+  "page": "E791-E809"
+ },
+ {
+  "doi": "10.1109/JSTARS.2023.3244098",
+  "authors": [
+   [
+    "Thomas",
+    "Mitchell"
+   ],
+   [
+    "Tellman",
+    "Elizabeth"
+   ],
+   [
+    "Osgood",
+    "Daniel E."
+   ],
+   [
+    "DeVries",
+    "Ben"
+   ],
+   [
+    "Islam",
+    "Akm Saiful"
+   ],
+   [
+    "Steckler",
+    "Michael S."
+   ],
+   [
+    "Goodman",
+    "Maxwell"
+   ],
+   [
+    "Billah",
+    "Maruf"
+   ]
+  ],
+  "year": 2023,
+  "title": "A Framework to Assess Remote Sensing Algorithms for Satellite-Based Flood Index Insurance",
+  "journal": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+  "vol": "16",
+  "issue": null,
+  "page": "2589-2604"
+ },
+ {
+  "doi": "10.1126/science.aad8728",
+  "authors": [
+   [
+    "Voigt",
+    "Stefan"
+   ],
+   [
+    "Giulio-Tonolo",
+    "Fabio"
+   ],
+   [
+    "Lyons",
+    "Josh"
+   ],
+   [
+    "Kučera",
+    "Jan"
+   ],
+   [
+    "Jones",
+    "Brenda"
+   ],
+   [
+    "Schneiderhan",
+    "Tobias"
+   ],
+   [
+    "Platzeck",
+    "Gabriel"
+   ],
+   [
+    "Kaku",
+    "Kazuya"
+   ],
+   [
+    "Hazarika",
+    "Manzul Kumar"
+   ],
+   [
+    "Czaran",
+    "Lorant"
+   ],
+   [
+    "Li",
+    "Suju"
+   ],
+   [
+    "Pedersen",
+    "Wendi"
+   ],
+   [
+    "James",
+    "Godstime Kadiri"
+   ],
+   [
+    "Proy",
+    "Catherine"
+   ],
+   [
+    "Muthike",
+    "Denis Macharia"
+   ],
+   [
+    "Bequignon",
+    "Jerome"
+   ],
+   [
+    "Guha-Sapir",
+    "Debarati"
+   ]
+  ],
+  "year": 2016,
+  "title": "Global trends in satellite-based emergency mapping",
+  "journal": "Science",
+  "vol": "353",
+  "issue": "6296",
+  "page": "247-252"
+ },
+ {
+  "doi": "10.1038/s41597-023-02376-9",
+  "authors": [
+   [
+    "Mester",
+    "Benedikt"
+   ],
+   [
+    "Frieler",
+    "Katja"
+   ],
+   [
+    "Schewe",
+    "Jacob"
+   ]
+  ],
+  "year": 2023,
+  "title": "Human displacements, fatalities, and economic damages linked to remotely observed floods",
+  "journal": "Scientific Data",
+  "vol": "10",
+  "issue": "1",
+  "page": "482"
+ },
+ {
+  "doi": "10.1038/s41467-020-15264-2",
+  "authors": [
+   [
+    "Wing",
+    "Oliver E. J."
+   ],
+   [
+    "Pinter",
+    "Nicholas"
+   ],
+   [
+    "Bates",
+    "Paul D."
+   ],
+   [
+    "Kousky",
+    "Carolyn"
+   ]
+  ],
+  "year": 2020,
+  "title": "New insights into US flood vulnerability revealed from flood insurance big data",
+  "journal": "Nature Communications",
+  "vol": "11",
+  "issue": "1",
+  "page": "1444"
+ },
+ {
+  "doi": "10.1038/sdata.2017.4",
+  "authors": [
+   [
+    "Tatem",
+    "Andrew J."
+   ]
+  ],
+  "year": 2017,
+  "title": "WorldPop, open data for spatial demography",
+  "journal": "Scientific Data",
+  "vol": "4",
+  "issue": "1",
+  "page": "170004"
+ },
+ {
+  "doi": "10.1016/j.advwatres.2016.05.002",
+  "authors": [
+   [
+    "Dottori",
+    "Francesco"
+   ],
+   [
+    "Salamon",
+    "Peter"
+   ],
+   [
+    "Bianchi",
+    "Alessandra"
+   ],
+   [
+    "Alfieri",
+    "Lorenzo"
+   ],
+   [
+    "Hirpa",
+    "Feyera Aga"
+   ],
+   [
+    "Feyen",
+    "Luc"
+   ]
+  ],
+  "year": 2016,
+  "title": "Development and evaluation of a framework for global flood hazard mapping",
+  "journal": "Advances in Water Resources",
+  "vol": "94",
+  "issue": null,
+  "page": "87-102"
+ },
+ {
+  "doi": "10.5194/nhess-10-1697-2010",
+  "authors": [
+   [
+    "Merz",
+    "B."
+   ],
+   [
+    "Kreibich",
+    "H."
+   ],
+   [
+    "Schwarze",
+    "R."
+   ],
+   [
+    "Thieken",
+    "A."
+   ]
+  ],
+  "year": 2010,
+  "title": "Review article &quot;Assessment of economic flood damage&quot;",
+  "journal": "Natural Hazards and Earth System Sciences",
+  "vol": "10",
+  "issue": "8",
+  "page": "1697-1724"
+ },
+ {
+  "doi": "10.1016/j.ijdrr.2020.102010",
+  "authors": [
+   [
+    "Drakes",
+    "Oronde"
+   ],
+   [
+    "Tate",
+    "Eric"
+   ],
+   [
+    "Rainey",
+    "Jayton"
+   ],
+   [
+    "Brody",
+    "Samuel"
+   ]
+  ],
+  "year": 2021,
+  "title": "Social vulnerability and short-term disaster assistance in the United States",
+  "journal": "International Journal of Disaster Risk Reduction",
+  "vol": "53",
+  "issue": null,
+  "page": "102010"
+ },
+ {
+  "doi": "10.1016/j.rse.2021.112668",
+  "authors": [
+   [
+    "Zhao",
+    "Jie"
+   ],
+   [
+    "Pelich",
+    "Ramona"
+   ],
+   [
+    "Hostache",
+    "Renaud"
+   ],
+   [
+    "Matgen",
+    "Patrick"
+   ],
+   [
+    "Cao",
+    "Senmao"
+   ],
+   [
+    "Wagner",
+    "Wolfgang"
+   ],
+   [
+    "Chini",
+    "Marco"
+   ]
+  ],
+  "year": 2021,
+  "title": "Deriving exclusion maps from C-band SAR time-series in support of floodwater mapping",
+  "journal": "Remote Sensing of Environment",
+  "vol": "265",
+  "issue": null,
+  "page": "112668"
+ },
+ {
+  "doi": "10.1016/j.rse.2020.111664",
+  "authors": [
+   [
+    "DeVries",
+    "Ben"
+   ],
+   [
+    "Huang",
+    "Chengquan"
+   ],
+   [
+    "Armston",
+    "John"
+   ],
+   [
+    "Huang",
+    "Wenli"
+   ],
+   [
+    "Jones",
+    "John W."
+   ],
+   [
+    "Lang",
+    "Megan W."
+   ]
+  ],
+  "year": 2020,
+  "title": "Rapid and robust monitoring of flood events using Sentinel-1 and Landsat data on the Google Earth Engine",
+  "journal": "Remote Sensing of Environment",
+  "vol": "240",
+  "issue": null,
+  "page": "111664"
+ },
+ {
+  "doi": "10.1016/j.rse.2011.05.028",
+  "authors": [
+   [
+    "Torres",
+    "Ramon"
+   ],
+   [
+    "Snoeij",
+    "Paul"
+   ],
+   [
+    "Geudtner",
+    "Dirk"
+   ],
+   [
+    "Bibby",
+    "David"
+   ],
+   [
+    "Davidson",
+    "Malcolm"
+   ],
+   [
+    "Attema",
+    "Evert"
+   ],
+   [
+    "Potin",
+    "Pierre"
+   ],
+   [
+    "Rommen",
+    "BjÖrn"
+   ],
+   [
+    "Floury",
+    "Nicolas"
+   ],
+   [
+    "Brown",
+    "Mike"
+   ],
+   [
+    "Traver",
+    "Ignacio Navas"
+   ],
+   [
+    "Deghaye",
+    "Patrick"
+   ],
+   [
+    "Duesmann",
+    "Berthyl"
+   ],
+   [
+    "Rosich",
+    "Betlem"
+   ],
+   [
+    "Miranda",
+    "Nuno"
+   ],
+   [
+    "Bruno",
+    "Claudio"
+   ],
+   [
+    "L'Abbate",
+    "Michelangelo"
+   ],
+   [
+    "Croci",
+    "Renato"
+   ],
+   [
+    "Pietropaolo",
+    "Andrea"
+   ],
+   [
+    "Huchler",
+    "Markus"
+   ],
+   [
+    "Rostan",
+    "Friedhelm"
+   ]
+  ],
+  "year": 2012,
+  "title": "GMES Sentinel-1 mission",
+  "journal": "Remote Sensing of Environment",
+  "vol": "120",
+  "issue": null,
+  "page": "9-24"
+ },
+ {
+  "doi": "10.1080/01431161.2016.1192304",
+  "authors": [
+   [
+    "Twele",
+    "André"
+   ],
+   [
+    "Cao",
+    "Wenxi"
+   ],
+   [
+    "Plank",
+    "Simon"
+   ],
+   [
+    "Martinis",
+    "Sandro"
+   ]
+  ],
+  "year": 2016,
+  "title": "Sentinel-1-based flood mapping: a fully automated processing chain",
+  "journal": "International Journal of Remote Sensing",
+  "vol": "37",
+  "issue": "13",
+  "page": "2990-3004"
+ },
+ {
+  "doi": "10.5194/nhess-26-6257-2026",
+  "authors": [
+   [
+    "Scarpellini",
+    "Lorenzo"
+   ],
+   [
+    "Ficchì",
+    "Andrea"
+   ],
+   [
+    "D'Angelo",
+    "Claudia"
+   ],
+   [
+    "Betterle",
+    "Andrea"
+   ],
+   [
+    "Salamon",
+    "Peter"
+   ],
+   [
+    "Castelletti",
+    "Andrea"
+   ]
+  ],
+  "year": 2026,
+  "title": "Mapping uncertainty in flood impacts: a multi-source assessment and catalogue of simulated, remotely sensed and reported floods in Europe",
+  "journal": "Natural Hazards and Earth System Sciences",
+  "vol": "26",
+  "issue": "12",
+  "page": "6257-6298"
+ },
+ {
+  "doi": "10.1029/2025EF006026",
+  "authors": [
+   [
+    "Garcia",
+    "Helena M."
+   ],
+   [
+    "Sebastian",
+    "Antonia"
+   ],
+   [
+    "Fitzmaurice",
+    "Kieran P."
+   ],
+   [
+    "Hino",
+    "Miyuki"
+   ],
+   [
+    "Collins",
+    "Elyssa L."
+   ],
+   [
+    "Characklis",
+    "Gregory W."
+   ]
+  ],
+  "year": 2025,
+  "title": "Reconstructing Repetitive Flood Exposure Across 78 Events From 1996 to 2020 in North Carolina, USA",
+  "journal": "Earth's Future",
+  "vol": "13",
+  "issue": "7",
+  "page": "e2025EF006026"
+ }
+]
