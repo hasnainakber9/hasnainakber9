@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rabi 2027 wheat outlook for Pakistan by district</title>
+<style>
+:root{color-scheme:light dark;--bg:#fafafa;--surface:#ffffff;--text:#191919;--mut:#666666;--line:#dddddd;--irr:#257de0;--rf:#f47230;--nodata:#eeeeee;
+--d1:#d9534f;--d2:#f2b8b5;--d3:#e6e6e6;--d4:#9dc8f7;--d5:#257de0;--s1:#cce3fd;--s2:#9dc8f7;--s3:#519ced;--s4:#1b64be;--s5:#0e3d7e;--warnbg:#fff4e0;--warnline:#c77700}
+@media (prefers-color-scheme:dark){:root{--bg:#121212;--surface:#191919;--text:#efefef;--mut:#9c9c9c;--line:#3a3a3a;--irr:#338ced;--rf:#e76624;--nodata:#2a2a2a;
+--d1:#eb6263;--d2:#7a3a3a;--d3:#444444;--d4:#2f5f96;--d5:#6aabf1;--s1:#1c3552;--s2:#1b64be;--s3:#338ced;--s4:#84b9f3;--s5:#cce3fd;--warnbg:#3a2c10;--warnline:#f2a600}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.7rem;line-height:1.25;margin:0 0 6px}h2{font-size:1.2rem;margin:36px 0 8px}
+p{margin:8px 0}.mut{color:var(--mut)}.small{font-size:.88rem}
+.status{border:1px solid var(--warnline);border-left-width:6px;background:var(--warnbg);border-radius:6px;padding:14px 16px;margin:16px 0}
+.status b{font-size:1.15rem}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:12px;margin:14px 0}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px 14px}
+.tile .big{font-size:1.5rem;font-weight:650;font-variant-numeric:tabular-nums}.tile .lab{font-size:.85rem;color:var(--mut)}
+.mapwrap{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(220px,1fr);gap:16px;align-items:start}
+@media (max-width:760px){.mapwrap{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px}
+svg{width:100%;height:auto;display:block}
+path.u{stroke:var(--surface);stroke-width:.7;cursor:pointer}path.u:hover,path.u.sel{stroke:var(--text);stroke-width:1.8}
+.btns{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+button,select,input{font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:6px 10px}
+button[aria-pressed=true]{border-color:var(--text);font-weight:650}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.85rem;margin-top:8px}.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:14px;height:14px;border-radius:3px;border:1px solid var(--line);display:inline-block}
+#tip{position:fixed;pointer-events:none;background:var(--surface);border:1px solid var(--text);border-radius:6px;padding:6px 9px;font-size:.85rem;display:none;max-width:260px;z-index:5}
+table{border-collapse:collapse;width:100%;font-size:.9rem}th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{position:sticky;top:0;background:var(--surface);cursor:pointer}#tab{min-width:820px}#tab td{white-space:nowrap}#tab td:first-child{white-space:normal;min-width:150px}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.scroll{max-height:520px;overflow:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+tr.sel td{background:var(--warnbg)}
+dl{margin:0}dt{font-size:.82rem;color:var(--mut);margin-top:8px}dd{margin:0;font-variant-numeric:tabular-nums}
+ul{padding-left:20px;margin:8px 0}li{margin:4px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Rabi 2027 wheat outlook for Pakistan by district</h1>
+<p class="mut">As of 23 December 2026. Rabi wheat is sown in October to December and harvested in April to May 2027.</p>
+
+<div class="status" role="status">
+<b>&#9888; No reliable signal yet.</b>
+<p>A very strong El Niño is under way. We tested whether El Niño, autumn rain, winter rain, February greenness and February heat could have forecast
+district wheat yields in past years. They could not, by a rule we fixed before looking. So this page gives no forecast number. It shows what is
+known today and how wide the honest range is.</p>
+</div>
+
+<div class="tiles">
+<div class="tile"><div class="big">__ONI__ °C</div><div class="lab">El Niño index (ONI), September to November 2026. The highest since __SINCE__. The index is the sea temperature gap in the central Pacific.</div></div>
+<div class="tile"><div class="big">__RF_MM__ mm</div><div class="lab">October to November rain on rain-fed Punjab cropland (normal: __RF_NORM__ mm). A second rain product says __RF_MM2__ mm against __RF_NORM2__ mm.</div></div>
+<div class="tile"><div class="big">__RF_LO__% to __RF_HI__%</div><div class="lab">Where a rain-fed Punjab district ended in 80% of past years, against its own trend.</div></div>
+<div class="tile"><div class="big">__IR_LO__% to __IR_HI__%</div><div class="lab">The same for a typical irrigated Punjab district. Irrigated districts grow about __IRR_SHARE__% of the wheat.</div></div>
+</div>
+
+<h2>Map and district table</h2>
+<p class="small mut">Pick a view. Point at a district for its numbers, or click it to mark its row in the table. Grey means no usable wheat series.</p>
+<div class="mapwrap">
+<div class="card">
+<div class="btns" role="group" aria-label="Map view">
+<button id="b-rain" aria-pressed="true">Rain so far</button><button id="b-swing" aria-pressed="false">Usual yield swing</button><button id="b-type" aria-pressed="false">Rain-fed or irrigated</button>
+</div>
+<svg id="map" viewBox="0 0 __W__ __H__" role="img" aria-label="Map of Pakistan's districts. The same numbers are in the table below."></svg>
+<div class="legend" id="legend"></div>
+</div>
+<div class="card" id="detail"><p class="mut small">Click a district.</p></div>
+</div>
+
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 8px">
+<label>Province <select id="prov"><option value="">All</option><option>Punjab</option><option>Sindh</option><option>Khyber Pakhtunkhwa</option><option>Balochistan</option></select></label>
+<label>Type <select id="typ"><option value="">All</option><option value="1">Rain-fed</option><option value="0">Irrigated</option></select></label>
+<label>Find <input id="q" type="search" placeholder="district name"></label>
+</div>
+<div class="scroll"><table id="tab"><thead><tr>
+<th data-k="n">District</th><th data-k="p">Province</th><th data-k="rf">Type</th><th class="num" data-k="ar">Wheat area, thousand ha</th>
+<th class="num" data-k="ty">Trend yield 2027, t/ha</th><th class="num" data-k="lo">Past 80% range, % of trend</th><th class="num" data-k="r3">Oct–Nov rain, % of normal</th><th data-k="st">Outlook for 2027</th>
+</tr></thead><tbody></tbody></table></div>
+<p class="small mut">__N_UNITS__ districts with constant borders. "Trend yield" continues each district's own straight line from 2001 to __LAST__, the last
+harvest with published district yields. It is the baseline, not a forecast. "Past 80% range" is where the district's yield ended in 8 of 10 past years.
+Districts created after 2000 are counted with their parent.</p>
+
+<h2>What we tested</h2>
+<p>For each harvest from __YEARS__ we hid that year, fitted the models on the other years, and forecast the hidden year. A model had to cut the
+error by at least 10% against "the district is on its own trend", and the 95% interval of that cut had to be above zero.</p>
+<div class="scroll" style="max-height:none"><table><thead><tr><th>Districts</th><th>Group</th><th class="num">Late December: error cut (95% interval)</th><th class="num">1 March: error cut (95% interval)</th><th>Verdict</th></tr></thead>
+<tbody>__ROWS__</tbody></table></div>
+<ul>
+<li><b>Irrigated districts:</b> no model beat the trend. Official irrigated yields did not follow El Niño, local rain or February heat in a way that helps a forecast.</li>
+<li><b>Rain-fed Punjab</b> (Attock, Chakwal, Jhelum, Rawalpindi, Islamabad): there is a hint. Greenness seen by satellite in mid February cut the error by __NDVI__, but the interval (__NDVI_I__) still includes zero.</li>
+<li><b>El Niño winters, 1983 to 2025:</b> rain-fed Punjab yields averaged __EL__% against trend in __EL_N__ El Niño winters (95% interval __EL_LO__% to __EL_HI__%) and __LA__% in __LA_N__ La Niña winters.
+Irrigated yields averaged __ELI__% in El Niño winters. The lean towards better rain-fed crops shows in the averages, but it could be chance, so do not plan on it.</li>
+</ul>
+
+<h2>How to read the range</h2>
+<p>With no usable signal, the best statement is the past spread around the trend. Punjab's total yield ended between __PB_LO__% and __PB_HI__% of trend in
+80% of years. The four provinces together ended between __PK_LO__% and __PK_HI__%. One percent is about __ONEPCT__ million tonnes at recent wheat area.
+This is a unit for reading the range. It is not a forecast of the harvest.</p>
+
+<h2>What comes next</h2>
+<ul>
+<li><b>5 to 10 January 2027:</b> NOAA publishes the October to December El Niño index.</li>
+<li><b>15 to 25 January:</b> December rain arrives. The December test input is then complete.</li>
+<li><b>8 to 12 March:</b> February greenness (Aqua satellite) and February heat. This is the first date with some hope of a signal for rain-fed Punjab.</li>
+<li><b>20 to 25 March:</b> February rain arrives, so the full March model can run.</li>
+<li><b>Late 2027:</b> official district yields for this harvest. This page will be scored against them.</li>
+</ul>
+
+<h2>Limits</h2>
+<ul>
+<li>Only __NYEARS__ harvests were tested, with __NEL__ El Niño winters. One unusual year can move the result.</li>
+<li>Official district yields are estimates, are revised later, and are noisy in Khyber Pakhtunkhwa and Balochistan.</li>
+<li>The 2026 harvest is not yet published by district, so the trend runs two years past the data.</li>
+<li>This winter's El Niño index (__ONI__ °C) is above every earlier value (highest before: __ONI_PREV__ °C, ahead of the __ONI_PREV_Y__ harvest). A relative index that removes ocean warming puts it at __RONI__.</li>
+<li>Canal water, groundwater, sowing dates, fertiliser and prices are not in the models.</li>
+</ul>
+
+<h2>Sources</h2>
+<p class="small">Wheat: Pakistan Bureau of Statistics agriculture statistics portal (na.data.gov.pk/crops), gaps filled from the PBS book <i>Crops Area and Production by Districts, 1981-82 to 2008-09</i>,
+checked against AMIS Punjab and the Crop Reporting Service Punjab. Rain-fed flag: official un-irrigated share of wheat area, 2010-11 to 2013-14. Rain: CHIRPS version 3 (second product: version 2).
+Temperature: ERA5-Land. Greenness: MODIS NDVI. El Niño index: NOAA Climate Prediction Center. District shapes: PBS portal, simplified. Borders are for analysis only and imply no position on disputed territory.
+Methods, code and all numbers: the <code>wheat-outlook</code> project folder (PLAN.md, results.md, out/).</p>
+</main>
+<div id="tip"></div>
+<script>
+const U=__DATA__;
+const css=k=>getComputedStyle(document.documentElement).getPropertyValue(k).trim();
+const MODES={
+ rain:{label:"October to November 2026 rain, % of normal (CHIRPS version 3)",bins:[[50,"--d1","under 50%"],[80,"--d2","50 to 80%"],[125,"--d3","80 to 125%"],[200,"--d4","125 to 200%"],[1e9,"--d5","200% or more"]],val:u=>u.r3},
+ swing:{label:"Width of the past 80% range of yield, in points of trend",bins:[[15,"--s1","under 15"],[25,"--s2","15 to 25"],[40,"--s3","25 to 40"],[60,"--s4","40 to 60"],[1e9,"--s5","60 or more"]],val:u=>u.hi==null?null:u.hi-u.lo},
+ type:{label:"Rain-fed means half or more of the wheat area has no irrigation",bins:[[0.5,"--irr","irrigated"],[2,"--rf","rain-fed"]],val:u=>u.rf}
+};
+let mode="rain",sel=null,sortK="p",sortDir=1;
+const svg=document.getElementById("map"),tip=document.getElementById("tip"),NS="http://www.w3.org/2000/svg";
+const fmt=(v,s="")=>v==null?"no data":v+s, sign=v=>v==null?"no data":(v>0?"+":"")+v;
+function color(u){const m=MODES[mode],v=u.ty==null?null:m.val(u);if(v==null)return "var(--nodata)";for(const b of m.bins)if(v<b[0])return "var("+b[1]+")";return "var(--nodata)";}
+function tipText(u){if(u.ty==null)return "<b>"+u.n+"</b><br>no usable wheat series";
+ return "<b>"+u.n+"</b> ("+(u.rf?"rain-fed":"irrigated")+")<br>Trend yield 2027: "+u.ty+" t/ha<br>Past 80% range: "+sign(u.lo)+"% to "+sign(u.hi)+"%<br>Oct–Nov rain: "+fmt(u.mm," mm")+" ("+fmt(u.r3,"% of normal")+")<br>Outlook: no reliable signal yet";}
+U.forEach(u=>{const p=document.createElementNS(NS,"path");p.setAttribute("d",u.d);p.setAttribute("class","u");p.dataset.id=u.id;p.setAttribute("tabindex","0");
+ const t=document.createElementNS(NS,"title");t.textContent=u.n;p.appendChild(t);
+ p.addEventListener("mousemove",e=>{tip.innerHTML=tipText(u);tip.style.display="block";tip.style.left=Math.min(e.clientX+14,innerWidth-270)+"px";tip.style.top=(e.clientY+14)+"px";});
+ p.addEventListener("mouseleave",()=>tip.style.display="none");p.addEventListener("click",()=>pick(u.id));p.addEventListener("keydown",e=>{if(e.key==="Enter")pick(u.id)});svg.appendChild(p);u.el=p;});
+function paint(){U.forEach(u=>u.el.setAttribute("fill",color(u)));const m=MODES[mode];
+ document.getElementById("legend").innerHTML="<span style='flex-basis:100%'>"+m.label+"</span>"+m.bins.map(b=>"<span><i class='sw' style='background:var("+b[1]+")'></i>"+b[2]+"</span>").join("")+"<span><i class='sw' style='background:var(--nodata)'></i>no data</span>";
+ for(const k in MODES)document.getElementById("b-"+k).setAttribute("aria-pressed",k===mode);}
+for(const k in MODES)document.getElementById("b-"+k).addEventListener("click",()=>{mode=k;paint();});
+function pick(id){sel=id;U.forEach(u=>u.el.classList.toggle("sel",u.id===id));const u=U.find(x=>x.id===id),d=document.getElementById("detail");
+ if(u.ty==null){d.innerHTML="<b>"+u.n+"</b><p class='mut small'>No usable wheat series (fewer than 15 years, or not on the portal).</p>";}
+ else d.innerHTML="<b>"+u.n+"</b><div class='mut small'>"+u.p+", "+(u.rf?"rain-fed":"irrigated")+" ("+Math.round(100*u.sh)+"% of wheat area without irrigation)</div><dl>"+
+ "<dt>Outlook for 2027</dt><dd>No reliable signal yet</dd><dt>Trend yield 2027 (baseline, not a forecast)</dt><dd>"+u.ty+" t/ha</dd><dt>Last published yield</dt><dd>"+u.ly+" t/ha</dd>"+
+ "<dt>Past 80% range against trend</dt><dd>"+sign(u.lo)+"% to "+sign(u.hi)+"%</dd><dt>Wheat area, mean 2021 to 2025</dt><dd>"+u.ar+" thousand ha</dd>"+
+ "<dt>October to November 2026 rain</dt><dd>"+fmt(u.mm," mm")+", normal "+fmt(u.nm," mm")+" ("+fmt(u.r3,"%")+"; second product "+fmt(u.r2,"%")+")</dd></dl>";
+ rows();const r=document.querySelector("tr.sel");if(r)r.scrollIntoView({block:"nearest"});}
+function rows(){const pv=document.getElementById("prov").value,ty=document.getElementById("typ").value,q=document.getElementById("q").value.toLowerCase();
+ let L=U.filter(u=>u.ty!=null&&(!pv||u.p===pv)&&(ty===""||String(u.rf)===ty)&&(!q||u.n.toLowerCase().includes(q)));
+ L.sort((a,b)=>{const x=a[sortK],y=b[sortK];return (x==null)-(y==null)||(typeof x==="string"?x.localeCompare(y):x-y)*sortDir||a.n.localeCompare(b.n);});
+ document.querySelector("#tab tbody").innerHTML=L.map(u=>"<tr data-id='"+u.id+"'"+(u.id===sel?" class='sel'":"")+"><td>"+u.n+"</td><td>"+u.p+"</td><td><i class='dot' style='background:var("+(u.rf?"--rf":"--irr")+")'></i>"+(u.rf?"rain-fed":"irrigated")+
+ "</td><td class='num'>"+u.ar+"</td><td class='num'>"+u.ty.toFixed(2)+"</td><td class='num'>"+sign(u.lo)+" to "+sign(u.hi)+"</td><td class='num'>"+fmt(u.r3)+"</td><td>no reliable signal yet</td></tr>").join("");
+ document.querySelectorAll("#tab tbody tr").forEach(r=>r.addEventListener("click",()=>pick(+r.dataset.id)));}
+document.querySelectorAll("#tab th").forEach(th=>th.addEventListener("click",()=>{const k=th.dataset.k;if(k==="st")return;sortDir=k===sortK?-sortDir:1;sortK=k;rows();}));
+["prov","typ","q"].forEach(i=>document.getElementById(i).addEventListener("input",rows));
+paint();rows();
+</script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+province_id,province,division_id,division,portal_id,portal_name
+1,Khyber Pakhtunkhwa,01,Bannu Division,1,BANNU DISTRICT
+1,Khyber Pakhtunkhwa,01,Bannu Division,2,LAKKI MARWAT DISTRICT
+1,Khyber Pakhtunkhwa,01,Bannu Division,119,NORTH WAZIRISTAN DISTRICT
+1,Khyber Pakhtunkhwa,02,Dera Ismail Khan Division,3,DERA ISMAIL KHAN DISTRICT
+1,Khyber Pakhtunkhwa,02,Dera Ismail Khan Division,4,TANK DISTRICT
+1,Khyber Pakhtunkhwa,02,Dera Ismail Khan Division,121,SOUTH WAZIRISTAN DISTRICT
+1,Khyber Pakhtunkhwa,03,Hazara Division,5,ABBOTTABAD DISTRICT
+1,Khyber Pakhtunkhwa,03,Hazara Division,6,BATAGRAM DISTRICT
+1,Khyber Pakhtunkhwa,03,Hazara Division,7,HARIPUR DISTRICT
+1,Khyber Pakhtunkhwa,03,Hazara Division,8,KOLAI PALAS KOHISTAN DISTRICT
+1,Khyber Pakhtunkhwa,03,Hazara Division,9,MANSEHRA DISTRICT
+1,Khyber Pakhtunkhwa,03,Hazara Division,10,TORGHAR DISTRICT
+1,Khyber Pakhtunkhwa,03,Hazara Division,168,UPPER KOHISTAN DISTRICT
+1,Khyber Pakhtunkhwa,03,Hazara Division,169,LOWER KOHISTAN DISTRICT
+1,Khyber Pakhtunkhwa,04,Kohat Division,11,HANGU DISTRICT
+1,Khyber Pakhtunkhwa,04,Kohat Division,12,KARAK DISTRICT
+1,Khyber Pakhtunkhwa,04,Kohat Division,13,KOHAT DISTRICT
+1,Khyber Pakhtunkhwa,04,Kohat Division,117,KURRAM DISTRICT
+1,Khyber Pakhtunkhwa,04,Kohat Division,120,ORAKZAI DISTRICT
+1,Khyber Pakhtunkhwa,05,Malakand Division,14,BUNER DISTRICT
+1,Khyber Pakhtunkhwa,05,Malakand Division,15,LOWER CHITRAL DISTRICT
+1,Khyber Pakhtunkhwa,05,Malakand Division,16,LOWER DIR DISTRICT
+1,Khyber Pakhtunkhwa,05,Malakand Division,17,MALAKAND PROTECTED AREA
+1,Khyber Pakhtunkhwa,05,Malakand Division,18,SHANGLA DISTRICT
+1,Khyber Pakhtunkhwa,05,Malakand Division,19,SWAT DISTRICT
+1,Khyber Pakhtunkhwa,05,Malakand Division,20,UPPER DIR DISTRICT
+1,Khyber Pakhtunkhwa,05,Malakand Division,115,BAJAUR DISTRICT
+1,Khyber Pakhtunkhwa,05,Malakand Division,170,UPPER CHITRAL DISTRICT
+1,Khyber Pakhtunkhwa,06,Mardan Division,21,MARDAN DISTRICT
+1,Khyber Pakhtunkhwa,06,Mardan Division,22,SWABI DISTRICT
+1,Khyber Pakhtunkhwa,07,Peshawar Division,23,CHARSADDA DISTRICT
+1,Khyber Pakhtunkhwa,07,Peshawar Division,24,NOWSHERA DISTRICT
+1,Khyber Pakhtunkhwa,07,Peshawar Division,25,PESHAWAR DISTRICT
+1,Khyber Pakhtunkhwa,07,Peshawar Division,116,KHYBER DISTRICT
+1,Khyber Pakhtunkhwa,07,Peshawar Division,118,MOHMAND DISTRICT
+2,Punjab,08,Bahawalpur Division,26,BAHAWALNAGAR DISTRICT
+2,Punjab,08,Bahawalpur Division,27,BAHAWALPUR DISTRICT
+2,Punjab,08,Bahawalpur Division,28,RAHIM YAR KHAN DISTRICT
+2,Punjab,09,Dera Ghazi Khan Division,29,DERA GHAZI KHAN DISTRICT
+2,Punjab,09,Dera Ghazi Khan Division,30,LAYYAH DISTRICT
+2,Punjab,09,Dera Ghazi Khan Division,31,MUZAFFARGARH DISTRICT
+2,Punjab,09,Dera Ghazi Khan Division,32,RAJANPUR DISTRICT
+2,Punjab,10,Faisalabad Division,33,CHINIOT DISTRICT
+2,Punjab,10,Faisalabad Division,34,FAISALABAD DISTRICT
+2,Punjab,10,Faisalabad Division,35,JHANG DISTRICT
+2,Punjab,10,Faisalabad Division,36,TOBA TEK SINGH DISTRICT
+2,Punjab,11,Gujranwala Division,37,GUJRANWALA DISTRICT
+2,Punjab,11,Gujranwala Division,38,GUJRAT DISTRICT
+2,Punjab,11,Gujranwala Division,39,HAFIZABAD DISTRICT
+2,Punjab,11,Gujranwala Division,40,MANDI BAHAUDDIN DISTRICT
+2,Punjab,11,Gujranwala Division,41,NAROWAL DISTRICT
+2,Punjab,11,Gujranwala Division,42,SIALKOT DISTRICT
+2,Punjab,12,Lahore Division,43,KASUR DISTRICT
+2,Punjab,12,Lahore Division,44,LAHORE DISTRICT
+2,Punjab,12,Lahore Division,45,NANKANA SAHIB DISTRICT
+2,Punjab,12,Lahore Division,46,SHEIKHUPURA DISTRICT
+2,Punjab,13,Multan Division,47,KHANEWAL DISTRICT
+2,Punjab,13,Multan Division,48,LODHRAN DISTRICT
+2,Punjab,13,Multan Division,49,MULTAN DISTRICT
+2,Punjab,13,Multan Division,50,VEHARI DISTRICT
+2,Punjab,14,Rawalpindi Division,51,ATTOCK DISTRICT
+2,Punjab,14,Rawalpindi Division,52,CHAKWAL DISTRICT
+2,Punjab,14,Rawalpindi Division,53,JHELUM DISTRICT
+2,Punjab,14,Rawalpindi Division,54,RAWALPINDI DISTRICT
+2,Punjab,15,Sahiwal Division,55,OKARA DISTRICT
+2,Punjab,15,Sahiwal Division,56,PAKPATTAN DISTRICT
+2,Punjab,15,Sahiwal Division,57,SAHIWAL DISTRICT
+2,Punjab,16,Sargodha Division,58,BHAKKAR DISTRICT
+2,Punjab,16,Sargodha Division,59,KHUSHAB DISTRICT
+2,Punjab,16,Sargodha Division,60,MIANWALI DISTRICT
+2,Punjab,16,Sargodha Division,61,SARGODHA DISTRICT
+3,Sindh,17,Hyderabad Division,62,BADIN DISTRICT
+3,Sindh,17,Hyderabad Division,63,DADU DISTRICT
+3,Sindh,17,Hyderabad Division,64,HYDERABAD DISTRICT
+3,Sindh,17,Hyderabad Division,65,JAMSHORO DISTRICT
+3,Sindh,17,Hyderabad Division,66,MATIARI DISTRICT
+3,Sindh,17,Hyderabad Division,67,TANDO ALLAHYAR DISTRICT
+3,Sindh,17,Hyderabad Division,68,TANDO MUHAMMAD KHAN DISTRICT
+3,Sindh,17,Hyderabad Division,69,THATTA DISTRICT
+3,Sindh,17,Hyderabad Division,152,SUJAWAL DISTRICT
+3,Sindh,18,Karachi Division,146,KARACHI EAST DISTRICT
+3,Sindh,18,Karachi Division,147,KARACHI WEST DISTRICT
+3,Sindh,18,Karachi Division,148,MALIR DISTRICT
+3,Sindh,18,Karachi Division,149,KARACHI CENTRAL DISTRICT
+3,Sindh,18,Karachi Division,150,KARACHI SOUTH DISTRICT
+3,Sindh,18,Karachi Division,154,KORANGI DISTRICT
+3,Sindh,18,Karachi Division,166,KEAMARI DISTRICT
+3,Sindh,19,Larkana Division,71,JACOBABAD DISTRICT
+3,Sindh,19,Larkana Division,72,KASHMORE DISTRICT
+3,Sindh,19,Larkana Division,73,LARKANA DISTRICT
+3,Sindh,19,Larkana Division,74,KAMBAR SHAHDAD KOT DISTRICT
+3,Sindh,19,Larkana Division,75,SHIKARPUR DISTRICT
+3,Sindh,20,Mirpur Khas Division,76,MIRPUR KHAS DISTRICT
+3,Sindh,20,Mirpur Khas Division,78,THARPARKAR DISTRICT
+3,Sindh,20,Mirpur Khas Division,79,UMER KOT DISTRICT
+3,Sindh,21,Sukkur Division,80,GHOTKI DISTRICT
+3,Sindh,21,Sukkur Division,81,KHAIRPUR DISTRICT
+3,Sindh,21,Sukkur Division,84,SUKKUR DISTRICT
+3,Sindh,37,Shaheed Benazirabad Division,77,SANGHAR DISTRICT
+3,Sindh,37,Shaheed Benazirabad Division,82,NAUSHAHRO FEROZE DISTRICT
+3,Sindh,37,Shaheed Benazirabad Division,83,SHAHEED BENAZIRABAD DISTRICT
+4,Balochistan,22,Kalat Division,85,AWARAN DISTRICT
+4,Balochistan,22,Kalat Division,86,KALAT DISTRICT
+4,Balochistan,22,Kalat Division,88,KHUZDAR DISTRICT
+4,Balochistan,22,Kalat Division,89,LASBELA DISTRICT
+4,Balochistan,22,Kalat Division,90,MASTUNG DISTRICT
+4,Balochistan,22,Kalat Division,164,SHAHEED SIKANDAR ABAD SURAB DISTRICT
+4,Balochistan,23,Mekran Division,92,GWADAR DISTRICT
+4,Balochistan,23,Mekran Division,93,KECH DISTRICT
+4,Balochistan,23,Mekran Division,94,PANJGUR DISTRICT
+4,Balochistan,24,Nasirabad Division,95,JAFFARABAD DISTRICT
+4,Balochistan,24,Nasirabad Division,96,JHAL MAGSI DISTRICT
+4,Balochistan,24,Nasirabad Division,97,KACHHI DISTRICT
+4,Balochistan,24,Nasirabad Division,98,NASIRABAD DISTRICT
+4,Balochistan,24,Nasirabad Division,153,SOHBATPUR DISTRICT
+4,Balochistan,25,Quetta Division,100,KILLA ABDULLAH DISTRICT
+4,Balochistan,25,Quetta Division,102,PISHIN DISTRICT
+4,Balochistan,25,Quetta Division,103,QUETTA DISTRICT
+4,Balochistan,25,Quetta Division,167,CHAMAN DISTRICT
+4,Balochistan,26,Sibi Division,104,DERA BUGTI DISTRICT
+4,Balochistan,26,Sibi Division,105,HARNAI DISTRICT
+4,Balochistan,26,Sibi Division,106,KOHLU DISTRICT
+4,Balochistan,26,Sibi Division,107,SIBI DISTRICT
+4,Balochistan,26,Sibi Division,108,ZIARAT DISTRICT
+4,Balochistan,27,Zhob Division,110,KILLA SAIFULLAH DISTRICT
+4,Balochistan,27,Zhob Division,113,SHERANI DISTRICT
+4,Balochistan,27,Zhob Division,114,ZHOB DISTRICT
+4,Balochistan,28,Loralai Division,109,BARKHAN DISTRICT
+4,Balochistan,28,Loralai Division,111,LORALAI DISTRICT
+4,Balochistan,28,Loralai Division,112,MUSAKHEL DISTRICT
+4,Balochistan,28,Loralai Division,165,DUKI DISTRICT
+4,Balochistan,43,Rakhshan Division,87,KHARAN DISTRICT
+4,Balochistan,43,Rakhshan Division,91,WASHUK DISTRICT
+4,Balochistan,43,Rakhshan Division,99,CHAGAI DISTRICT
+4,Balochistan,43,Rakhshan Division,101,NUSHKI DISTRICT
+6,Federal Capital,30,Federal Capital Area,128,ISLAMABAD DISTRICT
+7,Gilgit Baltistan,31,Baltistan Division,129,SKARDU DISTRICT
+7,Gilgit Baltistan,31,Baltistan Division,130,GHANCHE DISTRICT
+7,Gilgit Baltistan,31,Baltistan Division,155,KHARMANG DISTRICT
+7,Gilgit Baltistan,31,Baltistan Division,156,SHIGAR DISTRICT
+7,Gilgit Baltistan,32,Gilgit Division,133,GHIZER DISTRICT
+7,Gilgit Baltistan,32,Gilgit Division,134,GILGIT DISTRICT
+7,Gilgit Baltistan,32,Gilgit Division,135,HUNZA DISTRICT
+7,Gilgit Baltistan,32,Gilgit Division,157,NAGAR DISTRICT
+7,Gilgit Baltistan,38,Diamer-Astore Division,131,ASTORE DISTRICT
+7,Gilgit Baltistan,38,Diamer-Astore Division,132,DIAMER DISTRICT
+8,Azad Jammu And Kashmir,33,Mirpur Division,136,BHIMBER DISTRICT
+8,Azad Jammu And Kashmir,33,Mirpur Division,137,KOTLI DISTRICT
+8,Azad Jammu And Kashmir,33,Mirpur Division,138,MIRPUR DISTRICT
+8,Azad Jammu And Kashmir,34,Muzaffarabad Division,139,HATTIAN BALA DISTRICT
+8,Azad Jammu And Kashmir,34,Muzaffarabad Division,140,MUZAFFARABAD DISTRICT
+8,Azad Jammu And Kashmir,34,Muzaffarabad Division,141,NEELUM DISTRICT
+8,Azad Jammu And Kashmir,39,Rawalakot Division,142,BAGH DISTRICT
+8,Azad Jammu And Kashmir,39,Rawalakot Division,143,HAVELI DISTRICT
+8,Azad Jammu And Kashmir,39,Rawalakot Division,144,POONCH DISTRICT
+8,Azad Jammu And Kashmir,39,Rawalakot Division,145,SUDHNOTI DISTRICT

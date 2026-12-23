@@ -1,0 +1,109 @@
+province,unit_id,unit,first_year,last_year,years_2001_on,mean_area_000ha_2016_2025,mean_yield_t_ha_2016_2025,unirrigated_share_official,crop_px,rainfed_share_gfsad,flag_source,rainfed,rainfed_share_used
+Balochistan,85,Awaran,2002,2025,24,16.731,2.141,0.183,10.0,1.0,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.183
+Balochistan,86,Kalat (with Shaheed Sikandar Abad Surab),1982,2025,25,5.134,2.296,0.132,148.8,0.188,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.132
+Balochistan,87,Kharan (with Washuk),1982,2025,25,15.307,2.029,0.089,4.0,0.0,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.089
+Balochistan,88,Khuzdar,1982,2025,25,50.755,2.303,0.062,96.0,0.99,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.062
+Balochistan,89,Lasbela,1982,2025,25,17.428,2.365,0.111,243.5,0.919,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.111
+Balochistan,90,Mastung,1993,2025,25,3.387,2.144,0.08,163.4,0.276,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.08
+Balochistan,92,Gwadar,1982,2025,4,0.283,1.269,,2.9,1.0,GFSAD1000 cropland classes,1,1.0
+Balochistan,93,Kech,1982,2025,25,3.332,2.259,0.024,33.0,0.97,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.024
+Balochistan,94,Panjgur,1982,2025,25,5.321,2.038,0.066,25.0,0.88,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.066
+Balochistan,95,Jaffarabad (with Sohbatpur),1988,2025,22,75.758,2.804,0.0,2753.2,0.429,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.0
+Balochistan,96,Jhal Magsi,1992,2025,22,55.026,2.543,0.107,1042.0,0.634,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.107
+Balochistan,97,Kachhi,1982,2025,25,13.106,2.4,0.083,177.8,0.443,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.083
+Balochistan,98,Nasirabad,1982,2025,25,83.402,2.896,0.0,3198.0,0.418,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.0
+Balochistan,99,Chagai (with Nushki),1982,2025,25,13.063,2.103,0.045,0.5,0.0,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.045
+Balochistan,100,Killa Abdullah (with Chaman),2002,2025,24,1.748,2.105,0.415,326.8,0.314,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.415
+Balochistan,102,Pishin,1982,2025,25,3.961,2.156,0.419,209.1,0.363,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.419
+Balochistan,103,Quetta,1982,2025,25,2.438,2.196,0.15,29.9,0.773,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.15
+Balochistan,104,Dera Bugti,1989,2025,25,21.967,2.017,0.267,1205.2,0.343,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.267
+Balochistan,106,Kohlu,1982,2025,25,5.813,2.115,0.427,34.7,0.827,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.427
+Balochistan,107,Sibi (with Harnai),1982,2025,25,17.066,2.144,0.002,133.2,0.812,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.002
+Balochistan,108,Ziarat,1987,2025,24,0.443,1.883,0.5,46.9,1.0,official wheat area 2010-11 to 2013-14 (AMIS pages),1,0.5
+Balochistan,109,Barkhan,1993,2025,22,13.306,2.191,0.102,234.7,1.0,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.102
+Balochistan,110,Killa Saifullah,1991,2025,25,8.606,2.193,0.253,206.0,0.641,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.253
+Balochistan,111,Loralai (with Duki),1982,2025,25,9.876,2.288,0.163,99.3,0.94,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.163
+Balochistan,112,Musakhel,1993,2025,22,2.383,1.741,0.673,74.0,0.32,official wheat area 2010-11 to 2013-14 (AMIS pages),1,0.673
+Balochistan,114,Zhob (with Sherani),1982,2025,25,5.759,1.883,0.641,139.9,0.042,official wheat area 2010-11 to 2013-14 (AMIS pages),1,0.641
+Islamabad,128,Islamabad,1982,2025,25,22.055,1.664,1.0,1131.6,0.438,official wheat area 2010-11 to 2013-14 (AMIS pages),1,1.0
+Khyber Pakhtunkhwa,1,Bannu,1982,2025,25,17.851,2.042,0.109,1429.7,0.564,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.109
+Khyber Pakhtunkhwa,2,Lakki Marwat,1993,2025,25,18.39,1.185,0.69,431.2,0.718,official wheat area 2010-11 to 2013-14 (AMIS pages),1,0.69
+Khyber Pakhtunkhwa,3,Dera Ismail Khan,1982,2025,25,58.186,1.914,0.308,4477.6,0.79,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.308
+Khyber Pakhtunkhwa,4,Tank,1993,2025,25,13.859,1.741,0.168,585.6,0.603,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.168
+Khyber Pakhtunkhwa,5,Abbottabad,1982,2025,25,14.345,1.578,0.993,1381.6,0.574,official wheat area 2010-11 to 2013-14 (AMIS pages),1,0.993
+Khyber Pakhtunkhwa,6,Batagram,1994,2025,25,7.94,1.813,0.906,630.7,0.402,official wheat area 2010-11 to 2013-14 (AMIS pages),1,0.906
+Khyber Pakhtunkhwa,7,Haripur,1993,2025,25,35.49,1.733,0.871,2346.0,0.543,official wheat area 2010-11 to 2013-14 (AMIS pages),1,0.871
+Khyber Pakhtunkhwa,8,"Kohistan (with Lower Kohistan, Upper Kohistan)",1982,2009,9,,,0.429,263.7,0.37,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.429
+Khyber Pakhtunkhwa,9,Mansehra (with Torghar),1982,2025,25,39.229,2.012,0.895,2585.1,0.479,official wheat area 2010-11 to 2013-14 (AMIS pages),1,0.895
+Khyber Pakhtunkhwa,11,Hangu,2001,2025,25,9.196,1.431,0.745,1232.2,0.863,official wheat area 2010-11 to 2013-14 (AMIS pages),1,0.745
+Khyber Pakhtunkhwa,12,Karak,1983,2025,25,11.325,0.454,0.952,1258.7,0.919,official wheat area 2010-11 to 2013-14 (AMIS pages),1,0.952
+Khyber Pakhtunkhwa,13,Kohat,1983,2025,25,26.029,1.55,0.631,2038.2,0.832,official wheat area 2010-11 to 2013-14 (AMIS pages),1,0.631
+Khyber Pakhtunkhwa,14,Buner,1993,2025,25,49.017,1.364,0.91,2018.9,0.452,official wheat area 2010-11 to 2013-14 (AMIS pages),1,0.91
+Khyber Pakhtunkhwa,15,Chitral (with Upper Chitral),1982,2009,9,,,0.049,242.1,0.278,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.049
+Khyber Pakhtunkhwa,16,Lower Dir,1982,2025,25,28.862,1.886,0.593,1300.5,0.694,official wheat area 2010-11 to 2013-14 (AMIS pages),1,0.593
+Khyber Pakhtunkhwa,17,Malakand,1982,2025,25,25.538,1.549,0.641,1078.0,0.429,official wheat area 2010-11 to 2013-14 (AMIS pages),1,0.641
+Khyber Pakhtunkhwa,18,Shangla,1996,2025,25,24.761,1.554,0.91,829.0,0.359,official wheat area 2010-11 to 2013-14 (AMIS pages),1,0.91
+Khyber Pakhtunkhwa,19,Swat,1982,2025,25,58.903,1.994,0.715,2264.9,0.462,official wheat area 2010-11 to 2013-14 (AMIS pages),1,0.715
+Khyber Pakhtunkhwa,20,Upper Dir,2001,2025,25,24.668,1.849,0.555,1027.9,0.258,official wheat area 2010-11 to 2013-14 (AMIS pages),1,0.555
+Khyber Pakhtunkhwa,21,Mardan,1982,2025,25,42.275,2.243,0.283,1965.0,0.33,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.283
+Khyber Pakhtunkhwa,22,Swabi,1990,2025,25,37.91,2.13,0.387,1771.2,0.442,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.387
+Khyber Pakhtunkhwa,23,Charsadda,1990,2025,25,37.696,2.496,0.134,1164.1,0.522,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.134
+Khyber Pakhtunkhwa,24,Nowshera,1991,2025,25,26.414,2.345,0.239,1589.2,0.826,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.239
+Khyber Pakhtunkhwa,25,Peshawar,1982,2025,25,39.121,2.171,0.076,1401.4,0.762,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.076
+Khyber Pakhtunkhwa,115,Bajaur,1982,2025,25,36.531,1.105,0.666,1054.4,0.731,official wheat area 2010-11 to 2013-14 (AMIS pages),1,0.666
+Khyber Pakhtunkhwa,116,Khyber,1982,2025,25,11.626,1.721,0.295,1603.6,0.643,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.295
+Khyber Pakhtunkhwa,117,Kurram,1982,2025,25,23.031,1.769,0.24,1505.2,0.606,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.24
+Khyber Pakhtunkhwa,118,Mohmand,1982,2025,25,7.194,1.396,0.566,1177.5,0.732,official wheat area 2010-11 to 2013-14 (AMIS pages),1,0.566
+Khyber Pakhtunkhwa,119,North Waziristan,1982,2025,24,4.746,1.674,0.176,519.7,0.849,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.176
+Khyber Pakhtunkhwa,120,Orakzai,1982,2025,25,4.123,1.556,0.653,691.4,0.471,official wheat area 2010-11 to 2013-14 (AMIS pages),1,0.653
+Khyber Pakhtunkhwa,121,South Waziristan,1982,2025,25,8.629,1.202,0.424,364.6,0.867,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.424
+Punjab,26,Bahawalnagar,1982,2025,25,403.501,3.473,0.012,8251.4,0.456,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.012
+Punjab,27,Bahawalpur,1982,2025,25,296.922,3.426,0.015,6677.3,0.588,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.015
+Punjab,28,Rahim Yar Khan,1982,2025,25,301.805,3.505,0.017,7912.4,0.379,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.017
+Punjab,29,Dera Ghazi Khan,1982,2025,25,216.132,3.217,0.141,5672.9,0.654,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.141
+Punjab,30,Layyah,1982,2025,25,252.255,2.858,0.008,5269.7,0.611,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.008
+Punjab,31,Muzaffargarh,1982,2025,25,266.422,3.173,0.042,8668.5,0.48,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.042
+Punjab,32,Rajanpur,1982,2025,25,191.771,3.373,0.14,6308.2,0.528,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.14
+Punjab,34,Faisalabad,1982,2025,25,259.958,3.4,0.0,6864.3,0.151,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.0
+Punjab,35,Jhang (with Chiniot),1982,2025,25,376.844,3.298,0.002,9916.2,0.433,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.002
+Punjab,36,Toba Tek Singh,1982,2025,25,149.297,3.526,0.0,3780.8,0.184,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.0
+Punjab,37,Gujranwala,1982,2025,25,227.809,3.118,0.003,4245.1,0.08,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.003
+Punjab,38,Gujrat,1982,2025,25,153.9,2.048,0.458,3742.3,0.119,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.458
+Punjab,39,Hafizabad,1994,2025,25,154.709,3.357,0.0,2788.8,0.049,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.0
+Punjab,40,Mandi Bahauddin,1994,2025,25,139.314,2.956,0.017,3202.5,0.192,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.017
+Punjab,41,Narowal,1992,2025,25,129.435,2.477,0.283,2669.5,0.032,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.283
+Punjab,42,Sialkot,1982,2025,25,187.02,2.689,0.007,3612.3,0.057,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.007
+Punjab,43,Kasur,1982,2025,25,145.512,3.341,0.0,4636.1,0.171,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.0
+Punjab,44,Lahore,1982,2025,25,49.052,3.376,0.042,2095.4,0.331,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.042
+Punjab,46,Sheikhupura (with Nankana Sahib),1982,2025,25,344.811,3.317,0.0,7036.7,0.102,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.0
+Punjab,47,Khanewal,1985,2025,25,206.354,3.557,0.005,4978.3,0.099,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.005
+Punjab,48,Lodhran,1992,2025,25,178.408,3.633,0.0,3235.9,0.11,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.0
+Punjab,49,Multan,1982,2025,25,180.098,3.454,0.018,4388.9,0.174,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.018
+Punjab,50,Vehari,1982,2025,25,208.281,3.507,0.0,5035.6,0.056,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.0
+Punjab,51,Attock,1982,2025,25,179.445,1.683,0.905,5417.8,0.66,official wheat area 2010-11 to 2013-14 (AMIS pages),1,0.905
+Punjab,52,Chakwal,1985,2025,25,141.55,1.597,0.933,6315.5,0.673,official wheat area 2010-11 to 2013-14 (AMIS pages),1,0.933
+Punjab,53,Jhelum,1982,2025,25,70.964,1.878,0.689,4159.9,0.69,official wheat area 2010-11 to 2013-14 (AMIS pages),1,0.689
+Punjab,54,Rawalpindi,1982,2025,25,139.077,1.725,0.966,5944.4,0.336,official wheat area 2010-11 to 2013-14 (AMIS pages),1,0.966
+Punjab,55,Okara,1982,2025,25,163.118,3.663,0.001,5081.0,0.138,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.001
+Punjab,56,Pakpattan,1992,2025,25,114.402,3.683,0.0,3188.6,0.135,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.0
+Punjab,57,Sahiwal,1982,2025,25,128.611,3.525,0.0,3734.9,0.098,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.0
+Punjab,58,Bhakkar,1982,2025,25,174.676,2.64,0.05,3792.0,0.822,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.05
+Punjab,59,Khushab,1982,2025,25,112.776,2.105,0.292,4492.9,0.682,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.292
+Punjab,60,Mianwali,1982,2025,25,184.155,2.63,0.155,5551.6,0.709,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.155
+Punjab,61,Sargodha,1982,2025,25,206.297,2.845,0.0,6866.1,0.406,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.0
+Sindh,62,Badin,1982,2025,25,34.005,2.65,0.022,5679.7,0.531,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.022
+Sindh,63,Dadu (with Jamshoro),1982,2025,25,116.032,3.147,0.085,3832.5,0.557,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.085
+Sindh,64,"Hyderabad (with Matiari, Tando Allahyar, Tando Muhammad Khan)",1982,2025,25,104.034,3.687,0.023,6126.8,0.438,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.023
+Sindh,69,Thatta (with Sujawal),1982,2025,25,18.949,2.802,0.038,5704.1,0.443,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.038
+Sindh,71,Jacobabad (with Kashmore),1982,2025,25,71.517,2.66,0.091,5878.2,0.447,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.091
+Sindh,73,Larkana (with Kambar Shahdadkot),1982,2025,25,118.169,3.139,0.096,6157.2,0.453,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.096
+Sindh,75,Shikarpur,1982,2025,25,41.512,2.966,0.07,3038.7,0.495,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.07
+Sindh,76,Mirpur Khas (with Umerkot),1993,2025,25,99.797,2.961,0.0,5153.5,0.573,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.0
+Sindh,77,Sanghar,1982,2025,25,112.27,3.124,0.0,5574.6,0.501,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.0
+Sindh,78,Tharparkar,1982,2025,23,2.45,2.805,0.248,3279.4,0.986,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.248
+Sindh,80,Ghotki,1997,2025,25,108.13,3.271,0.06,3591.1,0.448,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.06
+Sindh,81,Khairpur,1982,2025,25,107.369,3.522,0.043,4561.3,0.524,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.043
+Sindh,82,Naushahro Feroze,1993,2025,25,109.965,3.62,0.042,3172.6,0.36,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.042
+Sindh,83,Shaheed Benazirabad (Nawabshah),1982,2025,25,88.663,3.869,0.064,4072.0,0.478,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.064
+Sindh,84,Sukkur,1982,2025,25,50.993,3.29,0.064,2277.9,0.659,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.064
+Sindh,149,Karachi,1982,2009,9,,,0.0,89.4,0.924,official wheat area 2010-11 to 2013-14 (AMIS pages),0,0.0
