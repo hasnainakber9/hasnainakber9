@@ -24,12 +24,28 @@ The last five were never used to set anything. They are single floods, so they h
 - **Visiting a few places only to learn pays off a little** (+1.7, 0.6 to 2.9). My written guess was that it would not.
 - **The check:** when the places of a flood swap positions, the gain is gone (−1.5). It comes from neighbours and from nothing else.
 
+## With driving, late reports and wrong counts
+A second test gives every plan the same number of working hours: 3 hours for a visit, and driving at 35 km an hour (planned as Amendment 2). The simple version, on the 122 floods:
+
+| Plan | Damaged homes found |
+|---|---|
+| Largest places first, driven on a short tour | 46.8% |
+| Always the place with the most people for the time it costs | 43.0% |
+| **Always the place with the most expected damage for the time it costs, learning from reports** | **53.5%** |
+| The same, with reports one step late and counts wrong by about 50% | 50.0% |
+
+- **More than half of the gain is left by the rule of the plan:** 10.5 points more than the same method without learning (7.3 to 13.9), and 7.0 with late and wrong reports (4.2 to 9.9).
+- **Against the best plain plan it is less:** 6.7 points (3.4 to 10.2), and 3.2 points (0.3 to 5.9) with late and wrong reports. The plan had not foreseen that "largest first" would be the stronger one, so this comparison was added afterwards.
+- At 15 km an hour the numbers are nearly the same.
+- **In the 172 councils of Punjab the gain did not survive.** Learning found 32.9% and the plain plan 34.8%. With late or wrong reports it found 45 to 49%, which says how much luck there is in a single flood.
+- The page does not know roads yet. It lists the most expected damage and leaves the route to the team.
+
 ## What others did before
 Assessing in stages is not a new idea. [Adsanver, Çoban and Balcik (2024)](https://doi.org/10.1111/itor.13429) plan drone flights in stages and predict unseen areas from seen ones, for a simulated earthquake in Istanbul. [Bodenmann, Reuland and Stojadinović (2023)](https://doi.org/10.1016/j.ress.2023.109201) update earthquake damage estimates from inspections with the same kind of model used here.
 [Xu et al. (2026)](https://doi.org/10.1137/1.9781611979329.50) let such a model steer a drone. New here, as far as I found: the test on the recorded damage of many real floods, the comparison with satellite maps, and a tool that a field office can open on a phone.
 
 ## Limits
-- Roads, travel time, safety and money are ignored. Going back and forth costs more than one long tour, so the real gain is smaller. Finding out how much smaller is the next step.
+- The first table ignores driving. The second one counts it in straight lines, for one team that never sleeps. Real roads, safety and several teams are still missing.
 - A visit is taken to find the true number. Real reports have errors and take days to arrive.
 - The gain differs a lot: 14 points in the United States, 4 in Brazil, none in Sudan, where one locality has almost 200,000 people on average.
 - The first rounds bring nothing. In the Punjab practice the page is level with "largest first" after 12 visits.
@@ -37,7 +53,7 @@ Assessing in stages is not a new idea. [Adsanver, Çoban and Balcik (2024)](http
 - The real teams had found 32% of the damaged homes after the first fifth of villages. That is no fair comparison: they worked in many districts at once and went where roads were open.
 
 ## Files
-`points.py` (middle point of each area), `run.py` (first test, `--shuffle` for the check), `simple.py` (the version without a model), `page/engine.js` (the same in JavaScript), `test_engine.py` (page 59.2% against 59.3% in Python), `test_page.py` (21 checks in a browser), `out/` (every flood).
+`points.py` (middle point of each area), `run.py` (first test, `--shuffle` for the check), `simple.py` (the version without a model), `drive.py` (driving, late and wrong reports), `page/engine.js` (the same in JavaScript), `test_engine.py` (page 59.2% against 59.3% in Python), `test_page.py` (21 checks in a browser), `out/` (every flood).
 
 ```bash
 python3 points.py ZCTA.parquet MUNICIPALITIES.parquet && python3 run.py && python3 run.py --shuffle

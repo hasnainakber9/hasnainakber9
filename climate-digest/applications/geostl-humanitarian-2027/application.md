@@ -55,7 +55,7 @@ the average person lives where 64% of it is hidden.
 I replayed the 2022 St. Louis flood this way. After 16 of 74 ZIP codes, a team that goes to the largest ZIP codes first has seen 26% of the damaged homes. With First Look it has seen 58%. The best possible 16 hold 72%.
 Over 122 floods, a fifth of the visits finds 59% instead of 47%. In 5,672 villages in Pakistan it is 67% instead of 52%. In Sudan it did not help, because the areas there are very large.
 
-Travel time is not in it yet, reports are taken as correct, and the first rounds bring no gain. Those are the next steps, and that is where your support matters.
+These numbers leave out driving. When I count it, and compare with the best plain plan, 6.7 points of the gain are left on average, and 3.2 when reports are also late and often wrong. In one of the floods in Pakistan nothing is left. So the idea works, and it still needs better planning. That is where your support matters.
 
 ## What AI and computing would add (about 230 words)
 The benchmark is ready: 13,713 areas with damage counts, and a fair test on storms and countries left out of training. Each step has a pass mark.
@@ -65,7 +65,7 @@ The benchmark is ready: 13,713 areas with damage counts, and a fair test on stor
 3. **More of the world.** Damage reports from Pakistan and many other countries sit in tables and PDFs with place names in several spellings and scripts. A language model can read them and link them to a map.
    *Pass mark: 80% of 12,800 Pakistani village names matched in both flood years, checked by hand on a sample. Today it is 88% and 20%.*
 
-4. **Roads, delays and errors.** Plan routes for several teams on the real road network, with reports that arrive late and contain mistakes. *Pass mark: at least half of today's gain is left.*
+4. **Roads, delays and errors.** Plan routes for several teams on the real road network, with reports that arrive late and contain mistakes. *Pass mark: 8 points better than the best plain plan with late and wrong reports, from 3 today.*
 
 If a step does not beat the simple list, the simple list stays.
 
