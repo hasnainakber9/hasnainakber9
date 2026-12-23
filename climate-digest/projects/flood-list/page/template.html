@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{TITLE}}</title>
+<meta name="claude:search" content="{{DESC}}">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--page:light-dark(#fbfbf7,#0b1a20);--land:light-dark(#edeee6,#1c3038);--ink:light-dark(#13242e,#eef5f5);--soft:light-dark(#4a5d68,#a9bcc4);--line:light-dark(#c3cbc7,#3a525d);--wet:light-dark(#0a5f94,#6cc6f2);--hid:light-dark(#b04f12,#f2a25c);--hot:light-dark(#c40f6c,#ff6db4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--page);color:var(--ink);font:17px/1.5 Overpass,system-ui,sans-serif;overflow-x:clip}
+.in{max-width:1340px;margin:0 auto;padding:clamp(22px,3.4vw,44px) max(4vw,16px)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:start}
+h1{font-weight:800;font-size:clamp(29px,4vw,48px);line-height:1.07;letter-spacing:-.02em;margin:0 0 12px;max-width:21ch;text-wrap:balance}
+h2{font-weight:800;font-size:clamp(20px,2vw,25px);line-height:1.2;margin:0 0 6px;letter-spacing:-.01em;text-wrap:balance}
+p{margin:0 0 12px;max-width:66ch}a{color:var(--wet)}:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+button{font:600 16px Overpass,sans-serif;min-height:44px;padding:0 14px;border:1.5px solid var(--ink);border-radius:6px;background:var(--page);color:var(--ink);cursor:pointer}
+.g{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,1fr);gap:28px 34px;align-items:start;margin-top:18px}
+.m{position:sticky;top:12px}
+canvas{display:block;width:100%;cursor:pointer;touch-action:manipulation}
+.lg{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;color:var(--soft);margin:8px 0 10px}
+.lg i{display:inline-block;width:40px;height:12px;border-radius:2px;margin-right:7px;vertical-align:-1px}
+.card{border-top:2px solid var(--ink);padding-top:8px;min-height:7.6em;font-size:16px}.card b{font-size:19px}
+.s{color:var(--soft);font-size:15px;margin-bottom:10px;min-height:4.6em}
+ol{list-style:none;margin:0 0 12px;padding:0}
+li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px;padding:7px 6px;border-top:1px solid var(--line);cursor:pointer;line-height:1.25}
+li:hover,li[aria-current=true]{background:var(--land)}
+li span{color:var(--soft);font-size:14px}li b{font-weight:600}li em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums}
+li div{grid-column:1/-1;height:6px;margin-top:5px;border-radius:0 3px 3px 0}
+.q{display:grid;grid-template-columns:1fr 1fr;gap:26px 48px;border-top:1px solid var(--line);margin-top:30px;padding-top:28px}
+@media(max-width:1000px){.g{grid-template-columns:1fr 1fr}.mm{grid-column:1/-1}.m{position:static;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:0 24px}.m .cv{grid-row:1/3}}
+@media(max-width:680px){.g,.q,.m{grid-template-columns:1fr}.m .cv{grid-row:auto}.s{min-height:0}.top{grid-template-columns:1fr}.top button{justify-self:start;order:-1}}
+</style>
+</head>
+<body>
+<div class="in">
+  <div class="top"><div><h1 id="h1"></h1><p id="lead"></p></div><button id="lang"></button></div>
+  <div class="g">
+    <div class="mm"><div class="m"><canvas id="m" class="cv" role="img"></canvas><div><div class="lg"><span><i id="lw"></i><span id="legw"></span></span><span><i id="lh"></i><span id="legh"></span></span></div>
+      <div class="card" id="card" aria-live="polite"></div></div></div></div>
+    <section><h2 id="l1"></h2><p class="s" id="l1s"></p><ol id="o1"></ol><button id="b1"></button></section>
+    <section><h2 id="l2"></h2><p class="s" id="l2s"></p><ol id="o2"></ol><button id="b2"></button></section>
+  </div>
+  <div class="q" id="q"></div>
+</div>
+<script id="words" type="application/json">{{WORDS}}</script>
+<script id="data" type="application/json">{{DATA}}</script>
+<script>
+const J=i=>JSON.parse(document.getElementById(i).textContent),$=i=>document.getElementById(i),W=J('words'),D=J('data'),N=D.n.length;
+let L=W.first,sel=-1,all=[0,0],px;
+const t=k=>String(W[L][k]).replace(/\{(\w+)\}/g,(m,x)=>W.fill[x]??m),num=x=>x==null?'–':Math.round(x).toLocaleString(L=='es'?'es-PY':'en-GB'),dec=x=>x==null?'–':x.toLocaleString(L=='es'?'es-PY':'en-GB',{maximumFractionDigits:1});
+const css=n=>{const e=document.createElement('i');e.style.color=`var(--${n})`;document.body.append(e);const m=getComputedStyle(e).color.match(/[\d.]+/g).slice(0,3).map(Number);e.remove();return m};
+const cv=$('m'),cx=cv.getContext('2d');cv.width=D.w*2;cv.height=D.h*2;
+const k=Math.cos(((D.box[1]+D.box[3])/2)*Math.PI/180);cv.style.aspectRatio=`${D.w*k}/${D.h}`;
+function paint(){if(!px)return;const wet=css('wet'),land=css('land'),hid=css('hid'),line=css('line'),hot=css('hot'),w=D.w*2,h=D.h*2,im=cx.createImageData(w,h),o=im.data;
+  for(let y=0;y<h;y++)for(let x=0;x<w;x++){const a=4*((y>>1)*D.w+(x>>1)),d=(px[a]<<8)+px[a+1];if(!d)continue;const s=px[a+2]&127,e=px[a+2]>>7;let c=land;
+    if(D.l[d-1]==2&&(x+y)%9<2)c=land.map((v,i)=>v+(hid[i]-v)*.62);if(s<127&&s>1){const q=Math.min(1,.28+s/55);c=c.map((v,i)=>v+(wet[i]-v)*q)}if(e)c=d-1==sel?hot:line;else if(d-1==sel)c=c.map((v,i)=>v+(hot[i]-v)*.3);
+    const p=4*(y*w+x);o[p]=c[0];o[p+1]=c[1];o[p+2]=c[2];o[p+3]=255}
+  cx.putImageData(im,0,0)}
+function card(){$('card').innerHTML=sel<0?t('tap'):`<b>${D.n[sel]}</b>, ${D.d[sel]}<br>`+W[L].card.replace('{p}',num(D.p[sel])).replace('{s}',dec(D.s[sel])).replace('{h}',num(D.hid[sel])).replace('{f}',num(D.fp[sel]))}
+function list(n){const v=[...Array(N).keys()].filter(i=>D.l[i]==n),val=i=>n==1?D.s[i]:D.fp[i],mx=Math.max(...v.map(val)),show=all[n-1]?v:v.slice(0,12);
+  $('o'+n).innerHTML=show.map(i=>`<li data-i="${i}" tabindex="0" aria-current="${i==sel}"><span><b style="color:var(--ink);font-size:17px">${D.n[i]}</b><br>${D.d[i]}</span><em>${n==1?dec(val(i))+'%':num(val(i))}</em><div style="width:${100*val(i)/mx}%;background:var(--${n==1?'wet':'hid'})"></div></li>`).join('');$('b'+n).textContent=t(all[n-1]?'less':'more');$('b'+n).hidden=v.length<=12}
+function pick(i){sel=i==sel?-1:i;card();list(1);list(2);paint()}
+for(const n of [1,2]){$('o'+n).onclick=e=>{const l=e.target.closest('li');l&&pick(+l.dataset.i)};$('o'+n).onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();pick(+e.target.dataset.i);$('o'+n).querySelector(`[data-i="${sel}"]`)?.focus()}};$('b'+n).onclick=()=>{all[n-1]^=1;list(n)}}
+cv.onclick=e=>{const r=cv.getBoundingClientRect(),x=Math.floor((e.clientX-r.left)/r.width*D.w),y=Math.floor((e.clientY-r.top)/r.height*D.h),a=4*(y*D.w+x),d=(px[a]<<8)+px[a+1];d&&pick(d-1)};
+function text(){document.documentElement.lang=L;for(const i of ['h1','lead','l1','l1s','l2','l2s','legw','legh'])$(i).textContent=t(i);cv.setAttribute('aria-label',t('l1')+'. '+t('l2'));$('lang').textContent=W[Object.keys(W).find(x=>W[x].lang&&x!=L)].lang;
+  $('q').innerHTML=[1,2,3,4].map(i=>`<section><h2>${W[L]['q'+i]}</h2>${W[L]['a'+i].map(x=>`<p>${x.replace(/\{(\w+)\}/g,(m,y)=>W.fill[y]??m)}</p>`).join('')}${i==3?`<p><a href="https://github.com/hasnainakber9/hasnainakber9/tree/main/climate-digest/projects/flood-list">${W[L].code}</a></p>`:''}</section>`).join('');card();list(1);list(2)}
+function swatch(){$('lw').style.background='linear-gradient(90deg,color-mix(in srgb,var(--wet) 28%,var(--land)),var(--wet))';$('lh').style.background='repeating-linear-gradient(135deg,var(--hid) 0 2px,var(--land) 2px 6px)'}
+$('lang').onclick=()=>{L=Object.keys(W).find(x=>W[x].lang&&x!=L);text()};
+swatch();text();const im=new Image;im.onload=()=>{const c=document.createElement('canvas');c.width=D.w;c.height=D.h;const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(im,0,0);px=x.getImageData(0,0,D.w,D.h).data;paint()};im.src=D.img;
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',paint);new MutationObserver(paint).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+</script>
+</body>
+</html>

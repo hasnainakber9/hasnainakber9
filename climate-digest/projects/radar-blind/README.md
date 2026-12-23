@@ -18,6 +18,7 @@ Agreement was 0.52 in floods with under 25% hidden (5 floods) and 0.06 in floods
 | File | What is in it |
 |---|---|
 | `out/districts.csv` | One row per district: people, people on flood-prone land, and the three shares below |
+| `out/districts_pcode.csv` | The same for 30,674 districts with UN codes (P-codes) in 157 countries and territories, for joining with humanitarian data |
 | `out/countries.csv` | The same by country |
 | `out/world.json` | World totals |
 | `out/check_recent.csv` | 25 places, 2021 mask against summer 2026 |
@@ -32,7 +33,8 @@ for people on flood-prone land. `hidden_ground` is the plain share of land area.
    The second and third cycles are used only where the first left gaps.
 3. `population.py`: people (GHS-POP 2020) and people on flood-prone land (JRC river flood hazard, 1 in 100 years), from Google Earth Engine.
 4. `combine.py`: join both on a 0.01 degree grid and add up by district (geoBoundaries CGAZ, level 2).
-5. `check.py`, `check_recent.py`: the two checks below. `page/`: the map page.
+5. `by_codes.py`: the same on the UN common operational boundaries (fieldmaps.io).
+6. `check.py`, `check_recent.py`: the two checks below. `page/`: the map page.
 
 ## Checks
 - Against the masks we read flood by flood for the benchmark: correlation 0.98 over 21 districts of Sindh, average gap 2 points.
