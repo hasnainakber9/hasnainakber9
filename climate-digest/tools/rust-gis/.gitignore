@@ -1,0 +1,7 @@
+# Downloaded and derived data (rebuilt by smoke_test.py)
+data/
+# Rust build folders
+target/
+# Python caches
+__pycache__/
+*.pyc

@@ -1,0 +1,12 @@
+[package]
+name = "rust_gis_demo"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Small runnable checks of the geo, geo-algos and richdem crates"
+
+[dependencies]
+geo = "0.34"
+geo-algos = "0.1"
+# No default features: this skips file I/O (terrio) and threads, so the build stays small.
+richdem = { version = "0.2", default-features = false }
