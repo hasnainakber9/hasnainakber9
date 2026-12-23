@@ -60,3 +60,31 @@ A field office has no trained model. It has a list of places with people and a p
 3. **Villages.** The villages that the International Organization for Migration assessed in Punjab in 2025. A visit shows one village. Its position is the middle of its council, because villages have no published coordinates. The order in which they were really visited is shown for comparison, and not as a criticism: teams go where roads are open.
 
 **My guess:** +6 points on the 122 floods, +10 points for the villages.
+
+---
+
+# Amendment 2: driving, late reports and wrong counts
+
+Written on 23 December 2026, 10:52 UTC, before any number of this part.
+
+**The question:** how much of the gain (12.5 points) is left when a team has to drive, when reports arrive late, and when counts are wrong?
+
+**Time.** One visit takes 3 hours. Driving is the straight distance times 1.3 at 35 km an hour. The budget of a flood is the time that the plain plan needs: the largest 20% of places, each reached from the nearest one before it. Every policy gets the same number of hours. The start is the place nearest to the middle of the population. Days, nights and several teams are left out: only the sum of hours counts.
+
+**Policies,** all with population and positions only:
+1. **Largest first:** the plain plan
+2. **People per hour:** always the place with the most people for the time it takes to get there and do the visit
+3. **Damage per hour:** the same with expected damaged homes, learned from the reports so far. The estimate is made again after every 2% of places
+4. As 3, **reports one step late:** the last 2% of places are not known yet
+5. As 3, **wrong counts:** every report is multiplied by a random error (log scale, standard deviation 0.5, so two in three reports lie between 0.6 and 1.6 times the truth)
+6. As 3 with both
+
+**Main result: policy 3 minus policy 2.** They differ only in learning.
+- 6 points or more: at least half of the gain is left
+- 2 points or less: it is lost
+
+**Second:** policy 6 minus policy 2. **Third:** the same main result at 15 km an hour, for broken roads.
+
+**Where:** the 122 floods, and the 172 councils of Punjab 2025.
+
+**My guess:** 7 points are left, and 4 with late and wrong reports.
