@@ -1,0 +1,13 @@
+table,url,page,publisher
+"district wheat area, production, yield, 1981-82 to 2024-25","https://na.data.gov.pk/Crops/GetYearly (POST level=14, area=<district id>, crop=4) and https://na.data.gov.pk/Crops/GetMap (POST level=13, crop=4, year=<fiscal year>)",https://na.data.gov.pk/crops/home,Pakistan Bureau of Statistics
+"province and national wheat, 1981-82 to 2024-25","https://na.data.gov.pk/Crops/GetYearly (POST level=12 or 11, crop=4)",https://na.data.gov.pk/crops/home,Pakistan Bureau of Statistics
+provincial wheat area 1947-48 to 2022-23,http://www.amis.pk/Agristatistics/Data/HTML%20Final/Wheat/Area.html,http://www.amis.pk/Agristatistics/Statistics.aspx,"AMIS Punjab, citing Agricultural Statistics of Pakistan"
+provincial wheat production 1947-48 to 2022-23,http://www.amis.pk/Agristatistics/Data/HTML%20Final/Wheat/Production.html,http://www.amis.pk/Agristatistics/Statistics.aspx,"AMIS Punjab, citing Agricultural Statistics of Pakistan"
+"district wheat, all provinces, 1981-82 to 2008-09 (Tables 7-10)",https://www.pbs.gov.pk/wp-content/uploads/2020/07/area_and_production_by_districts_for_28_years.pdf,https://www.pbs.gov.pk/agriculture-sector-of-pakistan-importance-role-key-statistics/,"Federal Bureau of Statistics (now PBS), Crops Area and Production by Districts, Volume I"
+"district wheat 2007-08, 2008-09",http://www.amis.pk/Agristatistics/DistrictWise/Wheat.html,http://www.amis.pk/Agristatistics/DistrictWise/DistrictWiseData.aspx,AMIS Punjab
+"district wheat 2010-11, 2011-12, irrigated and un-irrigated",http://www.amis.pk/Agristatistics/DistrictWise/2010-2012/Wheat.html,http://www.amis.pk/Agristatistics/DistrictWise/DistrictWiseData.aspx,AMIS Punjab
+"district wheat 2012-13, 2013-14, irrigated and un-irrigated",http://www.amis.pk/Agristatistics/DistrictWise/2012-2014/Wheat.html,http://www.amis.pk/Agristatistics/DistrictWise/DistrictWiseData.aspx,AMIS Punjab
+Punjab final estimate of wheat 2024-25 with 2023-24,http://www.amis.pk/Agristatistics/DistrictWise/Kharif%20%20Rabi%20Estimates%20in%20Punjab%202024-25.pdf,http://www.amis.pk/Agristatistics/DistrictWise/DistrictWiseData.aspx,"Crop Reporting Service Punjab, posted by AMIS Punjab"
+district shapes,https://na.data.gov.pk/Scripts/polygons/Districts.json,https://na.data.gov.pk/crops/home,Pakistan Bureau of Statistics
+ONI,https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt,https://www.cpc.ncep.noaa.gov/,NOAA Climate Prediction Center
+RONI,https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt,https://www.cpc.ncep.noaa.gov/,NOAA Climate Prediction Center

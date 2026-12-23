@@ -1,0 +1,247 @@
+{
+ "december_verdict": {
+  "Pakistan (4 provinces)": {
+   "rain-fed": "not useful",
+   "irrigated": "not useful",
+   "all": "not useful"
+  },
+  "Punjab": {
+   "rain-fed": "not useful",
+   "irrigated": "not useful",
+   "all": "not useful"
+  }
+ },
+ "status": "no reliable signal yet",
+ "oni_son": {
+  "value": 2.73,
+  "rank_from_top": 1,
+  "years_in_record": 77,
+  "record_start": 1950,
+  "largest_before": 2.28,
+  "largest_before_harvest_year": 2016,
+  "largest_in_test_2001_2025": 2.28
+ },
+ "roni_son": {
+  "value": 2.15,
+  "rank_from_top": 2,
+  "years_in_record": 77,
+  "record_start": 1950,
+  "largest_before": 2.22,
+  "largest_before_harvest_year": 1998,
+  "largest_in_test_2001_2025": 2.03
+ },
+ "d3b_coef::oni::irrigated": {
+  "intercept": 0.0,
+  "per_degC": -1.18,
+  "per_sd_rain": -0.65,
+  "n": 1951
+ },
+ "d3b_coef::oni::rain-fed": {
+  "intercept": -0.12,
+  "per_degC": 3.59,
+  "per_sd_rain": 1.8,
+  "n": 597
+ },
+ "d3b_coef::roni::irrigated": {
+  "intercept": -0.15,
+  "per_degC": -1.04,
+  "per_sd_rain": -0.73,
+  "n": 1951
+ },
+ "d3b_coef::roni::rain-fed": {
+  "intercept": 0.43,
+  "per_degC": 3.84,
+  "per_sd_rain": 1.76,
+  "n": 597
+ },
+ "range_now_vs_march": [
+  {
+   "set": "Pakistan (4 provinces)",
+   "group": "rain-fed",
+   "district_years": 597,
+   "trend_only_p10": -28.3,
+   "trend_only_p90": 27.8,
+   "december_main_err_p10": -28.6,
+   "december_main_err_p90": 27.6,
+   "december_main_skill": 0.0091,
+   "december_main_lo95": -0.0064,
+   "december_main_hi95": 0.0455,
+   "march_main_err_p10": -28.8,
+   "march_main_err_p90": 26.5,
+   "march_main_skill": 0.0101,
+   "march_main_lo95": -0.0261,
+   "march_main_hi95": 0.0772,
+   "march_ndvi_only_err_p10": -28.2,
+   "march_ndvi_only_err_p90": 29.3,
+   "march_ndvi_only_skill": 0.0103,
+   "march_ndvi_only_lo95": -0.0141,
+   "march_ndvi_only_hi95": 0.063
+  },
+  {
+   "set": "Pakistan (4 provinces)",
+   "group": "irrigated",
+   "district_years": 1951,
+   "trend_only_p10": -14.4,
+   "trend_only_p90": 14.9,
+   "december_main_err_p10": -14.2,
+   "december_main_err_p90": 15.4,
+   "december_main_skill": -0.0065,
+   "december_main_lo95": -0.026,
+   "december_main_hi95": 0.0081,
+   "march_main_err_p10": -14.3,
+   "march_main_err_p90": 15.6,
+   "march_main_skill": -0.0044,
+   "march_main_lo95": -0.0273,
+   "march_main_hi95": 0.0135,
+   "march_ndvi_only_err_p10": -14.2,
+   "march_ndvi_only_err_p90": 14.8,
+   "march_ndvi_only_skill": -0.0,
+   "march_ndvi_only_lo95": -0.0039,
+   "march_ndvi_only_hi95": 0.0037
+  },
+  {
+   "set": "Punjab",
+   "group": "rain-fed",
+   "district_years": 125,
+   "trend_only_p10": -30.4,
+   "trend_only_p90": 28.0,
+   "december_main_err_p10": -31.7,
+   "december_main_err_p90": 28.6,
+   "december_main_skill": 0.088,
+   "december_main_lo95": -0.0919,
+   "december_main_hi95": 0.2121,
+   "march_main_err_p10": -24.6,
+   "march_main_err_p90": 25.4,
+   "march_main_skill": 0.1696,
+   "march_main_lo95": -0.0992,
+   "march_main_hi95": 0.3649,
+   "march_ndvi_only_err_p10": -22.7,
+   "march_ndvi_only_err_p90": 31.9,
+   "march_ndvi_only_skill": 0.195,
+   "march_ndvi_only_lo95": -0.0006,
+   "march_ndvi_only_hi95": 0.3409
+  },
+  {
+   "set": "Punjab",
+   "group": "irrigated",
+   "district_years": 750,
+   "trend_only_p10": -10.0,
+   "trend_only_p90": 10.0,
+   "december_main_err_p10": -10.5,
+   "december_main_err_p90": 10.5,
+   "december_main_skill": -0.0343,
+   "december_main_lo95": -0.0647,
+   "december_main_hi95": -0.0115,
+   "march_main_err_p10": -10.2,
+   "march_main_err_p90": 10.7,
+   "march_main_skill": -0.0455,
+   "march_main_lo95": -0.0875,
+   "march_main_hi95": -0.0034,
+   "march_ndvi_only_err_p10": -9.7,
+   "march_ndvi_only_err_p90": 9.6,
+   "march_ndvi_only_skill": 0.0011,
+   "march_ndvi_only_lo95": -0.0278,
+   "march_ndvi_only_hi95": 0.03
+  }
+ ],
+ "provinces": [
+  {
+   "area": "Balochistan",
+   "units": 24,
+   "rainfed_units": 2,
+   "area_mean_2021_2025_000ha": 504.0,
+   "trend_yield_2027_t_ha_weighted": 2.68,
+   "past_anomaly_p10_pct": -7.3,
+   "past_anomaly_p90_pct": 8.2,
+   "past_anomaly_rmse_pct": 9.0,
+   "one_percent_of_trend_production_000t": 14.0,
+   "share_of_trend_production_rainfed": 0.015,
+   "rain_oct_nov_pct_of_normal_chirps3_cropweighted": 55.0,
+   "rain_oct_nov_pct_of_normal_chirps2_cropweighted": 91.0
+  },
+  {
+   "area": "Khyber Pakhtunkhwa",
+   "units": 29,
+   "rainfed_units": 17,
+   "area_mean_2021_2025_000ha": 748.0,
+   "trend_yield_2027_t_ha_weighted": 2.0,
+   "past_anomaly_p10_pct": -7.1,
+   "past_anomaly_p90_pct": 7.0,
+   "past_anomaly_rmse_pct": 7.7,
+   "one_percent_of_trend_production_000t": 15.0,
+   "share_of_trend_production_rainfed": 0.499,
+   "rain_oct_nov_pct_of_normal_chirps3_cropweighted": 179.0,
+   "rain_oct_nov_pct_of_normal_chirps2_cropweighted": 136.0
+  },
+  {
+   "area": "Punjab",
+   "units": 35,
+   "rainfed_units": 5,
+   "area_mean_2021_2025_000ha": 6684.0,
+   "trend_yield_2027_t_ha_weighted": 3.31,
+   "past_anomaly_p10_pct": -5.6,
+   "past_anomaly_p90_pct": 6.2,
+   "past_anomaly_rmse_pct": 4.5,
+   "one_percent_of_trend_production_000t": 221.0,
+   "share_of_trend_production_rainfed": 0.053,
+   "rain_oct_nov_pct_of_normal_chirps3_cropweighted": 317.0,
+   "rain_oct_nov_pct_of_normal_chirps2_cropweighted": 195.0
+  },
+  {
+   "area": "Sindh",
+   "units": 15,
+   "rainfed_units": 0,
+   "area_mean_2021_2025_000ha": 1249.0,
+   "trend_yield_2027_t_ha_weighted": 3.55,
+   "past_anomaly_p10_pct": -19.6,
+   "past_anomaly_p90_pct": 13.8,
+   "past_anomaly_rmse_pct": 11.9,
+   "one_percent_of_trend_production_000t": 44.0,
+   "share_of_trend_production_rainfed": 0.0,
+   "rain_oct_nov_pct_of_normal_chirps3_cropweighted": 65.0,
+   "rain_oct_nov_pct_of_normal_chirps2_cropweighted": 84.0
+  },
+  {
+   "area": "Pakistan (4 provinces)",
+   "units": 103,
+   "rainfed_units": 24,
+   "area_mean_2021_2025_000ha": 9185.0,
+   "trend_yield_2027_t_ha_weighted": 3.2,
+   "past_anomaly_p10_pct": -4.4,
+   "past_anomaly_p90_pct": 5.8,
+   "past_anomaly_rmse_pct": 3.7,
+   "one_percent_of_trend_production_000t": 294.0,
+   "share_of_trend_production_rainfed": 0.066,
+   "rain_oct_nov_pct_of_normal_chirps3_cropweighted": 257.0,
+   "rain_oct_nov_pct_of_normal_chirps2_cropweighted": 169.0
+  }
+ ],
+ "rainfed_punjab": {
+  "districts": [
+   "Attock",
+   "Chakwal",
+   "Islamabad",
+   "Jhelum",
+   "Rawalpindi"
+  ],
+  "rain_oct_nov_2026_mm_chirps3": 62.0,
+  "rain_oct_nov_normal_mm_chirps3": 31.0,
+  "rain_oct_nov_2026_mm_chirps2": 46.0,
+  "rain_oct_nov_normal_mm_chirps2": 33.0,
+  "not_reliable_d3b_oni_pct": 11.0,
+  "not_reliable_d3b_roni_pct": 10.0,
+  "past_p10": -29.0,
+  "past_p90": 30.0
+ },
+ "irrigated_punjab": {
+  "n": 30,
+  "not_reliable_d3b_oni_pct": -4.2,
+  "past_p10_median": -8.0,
+  "past_p90_median": 9.0,
+  "rain_oct_nov_pct_of_normal_chirps3_median": 348.0
+ },
+ "last_yield_year": 2025,
+ "units_in_table": 103,
+ "target_harvest_year": 2027,
+ "rain_archive_note": "CHIRPS in Earth Engine ended on 30 November 2026 when this was run"
+}
