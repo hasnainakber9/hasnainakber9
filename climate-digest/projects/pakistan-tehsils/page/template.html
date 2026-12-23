@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>Pakistan flood maps by tehsil</title>
+<meta name="claude:search" content="A map and table of the tehsils of Pakistan that says where the official satellite flood map can be used in a monsoon and where a blank map means nothing. Shows how much flood water the map saw in each monsoon since 2017. Search a tehsil, read its card, download the table. English and Urdu.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1a22);--ink:light-dark(#10242f,#e8f0f4);--soft:light-dark(#4a5f6b,#a4b6c0);--line:light-dark(#d5dee3,#2b3b46);--head:light-dark(#0b3a53,#0a2a3d);--on:#f3f8fa;--panel:light-dark(#f1f5f6,#16252f);
+--see:light-dark(#0a7ab5,#2b93cf);--care:light-dark(#d9962a,#b98522);--send:light-dark(#a3284a,#d8506e);--none:light-dark(#aab6bc,#4c5a63);--focus:light-dark(#0b57d0,#8ab8ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+:lang(ur){font-family:"Noto Nastaliq Urdu",Archivo,serif;line-height:2.15}
+.w{max-width:1200px;margin:auto;padding-inline:max(16px,3vw)}
+header{background:var(--head);color:var(--on);padding-block:20px 26px}
+header .top{display:flex;justify-content:space-between;align-items:center;gap:16px}
+header p{margin:0;max-width:62ch;color:#cfe0e8}
+.open{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px 48px;align-items:end}@media(max-width:860px){.open{grid-template-columns:minmax(0,1fr)}}
+.figs{display:grid;gap:12px}.figs div{display:grid;grid-template-columns:86px minmax(0,1fr);gap:12px;align-items:center;font-size:15px;line-height:1.35;color:#cfe0e8}:lang(ur) .figs div{line-height:2}.figs b{font-size:34px;line-height:1;color:var(--on);font-weight:700;font-variant-numeric:tabular-nums}
+h1{font-size:clamp(28px,4.2vw,46px);line-height:1.08;font-weight:700;letter-spacing:-.015em;margin:14px 0 12px;max-width:21ch;text-wrap:balance}
+:lang(ur) h1{line-height:1.9;letter-spacing:0;font-size:clamp(24px,3.4vw,38px);max-width:26ch}
+h2{font-size:clamp(20px,2.4vw,26px);line-height:1.2;font-weight:700;margin:0 0 10px;text-wrap:balance}:lang(ur) h2{line-height:2}
+h3{font-size:17px;margin:0;font-weight:700}
+button,select,input{font:inherit;color:inherit}
+.lang{background:none;border:1.5px solid #7fa4b6;color:var(--on);border-radius:8px;padding:6px 14px;min-height:44px;cursor:pointer}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.stage{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(280px,1fr);gap:28px;padding-block:22px 40px;align-items:start}
+@media(max-width:860px){.stage{grid-template-columns:minmax(0,1fr)}}
+.map{position:relative}.map svg{display:block;width:100%;height:auto;touch-action:pan-y}
+.map path.t{stroke:var(--bg);stroke-width:.5;cursor:pointer}.map path.t:hover,.map path.on{stroke:var(--ink);stroke-width:2}.map .p{fill:none;stroke:var(--ink);stroke-width:1;opacity:.55;pointer-events:none}
+.keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px}
+@media(max-width:520px){.keys{grid-template-columns:minmax(0,1fr)}}
+.keys div{border-block-start:6px solid var(--c);padding-block-start:6px;font-size:15px;line-height:1.4}:lang(ur) .keys div{line-height:2}.keys b{display:block}.keys span{color:var(--soft)}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 10px;border-radius:6px;font-size:14px;line-height:1.35;max-width:230px;opacity:0;direction:ltr;text-align:left}
+.card{background:var(--panel);border-radius:12px;padding:18px}
+.find{display:block;font-weight:600;margin-bottom:6px}.find+input{width:100%;min-height:48px;padding:8px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg)}
+.name{font-size:26px;font-weight:700;line-height:1.15;margin:18px 0 2px}.sub{color:var(--soft);margin:0 0 12px}
+.say{border-inline-start:6px solid var(--c);padding-inline-start:12px;margin:0 0 16px}.say b{display:block;font-size:19px}
+dl{display:grid;grid-template-columns:1fr auto;gap:6px 16px;margin:0 0 18px}dt{color:var(--soft)}dd{margin:0;text-align:end;font-weight:600;font-variant-numeric:tabular-nums}
+.bars{display:flex;align-items:flex-end;gap:4px;height:104px;direction:ltr}.bars div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%;font-size:13px;text-align:center;line-height:1.2;color:var(--soft)}.bars i{display:block;background:var(--see);border-radius:3px 3px 0 0;min-height:1px}.bars em{font-style:normal;color:var(--ink)}
+.band{background:var(--panel);padding-block:36px}.plain{padding-block:36px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 44px}@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 52px;gap:2px 12px;align-items:center;margin-block:12px}.row span{grid-column:1/-1;font-size:15px;line-height:1.35}:lang(ur) .row span{line-height:2}.track{height:16px;background:light-dark(#dfe7ea,#263742);border-radius:4px;position:relative;direction:ltr}.track i{position:absolute;inset-block:0;left:0;border-radius:4px;background:var(--see)}.track u{position:absolute;top:7px;height:2px;background:var(--ink)}.row b{font-variant-numeric:tabular-nums}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-block:14px}.tools select,.tools button{min-height:46px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);padding:6px 12px;cursor:pointer}.tools button{border-color:var(--ink);font-weight:600}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{padding:9px 10px;border-block-end:1px solid var(--line);text-align:start;line-height:1.35}th{font-weight:600;color:var(--soft);font-size:14px}td.n,th.n{text-align:end;white-space:nowrap}.dot{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--c);margin-inline-end:8px}
+td button{background:none;border:0;padding:0;text-align:start;cursor:pointer;font-weight:600;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px;min-height:28px}
+@media(max-width:600px){.hide{display:none}td,th{padding:8px 6px}}
+ul{padding-inline-start:20px;margin:0}li{margin-block-end:8px}footer{padding-block:24px 40px;color:var(--soft);font-size:15px}a{color:inherit}
+@media(prefers-reduced-motion:no-preference){.bars i{transition:height .25s}}
+</style>
+</head>
+<body>
+<header><div class="w"><div class="top"><span id="kicker"></span><button class="lang" id="lang" type="button"></button></div><div class="open"><div><h1 id="title"></h1><p id="lead"></p></div><div class="figs" id="figs"></div></div></div></header>
+<main>
+<div class="w stage"><div><div class="keys" id="keys"></div><div class="map" id="map"></div></div>
+<div class="card"><label class="find" for="find" id="findl"></label><input id="find" list="names" autocomplete="off" dir="ltr"><datalist id="names"></datalist><div id="card" aria-live="polite"></div></div></div>
+<div class="band"><div class="w"><h2 id="t2"></h2><p id="p2" style="max-width:70ch"></p><div class="tools"><label><span id="provl"></span> <select id="prov"></select></label><button type="button" id="save"></button></div><div class="scroll"><table><thead id="thead"></thead><tbody id="tbody"></tbody></table></div></div></div>
+<div class="plain"><div class="w"><h2 id="t3"></h2><p id="p3" style="max-width:70ch"></p><div class="two" id="tests"></div><p id="p3b" style="max-width:70ch"></p></div></div>
+<div class="band"><div class="w two"><div><h2 id="t4"></h2><ul id="how"></ul></div><div><h2 id="t5"></h2><ul id="lim"></ul></div></div></div>
+</main>
+<footer><div class="w" id="foot"></div></footer>
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+{
+const D = JSON.parse(document.getElementById("data").textContent), $ = i => document.getElementById(i), T = D.tehsils, NS = "http://www.w3.org/2000/svg";
+const F = D.fields, ix = Object.fromEntries(F.map((f, i) => [f, i])), g = (t, f) => t[ix[f]];
+const nf = new Intl.NumberFormat("en"), pc = v => v == null ? "–" : (v * 100 < 1 && v > 0 ? (v * 100).toFixed(1) : Math.round(v * 100)) + "%", big = n => n >= 1e6 ? (n / 1e6).toFixed(1) + " " + TX[L].m : n >= 1e4 ? nf.format(Math.round(n / 1000) * 1000) : nf.format(Math.round(n / 10) * 10);
+const COL = ["see", "care", "send", "none"].map(c => `var(--${c})`), S = D.summary;
+const TX = {
+ en: {o: "اردو", k: "Before the 2027 monsoon", title: S.title_en, lead: S.lead_en,
+  keys: [["Use the map", "Less than 30% of the ground near people is hidden from the radar"], ["Use it with care", "30 to 60% hidden"], ["Send people", "60% or more hidden. A blank map says nothing here"]],
+  figs: ["of the people on flood-prone land live where the map can be used", "tehsils where a blank map means nothing", "tehsils where the map shows water in nearly every monsoon"],
+  find: "Find a tehsil", dist: "district", adv: ["Use the map", "Use the map with care", "Send people first", "No radar data"],
+  advd: ["The official flood map can see most of the ground where people live near the river.", "Part of the ground is hidden. Check villages near trees and in towns by phone.", "Most ground near people is hidden by buildings, trees or steep hills. If the map is blank, call or go.", "The radar archive has no usable image here."],
+  dl: ["People", "Live on land that a river floods about once in 100 years", "Ground hidden from the radar near them", "Monsoons with water on 2% or more of the ground"], of: n => `${n} of 10`, m: "million", bars: "Ground under flood water, July to September (%)",
+  t2: "Where to plan for people on the ground", p2: "The first 15 tehsils of the third group, ordered by people on land that a river can flood. The order leaves out flash floods, so in the hills treat every tehsil of this group the same.", prov: "Province", all: "All", save: "Download all tehsils (CSV)", saved: "Not available in this view. The table is in the project folder.",
+  th: ["Tehsil", "District", "On flood-prone land", "Hidden", "Monsoons with water"],
+  t3: S.test_title_en, p3: S.test_en, p3b: S.test2_en, lists: {"water in an average past monsoon": "Water in an average past monsoon", "past monsoons with water on 2% or more": "Number of past monsoons with water", "share of people on flood-prone land": "Share of people on flood-prone land", "water in the season itself (not a forecast)": "The map of the flood itself, for comparison"}, tests: {"Punjab 2025, councils": `Punjab 2025, ${S.n_punjab} councils`, "Sindh 2022, districts": `Sindh 2022, ${S.n_sindh} districts`},
+  t4: "How it was made", how: ["Boundaries: UN common operational boundaries, December 2026, 4th level.", "Flood water: Copernicus Global Flood Monitoring, every image from July to September, 2017 to 2026. A place counts as wet if any image shows flood.", "Hidden ground: the service's own mask of places where the radar cannot tell, such as towns, trees and steep slopes.", "People: Joint Research Centre, 2020. Flood-prone land: its map of the flood that comes about once in 100 years.", "The three groups follow a fixed rule that was written down before the maps were computed."],
+  t5: "What it cannot do", lim: ["It does not forecast the 2027 flood.", "It covers rivers and standing water. Flash floods in the hills are over before the satellite passes, so a dry record there means little.", "Flooded rice fields can look like a flood, mostly in Sindh and central Punjab.", "A record of 0 of 10 is not a promise. The district of Buner has it, and flash floods killed at least 228 people there in August 2025 (PDMA).", "New tehsils made after the UN boundaries are inside the old ones."],
+  foot: "Boundaries and names are the UN's and imply no opinion on the status of any area. Indian-administered areas and the Siachen glacier are not shown."},
+ ur: {o: "English", k: "2027 کے مون سون سے پہلے", title: S.title_ur, lead: S.lead_ur,
+  keys: [["نقشہ استعمال کریں", "آبادی کے قریب 30 فیصد سے کم زمین ریڈار سے چھپی ہے"], ["احتیاط سے استعمال کریں", "30 سے 60 فیصد زمین چھپی ہے"], ["لوگ بھیجیں", "60 فیصد یا زیادہ زمین چھپی ہے۔ خالی نقشہ یہاں کچھ نہیں بتاتا"]],
+  figs: ["سیلابی زمین پر رہنے والے لوگ وہاں ہیں جہاں نقشہ کام آتا ہے", "تحصیلیں جہاں خالی نقشہ کچھ نہیں بتاتا", "تحصیلیں جہاں تقریباً ہر مون سون میں نقشے پر پانی ہوتا ہے"],
+  find: "تحصیل تلاش کریں (انگریزی میں)", dist: "ضلع", adv: ["نقشہ استعمال کریں", "نقشہ احتیاط سے استعمال کریں", "پہلے لوگ بھیجیں", "ریڈار کا ڈیٹا نہیں"],
+  advd: ["سرکاری سیلابی نقشہ دریا کے قریب آبادی کی زیادہ تر زمین دیکھ سکتا ہے۔", "کچھ زمین چھپی ہے۔ درختوں کے قریب دیہات اور قصبوں کا حال فون پر معلوم کریں۔", "آبادی کے قریب زیادہ تر زمین عمارتوں، درختوں یا پہاڑوں کی وجہ سے چھپی ہے۔ نقشہ خالی ہو تو فون کریں یا خود جائیں۔", "یہاں ریڈار کی قابلِ استعمال تصویر نہیں۔"],
+  dl: ["آبادی", "ایسی زمین پر رہنے والے جہاں تقریباً سو سال میں ایک بار دریا کا سیلاب آتا ہے", "ان کے قریب ریڈار سے چھپی زمین", "کتنے مون سون میں 2 فیصد یا زیادہ زمین پر پانی تھا"], of: n => `10 میں سے ${n}`, m: "ملین", bars: "سیلابی پانی کے نیچے زمین، جولائی سے ستمبر (فیصد)",
+  t2: "جہاں لوگ بھیجنے کا منصوبہ بنائیں", p2: "تیسرے گروپ کی پہلی 15 تحصیلیں، دریا کی سیلابی زمین پر رہنے والوں کی تعداد کے حساب سے۔ اس ترتیب میں پہاڑی ریلے شامل نہیں، اس لیے پہاڑوں میں اس گروپ کی ہر تحصیل کو برابر سمجھیں۔", prov: "صوبہ", all: "سب", save: "تمام تحصیلوں کی فہرست (CSV)", saved: "یہاں دستیاب نہیں۔ فہرست پراجیکٹ کے فولڈر میں ہے۔",
+  th: ["تحصیل", "ضلع", "سیلابی زمین پر", "چھپی زمین", "پانی والے مون سون"],
+  t3: S.test_title_ur, p3: S.test_ur, p3b: S.test2_ur, lists: {"water in an average past monsoon": "پچھلے مون سون میں اوسط پانی", "past monsoons with water on 2% or more": "پانی والے پچھلے مون سون کی تعداد", "share of people on flood-prone land": "سیلابی زمین پر رہنے والوں کا حصہ", "water in the season itself (not a forecast)": "موازنے کے لیے: اسی سیلاب کا نقشہ"}, tests: {"Punjab 2025, councils": `پنجاب 2025، ${S.n_punjab} کونسلیں`, "Sindh 2022, districts": `سندھ 2022، ${S.n_sindh} اضلاع`},
+  t4: "یہ کیسے بنا", how: ["حدود: اقوامِ متحدہ کی مشترکہ حدود، دسمبر 2026۔", "سیلابی پانی: کوپرنیکس گلوبل فلڈ مانیٹرنگ، 2017 سے 2026 تک جولائی سے ستمبر کی ہر تصویر۔ کسی ایک تصویر میں بھی سیلاب ہو تو جگہ گیلی شمار ہوتی ہے۔", "چھپی زمین: وہ جگہیں جنہیں خود یہ سروس ناقابلِ مشاہدہ بتاتی ہے، جیسے شہر، درخت اور ڈھلوانیں۔", "آبادی: جوائنٹ ریسرچ سینٹر، 2020۔ سیلابی زمین: اسی ادارے کا نقشہ۔", "تینوں گروپ ایک طے شدہ اصول سے بنے ہیں جو نقشوں سے پہلے لکھا گیا تھا۔"],
+  t5: "یہ کیا نہیں کر سکتا", lim: ["یہ 2027 کے سیلاب کی پیش گوئی نہیں ہے۔", "یہ دریاؤں اور کھڑے پانی کے لیے ہے۔ پہاڑی ریلے سیٹلائٹ کے گزرنے سے پہلے ختم ہو جاتے ہیں، اس لیے وہاں خشک ریکارڈ کا مطلب کم ہے۔", "پانی والے چاول کے کھیت سیلاب جیسے لگ سکتے ہیں، خاص طور پر سندھ اور وسطی پنجاب میں۔", "10 میں سے 0 کا مطلب محفوظ ہونا نہیں۔ ضلع بونیر کا ریکارڈ یہی ہے، اور اگست 2025 میں وہاں ریلوں سے کم از کم 228 لوگ جاں بحق ہوئے (پی ڈی ایم اے)۔", "نئی بننے والی تحصیلیں پرانی حدود کے اندر شامل ہیں۔"],
+  foot: "حدود اور نام اقوامِ متحدہ کے ہیں اور کسی علاقے کی حیثیت پر کوئی رائے نہیں۔ بھارتی زیرِ انتظام علاقے اور سیاچن گلیشیئر شامل نہیں۔"}
+};
+let L = "en", at = D.start;
+const el = (n, a = {}, ...k) => { const e = document.createElement(n); for (const [p, v] of Object.entries(a)) p === "class" ? e.className = v : p === "style" ? e.style.cssText = v : p.startsWith("on") ? e.addEventListener(p.slice(2), v) : e.setAttribute(p, v); e.append(...k); return e; };
+// map
+const topo = D.topo, tr = topo.transform, arcs = topo.arcs.map(a => { let x = 0, y = 0; return a.map(([dx, dy]) => { x += dx; y += dy; return [x * tr.scale[0] + tr.translate[0], y * tr.scale[1] + tr.translate[1]]; }); });
+const [X0, Y0, X1, Y1] = D.box, K = Math.cos((Y0 + Y1) / 2 * Math.PI / 180), MW = 760, MS = MW / ((X1 - X0) * K), MH = (Y1 - Y0) * MS, P = ([x, y]) => ((x - X0) * K * MS).toFixed(1) + "," + ((Y1 - y) * MS).toFixed(1);
+const ring = r => "M" + r.flatMap((a, i) => { const p = a < 0 ? [...arcs[~a]].reverse() : arcs[a]; return i ? p.slice(1) : p; }).map(P).join("L") + "Z";
+const shape = q => (q.type === "Polygon" ? [q.arcs] : q.arcs || []).map(p => p.map(ring).join("")).join("");
+const svg = document.createElementNS(NS, "svg"); svg.setAttribute("viewBox", `0 0 ${MW} ${MH.toFixed(0)}`); svg.setAttribute("role", "img");
+const by = Object.fromEntries(T.map((t, i) => [g(t, "code"), i])), paths = [];
+topo.objects.t.geometries.forEach(q => { const i = by[q.properties.n]; if (i == null) return; const p = document.createElementNS(NS, "path"); p.setAttribute("d", shape(q)); p.setAttribute("class", "t"); p.style.fill = COL[g(T[i], "a")]; p.addEventListener("click", () => pick(i)); p.addEventListener("pointermove", e => hint(e, i)); p.addEventListener("pointerleave", () => tip.style.opacity = 0); paths[i] = p; svg.append(p); });
+{ const p = document.createElementNS(NS, "path"); p.setAttribute("class", "p"); p.setAttribute("d", D.lines.map(l => "M" + l.map(P).join("L")).join("")); svg.append(p); }
+const tip = el("div", {class: "tip"}); $("map").append(svg, tip);
+function hint(e, i) { const b = $("map").getBoundingClientRect(), t = T[i]; tip.textContent = `${g(t, "name")}, ${g(t, "district")}: ${pc(g(t, "hidden"))} ${L === "en" ? "hidden" : "چھپی"}`; tip.style.opacity = 1; tip.style.left = Math.min(e.clientX - b.left + 12, b.width - 235) + "px"; tip.style.top = e.clientY - b.top + 14 + "px"; }
+function pick(i) { paths[at]?.classList.remove("on"); at = i; const p = paths[i]; if (p) { p.classList.add("on"); p.parentNode.append(p); svg.append(svg.querySelector(".p")); } card(); }
+function card() {
+  const t = T[at], x = TX[L], a = g(t, "a"), w = D.years.map(y => g(t, "w" + y)), m = Math.max(0.02, ...w.map(v => v || 0));
+  $("card").replaceChildren(el("p", {class: "name", dir: "ltr", style: "text-align:start"}, g(t, "name")), el("p", {class: "sub"}, `${x.dist} ${g(t, "district")}, ${g(t, "province")}`),
+    el("div", {class: "say", style: `--c:${COL[a]}`}, el("b", {}, x.adv[a]), x.advd[a]),
+    el("dl", {}, ...[big(g(t, "people")), big(g(t, "prone")), pc(g(t, "hidden")), x.of(g(t, "years"))].flatMap((v, i) => [el("dt", {}, x.dl[i]), el("dd", {}, v)])),
+    el("h3", {}, x.bars), el("div", {class: "bars"}, ...w.map((v, i) => el("div", {}, el("em", {}, v == null ? "" : v >= .0995 ? Math.round(v * 100) : (v * 100).toFixed(v ? 1 : 0)), el("i", {style: `height:${(v || 0) / m * 62}%`}), "’" + String(D.years[i]).slice(2)))));
+}
+function table() {
+  const x = TX[L], pv = $("prov").value; $("thead").replaceChildren(el("tr", {}, ...x.th.map((h, i) => el("th", {class: (i > 1 ? "n" : "") + (i === 1 || i === 4 ? " hide" : "")}, h))));
+  const r = T.map((t, i) => [t, i]).filter(([t]) => g(t, "a") === 2 && (!pv || g(t, "province") === pv)).sort((a, b) => g(b[0], "prone") - g(a[0], "prone")).slice(0, 15);
+  $("tbody").replaceChildren(...r.map(([t, i]) => el("tr", {}, el("td", {}, el("span", {class: "dot", style: `--c:${COL[2]}`}), el("button", {type: "button", onclick: () => { pick(i); $("card").scrollIntoView({block: "center"}); }}, g(t, "name"))), el("td", {class: "hide"}, g(t, "district")), el("td", {class: "n"}, big(g(t, "prone"))), el("td", {class: "n"}, pc(g(t, "hidden"))), el("td", {class: "n hide"}, x.of(g(t, "years"))))));
+}
+function draw() {
+  const x = TX[L]; document.documentElement.lang = L; document.documentElement.dir = L === "ur" ? "rtl" : "ltr";
+  for (const [i, k] of [["lang", "o"], ["kicker", "k"], ["title", "title"], ["lead", "lead"], ["findl", "find"], ["t2", "t2"], ["p2", "p2"], ["provl", "prov"], ["save", "save"], ["t3", "t3"], ["p3", "p3"], ["p3b", "p3b"], ["t4", "t4"], ["t5", "t5"], ["foot", "foot"]]) $(i).textContent = x[k];
+  $("lang").lang = L === "en" ? "ur" : "en"; svg.setAttribute("aria-label", x.title);
+  $("keys").replaceChildren(...x.keys.map(([b, s], i) => el("div", {style: `--c:${COL[i]}`}, el("b", {}, `${b}: ${S.counts[i]}`), el("span", {}, s))));
+  $("figs").replaceChildren(...[S.share_see + "%", S.counts[2], S.often].map((v, i) => el("div", {}, el("b", {}, v), el("span", {}, x.figs[i]))));
+  $("how").replaceChildren(...x.how.map(t => el("li", {}, t))); $("lim").replaceChildren(...x.lim.map(t => el("li", {}, t)));
+  const p = $("prov").value; $("prov").replaceChildren(el("option", {value: ""}, x.all), ...D.provinces.map(v => el("option", {value: v}, v))); $("prov").value = p;
+  $("tests").replaceChildren(...Object.keys(x.tests).map(k => el("div", {}, el("h3", {}, x.tests[k]), ...D.test.filter(r => r.test === k).map(r => el("div", {class: "row"}, el("span", {}, x.lists[r.list]), el("div", {class: "track"}, el("i", {style: `width:${Math.max(0, r.agreement) * 100}%` + (r.list.includes("not a forecast") ? ";background:var(--none)" : "")}), el("u", {style: `left:${Math.max(0, r.low) * 100}%;width:${Math.max(0, r.high - Math.max(0, r.low)) * 100}%`})), el("b", {}, r.agreement.toFixed(2)))))));
+  card(); table();
+}
+$("names").append(...T.map(t => el("option", {value: `${g(t, "name")}, ${g(t, "district")}`})));
+$("find").addEventListener("input", e => { const v = e.target.value.trim().toLowerCase(); if (v.length < 3) return; let i = T.findIndex(t => `${g(t, "name")}, ${g(t, "district")}`.toLowerCase() === v); if (i < 0) i = T.findIndex(t => g(t, "name").toLowerCase().startsWith(v)); if (i >= 0) pick(i); });
+$("prov").addEventListener("change", table);
+$("lang").addEventListener("click", () => { L = L === "en" ? "ur" : "en"; draw(); });
+$("save").addEventListener("click", async () => {
+  const q = v => /[",]/.test(v ?? "") ? `"${v}"` : v ?? "", csv = "\ufeff" + [F.filter(f => f !== "a").concat("advice"), ...T.map(t => F.filter(f => f !== "a").map(f => q(g(t, f))).concat(TX.en.adv[g(t, "a")]))].map(r => r.join(",")).join("\r\n"), b = new Blob([csv], {type: "text/csv"});
+  try { if (window.claude?.use) { const d = await claude.use("downloads"); if (d) return void await d.save({filename: "pakistan_tehsils_flood_maps.csv", data: b}); } else { const a = el("a", {href: URL.createObjectURL(b), download: "pakistan_tehsils_flood_maps.csv"}); document.body.append(a); a.click(); a.remove(); return; } } catch { /* declined */ }
+  $("save").textContent = TX[L].saved;
+});
+draw(); pick(at);
+}
+</script>
+</body>
+</html>

@@ -49,3 +49,9 @@ Times are UTC and come from the commit record. (An earlier version of this log h
   (Mozilla has 17 hours of read Balti), so the plan is now about what is missing: grandparents telling stories. A note asking the University of Baltistan for advice is in Gmail drafts, not sent.
 - **03:05 Story recorder.** `projects/story-recorder/`: a phone page for that project. It asks for consent first, records without a signal, keeps private stories in a separate folder and saves ELAN files. 35 browser checks pass.
   Not yet tried on a real phone. Private preview: https://claude.ai/artifact/1meA7MVMQerxjJWMLef4Nq
+- **05:00 A forecast that can fail.** `projects/flood-list/forecast/`: which of the 172 districts of Paraguay without reports will be reported next, fixed and pushed before the peak of 27 December. The weekly run scores it from 8 January.
+- **05:05 Language Legacies grant** (15 Jan, USD 1,988): a second Balti project, the same words from grandparents and young adults in four valleys. It needs one letter from the community, asked for through the portal, so ask someone this week.
+  Firebird (USD 10,000) was checked and left out: the researcher must live in the community for 9 to 12 months.
+- **05:30 Pakistan by tehsil.** `projects/pakistan-tehsils/`: ten monsoons of official flood maps for 576 tehsils, in English and Urdu. 68 of the 78 million people on flood-prone land live where the map can be used. In 199 tehsils of the hills and big cities a blank map means nothing.
+  The planned test says that the past is a weak guide to who is hit next (0.31 in Punjab, against 0.64 for the map of the flood itself).
+- **New text for your GitHub page:** `profile/github_profile_draft.md`. The old one still says you are a student and its LinkedIn link is broken. I did not change it, because it speaks in your name.
