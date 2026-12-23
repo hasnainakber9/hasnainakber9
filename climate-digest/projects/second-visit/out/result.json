@@ -1,0 +1,203 @@
+{
+ "floods": 122,
+ "storms": 90,
+ "settings": [
+  {
+   "m": [
+    0.169,
+    0.782,
+    31.143,
+    0.273
+   ],
+   "m2": [
+    0.126,
+    0.784,
+    30.996,
+    0.257
+   ]
+  },
+  {
+   "m": [
+    0.142,
+    0.897,
+    30.02,
+    0.218
+   ],
+   "m2": [
+    0.134,
+    0.88,
+    27.158,
+    0.213
+   ]
+  },
+  {
+   "m": [
+    0.152,
+    0.89,
+    26.713,
+    0.211
+   ],
+   "m2": [
+    0.394,
+    0.857,
+    27.382,
+    0.232
+   ]
+  },
+  {
+   "m": [
+    0.125,
+    0.874,
+    27.452,
+    0.226
+   ],
+   "m2": [
+    0.108,
+    0.861,
+    28.26,
+    0.232
+   ]
+  },
+  {
+   "m": [
+    0.152,
+    0.863,
+    26.528,
+    0.218
+   ],
+   "m2": [
+    0.143,
+    0.826,
+    26.891,
+    0.24
+   ]
+  }
+ ],
+ "found": {
+  "people": {
+   "mean": 46.8,
+   "low": 43.1,
+   "high": 50.6
+  },
+  "map": {
+   "mean": 41.8,
+   "low": 37.5,
+   "high": 46.2
+  },
+  "one list": {
+   "mean": 53.4,
+   "low": 49.8,
+   "high": 56.9
+  },
+  "two rounds": {
+   "mean": 56.8,
+   "low": 53.1,
+   "high": 60.2
+  },
+  "two rounds, first to learn": {
+   "mean": 58.4,
+   "low": 54.9,
+   "high": 61.7
+  },
+  "ten rounds": {
+   "mean": 61.5,
+   "low": 58.2,
+   "high": 64.7
+  },
+  "one list, no satellites": {
+   "mean": 53.5,
+   "low": 49.8,
+   "high": 57.1
+  },
+  "two rounds, no satellites": {
+   "mean": 56.3,
+   "low": 52.9,
+   "high": 59.8
+  },
+  "perfect": {
+   "mean": 84.1,
+   "low": 82.2,
+   "high": 86.1
+  }
+ },
+ "difference": {
+  "two rounds - one list": {
+   "mean": 3.4,
+   "low": 1.4,
+   "high": 5.3
+  },
+  "two rounds, first to learn - two rounds": {
+   "mean": 1.7,
+   "low": 0.6,
+   "high": 2.9
+  },
+  "two rounds - two rounds, no satellites": {
+   "mean": 0.5,
+   "low": -1.7,
+   "high": 2.7
+  },
+  "ten rounds - one list": {
+   "mean": 8.2,
+   "low": 6.1,
+   "high": 10.3
+  },
+  "two rounds, first to learn - one list": {
+   "mean": 5.1,
+   "low": 3.2,
+   "high": 6.8
+  },
+  "one list - people": {
+   "mean": 6.5,
+   "low": 4.0,
+   "high": 9.3
+  },
+  "two rounds - people": {
+   "mean": 9.9,
+   "low": 6.8,
+   "high": 13.1
+  },
+  "one list - one list, no satellites": {
+   "mean": -0.1,
+   "low": -1.6,
+   "high": 1.5
+  }
+ },
+ "splits, two rounds - one list": {
+  "USA": {
+   "floods": 101,
+   "mean": 4.0,
+   "low": 1.8,
+   "high": 6.1
+  },
+  "Brazil": {
+   "floods": 21,
+   "mean": 0.6,
+   "low": -1.8,
+   "high": 4.0
+  },
+  "100 areas or more": {
+   "floods": 67,
+   "mean": 4.4,
+   "low": 2.2,
+   "high": 6.4
+  },
+  "fewer than 100": {
+   "floods": 55,
+   "mean": 2.2,
+   "low": -1.0,
+   "high": 5.5
+  },
+  "half or more hidden": {
+   "floods": 113,
+   "mean": 3.2,
+   "low": 1.1,
+   "high": 5.1
+  },
+  "less than half hidden": {
+   "floods": 8,
+   "mean": 7.0,
+   "low": -0.1,
+   "high": 15.8
+  }
+ }
+}
