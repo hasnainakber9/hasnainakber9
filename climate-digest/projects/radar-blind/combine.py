@@ -46,7 +46,10 @@ for top in range(LAT1, LAT0, -BAND):
     t0 = time.time()
     H = int(BAND / S)
     free, seen = np.zeros((H, W), "uint16"), np.zeros((H, W), "uint16")
-    for t in tiles:
+    cache = WORK / f"band_{top}.npz"  # the resampled mask, used again by by_codes.py
+    if cache.exists():
+        free, seen = (np.load(cache)[k].astype("uint16") for k in ("free", "seen"))
+    for t in [] if cache.exists() else tiles:
         if t["lat"].max() < top - BAND or t["lat"].min() > top:
             continue
         r0, r1 = max(0, int((top - t["lat"].max()) / S) - 2), min(H, int((top - t["lat"].min()) / S) + 3)
@@ -61,6 +64,8 @@ for top in range(LAT1, LAT0, -BAND):
             i, j = i[ok].astype(int), j[ok].astype(int)
             free[r0:r1, c0:c1][ok] += t["free"][i, j]
             seen[r0:r1, c0:c1][ok] += t["seen"][i, j]
+    if not cache.exists():
+        np.savez_compressed(cache, free=free, seen=seen)
     people = np.zeros((2, H, W), "float32")
     for x in range(-180, 180, 5):
         for k in range(2):
