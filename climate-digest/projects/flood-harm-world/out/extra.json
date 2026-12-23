@@ -1,0 +1,108 @@
+{
+ "bar of 0.1 km2 instead of 0.5": {
+  "places": 7213,
+  "flood": 11.6,
+  "control": 5.2,
+  "diff": 6.3,
+  "lo": 5.4,
+  "hi": 7.3
+ },
+ "bar of 1 km2 instead of 0.5": {
+  "places": 7213,
+  "flood": 4.5,
+  "control": 1.2,
+  "diff": 3.3,
+  "lo": 2.6,
+  "hi": 4.0
+ },
+ "bar of 2 km2 instead of 0.5": {
+  "places": 7213,
+  "flood": 3.1,
+  "control": 0.8,
+  "diff": 2.3,
+  "lo": 1.8,
+  "hi": 2.9
+ },
+ "10 km circle, bar of 2 km2 (the same share of ground)": {
+  "places": 7213,
+  "flood": 6.5,
+  "control": 2.4,
+  "diff": 4.1,
+  "lo": 3.4,
+  "hi": 4.9
+ },
+ "orange or red alert": {
+  "places": 364,
+  "flood": 5.5,
+  "control": 2.5,
+  "diff": 3.0,
+  "lo": 0.6,
+  "hi": 5.3
+ },
+ "green alert": {
+  "places": 6849,
+  "flood": 6.0,
+  "control": 2.1,
+  "diff": 3.9,
+  "lo": 3.1,
+  "hi": 4.7
+ },
+ "best case: under 30% hidden and an image": {
+  "places": 354,
+  "flood": 35.9,
+  "control": 15.0,
+  "diff": 20.9,
+  "lo": 15.8,
+  "hi": 26.3
+ },
+ "best case and 1,000 or more people": {
+  "places": 47,
+  "flood": 48.9,
+  "control": 25.5,
+  "diff": 23.4,
+  "lo": 7.1,
+  "hi": 37.3
+ },
+ "best case, first image within 1 day": {
+  "places": 135,
+  "flood": 40.7,
+  "control": 15.6,
+  "diff": 25.2,
+  "lo": 15.9,
+  "hi": 34.1
+ },
+ "hidden 80% or more": {
+  "places": 3242,
+  "flood": 1.2,
+  "control": 0.2,
+  "diff": 1.0,
+  "lo": 0.6,
+  "hi": 1.5
+ },
+ "Pakistan": {
+  "places": 59,
+  "flood": 6.8,
+  "control": 1.7,
+  "diff": 5.1,
+  "lo": 0.0,
+  "hi": 11.9
+ },
+ "India": {
+  "places": 196,
+  "flood": 10.2,
+  "control": 4.6,
+  "diff": 5.6,
+  "lo": 0.9,
+  "hi": 9.9
+ },
+ "Bangladesh and Myanmar": {
+  "places": 80,
+  "flood": 55.0,
+  "control": 28.7,
+  "diff": 26.3,
+  "lo": 17.0,
+  "hi": 37.5
+ },
+ "shown places, also over the bar in the control window, %": 20.6,
+ "floods with at least one place shown, %": 10.6
+}
