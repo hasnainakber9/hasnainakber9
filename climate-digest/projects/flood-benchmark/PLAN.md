@@ -123,3 +123,15 @@ Pakistan's records of damaged homes, on similar land. No flood number for Sindh 
 23 districts, 2,087,131 damaged houses. The official map agrees with damage at **0.55 (0.11 to 0.86)**, and at 0.60 with the later survey. The radar rule gives 0.55, rain 0.21, the hazard map 0.12.
 The value is where I expected it. The interval is wide, so by the rule this is "partly useful": 0.5 is reached, the lower bound is not above 0.3. The mask covers 25% of the ground where the average person lives.
 For finding the most damaged houses the map does not help here: its first fifth of districts holds 28% of them, and population gives 31%.
+
+## Amendment 3 (23 December 2026, 02:25 UTC): does it help to take away the water of a normal year?
+
+**Why.** While testing a flood-list tool I saw that the official map marks 24% of Shikarpur (Sindh) as flooded in September 2025, and also 9% and 15% in the same weeks of 2023 and 2024.
+That is probably rice under water. Fields, wetlands and reservoirs that fill every year may hide the real flood on the map. No normal-year value had been computed for any flood of this benchmark when
+this was written. What I had seen: the two Pakistani and Paraguayan examples in `../flood-list/`, where the correction changed the result for Paraguay very little (0.66 to 0.66).
+
+- **Extra water:** `gfm_share` during the flood minus the mean `gfm_share` in the same days of the one or two years before (those with images in the area). Same archive, same resolution.
+- **Judged like the official map:** agreement with damage per 1,000 people, on the floods where at least one earlier year has images in 70% of the areas. The comparison is made on the same floods and areas.
+- **It helps** if the average agreement rises by 0.05 or more and the 95% interval of the difference (resampling storms) is above zero. Otherwise it does not.
+- **Second look:** the four floods in Pakistan and Sudan, where rice and yearly flooding are common.
+- **What I expect:** no real change in the United States and Brazil (+0.01 to +0.03), and a gain in Sindh, where rice is widespread.
