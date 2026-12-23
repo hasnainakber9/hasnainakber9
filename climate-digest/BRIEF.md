@@ -229,3 +229,8 @@ Lasting preferences from the user, newest first. The weekly run applies them.
 - 2026-11-12: Initial setup. Newcomer framing; HKH/northern Pakistan focus; status line spec;
   opportunities tracker with drafts (user submits); breaking-change alerts; venue-quality flags;
   starter code with each research target; email delivery.
+
+## Standing checks with a date
+
+- **From 8 January 2027:** score the Paraguay forecast. Rules and lists are fixed in `projects/flood-list/forecast/README.md`. Get the newest daily report of Desastres Anunciados, match it with
+  `projects/flood-list/match_paraguay.py`, score lists A, B and C, and write the result into that README, good or bad. Keep the report itself out of the repo.
