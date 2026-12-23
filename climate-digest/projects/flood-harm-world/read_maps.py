@@ -90,5 +90,6 @@ with open(W / "read.csv", "a", newline="") as g, open(W / "read_files.txt", "a")
     for u, r, e in ex.map(read, sorted(todo)):
         if e: print("failed", u.rsplit("/", 1)[1], e, flush=True); continue
         c.writerows(r); h.write(u.rsplit("/", 1)[1] + ",\n"); n += 1
-        if n % 2000 == 0: g.flush(); h.flush(); print("read", n, "files", round(time.time() - t), "s", flush=True)
+        if n % 50 == 0: g.flush(); h.flush()
+        if n % 2000 == 0: print("read", n, "files", round(time.time() - t), "s", flush=True)
 print("all read", n, round(time.time() - t), "s")
