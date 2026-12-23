@@ -38,6 +38,24 @@ Status key: 🔎 found · ✍️ drafting · 📤 ready for you to submit · ✅
 | **10 Feb** | EUPeace abstract | `applications/eupeace-2027/` | Submit |
 | **25 Feb** | ISCRAM paper (finished draft) | `applications/iscram-2027/`; paper in the private repo | Read, edit, submit |
 
+## New on 23 December (found by a search agent on the official pages; items marked * read again by me)
+
+| Deadline | What | Pays | You need | AI rule |
+|---|---|---|---|---|
+| open now, no closing date * | [Forecasting Research Institute, part-time research assistant](https://forecastingresearch.org/careers/research-assistant), remote | from $25/hour, 10+ hours a week | CV, short answers, 1-hour work test | **Own words only.** Do this one first and yourself |
+| 3 Jan (priority) | [Giving Green, research associate](https://www.givinggreen.earth/careers), remote, near India time | depends on place, ask | CV, work sample, two short answers | none stated |
+| 6 Jan | [Changemakers for Responsible Tech & AI](https://changemakerxchange.org/ai/) | €1,200, flights to a summit | form about a running initiative | grammar help only |
+| **10 Jan** * | [Erasmus University ISS, PhD on digitized experimentation](https://www.eur.nl/en/working-at-eur/vacancies/phd-dynamics-digitized-experimentation) | €3,204 to €4,051 a month | **letter ready**: `applications/erasmus-iss-2027/`. CV, two referees | none on the page |
+| 11 Jan 20:59 PKT (early 28 Dec) | [Yenching Global Symposium](https://www.yenchingglobalsymposium.com/apply27), Beijing | flights, housing, food | born May 1996 or later, video, four essays | own words |
+| 11 Jan 17:00 PKT | [York, PhD in Safe AI](https://www.saints-cdt.ai/2027-studentships/) | fees and stipend, few international places | two statements | own words |
+| 15 Jan | [NHH Bergen, 5 PhD posts](https://www.jobbnorge.no/en/available-jobs/job/312066/) | NOK 600,000 a year | proposal of 2,000 to 4,000 words | none found |
+| 15 Jan 22:00 PKT | [UCD Iseult Honohan scholarship](https://www.ucd.ie/spire/study/prospectivephdstudents/iseulthonohandoctoralscholarship/) | fees and €25,000 a year | master's GPA of 3.6. Your KSBL transcript of June shows less, so **probably not eligible** | none on the page |
+| 20 Jan | [Agder, two PhD posts in emergency management](https://www.jobbnorge.no/en/available-jobs/job/313289/) | NOK 550,800 a year | master's certificate by about 17 Feb, proposal | limit AI in the proposal |
+| **23 Jan** * | [Twente ITC, PhD on resilience of housing after disasters](https://utwentecareers.nl/en/vacancies/2693/doctoral-candidate-socio-technical-decision-making-to-build-resilience-of-housing-and-settlements/) | €3,204 to €4,051 a month | **letter ready**: `applications/twente-itc-2027/`. CV with grades | none on the page |
+| 4 Feb | [DCU Empower PhD](https://www.dcu.ie/empower-signup) | fees and €25,000 a year | a supervisor who agrees first | declare AI use |
+
+Ask KSBL now for a completion letter, a transcript and a letter that teaching was in English. Most of these need them.
+
 ## Open (sorted by deadline). Last full check: 12 Nov 2026 · weekly scans 13, 20, 27 Nov, 4, 11 and 18 Dec 2026 (all rows due by 15 Jan re-checked on official pages 18 Dec)
 
 | Deadline | Opportunity | Type | Funding | Eligibility notes | Fit | Status | Link |
