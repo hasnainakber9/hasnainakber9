@@ -1,4 +1,5 @@
 """Exploratory checks, not in the plan. Does the main result depend on how things are measured? Run after analyse.py and official.py."""
+import json
 from pathlib import Path
 
 import numpy as np
@@ -51,6 +52,17 @@ def main():
     q["r_d"], q["r_f"], q["r_den"] = (q.groupby("event")[c].rank(pct=True) for c in ("rate", "flood_share", "density"))
     q["band"] = pd.cut(q.r_den, [0, 1 / 3, 2 / 3, 1], labels=["least dense third", "middle", "densest third"])
     print(q.groupby("band", observed=True).apply(lambda x: pd.Series(dict(areas=len(x), agreement=spearmanr(x.r_f, x.r_d).statistic, homes_share=x.homes.sum() / q.homes.sum(), blind=np.nanmean(x.blind_share)))).round(3).to_string())
+    # how much is hidden from radar, against how well the official map points to damage; Pakistan and Sudan added in the second pair of columns
+    f = pd.read_csv(OUT / "official_events.csv")[["event", "blind", "rho official map"]].dropna()
+    page = json.load(open("page/data.json"))["floods"] if Path("page/data.json").exists() else []
+    more = pd.DataFrame([{"event": x["id"], "blind": x["blind"], "rho official map": x["rho"]["official"]} for x in page if x.get("early")])
+    h = {}
+    for k, x in (("us_brazil", f), ("with_pakistan_sudan", pd.concat([f, more]))):
+        h[k] = x.groupby(pd.cut(x.blind, [0, 0.25, 0.5, 0.75, 1], labels=["under 25%", "25% to 50%", "50% to 75%", "over 75%"]), observed=False)["rho official map"].agg(["size", "mean"])
+    h = pd.concat(h, axis=1)
+    h.columns = ["_".join(c) for c in h.columns]
+    h.rename_axis("hidden").to_csv(OUT / "hidden_bands.csv")
+    print(h.round(2).to_string())
     i = pd.read_csv("data/iom_areas.csv", dtype={"area": str})
     o = prepare(i.merge(pd.read_csv("data/iom_sig.csv", dtype={"area": str}), on=["event", "area"])).merge(g, on=["event", "area"], how="left")
     o = o[o.seen]

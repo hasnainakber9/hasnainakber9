@@ -34,3 +34,7 @@ Times are UTC and come from the commit record. (An earlier version of this log h
   Where homes were damaged before is a better guide (0.26). The radar cannot see most places where people live. On the Indus plain the official map works: 0.69 in Punjab 2025, 0.55 in Sindh 2022.
   Paper: `projects/flood-benchmark/paper/paper.pdf`. Private page: https://claude.ai/artifact/XT7GoJVTGYi2bRhtNabbzF
 - **00:55 GeoSTL application rewritten** (4 Jan). It now opens with St. Louis itself: 11,360 damaged homes in July 2022, and flood water on the official map in 2 of 76 ZIP codes.
+- **01:20 Two abstracts rewritten on the 137 floods.** WWRP abstract 1 (15 Jan) and a new I-GUIDE abstract (15 Jan), which I recommend over the older one. The ISCRAM paper in the private repo now has the official map and its blind spots.
+- **01:55 World atlas: where satellite flood maps cannot see.** `projects/radar-blind/`: 36,706 radar masks joined with population, 49,349 districts. The average person lives where 64% of the nearby ground is hidden from radar,
+  and 43% on flood-prone land. Pakistan's flood plains are among the best seen (15%), and Gilgit is 87% hidden. Private page: https://claude.ai/artifact/JXuonzm328bTbcR5psatgx
+- **01:57 Flood paper extended** with a table by hidden ground and the world map (9 pages). `paper/VENUES.md` says where it can go: NHESS bans AI-written text, PLOS Water allows it if declared.

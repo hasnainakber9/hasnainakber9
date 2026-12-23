@@ -14,6 +14,7 @@ ev, off, chk, tr, im = pd.read_csv("out/events.csv"), pd.read_csv("out/official_
 early = {f["id"]: f for f in json.load(open("page/data.json"))["floods"] if f.get("early")}
 sd = pd.read_csv("out/sindh.csv", index_col=0)
 sdd = pd.read_csv("out/sindh_districts.csv")
+bands = pd.read_csv("out/hidden_bands.csv", index_col=0)
 pe = pd.read_csv("out/punjab_official.csv", index_col=0)
 R = lambda m, w="all": S[(S["where"] == w) & (S.measure == m)].iloc[0]  # noqa: E731
 n2 = lambda v: f"{v:.2f}".replace("-", "−")  # noqa: E731
@@ -37,8 +38,10 @@ corr = off[["blind", "rho official map"]].dropna().corr("spearman").iloc[0, 1]
 clear = chk.loc["official map: only floods where the mask leaves out less than half"]
 wet = chk.loc["official map: only floods with more than 5% of land under new water"]
 
+W, WC = json.load(open("../radar-blind/out/world.json")), pd.read_csv("../radar-blind/out/countries.csv", index_col="country")
+FZ = lambda c: pc(WC.hidden_in_flood_zone[c])  # noqa: E731
 TITLE = f"Satellite Flood Maps Rarely Show Where Homes Were Damaged: A Test on {N} Floods"
-ABSTRACT = f"After a flood, satellite maps are often the first picture that relief teams receive, and the maps are used to decide where to go. Whether they point to the worst-hit places has mostly been tested one flood at a time. We compare flood maps from Sentinel-1 radar with official counts of damaged homes in {N} floods since 2016, {len(us)} in the United States and {len(br)} in Brazil, with {homes / 1e6:.1f} million damaged homes in {areas:,} ZIP code areas and municipalities. The questions, the radar rule and the reading of the results were fixed in writing before any map was computed. In the {seen} floods with enough images, the rank agreement between flooded land and damaged homes per 1,000 people is {CI('rho radar')} for a simple radar rule and {CI('rho official map')} for the official Copernicus Global Flood Monitoring map. Rain ({M('rho rain')}) and homes damaged in earlier disasters ({M('rho damaged before')}) are better guides. One reason is that the radar cannot see most places where people live: the Copernicus exclusion mask covers {pc(R('blind')['mean'])} of the ground there. In open farmland the map can work well. On the Indus plain in Pakistan it reaches {n2(early['PK2025']['rho']['official'])} in Punjab in 2025 and {n2(sd.loc['official map'].agreement)} in Sindh in 2022. A model trained on all signals does slightly better on storms it has not seen ({M('rho model', UN)}) and does not carry over between countries. Flood maps for relief should be shown with their exclusion mask, and countries should keep and publish damage records for small areas."
+ABSTRACT = f"After a flood, satellite maps are often the first picture that relief teams receive, and the maps are used to decide where to go. Whether they point to the worst-hit places has mostly been tested one flood at a time. We compare flood maps from Sentinel-1 radar with official counts of damaged homes in {N} floods since 2016, {len(us)} in the United States and {len(br)} in Brazil, with {homes / 1e6:.1f} million damaged homes in {areas:,} ZIP code areas and municipalities. The questions, the radar rule and the reading of the results were fixed in writing before any map was computed. In the {seen} floods with enough images, the rank agreement between flooded land and damaged homes per 1,000 people is {CI('rho radar')} for a simple radar rule and {CI('rho official map')} for the official Copernicus Global Flood Monitoring map. Rain ({M('rho rain')}) and homes damaged in earlier disasters ({M('rho damaged before')}) are better guides. One reason is that the radar cannot see most places where people live: the Copernicus exclusion mask covers {pc(R('blind')['mean'])} of the ground there, and {pc(W['hidden_where_people_live'])} worldwide. In open farmland the map can work well. On the Indus plain in Pakistan it reaches {n2(early['PK2025']['rho']['official'])} in 2025 and {n2(sd.loc['official map'].agreement)} in 2022. A model trained on all signals does slightly better on storms it has not seen ({M('rho model', UN)}) and does not carry over between countries. Flood maps for relief should be shown with their exclusion mask, and countries should keep and publish damage records for small areas."
 
 P = lambda t: ("p", t)  # noqa: E731
 H = lambda t: ("h1", t)  # noqa: E731
@@ -68,7 +71,7 @@ BODY = [
     H2("2.5 A model for all floods"),
     P("We train gradient-boosted trees with default settings. The inputs are all signals above, slope, height above the river, trees, buildings and population density. Inputs and outcome are turned into ranks within each flood, so that the model learns which places come first. It is tested in three ways: on storms left out of training, on the other country, and on three of the four floods in Pakistan and Sudan (Sindh was added later)."),
     H2("2.6 Order of work"),
-    P("The plan was committed to a public repository before any radar value was computed for these floods. One test was added later. After 66 floods the simple rule was close to useless, and a fair objection was that our rule was the problem. The test with the official map was then written down before any of its values had been compared with damage. The test in Sindh was also written down before its flood maps were computed. The checks in Section 3.5, the results for open areas and the averages by people for the exclusion mask are exploratory."),
+    P("The plan was committed to a public repository before any radar value was computed for these floods. One test was added later. After 66 floods the simple rule was close to useless, and a fair objection was that our rule was the problem. The test with the official map was then written down before any of its values had been compared with damage. The test in Sindh was also written down before its flood maps were computed. The checks in Section 3.6, the results for open areas, the averages by people for the exclusion mask and the world map in Section 3.5 are exploratory."),
     H("3. Results"),
     H2("3.1 Flood maps and damage are almost unrelated"),
     P(f"{seen} of the {N} floods were seen. The other {N - seen} had too few images before or during the flood. Most of them came after Sentinel-1B failed in December 2021. From then on, southern Brazil had almost no coverage for three years. They include the largest flood in our Brazilian records, in Rio Grande do Sul in 2024."),
@@ -81,12 +84,17 @@ BODY = [
     H2("3.3 The radar cannot see most of the places where people live"),
     P(f"In these floods the exclusion mask covers {PC('blind')} of the ground in the area where the average person lives. In the average flood, {pc(R('homes in blind areas')['mean'])} of the damaged homes are in areas where the mask covers more than half of the ground. The more the mask covers, the weaker the official map (rank correlation {n2(corr)} across floods, Figure 3)."),
     P(f"This is only part of the explanation. In {nopen} floods, all in the United States, at least 20 areas have less than half of their ground covered by the mask. In those open areas the agreement of the official map is {CI('rho official map, open areas')}. That is better, and still weak. The picture changes only where the whole flood is in open country. In {NUM[int(clear.floods)]} floods the mask covers less than half of the ground where the average person lives, and there the official map reaches {n2(clear['mean'])} ({n2(clear.low)} to {n2(clear.high)})."),
+    P(f"Table 1 shows the pattern in four steps. The map says nearly nothing where more than half of the ground is hidden, which is the case in {int(bands.us_brazil_size.iloc[2:].sum())} of {int(bands.us_brazil_size.sum())} floods in the United States and Brazil. It becomes useful where less than a quarter is hidden. The number of such floods is small, and three of them are in one place, the Lower Rio Grande Valley in Texas."),
+    ("table", "Agreement of the official map with damaged homes, by how much of the ground is hidden from radar where the average person lives. Not planned in advance.", [["Ground hidden", "Floods, United States and Brazil", "Average agreement", "With Pakistan and Sudan", "Average agreement"]] + [[k[0].upper() + k[1:], str(int(r.us_brazil_size)), n2(r.us_brazil_mean), str(int(r.with_pakistan_sudan_size)), n2(r.with_pakistan_sudan_mean)] for k, r in bands.iterrows()]),
     ("fig", "paper/fig2.png", 12.5, "What the radar cannot see and how well the official map points to damage. Grey: floods in the United States and Brazil. Blue: four floods in Pakistan and Sudan."),
     H2("3.4 Where the map works"),
     P(f"We tested eight conditions that are known on the day a map is made. After correction for eight tests, one matters: maps do better where the areas are larger (+{T.loc['median size of the areas (log)'].effect_per_sd:.2f} for one standard deviation, corrected p = {T.loc['median size of the areas (log)'].p_holm:.2f}). Longer floods point the same way (+{T.loc['length of the flood'].effect_per_sd:.2f}, corrected p = {T.loc['length of the flood'].p_holm:.2f}). Days to the first image, tree cover, built-up share, flat land and tropical storms show no clear effect. In floods where more than 5% of the land was under new water, the official map reaches {n2(wet['mean'])} ({n2(wet.low)} to {n2(wet.high)}). A two-step rule fitted on the United States (more than 6.5% of land under new water, and flat land) did not predict where the map worked in other countries, and too few floods meet it to say more."),
     P(f"The Pakistani and Sudanese floods are different (Figures 1, 3 and 4). In Punjab in 2025 the official map reaches {n2(early['PK2025']['rho']['official'])}, better than our own rule ({n2(early['PK2025']['rho']['radar'])}). The first fifth of union councils on it holds {pc(im['pk_found'])} of the damaged houses. The mask covers {pc(im['pk_blind'])} of the ground where the average person lives, and {pc(im['pk_wet'])} of the land was under water. The map was also early. With images up to 6 September, two days before the first village was visited, it already agreed with the share of damaged houses at {n2(pe.loc['PK2025_until_0906'].agreement)}. In Sindh in 2022 the map reaches {n2(sd.loc['official map'].agreement)}, with a wide interval because there are only {len(sdd)} districts ({n2(sd.loc['official map'].low)} to {n2(sd.loc['official map'].high)}), and {n2(sd.loc['official map'].agreement_survey)} against the later survey. Elsewhere it is weaker: {n2(early['PK2024']['rho']['official'])} in the 2024 monsoon floods in Khyber Pakhtunkhwa and Balochistan, where it found the right districts and not the right councils, and {n2(early['SD2020']['rho']['official'])} in Sudan in 2020."),
     ("fig", "paper/fig3.png", 16, "Four floods. Top: share of land under water on the official map. Bottom: damaged homes per 1,000 people. Colours run from zero to the 95th percentile of each flood."),
-    H2("3.5 One model and further checks"),
+    H2("3.5 How much of the world is hidden"),
+    P(f"To see how common this problem is, we joined the exclusion masks of 36,706 Sentinel-1 images from 2021 into one world map and laid it over population (Figure 5). It covers {pc(W['people_covered'] / W['people'])} of the world's people. The average person lives where {pc(W['hidden_where_people_live'])} of the ground is hidden from radar. For people on land that a river floods about once in 100 years it is {pc(W['hidden_in_flood_zone'])}, because many flood plains are open fields. The differences between countries are large. On flood-prone land the hidden share is {FZ('PAK')} in Pakistan, {FZ('IND')} in India, {FZ('BGD')} in Bangladesh, {FZ('USA')} in the United States, {FZ('NGA')} in Nigeria and {FZ('BRA')} in Brazil. The mask is stable: in 25 places, images from summer 2026 gave the same answer for 99.7% of the ground. By this measure the Indus plain, where the maps worked, is one of the easiest places in the world for a radar flood map."),
+    ("fig", "../radar-blind/out/world.png", 16, "Share of ground hidden from the Copernicus flood service around people's homes. Pale grey: few people or no image."),
+    H2("3.6 One model and further checks"),
     P(f"On storms it has not seen, the model reaches {CI('rho model', UN)}. This is {n2(R(gm, UN)['mean'])} ({n2(R(gm, UN).low)} to {n2(R(gm, UN).high)}) more than earlier damage alone. It does not find more of the damaged homes than that list. It also stays at home: trained on Brazil and tested on the United States it reaches {M('rho model', 'trained on BRA, tested on USA')}, and trained on the United States and tested on Brazil {M('rho model', 'trained on USA, tested on BRA')}, about the same as earlier damage there. In Pakistan and Sudan it is worse than the radar maps."),
     P(f"The main result does not depend on how things are measured. The agreement of the simple rule stays between {n2(chk.loc[[i for i in chk.index if i.startswith('radar') and '5%' not in i]]['mean'].min())} and {n2(chk.loc[[i for i in chk.index if i.startswith('radar') and '5%' not in i]]['mean'].max())} if we use the share of homes from the census, leave out areas without damage, leave out small areas, or keep only the countryside. The plain average of two ranks, earlier damage and rain, reaches {n2(chk.loc['simple mix: average rank of earlier damage and rain']['mean'])}, close to the model."),
     H("4. Discussion"),
@@ -100,7 +108,7 @@ BODY = [
     H("5. Conclusion"),
     P(f"In {seen} floods in the United States and Brazil, free satellite flood maps said almost nothing about which places had the most damaged homes. The clearest cause that we found is that the radar is blind where most people live. In open farmland the same maps can be excellent. A flood map for relief should therefore always answer two questions: where was water seen, and where could it not have been seen?"),
     ("h1x", "Data and code"),
-    P("The plan, code, results and an interactive page with every flood are at https://github.com/hasnainakber9/hasnainakber9/tree/main/climate-digest/projects/flood-benchmark. Damage records: OpenFEMA (Individuals and Households Program, version 2) and Atlas Digital de Desastres no Brasil (https://doi.org/10.5281/zenodo.23857290). Flood maps: Copernicus Sentinel-1 on Google Earth Engine and the GFM archive at EODC. This product uses the FEMA OpenFEMA API, but is not endorsed by FEMA."),
+    P("The plan, code, results and an interactive page with every flood are at https://github.com/hasnainakber9/hasnainakber9/tree/main/climate-digest/projects/flood-benchmark. The world map and a table for 49,349 districts are next to it, in the folder radar-blind. Damage records: OpenFEMA (Individuals and Households Program, version 2) and Atlas Digital de Desastres no Brasil (https://doi.org/10.5281/zenodo.23857290). Flood maps: Copernicus Sentinel-1 on Google Earth Engine and the GFM archive at EODC. This product uses the FEMA OpenFEMA API, but is not endorsed by FEMA."),
     ("h1x", "Use of AI"),
     P("An AI assistant (Claude, Anthropic) wrote the analysis code, ran it and drafted the text under the direction of the author, who is responsible for the content."),
 ]
@@ -173,6 +181,25 @@ for b in BODY:
         for i, t in enumerate(b[1], 1):
             q = d.add_paragraph(f"{i}. {t}")
             q.paragraph_format.left_indent, q.paragraph_format.first_line_indent, q.paragraph_format.space_after = Cm(1), Cm(-0.5), Pt(2)
+    elif b[0] == "table":
+        c = d.add_paragraph()
+        c.add_run("Table 1. ").bold = True
+        c.add_run(b[1])
+        c.paragraph_format.keep_with_next, c.paragraph_format.space_after = True, Pt(3)
+        t = d.add_table(len(b[2]), len(b[2][0]))
+        t.style = "Table Grid"
+        for i, r in enumerate(b[2]):
+            for j, v in enumerate(r):
+                q = t.cell(i, j).paragraphs[0]
+                q.paragraph_format.space_after = Pt(1)
+                x = q.add_run(v)
+                x.bold = i == 0
+                if j:
+                    q.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        for q in [c, *(p for row in t.rows for cell in row.cells for p in cell.paragraphs)]:
+            for x in q.runs:
+                x.font.size = Pt(9.5)
+        d.add_paragraph().paragraph_format.space_after = Pt(4)
     elif b[0] == "fig":
         fig += 1
         q = d.add_paragraph()
