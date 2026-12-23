@@ -2,7 +2,7 @@
 
 After a flood, assessment teams can visit only some places. The list is usually made once, from maps and population. This project asks how much is gained when the list is made again after each round of visits, and gives a page that does it.
 
-**Page:** `page/index.html`, one file, English and Urdu, works offline. It opens on a practice flood with real reports from Punjab in September 2025. Paste your own list (name, lat, lon, people), type in what each round found, and it says where to go next and why.
+**Page:** `page/index.html`, one file, English and Urdu, works offline. It opens on a practice flood with real reports from Punjab in September 2025. You can switch to the St. Louis flood of July 2022, where after 16 of 74 ZIP codes it has seen 58% of the damaged homes, against 26% for the largest first. Paste your own list (name, lat, lon, people), type in what each round found, and it says where to go next and why.
 
 ## Results
 A team visits a fifth of the places. The score is the share of all damaged homes in the places it visited. Both plans were written before the numbers ([`PLAN.md`](PLAN.md)).
@@ -37,7 +37,7 @@ Assessing in stages is not a new idea. [Adsanver, Çoban and Balcik (2024)](http
 - The real teams had found 32% of the damaged homes after the first fifth of villages. That is no fair comparison: they worked in many districts at once and went where roads were open.
 
 ## Files
-`points.py` (middle point of each area), `run.py` (first test, `--shuffle` for the check), `simple.py` (the version without a model), `page/engine.js` (the same in JavaScript), `test_engine.py` (page 59.2% against 59.3% in Python), `test_page.py` (19 checks in a browser), `out/` (every flood).
+`points.py` (middle point of each area), `run.py` (first test, `--shuffle` for the check), `simple.py` (the version without a model), `page/engine.js` (the same in JavaScript), `test_engine.py` (page 59.2% against 59.3% in Python), `test_page.py` (21 checks in a browser), `out/` (every flood).
 
 ```bash
 python3 points.py ZCTA.parquet MUNICIPALITIES.parquet && python3 run.py && python3 run.py --shuffle

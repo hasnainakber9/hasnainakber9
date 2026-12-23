@@ -19,11 +19,11 @@ header .w{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;ali
 h1{font-size:clamp(30px,4vw,42px);line-height:1.05;letter-spacing:-.015em;margin:0}:lang(ur) h1{line-height:1.9;letter-spacing:0}
 header p{margin:0;max-width:64ch;color:#cfe0e8;grid-column:1}
 h2{font-size:clamp(20px,2.2vw,25px);line-height:1.2;margin:0 0 10px}:lang(ur) h2{line-height:2}
-button,input,textarea{font:inherit;color:inherit}
+button,input,textarea,select{font:inherit;color:inherit}
 button{min-height:44px;border:1.5px solid var(--ink);border-radius:8px;background:none;padding:6px 14px;font-weight:600;cursor:pointer}
 button.main{background:var(--go);border-color:var(--go);color:var(--goink)}button:disabled{opacity:.45;cursor:default}
 header button{border-color:#7fa4b6}
-input,textarea{border:1.5px solid var(--line);border-radius:8px;background:var(--bg);padding:8px 10px;min-height:44px;font-size:16px}
+input,textarea,select{border:1.5px solid var(--line);border-radius:8px;background:var(--bg);padding:8px 10px;min-height:44px;font-size:16px}
 :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding-block:14px;border-block-end:1px solid var(--line)}.bar label{display:flex;align-items:center;gap:8px}.bar input{width:76px}.bar .sp{flex:1}
 .stage{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(330px,1fr);gap:22px 32px;padding-block:18px 36px;align-items:start}@media(max-width:900px){.stage{grid-template-columns:minmax(0,1fr)}}
@@ -49,7 +49,7 @@ ul{margin:0;padding-inline-start:20px}ul li{margin-block-end:8px}footer{padding-
 <header><div class="w"><h1 data-t="title"></h1><button type="button" id="lang"></button><p data-t="lead"></p></div></header>
 <main>
 <div class="w">
-<div class="bar"><b id="where"></b><span class="sp"></span><label for="per"><span data-t="per"></span><input id="per" type="number" min="1" max="200" inputmode="numeric"></label><button type="button" id="open" data-t="open"></button><button type="button" id="undo" data-t="undo"></button><button type="button" id="save" data-t="save"></button></div>
+<div class="bar"><b id="where"></b><select id="pick" aria-label="Practice flood"></select><span class="sp"></span><label for="per"><span data-t="per"></span><input id="per" type="number" min="1" max="200" inputmode="numeric"></label><button type="button" id="open" data-t="open"></button><button type="button" id="undo" data-t="undo"></button><button type="button" id="save" data-t="save"></button></div>
 <section id="load" hidden><h2 data-t="loadh"></h2><p data-t="loadp"></p><textarea id="csv" aria-label="CSV" spellcheck="false"></textarea><div class="act"><button type="button" class="main" id="use" data-t="use"></button><label class="act" style="margin:0"><input type="file" id="file" accept=".csv,.txt,.tsv" aria-label="CSV"></label><button type="button" id="demo" data-t="demo"></button></div><p class="say" id="loadsay" role="status"></p></section>
 <div class="stage"><div><div class="map" id="map"><svg id="svg" role="img"></svg><div class="tip" id="tip"></div></div><div class="key" id="key"></div></div>
 <div><div class="score" id="score" hidden></div><h2 id="roundh"></h2><p id="roundp" style="margin:0 0 6px;color:var(--soft)"></p><ol id="list"></ol><div class="act"><button type="button" class="main" id="next" data-t="next"></button><button type="button" id="fill" data-t="fill"></button></div><p class="say" id="say" role="status"></p></div></div>
@@ -62,13 +62,13 @@ ul{margin:0;padding-inline-start:20px}ul li{margin-block-end:8px}footer{padding-
 <script>/*ENGINE*/</script>
 <script>
 {
-const DEMO = JSON.parse(document.getElementById("data").textContent), $ = i => document.getElementById(i), KEY = "next-visit-1", NS = "http://www.w3.org/2000/svg";
+const DEMOS = JSON.parse(document.getElementById("data").textContent), PER = { punjab: 4, "st-louis": 2 }, $ = i => document.getElementById(i), KEY = "next-visit-1", NS = "http://www.w3.org/2000/svg";
 const nf = new Intl.NumberFormat("en"), f0 = n => nf.format(Math.round(n)), esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`), iso = s => `<bdi>${esc(s)}</bdi>`, full = p => iso(p.name + (p.area ? ", " + p.area : "")), LT = "<bdi dir=ltr>&lt;1</bdi>";
 const TX = {
 en: { other: "اردو", title: "Next visit", lead: "After a flood, a team can visit only some places. Type in what each round of visits found, and this page says where to go next. Once open it needs no internet, and your list stays on this device.",
   per: "Places per round", open: "Use my own list", undo: "Undo last round", save: "Copy as table", copied: "Copied. Paste it into a spreadsheet.", nocopy: "Copying is blocked here. Select the text below.",
   loadh: "Your list", loadp: "Paste a table or choose a CSV file. It needs the columns name, lat, lon and people. Add homes for places already visited, and area for a district name.", use: "Start with this list", demo: "Back to the practice flood",
-  practice: "Practice: Punjab flood, September 2025", own: n => `Your list: ${f0(n)} places`,
+  practice: "Practice flood:", floods: { punjab: "Punjab, September 2025", "st-louis": "St. Louis, July 2022" }, own: n => `Your list: ${f0(n)} places`,
   round: n => `Round ${n}: go here`, first: "Nothing is known yet, so the first round goes to the places with the most people.", later: "Places near high damage come first, weighed by how many people live there.", done: "Every place on the list has been visited.",
   ph: "homes", na: "No access", back: "Can be reached", next: "Save and plan next round", fill: "Fill in the real reports", need: "Type the damaged homes for each place, 0 if there were none, or mark it as no access.", work: "Working…",
   most: p => `${p} people`, near: (d, n, r) => `${d} km from ${n}, where ${r} homes per 1,000 people are damaged`, far: (d, p) => `Nothing known nearby (nearest visit ${d} km). ${p} people`, clean: (d, n, p) => `${d} km from ${n}, where no damage was found. ${p} people`,
@@ -79,12 +79,12 @@ en: { other: "اردو", title: "Next visit", lead: "After a flood, a team can v
   tests: ["122 floods, US and Brazil", "5,672 villages, Punjab 2025", "172 councils, Punjab 2025", "113 councils, KP and Balochistan 2024", "188 localities, Sudan 2020"],
   howh: "How it decides", how: ["Damage is similar in places close to each other. A visit says something about every place within about 30 km.", "After each round the page works out again how far that similarity reaches in this flood.", "It then lists the places where it expects the most damaged homes. Expected means the likely damage rate times the number of people."],
   limh: "Know before you use it", lim: ["The first rounds bring no gain. In the Punjab practice it is level with the largest places first after 12 visits, and ahead from then on.", "It ignores roads, travel time and safety. The team decides if a place can be reached.", "In Sudan it gave no gain. The localities there are very large, so neighbours say little.", "In Brazil the gain was small (4 points) and in the United States large (14 points).", "The tests assume that a visit finds the true number. Real reports have errors.", "A low place on the list does not mean that there is no damage."],
-  foot: "Practice data: village assessments of the International Organization for Migration, added up by union council. Tests: FEMA, Atlas Digital de Desastres no Brasil, IOM and OCHA. The Urdu text was not checked by an Urdu editor.",
+  foot: "Practice data: village assessments of the International Organization for Migration, added up by union council (Punjab), and homes with flood damage found by FEMA inspectors, by ZIP code (St. Louis). Tests: FEMA, Atlas Digital de Desastres no Brasil, IOM and OCHA. The Urdu text was not checked by an Urdu editor.",
   bad: "No places found. The first line must have the names name, lat, lon and people.", skip: (a, b) => `${a} places loaded.${b ? ` ${b} lines left out because a position or the number of people is missing.` : ""}` },
 ur: { other: "English", title: "اگلا دورہ", lead: "سیلاب کے بعد ٹیم ہر جگہ نہیں جا سکتی۔ ہر دور میں جو نقصان ملے وہ یہاں لکھیں، یہ صفحہ بتائے گا کہ اب کہاں جانا ہے۔ ایک بار کھل جائے تو انٹرنیٹ کی ضرورت نہیں، اور آپ کی فہرست اسی فون یا کمپیوٹر میں رہتی ہے۔",
   per: "ہر دور میں جگہیں", open: "اپنی فہرست لائیں", undo: "پچھلا دور واپس لیں", save: "جدول کاپی کریں", copied: "کاپی ہو گیا۔ اسے اسپریڈ شیٹ میں پیسٹ کریں۔", nocopy: "یہاں کاپی کی اجازت نہیں۔ نیچے کا متن خود منتخب کریں۔",
   loadh: "آپ کی فہرست", loadp: "جدول پیسٹ کریں یا CSV فائل چنیں۔ ان کالموں کی ضرورت ہے: name، lat، lon اور people۔ جن جگہوں کا دورہ ہو چکا ہے ان کے لیے homes اور ضلع کے نام کے لیے area لکھیں۔", use: "اس فہرست سے شروع کریں", demo: "مشق والے سیلاب پر واپس جائیں",
-  practice: "مشق: پنجاب کا سیلاب، ستمبر 2025", own: n => `آپ کی فہرست: ${f0(n)} جگہیں`,
+  practice: "مشق والا سیلاب:", floods: { punjab: "پنجاب، ستمبر 2025", "st-louis": "سینٹ لوئس، جولائی 2022" }, own: n => `آپ کی فہرست: ${f0(n)} جگہیں`,
   round: n => `دور ${n}: یہاں جائیں`, first: "ابھی کچھ معلوم نہیں، اس لیے پہلا دور ان جگہوں کا ہے جہاں سب سے زیادہ لوگ رہتے ہیں۔", later: "زیادہ نقصان کے قریب کی جگہیں پہلے آتی ہیں۔ آبادی کو بھی گنا جاتا ہے۔", done: "فہرست کی ہر جگہ کا دورہ ہو چکا ہے۔",
   ph: "مکان", na: "رسائی نہیں", back: "رسائی ہے", next: "محفوظ کریں اور اگلا دور دیکھیں", fill: "اصل رپورٹیں بھریں", need: "ہر جگہ کے متاثرہ مکان لکھیں، نقصان نہ ہو تو 0 لکھیں، یا رسائی نہیں پر دبائیں۔", work: "حساب ہو رہا ہے…",
   most: p => `آبادی ${p}`, near: (d, n, r) => `${n} سے ${d} کلومیٹر، جہاں ہر 1,000 افراد پر ${r} مکان متاثر ہیں`, far: (d, p) => `آس پاس کوئی دورہ نہیں ہوا (قریب ترین ${d} کلومیٹر)۔ آبادی ${p}`, clean: (d, n, p) => `${n} سے ${d} کلومیٹر، جہاں نقصان نہیں ملا۔ آبادی ${p}`,
@@ -95,13 +95,13 @@ ur: { other: "English", title: "اگلا دورہ", lead: "سیلاب کے بع�
   tests: ["122 سیلاب، امریکہ اور برازیل", "5,672 گاؤں، پنجاب 2025", "172 یونین کونسلیں، پنجاب 2025", "113 یونین کونسلیں، خیبر پختونخوا اور بلوچستان 2024", "188 علاقے، سوڈان 2020"],
   howh: "فیصلہ کیسے ہوتا ہے", how: ["قریب کی جگہوں میں نقصان ملتا جلتا ہوتا ہے۔ ایک دورہ تقریباً 30 کلومیٹر تک کی جگہوں کے بارے میں کچھ بتاتا ہے۔", "ہر دور کے بعد صفحہ دوبارہ حساب کرتا ہے کہ اس سیلاب میں یہ مشابہت کتنی دور تک ہے۔", "پھر وہ جگہیں سامنے آتی ہیں جہاں سب سے زیادہ متاثرہ مکانوں کی توقع ہو، یعنی نقصان کی ممکنہ شرح ضرب آبادی۔"],
   limh: "استعمال سے پہلے جان لیں", lim: ["پہلے دوروں میں فائدہ نہیں ہوتا۔ پنجاب کی مشق میں 12 دوروں تک یہ بڑی آبادی والی فہرست کے برابر ہے، اس کے بعد آگے نکل جاتا ہے۔", "یہ سڑکوں، سفر کے وقت اور حفاظت کو نہیں دیکھتا۔ کہاں پہنچا جا سکتا ہے، یہ ٹیم طے کرے گی۔", "سوڈان میں اس سے کوئی فائدہ نہیں ہوا۔ وہاں کے علاقے بہت بڑے ہیں، اس لیے پڑوسی علاقے کم بتاتے ہیں۔", "برازیل میں فائدہ کم تھا (4 پوائنٹ) اور امریکہ میں زیادہ (14 پوائنٹ)۔", "ہمارا امتحان مانتا ہے کہ دورے میں درست تعداد ملتی ہے۔ اصل رپورٹوں میں غلطیاں ہوتی ہیں۔", "فہرست میں نیچے ہونے کا مطلب یہ نہیں کہ وہاں نقصان نہیں ہوا۔"],
-  foot: "مشق کا ڈیٹا: بین الاقوامی ادارہ برائے مہاجرت (IOM) کے گاؤں کے جائزے، یونین کونسل کے حساب سے جمع کیے گئے۔ امتحان کا ڈیٹا: FEMA، Atlas Digital de Desastres no Brasil، IOM اور OCHA۔ اردو متن کسی اردو مدیر نے نہیں دیکھا۔",
+  foot: "مشق کا ڈیٹا: بین الاقوامی ادارہ برائے مہاجرت (IOM) کے گاؤں کے جائزے، یونین کونسل کے حساب سے جمع کیے گئے (پنجاب)، اور FEMA کے معائنے میں متاثرہ پائے گئے مکان، زپ کوڈ کے حساب سے (سینٹ لوئس)۔ امتحان کا ڈیٹا: FEMA، Atlas Digital de Desastres no Brasil، IOM اور OCHA۔ اردو متن کسی اردو مدیر نے نہیں دیکھا۔",
   bad: "کوئی جگہ نہیں ملی۔ پہلی سطر میں name، lat، lon اور people کے نام ہونے چاہئیں۔", skip: (a, b) => `${a} جگہیں آ گئیں۔${b ? ` ${b} سطریں چھوڑ دی گئیں کیونکہ مقام یا آبادی نہیں لکھی۔` : ""}` } };
 const TEST = [[46.8, 59.3], [51.8, 66.6], [34.8, 53.6], [16.7, 30.7], [37.7, 37.8]];
-let S, L = "en", plan = [], reach = 28, draft = {};
+let DEMO = DEMOS.punjab, S, L = "en", plan = [], reach = 28, draft = {};
 const T = () => TX[L], P = () => S.places, rate = p => p.homes / p.people * 1000, band = p => p.homes === "no" ? "no" : p.homes === null ? "un" : "d" + (r => r <= 0 ? 0 : r < 10 ? 1 : r < 50 ? 2 : r < 150 ? 3 : 4)(rate(p));
 const store = () => { const o = { S, L, draft }; try { localStorage.setItem(KEY, JSON.stringify(o)); } catch {} window.claude?.hot?.snapshot?.(() => o); };
-const practice = rounds => { S = { demo: true, per: 4, round: 1, places: DEMO.map(d => ({ name: d[0], area: d[1], lat: d[2], lon: d[3], people: d[4], homes: null, r: 0 })) }; draft = {}; for (let k = 0; k < rounds; k++) { for (const i of Engine.next(S.places, S.per).order) { S.places[i].homes = DEMO[i][5]; S.places[i].r = S.round; } S.round++; } };
+const practice = (rounds, which = "punjab") => { DEMO = DEMOS[which]; S = { demo: which, per: PER[which], round: 1, places: DEMO.map(d => ({ name: d[0], area: d[1], lat: d[2], lon: d[3], people: d[4], homes: null, r: 0 })) }; draft = {}; for (let k = 0; k < rounds; k++) { for (const i of Engine.next(S.places, S.per).order) { S.places[i].homes = DEMO[i][5]; S.places[i].r = S.round; } S.round++; } };
 function think() { const e = Engine.next(P(), S.per); plan = e.order; reach = e.t[1]; }
 function reason(p) {
   let b = null, d = 1e9; for (const q of P()) if (typeof q.homes === "number") { const k = Engine.km(p, q); if (k < d) { d = k; b = q; } }
@@ -119,7 +119,7 @@ function drawMap() {
 function draw() {
   document.documentElement.lang = L; document.documentElement.dir = L === "ur" ? "rtl" : "ltr"; const t = T();
   document.querySelectorAll("[data-t]").forEach(e => e.textContent = t[e.dataset.t]); $("lang").textContent = t.other; $("lang").lang = L === "ur" ? "en" : "ur";
-  $("where").textContent = S.demo ? t.practice : t.own(P().length); if (document.activeElement !== $("per")) $("per").value = S.per; $("undo").disabled = S.round < 2; $("fill").hidden = !S.demo;
+  $("where").textContent = S.demo ? t.practice : t.own(P().length); $("pick").hidden = !S.demo; $("pick").innerHTML = Object.entries(t.floods).map(([k, v]) => `<option value="${k}" ${k === S.demo ? "selected" : ""}>${v}</option>`).join(""); if (document.activeElement !== $("per")) $("per").value = S.per; $("undo").disabled = S.round < 2; $("fill").hidden = !S.demo;
   $("roundh").textContent = plan.length ? t.round(S.round) : t.done; $("roundp").textContent = plan.length ? (P().some(p => typeof p.homes === "number") ? t.later : t.first) : ""; $("next").disabled = !plan.length;
   $("list").innerHTML = plan.map((i, n) => { const p = P()[i], off = draft[i] === "no"; return `<li class="${off ? "off" : ""}"><span class="num">${n + 1}</span><div><b>${full(p)}</b><small>${reason(p)}</small></div><input id="h${i}" data-i="${i}" type="number" min="0" inputmode="numeric" placeholder="${t.ph}" aria-label="${esc(p.name)}: ${t.th[3]}" value="${off ? "" : draft[i] ?? ""}" ${off ? "disabled" : ""}><button type="button" class="na" data-i="${i}">${off ? t.back : t.na}</button></li>`; }).join("");
   $("key").innerHTML = t.key.map((k, i) => `<span><i style="${i === 0 ? "background:var(--go)" : i === 1 ? "border:1.5px solid var(--soft)" : `background:var(--d${i - 2})`}"></i>${k}</span>`).join("");
@@ -150,11 +150,12 @@ $("seen").addEventListener("change", e => { const i = e.target.dataset.e; if (i 
 $("open").onclick = () => { $("load").hidden = !$("load").hidden; if (!$("load").hidden) { if (!$("csv").value) $("csv").value = "name,area,lat,lon,people,homes\nVillage A,District 1,30.21,71.45,4200,\nVillage B,District 1,30.25,71.52,1800,35\nVillage C,District 2,30.61,71.80,2600,"; $("csv").focus(); } };
 $("file").onchange = async e => { const f = e.target.files[0]; if (f) $("csv").value = await f.text(); };
 $("use").onclick = () => { const r = parse($("csv").value); if (!r || !r.out.length) { $("loadsay").textContent = T().bad; return; } $("loadsay").textContent = T().skip(f0(r.out.length), r.bad); S = { demo: false, per: Math.max(3, Math.round(r.out.length * .02)), round: 1, places: r.out }; busy(() => { draft = {}; }); };
+$("pick").onchange = e => { history.replaceState(null, "", "#" + e.target.value); practice(PER[e.target.value] === 2 ? 5 : 6, e.target.value); busy(() => {}); };
 $("demo").onclick = () => { practice(0); $("load").hidden = true; busy(() => {}); };
 $("save").onclick = async () => { const q = s => /[\t"\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s, x = ["name\tarea\tlat\tlon\tpeople\thomes\tround\tnext", ...P().map((p, i) => [q(p.name), q(p.area || ""), p.lat, p.lon, p.people, p.homes ?? "", p.r || "", plan.includes(i) ? plan.indexOf(i) + 1 : ""].join("\t"))].join("\n"); try { await navigator.clipboard.writeText(x); $("say").textContent = T().copied; } catch { $("load").hidden = false; $("csv").value = x; $("say").textContent = T().nocopy; } };
 $("svg").addEventListener("pointermove", e => { const i = e.target.dataset?.i, t = $("tip"); if (i === undefined) { t.style.opacity = 0; return; } const p = P()[i], b = $("map").getBoundingClientRect(), x = e.clientX - b.left; t.innerHTML = `<b>${esc(p.name)}</b><br>${f0(p.people)} people<br>${p.homes === null ? "not visited" : p.homes === "no" ? "no access" : f0(p.homes) + " damaged homes, " + (rate(p) > 0 && rate(p) < 1 ? "<1" : f0(rate(p))) + " per 1,000"}`; t.style.left = Math.min(x + 12, b.width - 210) + "px"; t.style.top = e.clientY - b.top + 14 + "px"; t.style.opacity = 1; });
 $("svg").addEventListener("pointerleave", () => $("tip").style.opacity = 0);
-const start = d => { let o = d?.S ? d : null; if (!o) try { o = JSON.parse(localStorage.getItem(KEY)); } catch {} if (o?.S?.places?.length) { S = o.S; L = o.L || "en"; draft = o.draft || {}; } else practice(6); think(); draw(); };
+const start = d => { let o = d?.S ? d : null; if (!o) try { o = JSON.parse(localStorage.getItem(KEY)); } catch {} if (o?.S?.places?.length) { S = o.S; L = o.L || "en"; draft = o.draft || {}; if (S.demo === true) S.demo = "punjab"; DEMO = DEMOS[S.demo] || DEMOS.punjab; } else practice(6); const h = location.hash.slice(1); if (DEMOS[h] && S.demo !== h) practice(PER[h] === 2 ? 5 : 6, h); think(); draw(); };
 const ro = new ResizeObserver(() => S && drawMap()); ro.observe($("svg"));
 if (window.claude?.hot?.ready) window.claude.hot.ready(start); else start(window.claude?.hot?.data);
 }
