@@ -62,7 +62,7 @@ def one(ev, geo):
     lost = a.geometry.isna().sum()
     g = gpd.GeoDataFrame(a[a.geometry.notna()], geometry="geometry", crs=4326).rename(columns={"area": "area_id"}).reset_index(drop=True)
     jobs = [(r.area_id, t.__geo_interface__) for r in g.itertuples() for t in tiles(r.geometry)]
-    q = run(jobs, (iso(b - 86 * D), iso(b - 10 * D)), (iso(b), iso(e + 13 * D)), ev.country, workers=WORKERS)
+    q = run(jobs, (iso(b - 86 * D), iso(b - 10 * D)), (iso(b), iso(e + 13 * D)), "PRI" if ev.state == "PR" else ev.country, workers=WORKERS)
     failed = int(q.failed.fillna(0).sum()) if "failed" in q else 0
     s = shares(q).merge(rain_and_passes(g, b, e), on="uid", how="left").rename(columns={"uid": "area"})
     s["failed_tiles"] = failed
