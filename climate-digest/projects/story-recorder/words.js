@@ -1,0 +1,12 @@
+// 100 words to ask for, in English and Urdu. The Balti word is left blank on purpose:
+// the storyteller says it, so nobody is led by a spelling or by another valley's word.
+const WORDS = [
+  ["Numbers", "گنتی", [["one", "ایک"], ["two", "دو"], ["three", "تین"], ["four", "چار"], ["five", "پانچ"], ["six", "چھ"], ["seven", "سات"], ["eight", "آٹھ"], ["nine", "نو"], ["ten", "دس"]]],
+  ["Family", "رشتے", [["mother", "ماں"], ["father", "باپ"], ["grandmother", "دادی / نانی"], ["grandfather", "دادا / نانا"], ["elder brother", "بڑا بھائی"], ["younger brother", "چھوٹا بھائی"], ["elder sister", "بڑی بہن"], ["younger sister", "چھوٹی بہن"], ["son", "بیٹا"], ["daughter", "بیٹی"], ["father's brother", "چچا / تایا"], ["mother's brother", "ماموں"], ["father's sister", "پھوپھی"], ["mother's sister", "خالہ"], ["husband", "شوہر"], ["wife", "بیوی"]]],
+  ["Body", "جسم", [["head", "سر"], ["hair", "بال"], ["eye", "آنکھ"], ["ear", "کان"], ["nose", "ناک"], ["mouth", "منہ"], ["tooth", "دانت"], ["hand", "ہاتھ"], ["foot", "پاؤں"], ["heart", "دل"]]],
+  ["Food", "کھانا", [["bread", "روٹی"], ["water", "پانی"], ["milk", "دودھ"], ["butter", "مکھن"], ["salt", "نمک"], ["tea", "چائے"], ["meat", "گوشت"], ["egg", "انڈا"], ["apricot", "خوبانی"], ["walnut", "اخروٹ"], ["flour", "آٹا"], ["barley", "جو"]]],
+  ["Animals", "جانور", [["cow", "گائے"], ["yak", "یاک"], ["goat", "بکری"], ["sheep", "بھیڑ"], ["horse", "گھوڑا"], ["donkey", "گدھا"], ["dog", "کتا"], ["bird", "پرندہ"], ["ibex", "پہاڑی بکرا"], ["wolf", "بھیڑیا"]]],
+  ["Home and farm", "گھر اور کھیت", [["house", "گھر"], ["door", "دروازہ"], ["fire", "آگ"], ["firewood", "لکڑی"], ["cooking pot", "دیگچی"], ["blanket", "کمبل"], ["field", "کھیت"], ["water channel", "پانی کی نہر"], ["seed", "بیج"], ["harvest", "فصل کی کٹائی"], ["plough", "ہل"], ["tree", "درخت"]]],
+  ["Mountains and weather", "پہاڑ اور موسم", [["mountain", "پہاڑ"], ["glacier", "گلیشیئر"], ["ice", "جمی ہوئی برف"], ["snow", "برف"], ["avalanche", "برفانی تودہ"], ["river", "دریا"], ["spring of water", "چشمہ"], ["stone", "پتھر"], ["sun", "سورج"], ["moon", "چاند"], ["star", "ستارہ"], ["wind", "ہوا"], ["rain", "بارش"], ["winter", "سردی کا موسم"], ["summer", "گرمی کا موسم"]]],
+  ["Doing and greeting", "کام اور سلام", [["come", "آؤ"], ["go", "جاؤ"], ["sit", "بیٹھو"], ["eat", "کھاؤ"], ["sleep", "سو جاؤ"], ["listen", "سنو"], ["speak", "بولو"], ["yes", "ہاں"], ["no", "نہیں"], ["thank you", "شکریہ"], ["How are you?", "آپ کیسے ہیں؟"], ["What is your name?", "آپ کا نام کیا ہے؟"], ["today", "آج"], ["tomorrow", "کل (آنے والا)"], ["yesterday", "کل (گزرا ہوا)"]]],
+];

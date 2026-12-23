@@ -45,3 +45,7 @@ Times are UTC and come from the commit record. (An earlier version of this log h
 - **02:42 A planned test that came out negative.** Taking away the water of a "normal year" does not make the official flood map better at finding damage (+0.003 on 109 floods). It is in the paper as a check.
 - **02:44 FloodHomes dataset** (`projects/flood-benchmark/dataset/`): 20,253 rows, fixed test folds, scoring script, baseline, datasheet and a notebook that runs. This is what the I-GUIDE abstract promises.
 - **Looked at and left out:** the NORC data journalism awards (USD 10,000) do not accept work that an AI tool made in substantial part.
+- **03:05 FEL grant for Balti** (31 Dec, USD 817): the official forms are filled in, with sources and a costed budget. The older draft in Drive said this would be the first open Balti speech collection. That was wrong
+  (Mozilla has 17 hours of read Balti), so the plan is now about what is missing: grandparents telling stories. A note asking the University of Baltistan for advice is in Gmail drafts, not sent.
+- **03:05 Story recorder.** `projects/story-recorder/`: a phone page for that project. It asks for consent first, records without a signal, keeps private stories in a separate folder and saves ELAN files. 35 browser checks pass.
+  Not yet tried on a real phone. Private preview: https://claude.ai/artifact/1meA7MVMQerxjJWMLef4Nq
