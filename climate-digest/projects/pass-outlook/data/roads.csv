@@ -1,0 +1,6 @@
+road,name,route,top_lat,top_lon,top_elev_m,osm_pass_node,osm_pass_lat,osm_pass_lon,top_to_osm_pass_km,stretch_km,stretch_min_elev_m,n_pieces,route_km,strip_km2,anchor_snap_m,osm_classes,osm_names,osm_refs
+babusar,Babusar Top,Naran-Chilas road (N-15),35.14562,74.04357,4172,2433473451.0,35.1459047,74.0466335,0.28,7.5,3872,1,29.7,5.4,222/30,residential|trunk,ساہراہِ بابوسر,N-15
+deosai,Deosai plains road,Skardu-Sadpara-Sheosar-Chilam,35.00073,75.22641,4193,,,,,40.8,3893,3,73.2,39.6,367/72,primary|secondary|track|unclassified,Astore - Minimarg Road|Deosai Park Road|Deosai Road,
+shandur,Shandur Pass,Gilgit-Chitral road,36.08919,72.54682,3716,747006521.0,36.0891617,72.5464571,0.03,15.3,3416,1,41.6,15.3,70/43,residential|tertiary|track|trunk|unclassified,Shandur - Mastuj Road|شندور - گلگت سڑک,N-140
+burzil,Burzil Pass,Astore-Chilam-Minimarg road,34.90132,75.08492,4201,2777215036.0,34.9013235,75.0849199,0.0,8.3,3901,1,34.8,8.3,72/36,secondary|tertiary|track|unclassified,Astore - Minimarg Road|Minimarg Road,
+khunjerab,Khunjerab Pass,"Karakoram Highway (N-35), Pakistani side",36.85003,75.42834,4703,13681846537.0,36.8500993,75.4283363,0.01,8.8,4403,2,51.0,7.2,29/7,service|track|trunk,شاہراہ قراقرم|喀喇昆仑公路,N-35

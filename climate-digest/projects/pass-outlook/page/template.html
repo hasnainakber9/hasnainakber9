@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When will the high roads open in {{SEASON}}? Gilgit-Baltistan and Chitral</title>
+<style>
+:root{color-scheme:light;--surface:#ffffff;--surface-2:#f5f6f8;--text:#191919;--text-2:#666666;--line:#e3e5e8;--band:#e4e8ee;
+  --s1:#257de0;--s2:#f47230;--s3:#00b894;--warn-bg:#fff6e5;--warn-line:#f2a600}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--surface:#191919;--surface-2:#222426;--text:#efefef;--text-2:#9c9c9c;--line:#34373b;--band:#2c3138;
+  --s1:#338ced;--s2:#e76624;--s3:#00a888;--warn-bg:#2b2413;--warn-line:#d28e05}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--surface);color:var(--text);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:1.7rem;line-height:1.2;margin:.2em 0 .1em}
+h2{font-size:1.2rem;margin:2em 0 .4em}
+p{margin:.5em 0}
+.lede{color:var(--text-2);margin-top:0}
+.box{background:var(--surface-2);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:14px 0}
+.warn{background:var(--warn-bg);border:1px solid var(--warn-line);border-left-width:5px}
+.box ul{margin:.3em 0;padding-left:1.2em}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.93rem;margin:.6em 0}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+.nw{white-space:nowrap}
+thead th{font-weight:600;color:var(--text-2);font-size:.82rem;border-bottom:2px solid var(--line)}
+tbody th{font-weight:600}
+td.n,table.num td{font-variant-numeric:tabular-nums}
+.sub{color:var(--text-2);font-size:.82rem;font-weight:400}
+.chart{width:100%;height:auto;display:block;margin:8px 0}
+.chart.small{max-width:560px}
+.grid{stroke:var(--line);stroke-width:1}
+.axis{fill:var(--text-2);font-size:11px}
+.rowlab{fill:var(--text);font-size:13px;font-weight:600}
+.rowsub{fill:var(--text-2);font-size:10.5px}
+.band{fill:var(--band)}
+.median{stroke:var(--text);stroke-width:1.5}
+.yr{fill:var(--s1);stroke:var(--surface);stroke-width:2}
+.rep{fill:var(--s3);stroke:var(--surface);stroke-width:2}
+.est line{stroke:var(--s2);stroke-width:2}
+.est rect{fill:var(--s2);stroke:var(--surface);stroke-width:2}
+.ln{fill:none;stroke-width:2}
+.ln.avg{stroke:var(--text-2)}.ln.mod{stroke:var(--s1)}
+.pt{stroke:var(--surface);stroke-width:2}.pt.avg{fill:var(--text-2)}.pt.mod{fill:var(--s1)}
+.endlab{fill:var(--text);font-size:11.5px}
+[data-tip]:focus{outline:2px solid var(--text);outline-offset:2px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.85rem;color:var(--text-2);margin:4px 0 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.k{display:inline-block;width:12px;height:12px}
+.k.dot{border-radius:50%;background:var(--s1)}.k.band{background:var(--band);width:22px;border-radius:3px}
+.k.est{background:var(--s2);height:3px;width:22px}.k.rep{background:var(--s3);transform:rotate(45deg);width:9px;height:9px}
+#tip{position:fixed;pointer-events:none;background:var(--text);color:var(--surface);font-size:.8rem;padding:5px 8px;border-radius:5px;max-width:280px;display:none;z-index:5}
+details{margin:.8em 0}summary{cursor:pointer;font-weight:600}
+a{color:var(--s1)}
+footer{color:var(--text-2);font-size:.85rem;margin-top:2.5em;border-top:1px solid var(--line);padding-top:12px}
+</style>
+</head>
+<body>
+<main>
+<h1>When will the high roads open in {{SEASON}}?</h1>
+<p class="lede">Snow outlook for five seasonal roads in Gilgit-Baltistan and Chitral, for tour operators and transporters. Updated {{UPDATED}}.</p>
+
+<div class="box">
+<strong>In short</strong>
+<ul>
+<li>{{SHORT1}}</li>
+<li>{{LEAN}} The test could not confirm a lean, so it is shown only as a note.</li>
+<li>The estimate will be redone on 1 February, 1 March and 1 April {{SEASON}}. It may narrow a little by April.</li>
+</ul>
+</div>
+
+<div class="box warn">
+<strong>Authorities decide when a road opens.</strong> The National Highway Authority, the district administrations and the army clear and open these roads.
+This page shows when the snow usually clears from the highest stretch of each road, as seen by satellite. It is not safety advice.
+Check the official road status before you travel or sell a departure. Roads can close again after late snow, avalanches or landslides.
+</div>
+
+<h2>The outlook</h2>
+<div class="scroll">
+<table>
+<thead><tr><th>Road</th><th>Usual snow-free window</th><th>{{SEASON}} estimate (8 in 10 chance)</th><th>Confidence</th><th>Last updated</th></tr></thead>
+<tbody>
+{{OUTLOOK_ROWS}}
+</tbody>
+</table>
+</div>
+<p class="sub">Usual window: the dates between which the snow cleared in 8 of every 10 years, 2001 to 2026. "Snow-free" means that less than a quarter of the highest stretch still shows as mostly snow on three clear satellite views in a row.</p>
+
+<h2>26 years of dates</h2>
+<div class="legend" aria-hidden="true">
+<span><i class="k dot"></i>one year, 2001 to 2026 (satellite)</span><span><i class="k band"></i>usual window, line at the middle</span>
+<span><i class="k est"></i>{{SEASON}} estimate</span><span><i class="k rep"></i>opening reported in the news</span>
+</div>
+{{STRIP}}
+<p class="sub">Point at a mark, or tab to it, to read the year and date. The full table is at the bottom of the page.</p>
+
+<h2>Selling June departures: how often was the snow gone by a date?</h2>
+<div class="scroll">
+<table class="num">
+<thead><tr><th>Years out of {{NYEARS}} with snow gone by</th>{{ODDS_HEAD}}</tr></thead>
+<tbody>
+{{ODDS_ROWS}}
+</tbody>
+</table>
+</div>
+<p class="sub">Counts from the satellite record, 2001 to 2026. They describe the past. They are not a promise for {{SEASON}}.</p>
+
+<h2>How sure is this?</h2>
+<p>Each past year was hidden in turn. A forecast was made from the other years, and the miss was measured in days. The plain usual date misses by about {{AVG_ERR}} days on average.
+A model that uses the snowfall so far must beat that by 15% or more to count as useful. This rule was written down before any result.</p>
+{{SKILL_CHART}}
+<div class="scroll">
+<table class="num">
+<thead><tr><th>Forecast made on</th><th>Miss of the usual date, days</th><th>Miss of the snowfall model, days</th><th>Gain (likely range)</th><th>Verdict</th></tr></thead>
+<tbody>
+{{SKILL_ROWS}}
+</tbody>
+</table>
+</div>
+<p class="sub">Four roads together (Babusar, Deosai, Shandur, Burzil). Gain is how much smaller the model's miss is. A negative gain means the model did worse than the usual date.</p>
+<p>{{ELNINO}}</p>
+
+<h2>Does the satellite date match real openings?</h2>
+<p>For Babusar Top we found {{BAB_N}} years with a dated report. The road was reported open on average {{BAB_DIFF}} the satellite date, with a spread of {{BAB_SD}} days.
+The two rise and fall together (correlation {{BAB_CORR}}). For Deosai, Shandur and Burzil there are too few dated reports to check.</p>
+<div class="scroll">
+<table>
+<thead><tr><th>Road and year</th><th>Reported open</th><th>Wording</th><th>Satellite date</th><th>Report came</th><th>Source</th></tr></thead>
+<tbody>
+{{REPORTED_ROWS}}
+</tbody>
+</table>
+</div>
+
+<h2>Update calendar</h2>
+<table>
+<thead><tr><th>Date</th><th>What changes</th></tr></thead>
+<tbody>
+<tr><th scope="row">1 February {{SEASON}}</th><td>Snowfall to late January is added. Past tests found no skill on this date either.</td></tr>
+<tr><th scope="row">1 March {{SEASON}}</th><td>Most of the winter snowfall is known. First date with a small, uncertain gain.</td></tr>
+<tr><th scope="row">1 April {{SEASON}}</th><td>Best date in the test, still below the 15% bar. After this, spring weather decides.</td></tr>
+</tbody>
+</table>
+
+<h2>How it is made</h2>
+<ul>
+<li><strong>Snow-free date.</strong> Daily MODIS satellite snow maps (500 m) along a strip 500 m either side of the highest stretch of each road, 2001 to 2026.</li>
+<li><strong>Predictors.</strong> Snowfall and snow water from the ERA5-Land weather record (used only as "more or less than usual"), satellite snow cover so far, and the El Niño indices ONI and RONI.</li>
+<li><strong>Models.</strong> The usual date, straight-line fits, and the five most similar past winters.</li>
+</ul>
+<h2>Limits</h2>
+<ul>
+<li>26 years is a small sample.</li>
+<li>The satellite sees the slopes beside the road, not the road surface, and it cannot see through cloud.</li>
+<li>Road crews cut through snow before it melts. Policy, avalanches and landslides move the opening date as much as snow does.</li>
+<li>Khunjerab opens by agreement between Pakistan and China. Its snow date is shown only as context.</li>
+<li>From {{SEASON}} only one of the two satellites is left. Its dates run up to 2 days later than the two together.</li>
+</ul>
+
+<details>
+<summary>All snow-free dates, 2001 to 2026</summary>
+<div class="scroll">
+<table class="num">
+<thead><tr><th>Year</th>{{YEAR_HEAD}}</tr></thead>
+<tbody>
+{{YEAR_ROWS}}
+</tbody>
+</table>
+</div>
+</details>
+
+<footer>
+Sources: NASA MODIS snow cover (MOD10A1 and MYD10A1, version 6.1) through Google Earth Engine. ERA5-Land, Copernicus Climate Change Service and ECMWF.
+ONI and RONI, NOAA Climate Prediction Center. Road lines © OpenStreetMap contributors. Heights from the Copernicus GLO-30 model.
+Forecast date used: {{FDATE}}. Code, data and the plan written before the test are in the project folder. This page loads nothing from the network.
+</footer>
+</main>
+<div id="tip" role="status"></div>
+<script type="application/json" id="data">{{DATA_JSON}}</script>
+<script>
+(function(){
+  var tip=document.getElementById('tip');
+  function show(e){var t=e.target.closest('[data-tip]');if(!t){tip.style.display='none';return;}
+    tip.textContent=t.getAttribute('data-tip');tip.style.display='block';
+    var r=t.getBoundingClientRect(),x=(e.clientX||r.left+r.width/2)+12,y=(e.clientY||r.top)-34;
+    if(x+290>window.innerWidth)x=window.innerWidth-295;if(x<4)x=4;if(y<4)y=r.bottom+8;
+    tip.style.left=x+'px';tip.style.top=y+'px';}
+  document.addEventListener('mousemove',show);document.addEventListener('focusin',show);
+  document.addEventListener('focusout',function(){tip.style.display='none';});
+  document.addEventListener('touchstart',show,{passive:true});
+})();
+</script>
+</body>
+</html>
