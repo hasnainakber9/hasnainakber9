@@ -24,6 +24,10 @@ The last five were never used to set anything. They are single floods, so they h
 - **Visiting a few places only to learn pays off a little** (+1.7, 0.6 to 2.9). My written guess was that it would not.
 - **The check:** when the places of a flood swap positions, the gain is gone (−1.5). It comes from neighbours and from nothing else.
 
+## What others did before
+Assessing in stages is not a new idea. [Adsanver, Çoban and Balcik (2024)](https://doi.org/10.1111/itor.13429) plan drone flights in stages and predict unseen areas from seen ones, for a simulated earthquake in Istanbul. [Bodenmann, Reuland and Stojadinović (2023)](https://doi.org/10.1016/j.ress.2023.109201) update earthquake damage estimates from inspections with the same kind of model used here.
+[Xu et al. (2026)](https://doi.org/10.1137/1.9781611979329.50) let such a model steer a drone. New here, as far as I found: the test on the recorded damage of many real floods, the comparison with satellite maps, and a tool that a field office can open on a phone.
+
 ## Limits
 - Roads, travel time, safety and money are ignored. Going back and forth costs more than one long tour, so the real gain is smaller. Finding out how much smaller is the next step.
 - A visit is taken to find the true number. Real reports have errors and take days to arrive.
