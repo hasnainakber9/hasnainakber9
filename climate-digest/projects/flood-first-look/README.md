@@ -28,6 +28,9 @@ against what the villages themselves reported.
 - **It fails in flash floods.** In Balochistan and Khyber Pakhtunkhwa (2024), agreement was 0.53 overall but 0.10 within districts (Punjab: 0.45).
   It found the right districts, not the right councils. Only 20% of those villages could be matched to a boundary.
 
+- **Update, 23 December 2026.** The free official Copernicus flood map does even better in Punjab than the rule built here: agreement 0.70 (0.56 to 0.79), and 0.67 with images up to 6 September.
+  A test on 137 other floods shows that this is an exception: see [`../flood-benchmark/`](../flood-benchmark/).
+
 ## Limits
 - Village reports come from a few residents per village. They are not house-by-house surveys.
 - IOM chose which villages to assess, so councils with no assessment are missing here.

@@ -21,6 +21,7 @@ e = pd.read_csv("out/events.csv").query("seen").merge(pd.read_csv("out/official_
 gfm = lambda x: pd.concat([pd.read_csv(f"data/gfm/{v}.csv", dtype={"area": str}).assign(event=v) for v in x])  # noqa: E731
 i = pd.read_csv("data/iom_areas.csv", dtype={"area": str}).merge(pd.read_csv("data/iom_sig.csv", dtype={"area": str}), on=["event", "area"])
 i = prepare(i.merge(gfm(i.event.unique()), on=["event", "area"], how="left"))
+i = pd.concat([i, pd.read_csv("out/sindh_districts.csv", dtype={"area": str}).assign(event="SINDH2022")])
 early = {k: dict(radar=rho(x.flood_share, x.rate), official=rho(x.gfm_share, x.rate), hazard=rho(x.hazard_share, x.rate), rain=rho(x.rain, x.rate), blind=np.average(x.blind_share[x.blind_share.notna()], weights=x["pop"][x.blind_share.notna()])) for k, x in i.groupby("event")}
 
 
@@ -37,7 +38,7 @@ def strip():
         ax.scatter([r["mean"]], [y], s=42, color=INK, zorder=5)
         ax.text(r["mean"], y - 0.31, f"{r['mean']:.2f}", ha="center", va="bottom", weight="bold", fontsize=8.5, zorder=6, bbox=dict(fc="white", ec="none", pad=0.6, alpha=0.85))
         if k:
-            ax.scatter([d[k] for d in early.values()], [y] * 3, marker="D", s=34, color=WATER, edgecolor="white", lw=0.8, zorder=5)
+            ax.scatter([d[k] for d in early.values()], [y] * len(early), marker="D", s=34, color=WATER, edgecolor="white", lw=0.8, zorder=5)
     ax.set_yticks(range(len(rows)), [r[0] for r in rows])
     ax.invert_yaxis()
     ax.set_xlim(-0.75, 1)
@@ -54,7 +55,7 @@ def scatter():
     ax.scatter(100 * x.blind, x["rho official map"], s=20, color=GREY, alpha=0.6, lw=0)
     for k, d in early.items():
         ax.scatter([100 * d["blind"]], [d["official"]], marker="D", s=44, color=WATER, edgecolor="white", lw=0.8, zorder=5)
-        ax.annotate({"PK2025": "Punjab 2025", "PK2024": "KP and Balochistan 2024", "SD2020": "Sudan 2020"}[k], (100 * d["blind"], d["official"]), xytext=(6, 7), textcoords="offset points", weight="bold", fontsize=8.5, ha="left" if d["blind"] < 0.55 else "center")
+        ax.annotate({"PK2025": "Punjab 2025", "PK2024": "KP and Balochistan 2024", "SD2020": "Sudan 2020", "SINDH2022": "Sindh 2022"}[k], (100 * d["blind"], d["official"]), xytext=(6, 7), textcoords="offset points", weight="bold", fontsize=8.5, ha="left" if d["blind"] < 0.55 else "center")
     ax.set_xlabel("Ground hidden from radar where the average person lives (%)")
     ax.set_ylabel("Agreement, Copernicus map")
     ax.set_xlim(0, 100)

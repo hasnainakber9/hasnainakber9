@@ -115,4 +115,11 @@ Pakistan's records of damaged homes, on similar land. No flood number for Sindh 
 - **Outcome:** damaged houses per 1,000 people (WorldPop 2020). Boundaries: district shapes from the tehsil file used for Punjab.
 - **Images:** 1 July to 30 September 2022. Signals and lists as before, without earlier damage. Intervals from resampling districts.
 - **Reading:** same rule. Useful at 0.5 or more with a lower bound above 0.3.
+- **Correction, 23 December:** that Sindh 2022 is the largest flood in Pakistan's records of damaged homes is from memory and not checked.
 - **What I expect:** 0.4 to 0.6. The land is open, so the radar can see it. But rain itself destroyed many mud houses, also where no water stood.
+
+### Result of Amendment 2 (23 December 2026)
+
+23 districts, 2,087,131 damaged houses. The official map agrees with damage at **0.55 (0.11 to 0.86)**, and at 0.60 with the later survey. The radar rule gives 0.55, rain 0.21, the hazard map 0.12.
+The value is where I expected it. The interval is wide, so by the rule this is "partly useful": 0.5 is reached, the lower bound is not above 0.3. The mask covers 25% of the ground where the average person lives.
+For finding the most damaged houses the map does not help here: its first fifth of districts holds 28% of them, and population gives 31%.

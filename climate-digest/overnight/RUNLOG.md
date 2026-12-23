@@ -30,3 +30,7 @@ Times are UTC and come from the commit record. (An earlier version of this log h
   (about 136 floods and 20,000 areas). Planned in writing first (23:20). After 66 floods the radar list was close to useless (0.06), so the official Copernicus flood map is
   being tested the same way (written down at 23:50, before any of its numbers).
 - **23:42 Constellations Fellowship** (3 Jan, $1,000, remote): M&E and GIS roles that fit. AI-written letters are banned, so the folder has facts only.
+- **00:52 Flood benchmark finished: 137 floods, 1.5 million damaged homes.** Satellite flood maps say almost nothing about where homes were damaged: 0.05 for my rule, 0.10 for the official Copernicus map.
+  Where homes were damaged before is a better guide (0.26). The radar cannot see most places where people live. On the Indus plain the official map works: 0.69 in Punjab 2025, 0.55 in Sindh 2022.
+  Paper: `projects/flood-benchmark/paper/paper.pdf`. Private page: https://claude.ai/artifact/XT7GoJVTGYi2bRhtNabbzF
+- **00:55 GeoSTL application rewritten** (4 Jan). It now opens with St. Louis itself: 11,360 damaged homes in July 2022, and flood water on the official map in 2 of 76 ZIP codes.

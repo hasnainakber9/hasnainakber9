@@ -91,7 +91,7 @@ a{color:var(--water)}
 
 <div class="band"><div class="in">
   <h2>How well each list points to the worst-hit places</h2>
-  <p>Each dot is one flood. At 1, the list puts places in the same order as the damage. At 0, there is no link. The black mark is the average. Blue diamonds are three floods we tested earlier in Pakistan and Sudan.</p>
+  <p>Each dot is one flood. At 1, the list puts places in the same order as the damage. At 0, there is no link. The large mark is the average, with its range of uncertainty. The pink dot is the flood you picked. Blue diamonds are four floods in Pakistan and Sudan.</p>
   <svg id="strip" role="img" aria-label="Agreement of each list with the damage, one dot per flood"></svg>
 </div></div>
 
@@ -104,9 +104,10 @@ a{color:var(--water)}
 </div></div>
 
 <div class="band rule"><div class="in two">
-  <div><h2>In Punjab the map worked</h2>
+  <div><h2>On the Indus plain the map worked</h2>
     <p>In the 2025 floods in Punjab, Pakistan, the Copernicus map agrees with the damaged houses at {{pk_rho}}. The first fifth of union councils on it held {{pk_found}} of the damaged houses. Where the average person lives, the mask covers only {{pk_blind}} of the ground.</p>
-    <p>The land there is mostly open farmland, and the rivers spread far across it: the map shows {{pk_wet}} of the land under water. Floods like that are where a satellite map earns its place.</p></div>
+    <p>The land there is mostly open farmland, and the rivers spread far across it: the map shows {{pk_wet}} of the land under water. It was also early: with images up to 6 September, two days before the first village visit, agreement was already {{pk_early}}.</p>
+    <p>In Sindh in 2022, where about 2.1 million houses were damaged, the map agrees with the damage by district at {{sd_rho}}. With {{sd_n}} districts that number is uncertain ({{sd_low}} to {{sd_high}}). Open farmland is where a satellite map earns its place.</p></div>
   <div><h2>If you can reach one area in five</h2>
     <p>Share of all damaged homes found in the first fifth of areas on each list, average of {{n_seen}} floods.</p>
     <div class="bars" id="bars"></div></div>
@@ -115,7 +116,7 @@ a{color:var(--water)}
 <div class="band rule"><div class="in two">
   <div><h2>What this means for a relief team</h2>
     <ol><li><b>Look at the mask before the map.</b> If it covers the places you serve, a blank flood map tells you nothing about them.</li>
-    <li><b>Keep damage records.</b> A list of where homes were damaged in earlier disasters beat every satellite list, and it needs no satellite. Few countries publish one for small areas.</li>
+    <li><b>Keep damage records.</b> A list of where homes were damaged in earlier disasters beat every satellite list, and it needs no satellite. We know of few countries that publish one for small areas.</li>
     <li><b>Do not rank towns by water seen from space.</b> Start from where people live, the rain and earlier damage.</li></ol></div>
   <div><h2>A model does a little better</h2>
     <p>We trained one model on all the signals and tested it on storms it had not seen. It reaches {{model}}, against {{before}} for the list of earlier damage. It does not find more damaged homes than that list, and it does not carry over: trained on Brazil and tested on the United States, it falls to {{model_br_us}}.</p>
@@ -134,7 +135,7 @@ a{color:var(--water)}
     <p><a href="https://github.com/hasnainakber9/hasnainakber9/tree/main/climate-digest/projects/flood-benchmark">Plan, code and all results</a></p></div>
   <div><h2>What to keep in mind</h2>
     <p>FEMA counts homes of people who applied for help, and Brazilian towns report their own numbers, so the records have gaps. Some homes were damaged by rain, sewers or landslides, which no flood map shows. Only free radar maps were tested. Commercial satellites that pass more often may do better.</p>
-    <p class="small">Data: FEMA OpenFEMA, Atlas Digital de Desastres no Brasil (via Zenodo), IOM Displacement Tracking Matrix, OCHA, Copernicus Sentinel-1 and Global Flood Monitoring, JRC flood hazard map, NASA IMERG, WorldPop.</p></div>
+    <p class="small">Data: FEMA OpenFEMA, Atlas Digital de Desastres no Brasil (via Zenodo), IOM Displacement Tracking Matrix, PDMA Sindh, OCHA, Copernicus Sentinel-1 and Global Flood Monitoring, JRC flood hazard map, NASA IMERG, WorldPop. This page uses the FEMA OpenFEMA API, but is not endorsed by FEMA.</p></div>
 </div></div>
 <script id="data" type="application/json">{{DATA}}</script>
 <script>
@@ -168,7 +169,7 @@ function tell(i){
   const v=use?a[3]:a[4];$('say').innerHTML=`<b>${a[0]}</b>: ${num(a[1])} damaged ${a[1]==1?'home':'homes'}, ${a[2]?(1000*a[1]/a[2]).toFixed(1):'–'} per 1,000 people. The satellite ${v==null?'did not see this place':v==0?'saw no flood water':'saw '+v+'% of the land under water'}.`;
 }
 for(const id of ['m1','m2'])for(const e of ['pointermove','click'])$(id).addEventListener(e,x=>{const i=x.target.dataset&&x.target.dataset.i;if(i!=null&&!x.target.classList.contains('hot'))tell(+i)});
-const groups={USA:'United States',BRA:'Brazil',PAK:'Tested earlier: Pakistan',SDN:'Tested earlier: Sudan'};
+const groups={USA:'United States',BRA:'Brazil',PAK:'Pakistan',SDN:'Sudan'};
 for(const k in groups){const g=document.createElement('optgroup');g.label=groups[k];F.forEach((f,i)=>{if(f.country==k){const o=document.createElement('option');o.value=i;o.textContent=name(f);g.append(o)}});$('f').append(g)}
 const go=i=>{cur=(i+F.length)%F.length;draw()};
 $('f').onchange=e=>go(+e.target.value);$('nx').onclick=()=>go(cur+1);$('pv').onclick=()=>go(cur-1);
@@ -189,7 +190,7 @@ function scatter(){
   for(const v of [0,.25,.5,.75,1])el('text',{x:X(v),y:B+20,'text-anchor':v==1?'end':'middle',class:'ax'},s).textContent=v*100+'%';
   el('text',{x:X(.5),y:H-6,'text-anchor':'middle',class:'ax'},s).textContent='Ground hidden from radar where the average person lives';
   el('text',{x:L,y:T-3,class:'ax'},s).textContent='Agreement of the Copernicus map with damage';
-  F.forEach((f,i)=>{if(f.blind==null||f.rho.official==null)return;const x=X(f.blind),y=Y(f.rho.official);if(f.early){el('path',{d:`M${x} ${y-9}l9 9-9 9-9-9z`,class:'pk','data-f':i},s);if(f.id=='PK2025'){const t=el('text',{x:x+14,y:y+5,class:'lb'},s);t.textContent='Punjab 2025'}}else el('circle',{cx:x,cy:y,r:5.5,class:'d','data-f':i},s)});
+  F.forEach((f,i)=>{if(f.blind==null||f.rho.official==null)return;const x=X(f.blind),y=Y(f.rho.official);if(f.early){el('path',{d:`M${x} ${y-9}l9 9-9 9-9-9z`,class:'pk','data-f':i},s);const nm={PK2025:'Punjab 2025',SINDH2022:'Sindh 2022'}[f.id];if(nm){const t=el('text',{x:x+14,y:y+5,class:'lb'},s);t.textContent=nm;t.style.cssText='paint-order:stroke;stroke:var(--page);stroke-width:4px'}}else el('circle',{cx:x,cy:y,r:5.5,class:'d','data-f':i},s)});
 }
 for(const id of ['strip','sc'])$(id).addEventListener('click',e=>{if(e.target.dataset.f)go(+e.target.dataset.f)});
 for(const id of ['strip','sc'])$(id).addEventListener('pointerover',e=>{const i=e.target.dataset.f;if(i!=null&&!e.target.firstChild){el('title',{},e.target).textContent=name(F[i])}});

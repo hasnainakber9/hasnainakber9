@@ -60,18 +60,23 @@ for e in t.sort_values("homes", ascending=False).itertuples():
                        rho={n: r2(row.get(f"rho {m}")) for n, m in dict(radar="radar", official="official map", rain="rain", hazard="hazard map", before="damaged before", model="model").items()},
                        **rows(x, geo[e.country].reindex(x.area).values)))
 
-# the three floods tested first
+# the floods in Pakistan and Sudan
 P = "../flood-first-look/data/"
 g = gpd.read_file(P + "councils.geojson").rename(columns={"uid": "area", "council": "name"})
 z = gpd.read_file(sys.argv[3])[["adm2_srcid", "geometry"]].rename(columns={"adm2_srcid": "area"}).merge(pd.read_csv(P + "localities_sdn.csv")[["pcode", "locality"]].rename(columns={"pcode": "area", "locality": "name"}), on="area")
 shp = pd.concat([g[["area", "name", "geometry"]], z]).drop_duplicates("area").set_index("area")
 i = pd.read_csv("data/iom_areas.csv", dtype={"area": str}).merge(pd.read_csv("data/iom_sig.csv", dtype={"area": str}), on=["event", "area"])
 i = prepare(i.merge(pd.concat([pd.read_csv(f"data/gfm/{e}.csv", dtype={"area": str}).assign(event=e) for e in i.event.unique()]), on=["event", "area"], how="left"))
-NAMES = {"PK2025": ("Punjab, monsoon floods", "Punjab", "2025-08-25", "River flood"), "PK2024": ("Khyber Pakhtunkhwa and Balochistan, monsoon floods", "KP and Balochistan", "2024-07-01", "Flash flood"), "SD2020": ("Sudan, record Nile flood", "Sudan", "2020-07-15", "River flood")}
+sd = pd.read_csv("out/sindh_districts.csv", dtype={"area": str}).assign(event="SINDH2022", days=92)
+i = pd.concat([i, sd])
+sg = gpd.read_file("data/sindh_districts.geojson").rename(columns={"area_id": "area"})
+sg["name"] = sg["area"].str.title().replace({"Shahdad Kot": "Qambar Shahdadkot", "Tando Allah Yar": "Tando Allahyar", "Thar Parkar": "Tharparkar", "Umer Kot": "Umerkot"})
+shp = pd.concat([shp, sg.set_index("area")[["name", "geometry"]]])
+NAMES = {"SINDH2022": ("Sindh, monsoon floods", "Sindh", "2022-07-01", "River flood"), "PK2025": ("Punjab, monsoon floods", "Punjab", "2025-08-25", "River flood"), "PK2024": ("Khyber Pakhtunkhwa and Balochistan, monsoon floods", "KP and Balochistan", "2024-07-01", "Flash flood"), "SD2020": ("Sudan, record Nile flood", "Sudan", "2020-07-15", "River flood")}
 for e, x in i.groupby("event"):
     n = NAMES[e]
     x = x.assign(name=shp.name.reindex(x.area).values)
-    floods.append(dict(id=e, title=n[0], state=n[1], country=e[:2] == "PK" and "PAK" or "SDN", type=n[3], begin=n[2], days=int(x.days.iloc[0]), homes=int(x.homes.sum()), seen=True, blind=r2(np.average(x.blind_share[x.blind_share.notna()], weights=x["pop"][x.blind_share.notna()])), early=True,
+    floods.append(dict(id=e, title=n[0], state=n[1], country="SDN" if e == "SD2020" else "PAK", type=n[3], begin=n[2], days=int(x.days.iloc[0]), homes=int(x.homes.sum()), seen=True, blind=r2(np.average(x.blind_share[x.blind_share.notna()], weights=x["pop"][x.blind_share.notna()])), early=True,
                        rho=dict(radar=r2(rho(x.flood_share, x.rate)), official=r2(rho(x.gfm_share, x.rate)), rain=r2(rho(x.rain, x.rate)), hazard=r2(rho(x.hazard_share, x.rate)), before=None, model=None), **rows(x, shp.geometry.reindex(x.area).values)))
     print(e, "median council or locality left out by the mask:", round(x.blind_share.median(), 3), "found in the first fifth, official map:", round(found(x.assign(n=x.gfm_share.fillna(0) * x["pop"]), "n"), 3))
 q = d[d.event.isin(t[t.seen].event) & d.seen & d.blind_share.notna()]

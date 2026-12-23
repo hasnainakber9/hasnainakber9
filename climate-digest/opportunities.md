@@ -22,7 +22,7 @@ Status key: 🔎 found · ✍️ drafting · 📤 ready for you to submit · ✅
 |---|---|---|---|
 | **31 Dec** | FEL grant for Balti (up to $1,000) | Your Drive, "Part 1: closing by 31 Dec", item 8 | Join FEL free (Solidarity membership), sign, email both Word files |
 | **3 Jan** 11:59 pm US Eastern | Constellations Fellowship: remote, 12–14 weeks, $1,000. M&E role at Trillion Trees, GIS role at Oorja | `applications/constellations-2027/` | Write a one-page CV and a letter yourself (AI text is banned) |
-| **4 Jan** (send by the 3rd) | GeoSTL Humanitarian Challenge | `applications/geostl-humanitarian-2027/` | Register, paste, share the map page |
+| **4 Jan** (send by the 3rd) | GeoSTL Humanitarian Challenge | `applications/geostl-humanitarian-2027/` | Register, paste, share the flood page. Rewritten 23 Dec around the St. Louis flood |
 | **Before the January call** | IGC expression of interest | `applications/igc-eoi-2026/` | 10-minute form; an institution is required |
 | **9 Jan** | EO4Agri abstract | `applications/eo4agri-2027/` | Submit |
 | **13 Jan** | SPAR Spring 2027 | `applications/spar-2027/` | Write the essays from the notes |

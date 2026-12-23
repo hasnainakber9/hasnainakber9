@@ -3,6 +3,7 @@
 # sh run_all.sh ZCTA.parquet MUNICIPALITIES.parquet SDN_ADMIN2.geojson
 set -e
 for s in analyse trust official model checks; do echo "== $s"; python3 -W ignore $s.py; done
+# sindh.py and punjab_official.py need satellite access; their tables are in out/
 python3 -W ignore page/build_data.py "$1" "$2" "$3"
 python3 page/build.py
 python3 -W ignore paper/figures.py "$1" "$2"

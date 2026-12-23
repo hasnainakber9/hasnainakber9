@@ -13,78 +13,75 @@ https://sosaic.awardsplatform.com/ (register, "Start entry"). Pages read 23 Dec 
 
 Before you submit, settle these three:
 1. Decide the working team. The draft says you work alone and have no partner yet, because that is what I know.
-2. Share the map page (open it, Share, "Anyone with the link") so judges can see it: https://claude.ai/artifact/Kff3K5tMo9XCkyBCGnqATo
-   The code link works once this branch is merged.
-3. Read every number once against `projects/flood-first-look/README.md`. You will be asked about them.
+2. Share the page (open it, Share, "Anyone with the link") so judges can see it: https://claude.ai/artifact/XT7GoJVTGYi2bRhtNabbzF
+3. Read every number once against `projects/flood-benchmark/README.md`. You will be asked about them. For St. Louis, pick "Missouri, Jul 2022" on the page.
+
+Rewritten on 23 December after the test on 137 floods. The earlier version asked for help with one method. This one is about knowing when any flood map can be trusted.
 
 ---
 
 ## Project name
-First Look: which flooded communities to reach first
+First Look: can this flood map be trusted, and where should help go first?
 
 ## One sentence
-First Look ranks communities by how much of their land is under water, within days of a flood, and tests every list against what people
-reported afterwards.
+First Look tells relief teams whether a satellite flood map can see the places they serve, and gives them a tested list of where homes are most likely damaged when it cannot.
 
-## The problem (about 130 words)
-After a flood, aid teams must decide where to go before they know who was hit. In Pakistan's Punjab province in 2025, it took teams from
-8 September to 31 October to assess 6,528 villages. The order of the visits had almost nothing to do with the damage. The first fifth of
-councils they reached held 17% of the damaged houses, about what a random order would find.
+## The problem (about 150 words)
+On 26 July 2022, the heaviest rain on record flooded St. Louis. FEMA inspectors later found flood damage in 11,360 homes in the city and nearby counties. The official Copernicus satellite map, the one relief agencies
+use around the world, showed flood water in 2 of 76 ZIP codes. It showed none in the ten ZIP codes with the most damaged homes.
 
-Families in the worst places waited longer for tents, clean water and medical help because nobody had told anyone they were there.
-Satellite flood maps exist, but they are almost always checked against other maps. Aid workers have no way to know whether a map would send
-them to the right places. That question can be answered now, because the village reports are public.
+This is normal. I tested satellite flood maps against damage records from 137 floods and 1.5 million damaged homes. On average the maps say almost nothing about where the damage is (0.10 on a scale where 0 is chance
+and 1 is perfect). Radar cannot see water between buildings and trees. A team that trusts a blank map goes to the wrong place, and the families in the blank areas wait.
+
+The maps do work in some places. The trouble is that nobody tells the team which kind of place it is in.
 
 ## Who benefits (about 90 words)
-- **People in flooded villages**, who would be assessed sooner if their council is badly hit. The 172 councils in the test have about
-  611,000 houses. Villages reported 102,000 of them damaged.
-- **Assessment teams** (the UN migration agency IOM, Pakistan's provincial disaster authorities, local NGOs), who get a ranked list instead of a map to interpret.
-- **Other flood-hit countries, once the method works there.** Damage reports from many past floods are public, and the radar data is free and global.
+- **Families in flooded homes that no map shows**, who would be reached sooner. In the floods I tested, 77% of damaged homes were in areas where the satellite cannot see most of the ground.
+- **Relief teams and local governments** in the United States and abroad, who get a clear "trust" or "do not trust" with each map, and a list to use instead.
+- **Flood-hit rural areas in Pakistan and similar countries**, where the free map works well and is hardly used to plan visits. In Punjab in 2025 it would have shown the worst-hit councils before
+  the first village was visited.
 
-## What already works, and what does not (about 200 words)
-I wrote the test plan before looking at any flood map. Then I ranked 172 union councils by the share of land that Sentinel-1 radar saw under new
-water, and compared the list with reported damage.
-- The ranking agrees with the reports at 0.58 on a scale where 0 is chance and 1 is perfect (95% range 0.35 to 0.72).
-- The first fifth of the radar list holds 54% of all damaged houses. The best possible list would hold 72%. Population gives 33%, and the standard
-  flood-hazard map gives 25%.
-- With images up to 6 September, before the first village visit, the radar list already held 38%.
+## What already works, and what does not (about 210 words)
+Every test was planned in writing before I saw the results. The page shows all floods.
+- **The official flood map fails in most places.** Average agreement with damaged homes is 0.10 in 117 floods in the United States and Brazil.
+- **I know the clearest reason.** Copernicus publishes a mask of ground its radar cannot see. It covers 75% of the ground where the average person in these floods lives. In the few floods in open country, agreement rises to 0.39.
+- **It works on the Indus plain in Pakistan.** Agreement is 0.69 in Punjab in 2025 (172 councils, 5,672 village reports) and 0.55 in Sindh in 2022 (23 districts, so still uncertain). In Punjab it was already 0.67 with images from before the
+  first visit.
+- **A simple record beats every satellite.** Where homes were damaged in earlier disasters gives 0.26.
+- **A first model is slightly better.** Trained on all signals and tested on storms it had never seen, it reaches 0.31 on average, and 0.52 for St. Louis in 2022. It does not yet carry over to a new country.
 
-I also looked for where it fails, and found it. In Sudan's record Nile flood of 2020, the same recipe said almost nothing about which of 188 localities
-were worst hit (0.16). In Pakistan's flash floods of 2024 it found the right districts but not the right councils (0.10 within districts). Most flood maps are
-used without ever being tested like this. That is the gap this project closes. Ordinary machine learning on seven inputs did worse than the simple list, because
-172 examples are too few to learn from.
+So the honest state is this. We can already say when a map should not be trusted. We cannot yet say well enough where to go instead. That second part is where your support matters.
 
 ## What AI and computing would add (about 190 words)
-One rule cannot serve every flood. The tests show what is missing: more examples, finer detail and better eyes. Each step below has a pass mark.
-1. **From councils to villages.** Reports name villages in many spellings and have no coordinates. I matched 88% of the 2025 villages to a council,
-   but only 20% of the 2024 ones. A language model that reads Urdu and Pashto place names, with Overture Maps places and buildings, could
-   link them. *Pass mark: 80% matched in both years, checked by hand on a sample.*
-2. **A flood model that travels.** Fine-tune an open Earth-observation foundation model to tell flood water from irrigated fields and ordinary
-   seasonal water, and to see water under crops and between houses. *Pass mark: above 0.4 in Sudan 2020, from 0.16 today, without training on it.*
-3. **Flash floods.** Combine hourly rain, slope and streams to flag places that drain before the satellite passes. *Pass mark: agreement within
-   districts above 0.3, from 0.10 today.*
+The benchmark is ready: 20,826 areas with damage counts, and a fair test on storms and countries left out of training. Each step has a pass mark.
+1. **See the blind places.** Fine-tune an open Earth-observation foundation model on the 137 floods, with terrain, streams, buildings, hourly rain and radar together, to predict damage where radar is blind.
+   *Pass mark: 0.45 on storms it has not seen, from 0.31 today.*
+2. **Travel to a new country.** Train on some countries and test on others. *Pass mark: better than earlier damage or population in a country it has not seen. Today it is not.*
+3. **More of the world.** Damage reports from Pakistan and many other countries sit in tables and PDFs with place names in several spellings and scripts. A language model can read them and link them to a map.
+   *Pass mark: 80% of 12,800 Pakistani village names matched in both flood years, checked by hand on a sample. Today it is 88% and 20%.*
 
-If a step doesn't beat the simple list, the simple list stays.
+If a step does not beat the simple list, the simple list stays.
 
 ## Support requested (about 90 words)
-- **Data and storage:** about 7,700 Sentinel-1 scenes cover Pakistan's four main provinces in the flood seasons of 2022 to 2026.
-- **GPU time** to fine-tune and test one foundation model on those scenes. I'd like the Center's engineers to help size this.
-- **Language-model credits** to match about 12,800 village names, and to repeat the match when a new round of reports comes out.
-- **Technical advice** on two points: training on radar, and running the list automatically within a day of each satellite pass.
+- **GPU time** to fine-tune and test one foundation model on radar and terrain for 137 floods, about 20,000 areas. I'd like the Center's engineers to help size this.
+- **Storage** for the radar scenes before and during each flood.
+- **Language-model credits** to read damage reports and match place names.
+- **Technical advice** on training across floods, and on running the trust check automatically when a new Copernicus map appears.
+- **A local partner** in St. Louis who worked in the July 2022 response, to tell us what a useful list looks like.
 
 ## Plan, March to June 2027
 | Month | Work | Result |
 |---|---|---|
-| March | Village matching; first talks with an aid partner | A linked set of villages from two flood seasons |
-| April | Foundation model and flash-flood tests | A go or no-go for each, against the pass marks |
-| May | Automatic list, and a practice run on a past flood with aid workers | A list ready within a day of each radar pass |
-| June | Fixes, plain-language guide, open release | Ready before Pakistan's monsoon starts in July |
+| March | Trust check for every new Copernicus flood map. Interviews with people who worked in the 2022 St. Louis flood | A simple page that says "trust", "partly" or "do not trust" |
+| April | Foundation model on 137 floods | A go or no-go against the 0.45 pass mark |
+| May | Test in countries left out of training. Village matching in Pakistan | An honest map of where the list works |
+| June | Practice run on a past flood with relief workers. Guide and open release | Ready before Pakistan's monsoon starts in July |
 
 ## Risks, and what I do about them
-- **A place missing from the list could be ignored.** The list says which places radar cannot judge. It sets the order of visits. It never decides who gets aid.
-- **The method may not travel.** It failed in two of three floods so far. The list is released only for flood types where it passes its test.
-- **Reports are not perfect truth.** A few residents answer for each village. I test against more than one measure.
-- **Privacy.** Only council-level totals are published. No household data is used.
+- **A place missing from the list could be ignored.** The list always shows which places it cannot judge. It sets the order of visits. It never decides who gets aid.
+- **Records of past damage can repeat old unfairness.** People with less help applying to FEMA are counted less. I will test the list on low-income areas and report the gap.
+- **The model may not improve.** The trust check does not depend on it. It reads a mask that Copernicus already publishes with every map.
+- **Privacy.** Only totals per area are used and published.
 
 ## About me (about 90 words)
 I'm a monitoring and evaluation professional and researcher in Pakistan, from Gilgit-Baltistan. I work in monitoring and evaluation at The Dawood Foundation.
@@ -93,5 +90,6 @@ Urdu and Balti, and founded Young Shapers, which has reached more than 600 young
 do what they claim, and I built this project the same way. I work with AI coding tools and check their output against real data.
 
 ## Links
-- Map: https://claude.ai/artifact/Kff3K5tMo9XCkyBCGnqATo
-- Code, plan and results: https://github.com/hasnainakber9/hasnainakber9/tree/main/climate-digest/projects/flood-first-look
+- All 137 floods, with St. Louis under "Missouri, Jul 2022": https://claude.ai/artifact/XT7GoJVTGYi2bRhtNabbzF
+- Code, plan, results and paper: https://github.com/hasnainakber9/hasnainakber9/tree/main/climate-digest/projects/flood-benchmark
+- The first test, in Punjab: https://claude.ai/artifact/Kff3K5tMo9XCkyBCGnqATo
