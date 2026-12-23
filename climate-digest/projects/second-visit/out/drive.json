@@ -1,0 +1,202 @@
+{
+ "35 km an hour": {
+  "found": {
+   "largest first": [
+    46.8,
+    43.1,
+    50.6
+   ],
+   "people per hour": [
+    43.0,
+    39.3,
+    46.7
+   ],
+   "damage per hour": [
+    53.5,
+    49.8,
+    57.3
+   ],
+   "late": [
+    50.8,
+    47.2,
+    54.5
+   ],
+   "wrong": [
+    52.5,
+    49.0,
+    55.9
+   ],
+   "late and wrong": [
+    50.0,
+    46.2,
+    53.5
+   ]
+  },
+  "minus people per hour": {
+   "largest first": [
+    3.8,
+    1.6,
+    6.2
+   ],
+   "damage per hour": [
+    10.5,
+    7.3,
+    13.9
+   ],
+   "late": [
+    7.8,
+    4.8,
+    10.9
+   ],
+   "wrong": [
+    9.4,
+    6.4,
+    12.7
+   ],
+   "late and wrong": [
+    7.0,
+    4.2,
+    9.9
+   ]
+  },
+  "places visited, %": {
+   "largest first": 20.5,
+   "people per hour": 19.5,
+   "damage per hour": 18.5,
+   "late": 18.6,
+   "wrong": 18.4,
+   "late and wrong": 18.6
+  },
+  "share of time on the road, plain plan": 0.25,
+  "Punjab 2025": {
+   "largest first": 34.8,
+   "people per hour": 27.4,
+   "damage per hour": 32.9,
+   "late": 45.8,
+   "wrong": 45.4,
+   "late and wrong": 48.7
+  },
+  "minus largest first (added after the numbers, because it is the stronger plain plan)": {
+   "damage per hour": [
+    6.7,
+    3.4,
+    10.2
+   ],
+   "late": [
+    4.0,
+    1.2,
+    6.9
+   ],
+   "wrong": [
+    5.6,
+    2.7,
+    8.8
+   ],
+   "late and wrong": [
+    3.2,
+    0.3,
+    5.9
+   ]
+  }
+ },
+ "15 km an hour": {
+  "found": {
+   "largest first": [
+    46.8,
+    43.1,
+    50.5
+   ],
+   "people per hour": [
+    42.9,
+    38.8,
+    47.1
+   ],
+   "damage per hour": [
+    53.8,
+    50.4,
+    57.7
+   ],
+   "late": [
+    50.8,
+    46.6,
+    55.0
+   ],
+   "wrong": [
+    52.1,
+    48.4,
+    55.8
+   ],
+   "late and wrong": [
+    49.9,
+    45.9,
+    53.9
+   ]
+  },
+  "minus people per hour": {
+   "largest first": [
+    3.9,
+    1.3,
+    6.8
+   ],
+   "damage per hour": [
+    10.9,
+    7.7,
+    14.6
+   ],
+   "late": [
+    7.9,
+    4.9,
+    11.1
+   ],
+   "wrong": [
+    9.1,
+    6.1,
+    12.7
+   ],
+   "late and wrong": [
+    7.0,
+    3.9,
+    10.5
+   ]
+  },
+  "places visited, %": {
+   "largest first": 20.5,
+   "people per hour": 21.0,
+   "damage per hour": 19.0,
+   "late": 19.5,
+   "wrong": 18.9,
+   "late and wrong": 19.3
+  },
+  "share of time on the road, plain plan": 0.42,
+  "Punjab 2025": {
+   "largest first": 34.8,
+   "people per hour": 38.2,
+   "damage per hour": 27.9,
+   "late": 33.1,
+   "wrong": 31.7,
+   "late and wrong": 33.6
+  },
+  "minus largest first (added after the numbers, because it is the stronger plain plan)": {
+   "damage per hour": [
+    7.0,
+    3.7,
+    10.4
+   ],
+   "late": [
+    4.0,
+    0.8,
+    7.1
+   ],
+   "wrong": [
+    5.2,
+    2.4,
+    8.2
+   ],
+   "late and wrong": [
+    3.1,
+    -0.1,
+    6.1
+   ]
+  }
+ }
+}

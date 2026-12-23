@@ -48,7 +48,9 @@ The updated policies carry the difference between observed and expected damage o
 
 With the settings from the United States and Brazil, the simple version was then applied to floods it had not seen. For 5,672 villages in Punjab in 2025 it found 67% of damaged houses, against 52% for the largest villages first. For localities in Sudan in 2020 it gave no gain, because the areas are very large.
 
-Three observations shape the proposal. First, updating is worth more than the initial map in these floods: satellite signals added 0.5 points once reports came in (95% interval −1.7 to 2.7). Second, visiting a few places mainly to learn paid off slightly (1.7 points, 0.6 to 2.9). Third, the size of the gain varies a great deal between countries, and I do not yet know why. The numbers are upper values, because a real team loses time on the road.
+These figures ignore travel. In a second test every plan received the same number of working hours, with driving in straight lines. The learning policy then found 53.5% of the damaged homes and a short tour of the largest places 46.8% (difference 6.7 points, 3.4 to 10.2). With late and inaccurate reports the difference was 3.2 points (0.3 to 5.9), and in the councils of Punjab it was gone. The policy in this test looks only one step ahead, which leaves much room for better planning.
+
+Three observations shape the proposal. First, updating is worth more than the initial map in these floods: satellite signals added 0.5 points once reports came in (95% interval −1.7 to 2.7). Second, visiting a few places mainly to learn paid off slightly (1.7 points, 0.6 to 2.9). Third, the size of the gain varies a great deal between countries, and I do not yet know why.
 
 ## 5. Research plan
 

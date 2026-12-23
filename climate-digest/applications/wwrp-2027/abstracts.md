@@ -13,22 +13,22 @@
 
 | | Abstract 1 | Abstract 2 |
 |---|---|---|
-| Topic | Satellite flood maps tested against damaged homes in 137 floods | Frost alert tested and not launched |
+| Topic | The official flood map tested where floods did harm: 7,302 places in 163 countries, and damaged homes in 137 floods | Frost alert tested and not launched |
 | Theme | 1. Observations: Physical and Societal Systems (or 3. Societal Preparedness) | 3. Societal Preparedness (or 2. Predictability) |
 | Ask for | Oral | Poster |
 
-## Abstract 1 (299 words, rewritten 23 December)
-**Title:** When can relief teams trust a satellite flood map? A test against damaged homes in 137 floods
+## Abstract 1 (297 words, rewritten 23 December with the world test)
+**Title:** What does a satellite flood map show where floods do harm? A test on 7,302 places and 137 floods
 
-Satellite flood maps are often the first picture relief teams receive. They are usually checked against other maps, and rarely against what happened to people. We test whether they show where homes were damaged.
+Satellite flood maps are often the first picture that relief teams receive. They are usually checked against other maps, and rarely against what happened to people.
 
-Objective: to find out when a satellite flood map can guide relief, and when it cannot.
+Objective: to find out how often an operational flood map shows a flood where a flood did harm, and when it can guide relief.
 
-Methods: We compared flood maps from Sentinel-1 radar with official counts of damaged homes in 137 floods since 2016, 108 in the United States and 29 in Brazil, with 1.5 million damaged homes in 13,713 small areas. We tested a simple radar rule and the official Copernicus Global Flood Monitoring map, next to rain, a flood-hazard map, population and damage in earlier disasters. Questions and pass marks were fixed in advance. Four floods in Pakistan and Sudan were added.
+Methods: We read the Sentinel-1 map of Copernicus Global Flood Monitoring in two tests, both planned in writing beforehand. The first uses 7,302 towns and villages in 163 countries where the Global Disaster Alert and Coordination System listed people or homes harmed by a flood from 2020 to 2026. Each place is compared with itself in the same days of another year. The second compares the map with official counts of 1.5 million damaged homes in small areas of 137 floods in the United States and Brazil, and with village assessments in Pakistan.
 
-Key findings: In the 122 floods with enough images, the maps say almost nothing about where damage is most severe. Rank agreement with damaged homes per person is 0.10 for the Copernicus map (95% interval 0.06 to 0.14) and 0.05 for the simple rule. Rain reaches 0.16 and damage in earlier disasters 0.26. One reason is that radar cannot see water among buildings and trees: the Copernicus exclusion mask covers 75% of the ground where the average person lives. On the open Indus plain the same map works. It reaches 0.69 in Punjab in 2025, and 0.67 with images from before the first village assessment. In Sindh in 2022 it reaches 0.55. A model trained on many floods gains little and does not carry over between countries.
+Key findings: In the days after a report the map shows a flood in 6.0% of the places, against 2.2% in the control year (difference 3.8 points, 95% interval 3.1 to 4.6). In 17% there was no usable image, and in 56% at least 60% of the ground was hidden from the radar by buildings, trees or slopes. Where less than 30% is hidden, the map shows 28%, against 12%. In the second test the map hardly agrees with damage per person (rank correlation 0.10). On the open Indus plain it does: 0.69 in Punjab in 2025. The largest disasters are under-represented, because their reports name provinces instead of towns.
 
-Relevance: The work supports Observations and Societal Preparedness. It uses reported impact to test an operational product, shows where it should be trusted, and suggests two cheap steps: show the exclusion mask on every flood map, and keep damage records for small areas.
+Relevance: The work supports Observations and Societal Preparedness. It uses reported impact to test an operational product and suggests two cheap steps: print the hidden ground on every flood map, so that a blank is not read as an all-clear, and record impacts by town.
 
 ## Abstract 2 (290 words)
 **Title:** A frost alert we chose not to launch: what eight springs of forecasts and one thermometer show in Pakistan's mountain valleys
@@ -46,4 +46,4 @@ We decided not to launch the alert. A pilot with one logging thermometer in each
 Relevance: The work supports Societal Preparedness. It shows, for a complex mountain setting, that checking a warning against local records can prevent harm to trust, and that one low-cost observation can add more value than a change of forecast model.
 
 ## Sources
-`projects/flood-benchmark/README.md` and `projects/frost-watch/README.md`. "We" is normal in abstracts by one author; change it to "I" if you prefer.
+`projects/flood-harm-world/README.md`, `projects/flood-benchmark/README.md` and `projects/frost-watch/README.md`. "We" is normal in abstracts by one author; change it to "I" if you prefer.

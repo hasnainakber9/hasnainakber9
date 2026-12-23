@@ -1,0 +1,352 @@
+{
+ "rows": 7302,
+ "floods": 2551,
+ "countries": 163,
+ "main": {
+  "places": 7213,
+  "floods": 2540,
+  "flood": 6.0,
+  "control": 2.2,
+  "diff": 3.8,
+  "lo": 3.1,
+  "hi": 4.6
+ },
+ "paired": {
+  "places": 5012,
+  "p": 0.586,
+  "lo": 0.575,
+  "hi": 0.597,
+  "both zero": 0.662
+ },
+ "main 10 km": {
+  "places": 7213,
+  "floods": 2540,
+  "flood": 12.1,
+  "control": 5.5,
+  "diff": 6.6,
+  "lo": 5.6,
+  "hi": 7.5
+ },
+ "paired 10 km": {
+  "places": 4907,
+  "p": 0.621,
+  "lo": 0.608,
+  "hi": 0.634,
+  "both zero": 0.485
+ },
+ "sure of the place (region matches)": {
+  "places": 4225,
+  "floods": 1236,
+  "flood": 5.6,
+  "control": 1.8,
+  "diff": 3.8,
+  "lo": 2.9,
+  "hi": 4.8
+ },
+ "an image in both windows": {
+  "places": 5012,
+  "floods": 2003,
+  "flood": 7.7,
+  "control": 3.0,
+  "diff": 4.7,
+  "lo": 3.7,
+  "hi": 5.7
+ },
+ "why": {
+  "hidden": 56.0,
+  "seen, no flood": 21.0,
+  "no image": 17.0,
+  "shown": 6.0
+ },
+ "why, places": {
+  "hidden": 4092,
+  "seen, no flood": 1534,
+  "no image": 1238,
+  "shown": 438
+ },
+ "images per window": {
+  "flood": 1.67,
+  "control": 1.41
+ },
+ "no image share": {
+  "flood": 17.0,
+  "control": 21.6
+ },
+ "splits": {
+  "kind of harm": {
+   "deaths": {
+    "places": 1552,
+    "floods": 962,
+    "flood": 4.4,
+    "control": 1.7,
+    "diff": 2.7,
+    "lo": 1.6,
+    "hi": 3.9
+   },
+   "houses": {
+    "places": 2714,
+    "floods": 1340,
+    "flood": 5.0,
+    "control": 2.2,
+    "diff": 2.7,
+    "lo": 1.8,
+    "hi": 3.6
+   },
+   "displaced": {
+    "places": 3031,
+    "floods": 1350,
+    "flood": 6.8,
+    "control": 2.0,
+    "diff": 4.8,
+    "lo": 3.7,
+    "hi": 6.0
+   }
+  },
+  "hidden ground": {
+   "under 30%": {
+    "places": 458,
+    "floods": 328,
+    "flood": 27.7,
+    "control": 11.8,
+    "diff": 15.9,
+    "lo": 11.9,
+    "hi": 20.0
+   },
+   "30 to 60%": {
+    "places": 1595,
+    "floods": 989,
+    "flood": 11.0,
+    "control": 4.2,
+    "diff": 6.8,
+    "lo": 4.9,
+    "hi": 8.6
+   },
+   "60% or more": {
+    "places": 4889,
+    "floods": 1966,
+    "flood": 2.7,
+    "control": 0.7,
+    "diff": 1.9,
+    "lo": 1.4,
+    "hi": 2.5
+   }
+  },
+  "size of place": {
+   "under 10,000": {
+    "places": 1691,
+    "floods": 800,
+    "flood": 5.8,
+    "control": 2.2,
+    "diff": 3.5,
+    "lo": 2.2,
+    "hi": 5.0
+   },
+   "10,000 to 100,000": {
+    "places": 2403,
+    "floods": 1269,
+    "flood": 7.2,
+    "control": 2.5,
+    "diff": 4.7,
+    "lo": 3.6,
+    "hi": 5.8
+   },
+   "over 100,000": {
+    "places": 1969,
+    "floods": 1150,
+    "flood": 4.0,
+    "control": 1.6,
+    "diff": 2.4,
+    "lo": 1.5,
+    "hi": 3.3
+   }
+  },
+  "people affected or displaced": {
+   "1,000 or more": {
+    "places": 776,
+    "floods": 474,
+    "flood": 9.8,
+    "control": 2.7,
+    "diff": 7.1,
+    "lo": 4.9,
+    "hi": 9.4
+   },
+   "under 1,000": {
+    "places": 4140,
+    "floods": 1679,
+    "flood": 5.9,
+    "control": 2.1,
+    "diff": 3.8,
+    "lo": 3.0,
+    "hi": 4.7
+   }
+  },
+  "region": {
+   "Africa": {
+    "places": 810,
+    "floods": 480,
+    "flood": 4.6,
+    "control": 2.0,
+    "diff": 2.6,
+    "lo": 1.1,
+    "hi": 4.1
+   },
+   "Asia": {
+    "places": 1790,
+    "floods": 696,
+    "flood": 8.7,
+    "control": 3.2,
+    "diff": 5.5,
+    "lo": 4.0,
+    "hi": 7.0
+   },
+   "Europe": {
+    "places": 1575,
+    "floods": 576,
+    "flood": 5.9,
+    "control": 2.5,
+    "diff": 3.4,
+    "lo": 1.9,
+    "hi": 5.0
+   },
+   "Latin America and Caribbean": {
+    "places": 2210,
+    "floods": 620,
+    "flood": 4.9,
+    "control": 1.5,
+    "diff": 3.4,
+    "lo": 2.1,
+    "hi": 4.9
+   },
+   "Northern America": {
+    "places": 736,
+    "floods": 120,
+    "flood": 5.0,
+    "control": 1.4,
+    "diff": 3.7,
+    "lo": 1.4,
+    "hi": 6.4
+   },
+   "Oceania": {
+    "places": 86,
+    "floods": 58,
+    "flood": 3.5,
+    "control": 0.0,
+    "diff": 3.5,
+    "lo": 0.0,
+    "hi": 6.9
+   }
+  },
+  "year": {
+   "2020": {
+    "places": 401,
+    "floods": 209,
+    "flood": 7.5,
+    "control": 3.0,
+    "diff": 4.5,
+    "lo": 2.0,
+    "hi": 7.0
+   },
+   "2021": {
+    "places": 780,
+    "floods": 309,
+    "flood": 5.6,
+    "control": 1.2,
+    "diff": 4.5,
+    "lo": 2.5,
+    "hi": 6.5
+   },
+   "2022": {
+    "places": 629,
+    "floods": 306,
+    "flood": 4.0,
+    "control": 1.3,
+    "diff": 2.7,
+    "lo": 1.2,
+    "hi": 4.2
+   },
+   "2023": {
+    "places": 938,
+    "floods": 413,
+    "flood": 3.1,
+    "control": 1.4,
+    "diff": 1.7,
+    "lo": 0.4,
+    "hi": 3.0
+   },
+   "2024": {
+    "places": 1103,
+    "floods": 422,
+    "flood": 3.4,
+    "control": 1.4,
+    "diff": 2.1,
+    "lo": 0.9,
+    "hi": 3.5
+   },
+   "2025": {
+    "places": 1352,
+    "floods": 422,
+    "flood": 5.7,
+    "control": 2.1,
+    "diff": 3.6,
+    "lo": 2.1,
+    "hi": 5.1
+   },
+   "2026": {
+    "places": 2010,
+    "floods": 473,
+    "flood": 9.5,
+    "control": 3.5,
+    "diff": 6.0,
+    "lo": 4.1,
+    "hi": 8.1
+   }
+  },
+  "days to first image": {
+   "same day": {
+    "places": 1211,
+    "floods": 700,
+    "flood": 9.1,
+    "control": 2.6,
+    "diff": 6.4,
+    "lo": 4.5,
+    "hi": 8.5
+   },
+   "1": {
+    "places": 1022,
+    "floods": 649,
+    "flood": 9.0,
+    "control": 3.2,
+    "diff": 5.8,
+    "lo": 3.7,
+    "hi": 7.9
+   },
+   "2 to 3": {
+    "places": 1798,
+    "floods": 960,
+    "flood": 7.0,
+    "control": 2.7,
+    "diff": 4.3,
+    "lo": 3.1,
+    "hi": 5.7
+   },
+   "4 to 6": {
+    "places": 1494,
+    "floods": 829,
+    "flood": 5.4,
+    "control": 1.5,
+    "diff": 3.9,
+    "lo": 2.7,
+    "hi": 5.2
+   },
+   "7 or more": {
+    "places": 460,
+    "floods": 309,
+    "flood": 5.4,
+    "control": 2.6,
+    "diff": 2.8,
+    "lo": 0.9,
+    "hi": 4.7
+   }
+  }
+ }
+}
