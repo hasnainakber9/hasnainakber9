@@ -43,3 +43,5 @@ CPU only, the standard notebook environment. A few gigabytes of memory, under 1 
 
 ## Where the numbers come from
 `../../projects/flood-benchmark/README.md` and `out/`. Page: https://claude.ai/artifact/XT7GoJVTGYi2bRhtNabbzF
+The dataset package is ready: [`../../projects/flood-benchmark/dataset/`](../../projects/flood-benchmark/dataset/DATASHEET.md). Its own baseline gives 0.09, 0.26 and 0.33 where the abstract says 0.10, 0.26 and 0.31 (the numbers of the paper),
+because it adds the Copernicus signals to the model and counts areas without an observation as dry.

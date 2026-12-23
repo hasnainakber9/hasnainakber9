@@ -122,6 +122,7 @@ Transformative AI Fund, Coefficient Giving, Open Technology Fund, Anthropic rese
 - Climate Change AI: no 2027 events or summer school announced (18 Dec).
 
 ## Closed / not eligible
+- NORC Fact Forward Awards 2027 (22 Jan 2027, USD 10,000, data journalism): the flood pages cannot be entered. [Rule 7](https://www.norc.org/content/dam/norc-org/pdf2026/fact-forward-awards-contest-rules.pdf) says work made in substantial part by an AI tool is not eligible, even if disclosed. A piece you write and draw yourself could be. Pakistan is not excluded.
 
 - Commonwealth Shared Scholarships 2027/28 (8 Dec 2026): deadline passed (moved 18 Dec). Tell me whether you submitted.
 - APN Proposal Development Training Workshop, South Asia (9 Dec 2026; checklist and essay draft in `applications/apn-pdtw-2027/`): deadline passed (moved 18 Dec). Tell me whether you submitted.

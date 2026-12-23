@@ -39,7 +39,25 @@ python3 score.py predictions.csv         # your own: columns flood, area, score
 Every flood has the same weight. `agreement` is Spearman's rank correlation with damage per 1,000 people. `found` is the share of all damaged homes in the first fifth of areas when they are ordered by score × people.
 The intervals come from resampling storms.
 
-BASELINE_TABLE
+| Task | List or model | Agreement | Damaged homes found in the first fifth |
+|---|---|---|---|
+| 1 storms not seen | population only | none | 46% (42 to 50) |
+| 1 storms not seen | simple radar rule | 0.05 (0.01 to 0.09) | 40% (37 to 44) |
+| 1 storms not seen | flood zone | 0.06 (0.02 to 0.09) | 41% (37 to 45) |
+| 1 storms not seen | Copernicus flood map | 0.09 (0.05 to 0.13) | 41% (37 to 45) |
+| 1 storms not seen | rain | 0.16 (0.12 to 0.20) | 47% (44 to 51) |
+| 1 storms not seen | homes damaged before | 0.26 (0.22 to 0.30) | 50% (46 to 54) |
+| 1 storms not seen | gradient boosting | 0.33 (0.30 to 0.37) | 52% (48 to 55) |
+| 2 trained on BRA, tested on USA | gradient boosting | 0.14 (0.12 to 0.17) | 47% (43 to 50) |
+| 2 trained on USA, tested on BRA | gradient boosting | 0.22 (0.16 to 0.28) | 57% (44 to 70) |
+| 3 Pakistan and Sudan | population only | none | 30% (21 to 36) |
+| 3 Pakistan and Sudan | flood zone | 0.11 (0.04 to 0.17) | 32% (24 to 44) |
+| 3 Pakistan and Sudan | rain | 0.22 (0.16 to 0.29) | 36% (35 to 39) |
+| 3 Pakistan and Sudan | gradient boosting | 0.37 (0.26 to 0.51) | 41% (32 to 50) |
+| 3 Pakistan and Sudan | simple radar rule | 0.43 (0.26 to 0.55) | 38% (30 to 52) |
+| 3 Pakistan and Sudan | Copernicus flood map | 0.48 (0.34 to 0.62) | 44% (32 to 56) |
+
+The best possible list would find about 83% in task 1. Areas without an observation count as dry, and equal scores are put in order of population. That is why the official map finds 41% here and 32% in the paper, where equal areas share a place.
 
 Use `homes_damaged`, `damage_per_1000` and other floods of the same storm only for training. `homes_damaged_before` looks only at earlier disasters.
 

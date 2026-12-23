@@ -38,7 +38,10 @@ Times are UTC and come from the commit record. (An earlier version of this log h
 - **01:55 World atlas: where satellite flood maps cannot see.** `projects/radar-blind/`: 36,706 radar masks joined with population, 49,349 districts. The average person lives where 64% of the nearby ground is hidden from radar,
   and 43% on flood-prone land. Pakistan's flood plains are among the best seen (15%), and Gilgit is 87% hidden. Private page: https://claude.ai/artifact/JXuonzm328bTbcR5psatgx
 - **01:57 Flood paper extended** with a table by hidden ground and the world map (9 pages). `paper/VENUES.md` says where it can go: NHESS bans AI-written text, PLOS Water allows it if declared.
-- **02:25 Flood list tool.** `projects/flood-list/`: two dates and a country in, two lists of districts out, in under a minute and without a key, for 157 countries and territories.
+- **02:20 Flood list tool.** `projects/flood-list/`: two dates and a country in, two lists of districts out, in under a minute and without a key, for 157 countries and territories.
   Tested on the flood that is happening now in Paraguay, with the plan written first: 0.66 for the satellite list, 0.77 for a simple count of people on flood-prone land (0.5 is chance). Private page in Spanish and English: https://claude.ai/artifact/WL7wdJ13cFwxqnLXb2igGo
 - **02:30 Three notes in Gmail drafts, not sent:** the UN Centre for Humanitarian Data, the author of the Paraguay daily reports, and the UN office in Paraguay. The two on Paraguay are useful this week: the peak is expected around 27 December.
-- **02:45 Asia House Fellowship** (31 Jan, £24,000, remote): full application. The proposal asks which flood data can trigger an insurance payment in Asia, and starts from Laos, which gave up a satellite-based trigger in 2025.
+- **02:36 Asia House Fellowship** (31 Jan, £24,000, remote): full application. The proposal asks which flood data can trigger an insurance payment in Asia, and starts from Laos, which gave up a satellite-based trigger in 2025.
+- **02:42 A planned test that came out negative.** Taking away the water of a "normal year" does not make the official flood map better at finding damage (+0.003 on 109 floods). It is in the paper as a check.
+- **02:44 FloodHomes dataset** (`projects/flood-benchmark/dataset/`): 20,253 rows, fixed test folds, scoring script, baseline, datasheet and a notebook that runs. This is what the I-GUIDE abstract promises.
+- **Looked at and left out:** the NORC data journalism awards (USD 10,000) do not accept work that an AI tool made in substantial part.

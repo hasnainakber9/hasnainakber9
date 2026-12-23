@@ -16,7 +16,8 @@ It works for 157 countries and territories with UN district codes (P-codes), so 
 All of Paraguay takes 45 seconds on four cores.
 
 `--normal 2` takes away the water that the same days had in the last two years. In September 2025 the map shows 24% of Shikarpur (Sindh) under water. In the same weeks of 2023 and 2024 it was 9% and 15%,
-probably rice. In Sialkot, which did flood, it was 0.2%. Whether this helps in general is being tested on 137 floods ([Amendment 3](../flood-benchmark/PLAN.md)).
+probably rice. In Sialkot, which did flood, it was 0.2%. **Use it to look for false water, and not to rank places.** In a planned test on 109 floods it did not improve the order (+0.003), and in one flood it ruined it
+([Amendment 3](../flood-benchmark/PLAN.md)).
 
 ## A test on a flood that was happening: Paraguay, December 2026
 The plan was written before the comparison ([`PLAN_PARAGUAY.md`](PLAN_PARAGUAY.md)). The lists cover 8 to 22 December. The ground side is

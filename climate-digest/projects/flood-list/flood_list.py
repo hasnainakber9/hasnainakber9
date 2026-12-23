@@ -174,7 +174,7 @@ if __name__ == "__main__":
     p.add_argument("first_day")
     p.add_argument("last_day")
     p.add_argument("--box", nargs=4, type=float, metavar=("WEST", "SOUTH", "EAST", "NORTH"), help="only this part of the country")
-    p.add_argument("--normal", type=int, default=0, metavar="YEARS", help="take away the water of the same days in the last YEARS years (rice, wetlands)")
+    p.add_argument("--normal", type=int, default=0, metavar="YEARS", help="take away the water of the same days in the last YEARS years (rice, wetlands); good for spotting false water, it does not make the ranking better")
     p.add_argument("--name")
     p.add_argument("--out", default="out")
     o = p.parse_args()

@@ -3,7 +3,7 @@
 Flood maps from radar satellites against official counts of damaged homes, in every flood since October 2016 with open records for small areas in the United States and Brazil:
 **137 floods, 13,713 ZIP code areas and municipalities, 1.5 million damaged homes.** (Some areas flood more than once, which gives 20,826 rows.) Planned in writing before any flood number was computed (`PLAN.md`).
 
-**Page:** `page/index.html` (one file, pick any flood). **Paper:** `paper/paper.pdf`.
+**Dataset:** [`dataset/`](dataset/DATASHEET.md), ready for models, with fixed test folds, a scoring script, a baseline and a notebook. **Page:** `page/index.html` (one file, pick any flood). **Paper:** `paper/paper.pdf`.
 
 ## Result
 
@@ -22,6 +22,7 @@ Flood maps from radar satellites against official counts of damaged homes, in ev
   the official map reaches 0.39.
   How common such ground is in the rest of the world, district by district: [`../radar-blind/`](../radar-blind/).
 - **Adding the map to population makes the list worse.** Ordered by flooded share × people, with dry-looking areas by population, the first fifth holds 41% of damaged homes. Population alone gives 46%.
+- **Taking away the water of a normal year does not help** (+0.003, planned as Amendment 3 in `PLAN.md`).
 - **On the Indus plain the map works.** Punjab 2025: 0.69, and 0.67 with images from before the first village visit. Sindh 2022: 0.55 (0.11 to 0.86, only 23 districts). The mask covers 8% and 25% there.
   Khyber Pakhtunkhwa and Balochistan 2024: 0.40. Sudan 2020: 0.30.
 - **A trained model gains little** (+0.05 over earlier damage) and does not carry over from one country to the other.
