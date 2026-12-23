@@ -23,7 +23,6 @@ g = gpd.read_file(P + "councils.geojson").rename(columns={"uid": "area_id"})
 s = gpd.read_file(sys.argv[3])[["adm2_srcid", "geometry"]].rename(columns={"adm2_srcid": "area_id"})
 s = s[s.area_id.isin(pd.read_csv(P + "localities_sdn.csv").pcode)]
 q = gpd.read_file("data/sindh_districts.geojson")
-q = q.rename(columns={next(c for c in ("area", "district", "name") if c in q.columns): "area_id"})
 for ev, x, a, b in (("PK2025", g[g["round"] == 7], "2025-08-25", "2025-09-21"), ("PK2024", g[g["round"] == 6], "2024-07-01", "2024-09-01"), ("SD2020", s, "2020-07-15", "2020-10-16"), ("SINDH2022", q, "2022-07-01", "2022-10-01")):
     x = x[["area_id", "geometry"]].assign(area_id=lambda t: t.area_id.astype(str)).to_crs(4326)
     gfm.areas = pd.concat([gfm.areas, pd.DataFrame({"event": ev, "area": x.area_id})])

@@ -1,6 +1,6 @@
 # Test on a flood that is happening now: Paraguay, December 2026
 
-Written at 02:12 UTC on 23 December 2026, **before the reports by place were joined with the satellite list.** What I had seen by then: the first run of the tool
+Written at 02:06 UTC on 23 December 2026, **before the reports by place were joined with the satellite list.** What I had seen by then: the first run of the tool
 (8 to 22 December, districts ordered by flooded share), the table by department in UN situation report 8, and news about single towns. I had only seen the column names of the table by place.
 
 **Question.** Does the list made from space in one minute point to the districts where people are reported affected?

@@ -1,0 +1,13 @@
+part,list,auc,low,high,first_25,agreement_families,districts,reported
+all districts,satellite: share of ground flooded,0.656,0.582,0.728,18,0.238,250,78
+all districts,"rain, most in three days",0.599,0.523,0.669,7,0.172,250,78
+all districts,population,0.541,0.456,0.625,17,0.13,250,78
+all districts,people on flood-prone land,0.774,0.706,0.834,20,0.435,250,78
+satellite sees (under 50% hidden),satellite: share of ground flooded,0.738,0.486,0.95,16,0.363,24,16
+satellite sees (under 50% hidden),"rain, most in three days",0.41,0.13,0.695,16,0.058,24,16
+satellite sees (under 50% hidden),population,0.461,0.176,0.743,16,0.264,24,16
+satellite sees (under 50% hidden),people on flood-prone land,0.672,0.406,0.916,16,0.29,24,16
+mostly hidden (50% or more),satellite: share of ground flooded,0.605,0.519,0.687,10,0.18,226,62
+mostly hidden (50% or more),"rain, most in three days",0.635,0.556,0.716,7,0.212,226,62
+mostly hidden (50% or more),population,0.623,0.53,0.706,17,0.225,226,62
+mostly hidden (50% or more),people on flood-prone land,0.749,0.669,0.82,17,0.406,226,62

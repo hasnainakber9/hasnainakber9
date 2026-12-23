@@ -4,7 +4,8 @@ python3 flood_list.py PAK 2025-08-26 2025-09-20 --name "Punjab, September 2025"
 python3 flood_list.py BRA 2024-04-29 2024-05-20 --box -58 -34 -49 -27
 
 List 1: districts where the satellite can see, ordered by the share of ground under flood water.
-List 2: districts where most ground near people is hidden from the radar. A blank map says nothing there, so they are ordered by rain and people.
+List 2: districts where most ground near people is hidden from the radar. A blank map says nothing there, so they are
+ordered by the number of people who live on land that a river floods about once in 100 years.
 
 Sources: Copernicus Global Flood Monitoring (EODC), UN district codes, WorldPop, Open-Meteo rain, and the radar atlas in ../radar-blind.
 """
@@ -94,23 +95,10 @@ def rain(d, a, b):
     return np.round(out, 0)
 
 
-def run(iso, a, b, box=None, name=None, quiet=False):
-    say = (lambda *x: None) if quiet else (lambda *x: print(*x, flush=True))
-    t0 = time.time()
-    D = pd.read_csv(HERE / "data/districts.csv")
-    with rasterio.open(HERE / "data/districts.tif") as s:
-        mine = D[D.iso_3 == iso]
-        if mine.empty:
-            raise SystemExit(f"No UN district codes for {iso}. The list has: {' '.join(sorted(D.iso_3.unique()))}")
-        w = box or [mine.x0.min(), mine.y0.min(), mine.x1.max(), mine.y1.max()]
-        w = [np.floor(w[0] * 10) / 10, np.floor(w[1] * 10) / 10, np.ceil(w[2] * 10) / 10, np.ceil(w[3] * 10) / 10]
-        ids = s.read(1, window=from_bounds(*w, s.transform)).astype(int)
-    ids[~np.isin(ids, mine.index + 1)] = 0
+def water(it, ids, w):
+    """Pixels under flood water and dry pixels in each 0.01 degree cell. A pixel is wet if any image shows a flood."""
     h, wd = ids.shape
-    it = scenes([float(v) for v in w], a, b)
-    say(f"{len(it)} flood maps from {len({i[1][:10] for i in it})} days")
-    wet, dry = np.zeros(h * wd), np.zeros(h * wd)
-    used = 0
+    wet, dry, used = np.zeros(h * wd), np.zeros(h * wd), 0
     for key in sorted({i[0] for i in it}):
         bb, wkt = key
         n = int((bb[2] - bb[0]) / 20) // STEP
@@ -131,6 +119,25 @@ def run(iso, a, b, box=None, name=None, quiet=False):
                     used += 1
         wet += np.bincount(cell[W & ok], minlength=h * wd)
         dry += np.bincount(cell[(Y & ~W) & ok], minlength=h * wd)
+    return wet, dry, used
+
+
+def run(iso, a, b, box=None, name=None, normal=0, quiet=False):
+    say = (lambda *x: None) if quiet else (lambda *x: print(*x, flush=True))
+    t0 = time.time()
+    D = pd.read_csv(HERE / "data/districts.csv")
+    mine = D[D.iso_3 == iso]
+    if mine.empty:
+        raise SystemExit(f"No UN district codes for {iso}. The list has: {' '.join(sorted(D.iso_3.unique()))}")
+    w = box or [mine.x0.min(), mine.y0.min(), mine.x1.max(), mine.y1.max()]
+    w = [np.floor(w[0] * 10) / 10, np.floor(w[1] * 10) / 10, np.ceil(w[2] * 10) / 10, np.ceil(w[3] * 10) / 10]
+    with rasterio.open(HERE / "data/districts.tif") as s:
+        ids = s.read(1, window=from_bounds(*w, s.transform)).astype(int)
+    ids[~np.isin(ids, mine.index + 1)] = 0
+    h, wd = ids.shape
+    it = scenes([float(v) for v in w], a, b)
+    say(f"{len(it)} flood maps from {len({i[1][:10] for i in it})} days")
+    wet, dry, used = water(it, ids, w)
     say(f"{used} maps read, {time.time() - t0:.0f} s")
     f = ids.ravel()
     k = np.unique(f[f > 0])
@@ -139,6 +146,15 @@ def run(iso, a, b, box=None, name=None, quiet=False):
     seen = wet + dry
     d["images_cover"] = np.bincount(f, seen > 0, n1)[k] / np.bincount(f, minlength=n1)[k]
     d["flooded_share"] = np.where(np.bincount(f, seen, n1)[k] > 0, np.bincount(f, wet, n1)[k] / np.maximum(np.bincount(f, seen, n1)[k], 1), np.nan)
+    past = []
+    for y in range(1, normal + 1):
+        back = lambda v: str((pd.Timestamp(v) - pd.DateOffset(years=y)).date())  # noqa: B023, E731
+        x, z, u = water(scenes([float(v) for v in w], back(a), back(b)), ids, w)
+        t = np.bincount(f, x + z, n1)[k]
+        past.append(np.where(t > 0, np.bincount(f, x, n1)[k] / np.maximum(t, 1), np.nan))
+        say(f"{y} year{'s' * (y > 1)} before: {u} maps, {time.time() - t0:.0f} s")
+    d["normal_share"] = pd.DataFrame(past).mean().values if past else np.nan
+    d["extra_share"] = d.flooded_share - d.normal_share if past else d.flooded_share
     try:
         d["rain_3_days_mm"] = rain(d, a, b)
     except Exception as x:  # noqa: BLE001
@@ -146,10 +162,8 @@ def run(iso, a, b, box=None, name=None, quiet=False):
         d["rain_3_days_mm"] = np.nan
     H = d.hidden_where_people_live
     d["trust"] = np.select([d.images_cover < 0.5, H.isna(), H < 0.25, H < 0.5], ["no image", "unknown", "good", "fair"], "hidden")
-    d["people_x_flooded"] = (d.people * d.flooded_share).round()
-    d["people_x_rain"] = (d.people * d.rain_3_days_mm).round()
-    one = d[d.trust.isin(["good", "fair"])].sort_values("flooded_share", ascending=False)
-    two = d[~d.trust.isin(["good", "fair"])].sort_values("people_x_rain", ascending=False)
+    one = d[d.trust.isin(["good", "fair"])].sort_values("extra_share", ascending=False)
+    two = d[~d.trust.isin(["good", "fair"])].sort_values("people_flood_prone", ascending=False)
     share = np.where(seen > 0, np.round(100 * wet / np.maximum(seen, 1)), 255).reshape(h, wd).astype("uint8")
     return dict(iso=iso, a=str(a), b=str(b), name=name or f"{iso} {a} to {b}", box=[float(v) for v in w], maps=used, days=len({i[1][:10] for i in it}), all=d, seen=one, hidden=two, grid=share, ids=ids, minutes=(time.time() - t0) / 60)
 
@@ -160,16 +174,17 @@ if __name__ == "__main__":
     p.add_argument("first_day")
     p.add_argument("last_day")
     p.add_argument("--box", nargs=4, type=float, metavar=("WEST", "SOUTH", "EAST", "NORTH"), help="only this part of the country")
+    p.add_argument("--normal", type=int, default=0, metavar="YEARS", help="take away the water of the same days in the last YEARS years (rice, wetlands)")
     p.add_argument("--name")
     p.add_argument("--out", default="out")
     o = p.parse_args()
-    r = run(o.country.upper(), o.first_day, o.last_day, o.box, o.name)
+    r = run(o.country.upper(), o.first_day, o.last_day, o.box, o.name, o.normal)
     out = Path(o.out)
     out.mkdir(exist_ok=True)
     stem = f"{r['iso']}_{r['a']}_{r['b']}"
-    cols = ["adm2_pcode", "adm2_name", "adm1_name", "people", "flooded_share", "hidden_where_people_live", "trust", "images_cover", "rain_3_days_mm", "people_flood_prone"]
+    cols = ["adm2_pcode", "adm2_name", "adm1_name", "people", "flooded_share", "normal_share", "hidden_where_people_live", "trust", "images_cover", "rain_3_days_mm", "people_flood_prone"]
     pd.concat([r["seen"].assign(list=1), r["hidden"].assign(list=2)])[["list", *cols]].round(3).to_csv(out / f"{stem}.csv", index=False)
-    show = lambda t: print(t.head(12).assign(flooded=lambda x: (100 * x.flooded_share).round(1).astype(str) + "%", hidden=lambda x: (100 * x.hidden_where_people_live).round(0).astype(str) + "%")[["adm2_name", "adm1_name", "people", "flooded", "hidden", "trust", "rain_3_days_mm"]].to_string(index=False))  # noqa: E731
+    show = lambda t: print(t.head(12).assign(flooded=lambda x: (100 * x.flooded_share).round(1).astype(str) + "%", hidden=lambda x: (100 * x.hidden_where_people_live).round(0).astype(str) + "%")[["adm2_name", "adm1_name", "people", "flooded", "hidden", "people_flood_prone", "rain_3_days_mm"]].to_string(index=False))  # noqa: E731
     print(f"\nLIST 1. The satellite can see here ({len(r['seen'])} districts)")
     show(r["seen"])
     print(f"\nLIST 2. Do not trust a blank map here ({len(r['hidden'])} districts)")

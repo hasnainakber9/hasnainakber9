@@ -9,6 +9,7 @@ from rasterio.transform import from_origin
 
 WORK = Path(sys.argv[1])
 rows = pd.read_pickle(WORK / "pcode_rows.pkl")
+rows["adm2_src"] = rows.adm2_src.fillna(rows.iso_3 + "-" + (rows.index + 1).astype(str))
 ids = np.load(WORK / "pcode_ids.npy", mmap_mode="r")
 n = len(rows)
 assert n < 65535 and ids[::7, ::7].max() <= n
@@ -39,8 +40,9 @@ for k, v in b.items():
     o[k] = np.where(np.abs(v[1:]) > 900, np.nan, v[1:]).round(2)
 t = "../radar-blind/out/districts_pcode.csv"
 if Path(t).exists():
-    h = pd.read_csv(t).drop_duplicates("adm2_pcode").set_index("adm2_pcode")
+    h = pd.read_csv(t).set_index("adm2_pcode")
     for k in ("people", "people_flood_prone", "hidden_where_people_live", "hidden_in_flood_zone"):
         o[k] = h[k].reindex(o.adm2_pcode).values
+o["adm2_name"] = o.adm2_name.fillna(o.adm1_name)
 o.to_csv("data/districts.csv", index=False)
 print(n, "districts", o.lon.isna().sum(), "without a cell", Path("data/districts.tif").stat().st_size // 1000, "kB")

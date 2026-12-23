@@ -41,6 +41,8 @@ for b in [] if done.exists() else f.iter_batches(400, columns=[*cols, "src_grp",
 if not done.exists():
     pd.DataFrame(rows).reset_index(drop=True).to_pickle(done)
 rows = pd.read_pickle(done)
+rows["adm2_src"] = rows.adm2_src.fillna(rows.iso_3 + "-" + (rows.index + 1).astype(str))  # a few areas have no code of their own
+assert rows.adm2_src.is_unique
 print(len(rows), "areas drawn", flush=True)
 n = len(rows)
 tot = {k: np.zeros(n + 1) for k in ("pop", "pop_seen", "pop_blind", "flood", "flood_seen", "flood_blind", "km2_seen", "km2_blind")}

@@ -1,0 +1,88 @@
+{
+ "first": "es",
+ "fill": {
+  "a": "78",
+  "b": "250"
+ },
+ "es": {
+  "lang": "Español",
+  "tab": "Paraguay bajo agua",
+  "h1": "Paraguay bajo agua: lo que ve el satélite y lo que no puede ver",
+  "lead": "Estas listas salen de {maps} mapas de inundación del servicio europeo Copernicus, del 8 al 22 de diciembre de 2026. El radar ve el agua en campo abierto. No la ve entre casas y árboles. Por eso hay dos listas.",
+  "l1": "Lista 1. Aquí el satélite puede ver",
+  "l1s": "{n1} distritos, en orden de la parte del suelo que está bajo agua.",
+  "l2": "Lista 2. Aquí un mapa vacío no quiere decir suelo seco",
+  "l2s": "{n2} distritos donde más de la mitad del suelo cerca de las casas queda oculto al radar. Van en orden de personas que viven en tierras que un río inunda más o menos una vez cada 100 años.",
+  "more": "Ver todos",
+  "less": "Ver menos",
+  "u1": "bajo agua",
+  "u2": "personas en tierra inundable",
+  "legw": "Suelo bajo agua",
+  "legh": "Más de la mitad oculta al radar",
+  "tap": "Toque un distrito en el mapa o en las listas.",
+  "card": "{p} habitantes. {s}% del suelo visto está bajo agua. {h}% del suelo cerca de las casas queda oculto al radar. {f} personas viven en tierra inundable.",
+  "q1": "¿Coinciden las listas con lo que se sabe?",
+  "a1": [
+   "Las comparamos con los lugares afectados del <a href='https://desastresanunciados.org/situacion/2026-12-22-diario/'>informe n.º 70 de Desastres Anunciados</a> (Dra. Angelina Trinidad Da Silva, 22 de diciembre). Ese informe nombra daños en {a} de los {b} distritos en la última semana, o sea en 31 de cada 100.",
+   "De los 25 distritos con más suelo bajo agua, 18 tienen daños informados. De los 25 con más gente en tierra inundable, 20. La segunda lista no necesita satélite.",
+   "El 89% de las familias informadas vive en distritos donde el radar no ve la mayor parte del suelo. Se cuenta la cifra más alta publicada para cada distrito."
+  ],
+  "q2": "Mucha agua en el mapa y ningún informe",
+  "a2": [
+   "San José Obrero, General Díaz, Laureles, Caapucú, 25 de Diciembre, Yegros y Emboscada están entre los 25 distritos con más suelo bajo agua. No figuraban en el cuadro de lugares afectados de esa semana.",
+   "Puede ser agua en campos y esteros, sin casas. También puede faltar un informe. Vale una llamada."
+  ],
+  "q3": "Cómo se hizo",
+  "a3": [
+   "Mapa oficial de inundación (Copernicus Global Flood Monitoring), leído a 80 metros. Agua es toda celda marcada como inundada en al menos una imagen. El agua permanente no cuenta.",
+   "Suelo oculto: la máscara del propio servicio. Distritos: códigos de la ONU, así que los municipios nuevos aparecen dentro del anterior. Población: GHS-POP 2020. Tierra inundable: mapa del Centro Común de Investigación de la Comisión Europea."
+  ],
+  "q4": "Lo que no dice",
+  "a4": [
+   "No cuenta casas ni personas afectadas. No es una alerta ni una fuente oficial. Para eso están la <a href='https://www.sen.gov.py/'>SEN</a> y la <a href='https://www.meteorologia.gov.py/'>DMH</a>.",
+   "El agua que baja antes de que pase el satélite no aparece. Los informes nombran más a los lugares con caminos y radio. El mapa de tierra inundable no tiene en cuenta represas ni defensas costeras, algo que pesa en Encarnación y Pilar."
+  ],
+  "code": "Código y prueba"
+ },
+ "en": {
+  "lang": "English",
+  "tab": "Paraguay under water",
+  "desc": "Two lists of districts for the December 2026 floods in Paraguay, made from Copernicus radar flood maps: where the satellite can see water, and where most ground near homes is hidden from it. In Spanish and English.",
+  "h1": "Paraguay under water: what the satellite sees, and what it cannot",
+  "lead": "These lists come from {maps} flood maps of the European Copernicus service, 8 to 22 December 2026. Radar sees water on open ground. It cannot see water among houses and trees. That is why there are two lists.",
+  "l1": "List 1. The satellite can see here",
+  "l1s": "{n1} districts, ordered by the share of ground under water.",
+  "l2": "List 2. A blank map here does not mean dry ground",
+  "l2s": "{n2} districts where more than half of the ground near homes is hidden from the radar. They are ordered by the number of people on land that a river floods about once in 100 years.",
+  "more": "Show all",
+  "less": "Show fewer",
+  "u1": "under water",
+  "u2": "people on flood-prone land",
+  "legw": "Ground under water",
+  "legh": "More than half hidden from radar",
+  "tap": "Pick a district on the map or in the lists.",
+  "card": "{p} people. {s}% of the observed ground is under water. {h}% of the ground near homes is hidden from radar. {f} people live on flood-prone land.",
+  "q1": "Do the lists agree with what is known?",
+  "a1": [
+   "We compared them with the affected places in <a href='https://desastresanunciados.org/situacion/2026-12-22-diario/'>report no. 70 of Desastres Anunciados</a> (Dr Angelina Trinidad Da Silva, 22 December). It names effects in {a} of the {b} districts in the last week, or 31 in every 100.",
+   "Of the 25 districts with most ground under water, 18 have reported effects. Of the 25 with most people on flood-prone land, 20 do. That second list needs no satellite.",
+   "89% of the reported families live in districts where the radar cannot see most of the ground. This counts the highest figure published for each district."
+  ],
+  "q2": "Much water on the map and no report",
+  "a2": [
+   "San José Obrero, General Díaz, Laureles, Caapucú, 25 de Diciembre, Yegros and Emboscada are among the 25 districts with most ground under water. They were not in that week's table of affected places.",
+   "It may be water on fields and wetlands without homes. A report may also be missing. It is worth a phone call."
+  ],
+  "q3": "How it was made",
+  "a3": [
+   "The official flood map (Copernicus Global Flood Monitoring), read at 80 metres. Water is any pixel marked as flooded in at least one image. Permanent water does not count.",
+   "Hidden ground: the service's own mask. Districts: UN codes, so new municipalities appear inside the old one. Population: GHS-POP 2020. Flood-prone land: the map of the European Commission's Joint Research Centre."
+  ],
+  "q4": "What it does not say",
+  "a4": [
+   "It does not count damaged homes or affected people. It is not an alert or an official source. For those, see <a href='https://www.sen.gov.py/'>SEN</a> and <a href='https://www.meteorologia.gov.py/'>DMH</a>.",
+   "Water that drains before the satellite passes does not appear. Reports name places with roads and radio more often. The map of flood-prone land ignores dams and flood walls, which matters in Encarnación and Pilar."
+  ],
+  "code": "Code and test"
+ }
+}
