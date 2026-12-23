@@ -1,9 +1,11 @@
-# Asia House Fellowship 2027/28
+# Asia House Fellowship 2027/28: a second version
+
+> **You already have a finished application from 27 November**, with your own corrections and a referee: branch `claude/friendly-fermi-btfxun`, folder `asia-house-fellowship-2027/`. Its proposal, "Do Sovereign AI Models Know Their Home Markets?", fits the Technology theme better than this one. **I recommend sending that one.** I wrote this version on 23 December without knowing about it. Use it only if you would rather spend the year on flood insurance. Send one, not both.
 
 **Deadline: 31 January 2027, 23:59** (no time zone given, so send it by the 30th). [Call](https://www.asiahouse.org/2026/11/16/applications-now-open-for-the-asia-house-fellowship-2027-2028) and [brochure](https://www.asiahouse.org/wp-content/uploads/2026/11/Asia-House-Fellowship-Programme-Brochure-2027-28-4.pdf), read 23 December 2026.
 
 - **£24,000** for 12 months, paid in equal parts. **Fully remote**, any nationality. Two fellows are chosen.
-- You need a completed master's by **October 2027**, so your pending certificate is fine. Early career, fluent English.
+- You need a completed master's by **October 2027**, so there is time for your certificate. Early career, fluent English.
 - They want research for senior business and policy readers. This proposal fits "Technology" and "sustainability".
 - No rule on AI-written text is on the page or in the brochure. The text is a draft for you to make your own.
 

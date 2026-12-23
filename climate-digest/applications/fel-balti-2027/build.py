@@ -50,9 +50,9 @@ OBJECTIVES = [
 ]
 
 COLLAB = (
-    "Young Shapers, a youth organisation for Gilgit-Baltistan and Chitral, which I founded in 2020. Its members will be the "
-    "volunteers. The storytellers are elders in the volunteers' own villages in Skardu, Shigar, Kharmang and Ghanche. "
-    "We will ask teachers who know us from our GreenClassrooms project to help us choose the ten schools."
+    "The volunteers will come from the network of Young Shapers, the youth organisation that I founded in Gilgit-Baltistan in 2019 and led "
+    "until 2022. The storytellers are elders in the volunteers' own villages in Skardu, Shigar, Kharmang and Ghanche. We will ask teachers "
+    "who took part in our GreenClassrooms workshop to help us choose the ten schools."
 )
 
 CASE = {
@@ -129,11 +129,11 @@ CASE = {
         "requested or received for this work.",
     ],
     "7.": [
-        "I am a native Balti speaker from Gilgit-Baltistan and the founder of Young Shapers, which has worked with more than 600 young people "
-        "since 2020. In 2020 we ran 19 local campaigns in eight districts in six weeks. Our GreenClassrooms project, with a "
-        "grant of £2,000, reached more than 50 teachers. As a research fellow with Equitech Futures I carried out over 40 interviews in "
-        "Urdu and Balti in Gilgit-Baltistan. I work in monitoring and evaluation at The Dawood Foundation and hold a "
-        "bachelor's degree in International Relations. I have completed the studies for a master's in Business Analytics.",
+        "I am a native Balti speaker from Gilgit-Baltistan. I founded the youth organisation Young Shapers and led it from 2019 to 2022. It reached "
+        "more than 600 young people, and its Act Clean Fellowship supported 19 local projects in eight districts. Our GreenClassrooms workshop, with a grant "
+        "of £2,000, reached more than 50 teachers. As a research fellow with Equitech Futures I carried out over 40 interviews in Urdu and Balti. "
+        "I work in monitoring and evaluation at The Dawood Foundation. I hold a bachelor's degree in International Relations and have completed "
+        "the studies for a master's in Business Analytics.",
     ],
 }
 
@@ -195,7 +195,7 @@ def find(doc, prefix):
 
 # ---------- application form
 d = docx.Document(os.path.join(SRC, "ApplicationForm.docx"))
-for key, val in [("Name:", "Syed Hasnain Akber"), ("Organisation:", "Young Shapers"), ("Department:", "Founder and Executive Director"),
+for key, val in [("Name:", "Syed Hasnain Akber"), ("Organisation:", "Independent (founder of the youth organisation Young Shapers, 2019 to 2022)"), ("Department:", "Not applicable"),
                  ("Address (for all", C.get("address", "")), ("Phone:", C.get("phone", "")), ("Email:", C.get("email", ""))]:
     if val: run(d.paragraphs[find(d, key)], val)
 fill(d, find(d, "2. Title"), [TITLE])

@@ -24,7 +24,7 @@ live in the user's Drive, e.g. "Syed_Hasnain_Akber_IEJ_Researcher_CV" and "…_F
   research in Gilgit-Baltistan, 40+ interviews in Urdu and Balti
 - Executive Program Assistant, United People Global (Sep 2023–Jul 2024)
 - Teach For Pakistan Fellow (Jul 2022–Aug 2023)
-- Founder & Executive Director, Young Shapers (2020–present): 600+ youth in Gilgit-Baltistan and
+- Founder & Executive Director, Young Shapers (**2019–2022**, corrected by the user on 27 Nov 2026; older CVs say "present"): 600+ youth in Gilgit-Baltistan and
   Chitral; Act Clean Fellowship (80 fellows, 19 local environmental actions); GreenClassrooms
   climate-education grant (£2,000, 50+ teachers)
 
@@ -49,3 +49,11 @@ crops/NDVI → livelihoods and migration in Pakistan.
 The user already sends themselves "ApplicationsLab pack" emails (submission packs with PDFs).
 Before drafting, search Gmail for `subject:"ApplicationsLab pack"` so the same opportunity
 isn't drafted twice. Match that pack style when it helps.
+
+## The user's own corrections (from the Asia House session, 27 Nov 2026). Follow them in every new CV and statement
+- Young Shapers ran from 2019 to 2022. Mehfooz Internet ran from 2024 to 2025 (finalist, Kevin Xu Innovation Challenge, Rhodes Trust).
+- CV: no line about the award being pending. Leave out Zingkha, Collective Mind, Creative Industry Bootcamp/Foundervine and Peace Champion. Conference papers (GRID, CPD) go first.
+- Statements: one text without sub-headings, and no "What I am not" part.
+- Research outlines: plain academic style with numbered sections, no label line above the title.
+- Referee who agreed: Dr Sheraz Mustafa (KSBL). Contact details are in the user's Gmail and Drive, not here.
+- **The Asia House application was already finished in November** in another session: branch `claude/friendly-fermi-btfxun`, folder `asia-house-fellowship-2027/`.
