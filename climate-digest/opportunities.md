@@ -31,6 +31,7 @@ Status key: 🔎 found · ✍️ drafting · 📤 ready for you to submit · ✅
 | **15 Jan** | JCCPE special issue | Gmail draft | Check and send |
 | **15 Jan** | AOGS abstract | `applications/aogs2027/` | Decide if SGD 85 is worth it |
 | **22 Jan** | Copernicus Digital Earth | `applications/cde-2027/` | Write nine short answers yourself |
+| **31 Jan** 23:59 | **Asia House Fellowship 2027/28**: £24,000, 12 months, fully remote, any nationality | `applications/asia-house-2027/`, CV in the chat | Read, add two referees, upload three files |
 | **31 Jan** | IASFM21 abstract | `applications/iasfm21/` | Submit |
 | **1 Feb** | Australian Disaster Resilience Conference 2027 (Brisbane, 1–2 Sep): abstract | Not drafted yet | Decide if you can travel; the page mentions no online talks |
 | **10 Feb** | EUPeace abstract | `applications/eupeace-2027/` | Submit |
@@ -121,6 +122,7 @@ Transformative AI Fund, Coefficient Giving, Open Technology Fund, Anthropic rese
 - Climate Change AI: no 2027 events or summer school announced (18 Dec).
 
 ## Closed / not eligible
+- NORC Fact Forward Awards 2027 (22 Jan 2027, USD 10,000, data journalism): the flood pages cannot be entered. [Rule 7](https://www.norc.org/content/dam/norc-org/pdf2026/fact-forward-awards-contest-rules.pdf) says work made in substantial part by an AI tool is not eligible, even if disclosed. A piece you write and draw yourself could be. Pakistan is not excluded.
 
 - Commonwealth Shared Scholarships 2027/28 (8 Dec 2026): deadline passed (moved 18 Dec). Tell me whether you submitted.
 - APN Proposal Development Training Workshop, South Asia (9 Dec 2026; checklist and essay draft in `applications/apn-pdtw-2027/`): deadline passed (moved 18 Dec). Tell me whether you submitted.

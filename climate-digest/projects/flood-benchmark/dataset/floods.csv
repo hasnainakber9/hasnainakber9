@@ -1,0 +1,138 @@
+flood,title,country,state,type,first_day,last_day,storm,fold,scored,areas,homes_damaged
+BRAL20170526,AL May 2017,BRA,AL,Heavy rain,2017-05-26,2017-05-28,BRA4,1,1,31,7278
+BRAL20220523,AL May 2022,BRA,AL,Heavy rain,2022-05-23,2022-05-26,BRA26,3,1,32,3777
+BRAL20220630,AL Jun 2022,BRA,AL,Flood,2022-06-30,2022-07-04,BRA27,2,1,38,15824
+BRBA20211208,BA Dec 2021,BRA,BA,Heavy rain,2021-12-08,2021-12-28,BRA20,2,1,142,24400
+BRBA20221207,BA Dec 2022,BRA,BA,Heavy rain,2022-12-07,2022-12-27,BRA33,1,1,69,5189
+BRES20200119,ES Jan 2020,BRA,ES,Heavy rain,2020-01-19,2020-02-04,BRA12,4,1,32,3481
+BRMG20200125,MG Jan 2020,BRA,MG,Heavy rain,2020-01-25,2020-02-14,BRA13,3,1,213,28092
+BRMG20210220,MG Feb 2021,BRA,MG,Heavy rain,2021-02-20,2021-03-04,BRA18,5,1,44,8012
+BRMG20211222,MG Dec 2021,BRA,MG,Heavy rain,2021-12-22,2022-01-11,BRA21,4,0,343,25769
+BRMG20220201,MG Feb 2022,BRA,MG,Heavy rain,2022-02-01,2022-02-21,BRA23,2,0,68,5784
+BRMG20221120,MG Nov 2022,BRA,MG,Heavy rain,2022-11-20,2022-12-10,BRA31,2,1,63,796
+BRMG20240119,MG Jan 2024,BRA,MG,Heavy rain,2024-01-19,2024-02-01,BRA45,2,1,50,4805
+BRMG20240206,MG Feb 2024,BRA,MG,Heavy rain,2024-02-06,2024-02-26,BRA46,4,0,32,520
+BRMG20250106,MG Jan 2025,BRA,MG,Heavy rain,2025-01-06,2025-01-26,BRA48,5,1,101,3467
+BRMG20251127,MG Nov 2025,BRA,MG,Heavy rain,2025-11-27,2025-12-17,BRA54,4,1,37,2610
+BRPE20170527,PE May 2017,BRA,PE,Flash flood,2017-05-27,2017-05-29,BRA4,1,1,35,7002
+BRPE20220522,PE May 2022,BRA,PE,Heavy rain,2022-05-22,2022-06-10,BRA26,3,1,47,71554
+BRPE20220630,PE Jun 2022,BRA,PE,Heavy rain,2022-06-30,2022-07-08,BRA27,2,1,47,4488
+BRRS20170521,RS May 2017,BRA,RS,Flood,2017-05-21,2017-06-09,BRA3,2,1,193,7512
+BRRS20200708,RS Jul 2020,BRA,RS,Flood,2020-07-08,2020-07-28,BRA16,5,1,36,5862
+BRRS20240423,RS Apr 2024,BRA,RS,Heavy rain,2024-04-23,2024-05-13,BRA47,2,0,446,109826
+BRRS20250614,RS Jun 2025,BRA,RS,Heavy rain,2025-06-14,2025-07-02,BRA51,5,1,153,6861
+BRSC20170520,SC May 2017,BRA,SC,Flood,2017-05-20,2017-06-09,BRA3,2,1,101,9677
+BRSC20180109,SC Jan 2018,BRA,SC,Heavy rain,2018-01-09,2018-01-29,BRA6,3,1,54,24806
+BRSC20190524,SC May 2019,BRA,SC,Flash flood,2019-05-24,2019-06-01,BRA10,4,1,38,6169
+BRSC20220501,SC May 2022,BRA,SC,Flood,2022-05-01,2022-05-12,BRA25,1,0,136,4627
+BRSC20221006,SC Oct 2022,BRA,SC,Heavy rain,2022-10-06,2022-10-21,BRA29,5,0,85,304
+BRSC20221126,SC Nov 2022,BRA,SC,Heavy rain,2022-11-26,2022-12-06,BRA32,1,0,78,17495
+BRSC20250116,SC Jan 2025,BRA,SC,Heavy rain,2025-01-16,2025-02-04,BRA49,3,0,48,8111
+US4283,Hurricane Matthew,USA,FL,Hurricane,2016-10-03,2016-10-19,Matthew 2016,3,0,142,3297
+US4284,Hurricane Matthew,USA,GA,Hurricane,2016-10-04,2016-10-15,Matthew 2016,3,0,54,725
+US4285,Hurricane Matthew,USA,NC,Hurricane,2016-10-04,2016-10-24,Matthew 2016,3,0,368,20295
+US4286,Hurricane Matthew,USA,SC,Hurricane,2016-10-04,2016-10-30,Matthew 2016,3,1,203,7044
+US4291,Hurricane Matthew,USA,VA,Hurricane,2016-10-07,2016-10-15,Matthew 2016,3,0,58,2763
+US4317,"Severe Storms, Tornadoes, Straight-Line Winds And Flooding",USA,MO,Flood,2017-04-28,2017-05-11,USA5,5,1,317,2430
+US4318,"Severe Storms, Tornadoes, Straight-Line Winds, And Flooding",USA,AR,Severe Storm,2017-04-26,2017-05-19,USA5,5,1,157,1249
+US4331,"Severe Storms, Flooding, Landslides, And Mudslides",USA,WV,Severe Storm,2017-07-28,2017-07-29,USA7,4,1,49,582
+US4332,Hurricane Harvey,USA,TX,Hurricane,2017-08-23,2017-09-15,Harvey 2017,4,1,455,193419
+US4337,Hurricane Irma,USA,FL,Hurricane,2017-09-04,2017-10-18,Irma 2017,4,1,853,49043
+US4338,Hurricane Irma,USA,GA,Hurricane,2017-09-07,2017-09-20,Irma 2017,4,1,44,1290
+US4339,Hurricane Maria,USA,PR,Hurricane,2017-09-17,2017-11-15,Maria 2017,3,1,128,25380
+US4363,Severe Storms And Flooding,USA,IN,Flood,2018-02-14,2018-03-04,USA11,5,1,195,1684
+US4377,Severe Storms And Flooding,USA,TX,Flood,2018-06-19,2018-07-13,USA14,5,1,48,5049
+US4393,Hurricane Florence,USA,NC,Hurricane,2018-09-07,2018-09-29,Florence 2018,5,1,299,22457
+US4394,Hurricane Florence,USA,SC,Hurricane,2018-09-08,2018-10-08,Florence 2018,5,1,61,4179
+US4399,Hurricane Michael,USA,FL,Hurricane,2018-10-07,2018-10-19,Michael 2018,5,1,67,2314
+US4402,"Severe Storms, Tornadoes, Straight-Line Winds, Flooding, And Landslides",USA,WI,Flood,2018-08-17,2018-09-14,USA15,1,1,102,2128
+US4438,"Severe Storms, Straight-Line Winds, Tornadoes, And Flooding",USA,OK,Severe Storm,2019-05-07,2019-06-09,USA22,4,1,248,2211
+US4440,"Severe Winter Storm, Snowstorm, And Flooding",USA,SD,Flood,2019-03-13,2019-04-26,USA20,1,1,82,828
+US4441,Severe Storms And Flooding,USA,AR,Flood,2019-05-21,2019-06-14,USA23,2,1,118,900
+US4447,"Severe Storms, Straight-Line Winds, Tornadoes, Flooding, Landslides, And Mudslide",USA,OH,Tornado,2019-05-27,2019-05-29,USA24,4,1,162,679
+US4451,"Severe Storms, Tornadoes, And Flooding",USA,MO,Severe Storm,2019-04-29,2019-07-05,USA21,3,1,285,1432
+US4454,Severe Storms And Flooding,USA,TX,Flood,2019-06-24,2019-06-25,USA25,3,1,49,2811
+US4466,Tropical Storm Imelda,USA,TX,Flood,2019-09-17,2019-09-23,Imelda 2019,5,1,192,13770
+US4469,"Severe Storms, Tornadoes, And Flooding",USA,SD,Severe Storm,2019-09-09,2019-09-26,USA26,3,1,78,1402
+US4547,Severe Storms And Flooding,USA,MI,Dam/Levee Break,2020-05-16,2020-05-22,USA31,2,1,41,3055
+US4559,Hurricane Laura,USA,LA,Hurricane,2020-08-22,2020-08-27,Laura 2020,4,1,183,5051
+US4563,Hurricane Sally,USA,AL,Hurricane,2020-09-14,2020-09-16,Sally 2020,3,1,59,7316
+US4564,Hurricane Sally,USA,FL,Hurricane,2020-09-14,2020-09-28,Sally 2020,3,1,56,4072
+US4570,Hurricane Delta,USA,LA,Hurricane,2020-10-06,2020-10-10,Delta 2020,2,1,106,3665
+US4573,Hurricane Zeta,USA,AL,Hurricane,2020-10-28,2020-10-29,Zeta 2020,4,1,84,1823
+US4576,Hurricane Zeta,USA,MS,Hurricane,2020-10-28,2020-10-29,Zeta 2020,4,1,30,932
+US4577,Hurricane Zeta,USA,LA,Hurricane,2020-10-26,2020-10-29,Zeta 2020,4,1,67,538
+US4595,"Severe, Storms, Flooding, Landslides, And Mudslides",USA,KY,Flood,2021-02-27,2021-03-14,USA38,3,1,232,1479
+US4601,"Severe Storms, Tornadoes, And Flooding",USA,TN,Tornado,2021-03-25,2021-04-03,USA39,3,1,44,484
+US4605,Severe Storms And Flooding,USA,WV,Flood,2021-02-27,2021-03-04,USA38,3,1,80,311
+US4606,"Severe Storms, Tornadoes, And Flooding",USA,LA,Flood,2021-05-17,2021-05-21,USA40,1,1,61,2829
+US4607,"Severe Storms, Flooding, And Tornadoes",USA,MI,Severe Storm,2021-06-25,2021-06-26,USA41,2,1,184,62732
+US4611,Hurricane Ida,USA,LA,Hurricane,2021-08-26,2021-09-03,Ida 2021,1,1,217,12397
+US4614,Remnants Of Hurricane Ida,USA,NJ,Hurricane,2021-09-01,2021-09-03,Ida 2021,1,1,352,46888
+US4615,Remnants Of Hurricane Ida,USA,NY,Hurricane,2021-09-01,2021-09-03,Ida 2021,1,1,482,41389
+US4618,Remnants Of Hurricane Ida,USA,PA,Hurricane,2021-08-31,2021-09-05,Ida 2021,1,1,300,32975
+US4626,Hurricane Ida,USA,MS,Hurricane,2021-08-28,2021-09-01,Ida 2021,1,1,39,622
+US4629,Remnants Of Hurricane Ida,USA,CT,Hurricane,2021-09-01,2021-09-02,Ida 2021,1,1,114,1616
+US4632,Severe Storms And Flooding,USA,AL,Severe Storm,2021-10-06,2021-10-07,USA45,2,1,67,455
+US4635,"Severe Storms, Straight-Line Winds, Flooding, Landslides, And Mudslides",USA,WA,Flood,2021-11-05,2021-12-02,USA46,4,1,35,1241
+US4655,Severe Storm And Flooding,USA,MT,Flood,2022-06-10,2022-07-05,USA50,5,1,36,339
+US4657,"Severe Storms, Tornadoes, And Flooding",USA,OK,Severe Storm,2022-05-02,2022-05-08,USA49,4,1,81,517
+US4663,"Severe Storms, Flooding, Landslides, And Mudslides",USA,KY,Flood,2022-07-26,2022-08-11,USA52,1,1,165,8178
+US4665,Severe Storms And Flooding,USA,MO,Flood,2022-07-25,2022-07-28,USA52,1,1,74,11360
+US4671,Hurricane Fiona,USA,PR,Hurricane,2022-09-17,2022-09-21,Fiona 2022,2,1,128,7395
+US4673,Hurricane Ian,USA,FL,Hurricane,2022-09-23,2022-11-04,Ian 2022,2,1,527,54428
+US4680,Hurricane Nicole,USA,FL,Hurricane,2022-11-07,2022-11-30,Nicole 2022,4,1,105,723
+US4683,"Severe Winter Storms, Flooding, Landslides, And Mudslides",USA,CA,Flood,2022-12-27,2023-01-31,USA56,4,1,448,5891
+US4709,"Severe Storms, Tornadoes, And Flooding",USA,FL,Flood,2023-04-12,2023-04-14,USA61,1,1,53,5392
+US4720,"Severe Storms, Flooding, Landslides, And Mudslides",USA,VT,Flood,2023-07-07,2023-07-21,USA65,5,1,188,3336
+US4728,Severe Storms And Flooding,USA,IL,Severe Storm,2023-06-29,2023-07-02,USA64,1,1,163,60928
+US4734,Hurricane Idalia,USA,FL,Hurricane,2023-08-27,2023-09-04,Idalia 2023,1,1,242,6063
+US4749,Severe Storms And Flooding,USA,IL,Flood,2023-09-17,2023-09-18,USA68,1,1,163,10362
+US4753,"Severe Storms, Flooding, And Tornadoes",USA,RI,Severe Storm,2023-09-10,2023-09-13,USA67,4,1,38,491
+US4754,Severe Storm And Flooding,USA,ME,Severe Storm,2023-12-17,2023-12-21,USA70,1,1,106,781
+US4756,"Severe Storms, Flooding, Landslides, And Mudslides",USA,WV,Flood,2023-08-28,2023-08-30,USA66,2,1,103,335
+US4757,"Severe Storms, Tornadoes, And Flooding",USA,MI,Flood,2023-08-24,2023-08-26,USA66,2,1,265,86515
+US4758,Severe Storm And Flooding,USA,CA,Flood,2024-01-21,2024-01-23,USA72,1,1,105,2294
+US4764,Severe Storms And Flooding,USA,ME,Severe Storm,2024-01-09,2024-01-13,USA71,2,1,200,465
+US4765,Severe Storm And Flooding,USA,RI,Severe Storm,2023-12-17,2023-12-19,USA70,1,1,66,886
+US4766,Severe Storms And Flooding,USA,RI,Severe Storm,2024-01-09,2024-01-13,USA71,2,0,66,1657
+US4780,Severe Storms And Flooding,USA,MA,Flood,2023-09-11,2023-09-13,USA67,4,1,121,924
+US4781,"Severe Storms, Straight-Line Winds, Tornadoes, And Flooding",USA,TX,Flood,2024-04-26,2024-06-05,USA76,5,1,549,9599
+US4783,"Severe Storms, Straight-Line Winds, Tornadoes, Flooding, Landslides, And Mudslides",USA,WV,Severe Storm,2024-04-02,2024-04-06,USA74,5,1,182,443
+US4784,"Severe Storms, Tornadoes, And Flooding",USA,IA,Severe Storm,2024-05-20,2024-05-31,USA78,1,1,77,304
+US4787,"Severe Storms, Flooding, Landslides, And Mudslides",USA,WV,Flood,2024-04-11,2024-04-12,USA75,4,1,109,301
+US4790,"Severe Storms, Straight-Line Winds, Tornadoes, And Flooding",USA,MS,Severe Storm,2024-04-08,2024-04-11,USA75,4,1,40,605
+US4796,"Severe Storms, Flooding, Straight-Line Winds, And Tornadoes",USA,IA,Severe Storm,2024-06-16,2024-07-23,USA79,1,1,157,5636
+US4797,Severe Storms And Flooding,USA,MN,Flood,2024-06-16,2024-07-04,USA79,1,0,210,2613
+US4798,Hurricane Beryl,USA,TX,Hurricane,2024-07-05,2024-07-09,Beryl 2024,3,1,326,4230
+US4806,Hurricane Debby,USA,FL,Tropical Storm,2024-08-01,2024-08-27,Debby 2024,5,1,219,3296
+US4810,"Severe Storm, Flooding, Landslides, And Mudslides",USA,VT,Severe Storm,2024-07-09,2024-07-11,USA81,4,1,112,1560
+US4815,Tropical Storm Debby,USA,PA,Tropical Storm,2024-08-09,2024-08-10,Debby 2024,5,1,56,775
+US4817,Hurricane Francine,USA,LA,Hurricane,2024-09-09,2024-09-12,Francine 2024,2,1,78,2387
+US4819,"Severe Storms, Tornadoes, Straight-Line Winds, And Floodng",USA,IL,Flood,2024-07-13,2024-07-16,USA82,3,1,282,25575
+US4820,"Severe Storm, Flooding, Landslides, And Mudslides",USA,CT,Severe Storm,2024-08-18,2024-08-19,USA84,5,1,125,1486
+US4821,Tropical Storm Debby,USA,GA,Tropical Storm,2024-08-04,2024-08-20,Debby 2024,5,1,44,584
+US4828,Hurricane Helene,USA,FL,Hurricane,2024-09-23,2024-10-07,Helene 2024,2,1,401,57276
+US4829,Hurricane Helene,USA,SC,Hurricane,2024-09-25,2024-10-07,Helene 2024,2,1,267,3951
+US4830,Hurricane Helene,USA,GA,Hurricane,2024-09-24,2024-10-30,Helene 2024,2,1,284,2063
+US4831,Tropical Storm Helene,USA,VA,Tropical Storm,2024-09-25,2024-10-03,Helene 2024,2,1,128,1413
+US4832,Tropical Storm Helene,USA,TN,Tropical Storm,2024-09-26,2024-09-30,Helene 2024,2,1,46,2304
+US4860,"Severe Storms, Straight-Line Winds, Flooding, Landslides, And Mudslides",USA,KY,Severe Storm,2025-02-14,2025-03-07,USA90,5,1,203,6017
+US4861,"Severe Storm, Straight-Line Winds, Flooding, Landslides, And Mudslides",USA,WV,Severe Storm,2025-02-15,2025-02-18,USA90,5,1,173,3329
+US4864,"Severe Storms, Straight-Line Winds, Tornadoes, Flooding, Landslides, And Mudslides",USA,KY,Severe Storm,2025-04-02,2025-05-16,USA93,5,1,226,3015
+US4871,Severe Storms And Flooding,USA,TX,Flood,2025-03-26,2025-03-28,USA92,3,1,57,8346
+US4873,"Severe Storms, Tornadoes, And Flooding",USA,AR,Flood,2025-04-02,2025-04-22,USA93,5,1,137,1157
+US4874,"Severe Storms, Straight-Line Winds, Tornadoes, And Flooding",USA,MS,Severe Storm,2025-03-14,2025-03-15,USA91,3,1,40,614
+US4877,"Severe Storms, Straight-Line Winds, Tornadoes, And Flooding",USA,MO,Severe Storm,2025-05-16,2025-05-16,USA94,1,1,70,944
+US4878,"Severe Storms, Straight-Line Winds, Tornadoes, And Flooding",USA,TN,Severe Storm,2025-04-02,2025-04-24,USA93,5,1,81,328
+US4879,"Severe Storms, Straight-Line Winds, And Flooding",USA,TX,Flood,2025-07-02,2025-07-18,USA97,3,1,103,2878
+US4892,"Severe Storms, Straight-Line Winds, Flooding, And Mudslides",USA,WI,Flood,2025-08-09,2025-08-12,USA98,5,1,72,30123
+US4906,"Severe Storms, Straight-Line Winds, Flooding, Landslides, And Mudslides",USA,WA,Flood,2025-12-05,2025-12-19,USA100,3,1,260,1439
+US4909,"Severe Storms, Flooding, Landslides, And Mudslides",USA,HI,Flood,2026-03-10,2026-03-24,USA102,2,1,75,1230
+US4923,"Severe Storms, Tornadoes, And Flooding",USA,WI,Flood,2026-04-13,2026-04-23,USA103,3,0,251,12823
+US4925,"Severe Storms, Tornadoes, And Flooding",USA,MI,Flood,2026-04-10,2026-04-21,USA103,3,1,243,5993
+US4927,Tropical Storm Arthur,USA,LA,Tropical Storm,2026-06-17,2026-06-24,Arthur 2026,1,1,74,2132
+US4933,"Severe Storms, Straight-Line Winds, Tornadoes, And Flooding",USA,IN,Flood,2026-08-11,2026-08-24,USA111,4,1,230,16786
+US4935,"Severe Storms, Straight-Line Winds, Tornadoes, And Flooding",USA,TX,Flood,2026-07-12,2026-08-04,USA107,2,1,139,1464
+US4945,"Severe Storms, Straight-Line Winds, Tornadoes, Flooding, And Landslides",USA,OH,Flood,2026-08-10,2026-08-23,USA111,4,1,154,1516
+US4953,Severe Storms And Flooding,USA,WV,Severe Storm,2026-08-14,2026-08-18,USA111,4,1,91,357

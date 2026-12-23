@@ -135,3 +135,12 @@ this was written. What I had seen: the two Pakistani and Paraguayan examples in 
 - **It helps** if the average agreement rises by 0.05 or more and the 95% interval of the difference (resampling storms) is above zero. Otherwise it does not.
 - **Second look:** the four floods in Pakistan and Sudan, where rice and yearly flooding are common.
 - **What I expect:** no real change in the United States and Brazil (+0.01 to +0.03), and a gain in Sindh, where rice is widespread.
+
+### Result of Amendment 3 (23 December 2026)
+
+**It does not help.** On 109 floods the agreement is 0.097 with the plain map and 0.100 after taking away the normal water. The difference is +0.003 (−0.024 to +0.029), far from the 0.05 that was asked for.
+In the United States it is −0.001 and in Brazil +0.023, both with zero inside the interval.
+
+Pakistan and Sudan did not go as expected either. Punjab 2025 stays at 0.69 and Sindh 2022 at 0.54 (0.55 before). In Khyber Pakhtunkhwa and Balochistan 2024 the correction ruins the list (0.40 to −0.34),
+and in Sudan 2020 it removes the signal (0.30 to 0.04). In both, places that show some water every year are also the places with more damage. So the correction can clean a map of rice fields, as in Shikarpur,
+but it should not be used to decide which places come first. The tool in `../flood-list/` keeps it switched off.
