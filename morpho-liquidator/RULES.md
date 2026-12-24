@@ -104,6 +104,11 @@ node or paid RPC for this lane. The code stays in the repository as a record and
 the base for any re-entry. The only exception is the gate 2 listener below, and only
 after gate 1 is ratified.
 
+**12-hour re-check (started 2026-12-24).** At the owner's request the read-only
+scanner runs once more for 12 hours, with a refreshed market list
+(`.github/workflows/morpho-recheck.yml`). It is an observation only: 12 hours cannot
+satisfy the 7-day gate, and it does not reopen the lane or lift the freeze.
+
 ### Conditional re-entry
 
 Three gates, in order, each cheaper than the next. Failing gate 2 or gate 3 ends the

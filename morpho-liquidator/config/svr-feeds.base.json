@@ -1,7 +1,7 @@
 {
   "chainId": 8453,
   "source": "https://reference-data-directory.vercel.app/feeds-ethereum-mainnet-base-1.json",
-  "generatedAt": "2026-11-12T09:27:53.236Z",
+  "generatedAt": "2026-12-24T22:02:35.512Z",
   "feeds": [
     {
       "address": "0x65B5d02E1Fff839b8B67Fa26F8540e5f11454316",

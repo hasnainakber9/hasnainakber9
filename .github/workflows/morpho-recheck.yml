@@ -1,0 +1,124 @@
+name: Morpho 12h re-check
+
+# One bounded, read-only re-run of the Base liquidation scanner (morpho-liquidator/).
+# Separate from morpho-scanner.yml, which stays disabled: this one queues no
+# successor, has no schedule, opens no issue and ends by itself after 12 hours.
+#
+# A job may run for at most 6 hours, so the 12 hours are split over consecutive
+# jobs that hand the SQLite state on through the Actions cache. The fourth part is
+# a spare: it has nothing to do unless an earlier part died.
+#
+# The scanner only reads public chain data. It holds no key and cannot trade.
+# To run it again, change this file on the branch below. To stop it, cancel the run.
+
+on:
+  push:
+    branches: [claude/morpho-blue-liquidation-58v1aj]
+    paths: [.github/workflows/morpho-recheck.yml]
+
+concurrency:
+  group: morpho-recheck
+
+permissions:
+  contents: read
+
+env:
+  WINDOW_HOURS: 12
+
+jobs:
+  scan:
+    name: part ${{ matrix.part }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4]
+    env:
+      NODE_OPTIONS: --disable-warning=ExperimentalWarning
+    defaults:
+      run:
+        working-directory: morpho-liquidator
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: morpho-liquidator/pnpm-lock.yaml
+
+      - name: Install
+        run: pnpm install --frozen-lockfile
+
+      - name: Restore state from the previous part
+        uses: actions/cache/restore@v4
+        with:
+          path: morpho-liquidator/data
+          # Never an exact hit: the newest state of this run is picked by prefix.
+          key: morpho-recheck-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.part }}
+          restore-keys: morpho-recheck-${{ github.run_id }}-${{ github.run_attempt }}-
+
+      - name: Plan
+        id: plan
+        run: |
+          # Scan to the end of the 12 h window, at most 320 min in one job. The two
+          # extra minutes let the last cycle finish after the 12 h mark.
+          minutes=320
+          if [ -s data/scanner.sqlite ]; then
+            first=$(node_modules/.bin/tsx scripts/gate-report.ts --json 2>/dev/null | jq -r '.window.firstCycleAt // empty' || true)
+            if [ -n "$first" ]; then
+              end_ms=$((first + WINDOW_HOURS * 3600 * 1000 + 120 * 1000))
+              left=$(( (end_ms - $(date +%s%3N)) / 60000 ))
+              if [ "$left" -lt 1 ]; then minutes=0; elif [ "$left" -lt "$minutes" ]; then minutes=$left; fi
+            fi
+          fi
+          echo "scanning for $minutes min"
+          echo "minutes=$minutes" >> "$GITHUB_OUTPUT"
+
+      - name: Scan
+        if: steps.plan.outputs.minutes != '0'
+        env:
+          BASE_RPC_URL: ${{ secrets.BASE_RPC_URL }}
+          MAX_RUNTIME_MIN: ${{ steps.plan.outputs.minutes }}
+        run: |
+          set -o pipefail
+          mkdir -p data
+          rm -f data/scanner.lock data/KILL
+          # The scanner stops itself after MAX_RUNTIME_MIN; `timeout` is a backstop.
+          timeout --signal=TERM --kill-after=90 "$((MAX_RUNTIME_MIN + 5))m" \
+            node_modules/.bin/tsx src/main.ts | tee scanner.log
+
+      - name: Report
+        if: always()
+        run: |
+          rm -f data/scanner.lock
+          node_modules/.bin/tsx scripts/gate-report.ts > gate.txt || true
+          node_modules/.bin/tsx scripts/gate-report.ts --json > gate.json || true
+          cat gate.txt
+          { echo '```text'; cat gate.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Save state for the next part
+        if: always() && steps.plan.outputs.minutes != '0'
+        uses: actions/cache/save@v4
+        with:
+          path: morpho-liquidator/data
+          key: morpho-recheck-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.part }}
+
+      - name: Upload database and log
+        if: always() && steps.plan.outputs.minutes != '0'
+        uses: actions/upload-artifact@v4
+        with:
+          name: morpho-recheck-part-${{ matrix.part }}-${{ github.run_attempt }}
+          path: |
+            morpho-liquidator/data
+            morpho-liquidator/scanner.log
+            morpho-liquidator/gate.txt
+            morpho-liquidator/gate.json
+          retention-days: 90
+          if-no-files-found: warn
