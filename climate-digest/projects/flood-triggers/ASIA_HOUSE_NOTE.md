@@ -1,6 +1,6 @@
 # For the Asia House proposal (due 31 January 2027, 23:59)
 
-The proposal promises to test triggers on past floods. The first country is now done, which makes the plan more believable.
+There are two finished versions: yours of 27 November on sovereign AI models, and the flood-insurance one in `applications/asia-house-2027/`. The tracker recommends yours. This note is for the flood version, if you prefer to send that one. It promises to test triggers on past floods, and the first country is now done, so its plan is more believable than before.
 
 **Suggested new paragraph, to go after "What I already know" (facts are ready, put it in your own words):**
 
