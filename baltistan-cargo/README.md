@@ -8,7 +8,7 @@ It is aimed at small and medium businesses: shops restocking from Rawalpindi, se
 
 | Page | Who uses it | What it does |
 |---|---|---|
-| `index.html` | Customers | Shows a price for the weight, pickup, delivery and cash collection, then opens WhatsApp with the booking written out. |
+| `index.html` | Customers | Shows the price first, then books in four short steps while a bilty-style slip fills in. Sends the booking by WhatsApp or SMS. A half-filled booking is kept on the phone. |
 | `ops.html` | You and your handlers | Paste the WhatsApp booking to save it, group bookings into truck loads, track status and payment, see profit per load and per month. |
 
 The WhatsApp message is the booking record. The operator board reads it back, so nothing is retyped.

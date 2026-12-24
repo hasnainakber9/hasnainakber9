@@ -10,7 +10,7 @@ test("Urdu and English have the same keys and placeholders", () => {
 });
 
 test("t fills placeholders and falls back to English", () => {
-  assert.equal(I.t("ur", "freight", { kg: 50, rate: "45 روپے" }), "کرایہ: 50 کلو × 45 روپے");
+  assert.equal(I.t("ur", "rateNote", { rate: "45 روپے" }), "45 روپے فی کلو");
   assert.equal(I.t("xx", "total"), "Total");
   assert.equal(I.money("en", 2950), "Rs 2,950");
   assert.equal(I.money("ur", 2950), "2,950 روپے");

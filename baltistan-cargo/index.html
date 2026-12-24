@@ -4,138 +4,200 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Baltistan Cargo: Rawalpindi ⇄ Skardu</title>
-  <meta name="description" content="Send goods between Rawalpindi and Skardu. Get a price now and book on WhatsApp.">
+  <meta name="description" content="Freight between Rawalpindi and Skardu, priced by the kilo. See your price and book on WhatsApp or SMS.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="home.css">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icon-192.png">
-  <meta name="theme-color" content="#1f5f6b">
+  <meta name="theme-color" content="#1a3a8f">
 </head>
-<body>
-  <header class="top">
-    <a class="logo" href="./">Baltistan<span>Cargo</span></a>
-    <span class="top-right">
-      <span class="muted small" data-i18n="lane">Rawalpindi ⇄ Skardu</span>
-      <button type="button" id="langToggle" class="lang-toggle"></button>
-    </span>
-  </header>
+<body class="home">
+  <div class="hero">
+    <header class="top">
+      <a class="logo" href="./">Baltistan <span>Cargo</span></a>
+      <nav class="nav">
+        <a class="nav-link" data-addr href="address" data-i18n="navAddress"></a>
+        <a class="nav-link" href="#questions" data-i18n="navQuestions"></a>
+        <button type="button" id="langToggle" class="lang-toggle"></button>
+      </nav>
+    </header>
 
-  <main>
-    <div class="card notice small offline-banner" id="offlineBanner" role="status" hidden data-i18n="offline"></div>
-    <h1 data-i18n="title">Send goods between Rawalpindi and Skardu</h1>
-    <p class="muted" data-i18n="intro">Get your price now, then book on WhatsApp. We collect, load on the next truck and hand over at the other end.</p>
-
-    <section class="card biz">
-      <h2 data-i18n="bizTitle">For shops and businesses</h2>
-      <ul class="ticks">
-        <li data-i18n="biz1">Pickup from your shop or warehouse.</li>
-        <li data-i18n="biz2">We collect cash from your buyers and send it on to you.</li>
-        <li data-i18n="biz3">WhatsApp updates at every step, to you and your receiver.</li>
-      </ul>
-      <p class="small" data-i18n="biz4">Shipping regularly? Ask for a business rate.</p>
-      <div class="actions">
-        <a class="btn" id="bizRate" target="_blank" rel="noopener" data-i18n="bizButton">Ask for a business rate</a>
-        <a class="btn" id="addrLink" href="address" data-i18n="addrLink">Get your own Rawalpindi address</a>
-      </div>
-    </section>
-
-    <form id="booking" class="card" novalidate>
-      <h2 data-i18n="step1">1. What are you sending?</h2>
-      <div class="field">
-        <div class="seg" role="radiogroup" aria-label="Route" data-i18n-aria="routeLabel">
-          <label><input type="radio" name="dir" value="up" checked><span data-i18n="up">Rawalpindi → Skardu</span></label>
-          <label><input type="radio" name="dir" value="down"><span data-i18n="down">Skardu → Rawalpindi</span></label>
-        </div>
-      </div>
-      <div class="row">
-        <div class="field">
-          <label for="kg" data-i18n="kg">Weight in kg</label>
-          <input id="kg" name="kg" type="number" inputmode="decimal" min="1" step="any" placeholder="e.g. 50" data-i18n-ph="kgPh" required>
-        </div>
-        <div class="field">
-          <label for="goods" data-i18n="goods">Goods</label>
-          <input id="goods" name="goods" type="text" placeholder="e.g. 4 cartons dried apricots" data-i18n-ph="goodsPh" required>
-        </div>
-      </div>
-      <label class="check"><input type="checkbox" name="pickup" id="pickup"> <span id="pickupText"></span></label>
-      <div class="field" id="pickupAddressField" hidden>
-        <label for="pickupAddress" data-i18n="pickupAddress">Pickup address</label>
-        <input id="pickupAddress" name="pickupAddress" type="text">
-      </div>
-      <label class="check"><input type="checkbox" name="delivery" id="delivery"> <span id="deliveryText"></span></label>
-      <div class="field">
-        <label for="cod" data-i18n="cod">Cash to collect from the receiver, in Rs (optional)</label>
-        <input id="cod" name="cod" type="number" inputmode="numeric" min="0" step="any" placeholder="0">
-        <p class="muted small" id="codNote"></p>
+    <main class="stage" id="stage" data-step="1">
+      <div class="pitch">
+        <h1 data-i18n="title"></h1>
+        <p data-i18n="intro"></p>
       </div>
 
-      <h2 data-i18n="step2">2. Your details</h2>
-      <div class="field">
-        <label for="business" data-i18n="business">Shop or business name (optional)</label>
-        <input id="business" name="business" type="text" autocomplete="organization">
-      </div>
-      <div class="row">
-        <div class="field">
-          <label for="name" data-i18n="name">Your name</label>
-          <input id="name" name="name" type="text" autocomplete="name" required>
-        </div>
-        <div class="field">
-          <label for="phone" data-i18n="phone">Mobile number</label>
-          <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="03xx xxxxxxx" dir="ltr" required>
-        </div>
-      </div>
+      <form id="booking" class="panel" novalidate>
+        <p class="offline-note" id="offlineBanner" role="status" hidden data-i18n="offline"></p>
+        <ol class="progress" id="progress" aria-hidden="true"><li></li><li></li><li></li><li></li></ol>
 
-      <h2 data-i18n="step3">3. Receiver</h2>
-      <div class="row">
-        <div class="field">
-          <label for="receiverName" data-i18n="receiverName">Receiver's name</label>
-          <input id="receiverName" name="receiverName" type="text" required>
-        </div>
-        <div class="field">
-          <label for="receiverPhone" data-i18n="receiverPhone">Receiver's mobile number</label>
-          <input id="receiverPhone" name="receiverPhone" type="tel" placeholder="03xx xxxxxxx" dir="ltr" required>
-        </div>
-      </div>
-      <div class="field">
-        <label for="deliveryAddress" id="deliveryAddressLabel"></label>
-        <input id="deliveryAddress" name="deliveryAddress" type="text">
-        <p class="muted small" id="deliveryAddressNote"></p>
-      </div>
+        <fieldset data-panel="1">
+          <legend tabindex="-1" data-i18n="s1"></legend>
+          <div class="seg" role="radiogroup" data-i18n-aria="routeLabel">
+            <label><input type="radio" name="dir" value="up" checked><span data-i18n="up"></span></label>
+            <label><input type="radio" name="dir" value="down"><span data-i18n="down"></span></label>
+          </div>
+          <div class="field">
+            <label for="kg" data-i18n="kg"></label>
+            <div class="weight">
+              <input id="kg" name="kg" type="number" inputmode="decimal" min="1" step="any" value="50">
+              <div class="chips" id="chips">
+                <button type="button" data-kg="20">20</button><button type="button" data-kg="50">50</button><button type="button" data-kg="100">100</button><button type="button" data-kg="500">500</button>
+              </div>
+            </div>
+          </div>
+          <div class="field">
+            <label for="goods" data-i18n="goods"></label>
+            <input id="goods" name="goods" type="text" data-i18n-ph="goodsPh">
+          </div>
+        </fieldset>
 
-      <div class="quote" aria-live="polite">
-        <h2 data-i18n="price">Your price</h2>
-        <dl id="quote"></dl>
-      </div>
-      <p class="small" id="error" role="alert" style="color:var(--bad)" hidden></p>
-      <div class="book-buttons" id="bookButtons">
-        <div class="book-wa">
-          <button class="primary block" type="submit" data-i18n="book">Book on WhatsApp</button>
-          <p class="muted small" data-i18n="bookNote">This opens WhatsApp with your booking written out. Press send to confirm.</p>
-        </div>
-        <div class="book-sms">
-          <button class="block" type="button" id="bookSms" data-i18n="bookSms">No internet? Book by SMS</button>
-          <p class="muted small" data-i18n="bookSmsNote">Sends the same booking as a normal text message.</p>
-        </div>
-      </div>
-    </form>
+        <fieldset data-panel="2" hidden>
+          <legend tabindex="-1" data-i18n="s2"></legend>
+          <p class="ask" data-i18n="askPickup"></p>
+          <div class="choices">
+            <label><input type="radio" name="pickup" value="" checked><span><b data-i18n="pickupNo"></b><small data-i18n="free"></small></span></label>
+            <label><input type="radio" name="pickup" value="1"><span><b data-i18n="pickupYes"></b><small id="pickupFee"></small></span></label>
+          </div>
+          <div class="field" id="pickupAddressField" hidden>
+            <label for="pickupAddress" data-i18n="pickupAddress"></label>
+            <input id="pickupAddress" name="pickupAddress" type="text">
+          </div>
+          <p class="ask" data-i18n="askDelivery"></p>
+          <div class="choices">
+            <label><input type="radio" name="delivery" value="" checked><span><b data-i18n="deliveryNo"></b><small data-i18n="free"></small></span></label>
+            <label><input type="radio" name="delivery" value="1"><span><b data-i18n="deliveryYes"></b><small id="deliveryFee"></small></span></label>
+          </div>
+          <div class="field" id="deliveryAddressField" hidden>
+            <label for="deliveryAddress" data-i18n="receiverAddress"></label>
+            <input id="deliveryAddress" name="deliveryAddress" type="text">
+          </div>
+          <div class="field">
+            <label for="cod" data-i18n="cod"></label>
+            <input id="cod" name="cod" type="number" inputmode="numeric" min="0" step="any" placeholder="0">
+            <p class="hint" id="codNote"></p>
+          </div>
+        </fieldset>
 
-    <section class="card">
-      <h2 data-i18n="how">How it works</h2>
-      <ol class="steps">
-        <li data-i18n="how1">Send the booking on WhatsApp. We reply with the drop-off point or pickup time.</li>
-        <li data-i18n="how2">We weigh the goods at handover. The final price uses the weighed kg.</li>
-        <li data-i18n="how3">You get a WhatsApp update when the truck leaves and when the goods arrive.</li>
-        <li data-i18n="how4">The receiver gets a 4-digit handover code. We hand over goods, and take cash, only against that code.</li>
-      </ol>
-    </section>
+        <fieldset data-panel="3" hidden>
+          <legend tabindex="-1" data-i18n="s3"></legend>
+          <p class="ask" data-i18n="sender"></p>
+          <div class="pair">
+            <div class="field"><label for="name" data-i18n="name"></label><input id="name" name="name" type="text" autocomplete="name"></div>
+            <div class="field"><label for="phone" data-i18n="phone"></label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="03xx xxxxxxx" dir="ltr"></div>
+          </div>
+          <div class="field"><label for="business" data-i18n="business"></label><input id="business" name="business" type="text" autocomplete="organization"></div>
+          <p class="ask" data-i18n="receiver"></p>
+          <div class="pair">
+            <div class="field"><label for="receiverName" data-i18n="receiverName"></label><input id="receiverName" name="receiverName" type="text" autocomplete="off"></div>
+            <div class="field"><label for="receiverPhone" data-i18n="receiverPhone"></label><input id="receiverPhone" name="receiverPhone" type="tel" autocomplete="off" placeholder="03xx xxxxxxx" dir="ltr"></div>
+          </div>
+        </fieldset>
 
-    <section class="card notice small">
-      <b data-i18n="noticeTitle">Good to know.</b> <span data-i18n="notice">The Skardu road closes at times for landslides and floods. When it does, goods wait safely and we message you with the new date. We do not carry fuel, weapons, live animals or anything illegal.</span>
-    </section>
-  </main>
+        <fieldset data-panel="4" hidden>
+          <legend tabindex="-1" data-i18n="s4"></legend>
+          <p data-i18n="checkSlip"></p>
+          <div id="slipHere"></div>
+          <div class="send" id="send">
+            <button type="button" class="wa" id="bookWa" data-i18n="book"></button>
+            <button type="button" id="bookSms" data-i18n="bookSms"></button>
+          </div>
+          <p class="hint" data-i18n="bookNote"></p>
+        </fieldset>
+
+        <fieldset data-panel="5" hidden>
+          <legend tabindex="-1" data-i18n="s5"></legend>
+          <p id="sentText"></p>
+          <div class="send">
+            <button type="button" id="resend" data-i18n="resend"></button>
+            <button type="button" class="primary" id="another" data-i18n="another"></button>
+          </div>
+        </fieldset>
+
+        <div class="bar" id="bar">
+          <button type="button" id="back" data-i18n="back" hidden></button>
+          <div class="price" aria-live="polite"><small id="priceNote"></small><strong id="price"></strong></div>
+          <button type="submit" class="primary" id="next"></button>
+        </div>
+      </form>
+
+      <aside class="slip-col" id="slipCol">
+        <article class="slip" id="slip" data-i18n-aria="slipTitle">
+          <header><b>Baltistan Cargo</b><span data-i18n="slipTitle"></span></header>
+          <p class="slip-no"><span data-i18n="slipNo"></span> <bdi id="slipRef"></bdi></p>
+          <dl id="slipRows"></dl>
+          <dl class="slip-money" id="slipMoney"></dl>
+          <p class="slip-foot" data-i18n="slipFoot"></p>
+          <span class="stamp" aria-hidden="true" data-i18n="stamp"></span>
+        </article>
+      </aside>
+    </main>
+  </div>
+
+  <section class="road wrap">
+    <h2 data-i18n="roadTitle"></h2>
+    <ol class="stops">
+      <li data-i18n="stop1"></li><li data-i18n="stop2"></li><li data-i18n="stop3"></li><li data-i18n="stop4"></li><li data-i18n="stop5"></li><li data-i18n="stop6"></li>
+    </ol>
+    <p data-i18n="roadText"></p>
+  </section>
+
+  <section class="hub">
+    <div class="wrap hub-in">
+      <div>
+        <h2 data-i18n="hubTitle"></h2>
+        <p data-i18n="hubText"></p>
+        <a class="btn primary" data-addr href="address" data-i18n="addrLink"></a>
+      </div>
+      <figure class="parcel">
+        <figcaption data-i18n="example"></figcaption>
+        <p dir="ltr">Baltistan Cargo, Rawalpindi hub<br><b>FOR: Your shop, Skardu</b><br>Code: BC-3XX-XXXXXXX</p>
+      </figure>
+    </div>
+  </section>
+
+  <section class="wrap duo">
+    <div>
+      <p class="digits" aria-hidden="true" dir="ltr"><i>4</i><i>0</i><i>7</i><i>1</i></p>
+      <h2 data-i18n="codeTitle"></h2>
+      <p data-i18n="codeText"></p>
+    </div>
+    <div>
+      <p class="cash" aria-hidden="true"><span data-i18n="cashFrom"></span><span data-i18n="cashTo"></span></p>
+      <h2 data-i18n="cashTitle"></h2>
+      <p id="cashText"></p>
+    </div>
+  </section>
+
+  <section class="wrap after">
+    <h2 data-i18n="how"></h2>
+    <ol>
+      <li data-i18n="how1"></li><li data-i18n="how2"></li><li data-i18n="how3"></li><li data-i18n="how4"></li>
+    </ol>
+  </section>
+
+  <section class="wrap faq" id="questions">
+    <h2 data-i18n="navQuestions"></h2>
+    <details><summary data-i18n="q1"></summary><p data-i18n="a1"></p></details>
+    <details><summary data-i18n="q2"></summary><p data-i18n="a2"></p></details>
+    <details><summary data-i18n="q3"></summary><p data-i18n="a3"></p></details>
+    <details><summary data-i18n="q4"></summary><p data-i18n="a4"></p></details>
+  </section>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <div>
+        <p class="foot-lead" data-i18n="footLead"></p>
+        <a class="foot-num" id="footNum" dir="ltr"></a>
+      </div>
+      <p><a id="bizRate" target="_blank" rel="noopener" data-i18n="bizButton"></a><a href="card" data-i18n="cardLink"></a></p>
+    </div>
+  </footer>
 
   <script src="config.js"></script>
   <script src="core.js"></script>
