@@ -1,28 +1,28 @@
 :root {
-  --bg: #f6f3ee;
+  --bg: #f3f5fa;
   --surface: #ffffff;
-  --ink: #1c2a33;
-  --muted: #5d6b74;
-  --line: #ddd6cb;
-  --brand: #1f5f6b;
+  --ink: #151c2e;
+  --muted: #56607a;
+  --line: #d3dae8;
+  --brand: #1a3a8f;
   --brand-ink: #ffffff;
-  --accent: #d9822b;
+  --accent: #c0261c;
   --good: #1e7a4c;
   --bad: #b3372f;
-  --radius: 12px;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --radius: 10px;
+  font-family: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #12191d;
-    --surface: #1b252b;
-    --ink: #e8eef1;
-    --muted: #9aa9b2;
-    --line: #2f3d45;
-    --brand: #4fb3c4;
-    --brand-ink: #0b1418;
-    --accent: #f0a04b;
+    --bg: #0e1424;
+    --surface: #182036;
+    --ink: #e9edf7;
+    --muted: #a3aec8;
+    --line: #2f3b5c;
+    --brand: #8fb0ff;
+    --brand-ink: #0e1424;
+    --accent: #ff8d83;
     --good: #5fcb94;
     --bad: #f08379;
   }
@@ -41,7 +41,7 @@ a { color: var(--brand); }
 .num { font-variant-numeric: tabular-nums; }
 
 header.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px; max-width: 1040px; margin: 0 auto; }
-.logo { font-weight: 700; letter-spacing: 0.01em; color: var(--ink); text-decoration: none; }
+.logo { font-family: "Barlow Condensed", "Barlow", sans-serif; font-weight: 700; font-size: 1.6rem; color: var(--ink); text-decoration: none; }
 .logo span { color: var(--accent); }
 .top-right { display: flex; align-items: center; gap: 12px; }
 .lang-toggle { min-height: 36px; padding: 4px 12px; font-weight: 700; }
@@ -51,7 +51,8 @@ html:lang(ur) body, html:lang(ur) input, html:lang(ur) button, html:lang(ur) tex
 html:lang(ur) body { line-height: 2.1; }
 html:lang(ur) h1 { line-height: 1.9; font-size: 1.5rem; }
 html:lang(ur) h2, html:lang(ur) label, html:lang(ur) .quote dl { line-height: 2; }
-html:lang(ur) .logo, html:lang(ur) input[type="number"], html:lang(ur) input[type="tel"] { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+html:lang(ur) .logo { font-family: "Barlow Condensed", sans-serif; }
+html:lang(ur) input[type="number"], html:lang(ur) input[type="tel"] { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
 
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; margin-bottom: 16px; }
 .notice { border-inline-start: 4px solid var(--accent); }
