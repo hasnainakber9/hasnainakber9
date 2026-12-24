@@ -20,9 +20,9 @@ live in the user's Drive, e.g. "Syed_Hasnain_Akber_IEJ_Researcher_CV" and "…_F
 - Assistant Manager, Monitoring & Evaluation, The Dawood Foundation (Aug/Sep 2026–present)
 - Manager, M&E, Sapphire Consulting / Sindh Enterprise Incubation Center (Dec 2025–May 2026):
   M&E frameworks, indicators, Power BI/Excel reporting
-- Research Fellow, Equitech Futures / Civic Tech Institute (Mar 2024–Dec 2025): mixed-methods
+- Research Fellow, Equitech Futures / Civic Tech Institute (Mar–Dec 2024, from the employer's certificate; older texts say 2025): mixed-methods
   research in Gilgit-Baltistan, 40+ interviews in Urdu and Balti
-- Executive Program Assistant, United People Global (Sep 2023–Jul 2024)
+- Executive Program Assistant, United People Global (Nov 2023–Jul 2024)
 - Teach For Pakistan Fellow (Jul 2022–Aug 2023)
 - Founder & Executive Director, Young Shapers (**2019–2022**, corrected by the user on 27 Nov 2026; older CVs say "present"): 600+ youth in Gilgit-Baltistan and
   Chitral; Act Clean Fellowship (80 fellows, 19 local environmental actions); GreenClassrooms

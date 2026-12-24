@@ -9,7 +9,7 @@ Syed Hasnain Akber
 
 **Research position**
 
-- Research Fellow, Equitech Futures and Civic Tech Institute (March 2024 to December 2025): mixed-methods research in Gilgit-Baltistan, more than 40 interviews in Urdu and Balti.
+- Research Fellow, Equitech Futures and Civic Tech Institute (March to December 2024): mixed-methods research in Gilgit-Baltistan, more than 40 interviews in Urdu and Balti.
 
 **Conference papers**
 
