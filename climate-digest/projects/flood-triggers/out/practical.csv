@@ -1,0 +1,9 @@
+check,years,n,right_payouts,loss_covered,chance
+seen to 28 Aug,18,61,0.542,0.649,0.261
+seen to 14 Sep,18,61,0.604,0.733,0.261
+seen to 30 Sep,18,61,0.75,0.941,0.261
+seen to 31 Oct (the planned trigger),18,61,0.75,0.941,0.261
+aqua,18,61,0.812,0.954,0.261
+"  Terra, same years as aqua",18,61,0.75,0.941,0.261
+viirs,14,50,0.583,0.902,0.292
+"  Terra, same years as viirs",14,50,0.562,0.86,0.292

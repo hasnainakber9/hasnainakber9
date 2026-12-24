@@ -24,7 +24,9 @@ def triggers():
 
 def table(measure):
     L = pd.read_csv(os.path.join(D, "losses", "losses.csv"))
-    L = L[(L.field == measure) & pd.to_numeric(L.value, errors="coerce").notna()].assign(loss=lambda d: d.value.astype(float))[["province", "year", "loss"]]
+    L = L[(L.field == measure) & (L.source_tier == "official") & pd.to_numeric(L.value, errors="coerce").notna()].assign(loss=lambda d: d.value.astype(float))
+    L["province"] = L.province.replace({"FATA": "Khyber Pakhtunkhwa", "Islamabad": "Punjab", "Azad Jammu and Kashmir": "Azad Kashmir"})      # as in the plan: former tribal areas with KP
+    main = L.groupby(["province", "year"]).loss.sum().reset_index(); L = main
     d = triggers().merge(L, on=["province", "year"])
     d = d[d.year >= 2008].copy()
     d["loss_rate"] = 1000 * d.loss / d.population
@@ -79,7 +81,7 @@ def run(measure):
 
 if __name__ == "__main__":
     os.makedirs(O, exist_ok=True); res = []
-    for ms in ("houses_damaged", "people_affected"):
+    for ms in ("houses_damaged", "affected_people"):
         d, r = run(ms); res.append(r); d.drop(columns=[c for c in d if c.startswith("r_")]).round(4).to_csv(os.path.join(O, f"panel_{ms}.csv"), index=False)
         n = d[d.province.isin(MAIN)].groupby("province").year.agg(["count", "min", "max"]); print(f"\n== {ms}\n{n.to_string()}\n"); print(r.drop(columns=[c for c in r if c.startswith("rho_")]).round(2).to_string(index=False))
     R = pd.concat(res); R.round(4).to_csv(os.path.join(O, "results.csv"), index=False)

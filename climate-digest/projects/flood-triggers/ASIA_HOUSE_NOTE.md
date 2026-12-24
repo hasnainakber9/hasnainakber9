@@ -1,0 +1,14 @@
+# For the Asia House proposal (due 31 January 2027, 23:59)
+
+The proposal promises to test triggers on past floods. The first country is now done, which makes the plan more believable.
+
+**Suggested new paragraph, to go after "What I already know" (facts are ready, put it in your own words):**
+
+> I have already run the first country. For Pakistan I wrote the rules down first, then compared three triggers with official house damage in four provinces from 2008 to 2025. A payout based on water seen by satellite would have covered 94% of the damage that a perfect trigger could cover. Heavy rain reached 56% and river runoff 65%. The satellite missed the fast flood in Punjab in 2014 and did poorly in the mountains. It also knew the full answer only by the end of September, so it can bring money in weeks, not days.
+
+**If they ask in an interview**
+- *Is that not just 2010 and 2022?* Partly. Without them, water still covers 81%, against 61% for rain, but it picks only half of the worst years.
+- *Is the gap to rain certain?* No. It holds in 95% of redraws. That is why the fellowship adds more countries and goes down to districts.
+- *What did you learn that surprised you?* The satellite used stopped this December. Contracts need a named replacement.
+
+**Change in step 1 of "What I will do":** Pakistan by province is done. The work is districts, then the Philippines, Bangladesh and Laos.

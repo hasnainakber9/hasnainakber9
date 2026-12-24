@@ -122,8 +122,10 @@ The credit lines are printed at the end of every report.
 1. **Earth Engine needs a paid plan for paid work.** The project runs on the free noncommercial tier. Google states
    that noncommercial use is free and commercial use is charged
    (https://developers.google.com/earth-engine/guides, https://earthengine.google.com/noncommercial). The pay-as-you-go
-   "Limited" plan lists USD 0.40 per compute hour (https://cloud.google.com/earth-engine/pricing). We did not
-   measure how many compute hours one screen uses. Measure it on the first paid run. The free pilot screens in
+   "Limited" plan has no monthly fee and lists USD 0.40 per compute hour, for the kind of calls this tool makes
+   (https://cloud.google.com/earth-engine/pricing, read 24 December 2026). We measured one screen of 2 sites with
+   Earth Engine's own profiler: 0.73 compute hours, about USD 0.29, most of it for the 2040s projections
+   (`checks/measure_compute.py`, `checks/compute.json`). So count about USD 0.15 a site, or USD 0.05 without projections. The free pilot screens in
    `OFFER.md` are a grey area: ask Google or switch the project first.
 2. **Do not use `--with-gfd`** for anything paid.
 3. **Put a name and a contact** where the pages say `[[TODO: contact]]`.
