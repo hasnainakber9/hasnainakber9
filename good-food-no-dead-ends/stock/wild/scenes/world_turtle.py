@@ -425,10 +425,10 @@ def build(preview=False):
     # a mist blob: one sphere whose opacity fades to nothing at its own outline, torn by noise
     mist, N, L = kit._new_mat("mist"); lw = N.new("ShaderNodeLayerWeight"); lw.inputs[0].default_value = 0.5; tc = N.new("ShaderNodeTexCoord"); oi = N.new("ShaderNodeObjectInfo"); va = N.new("ShaderNodeVectorMath"); va.operation = "ADD"; L.new(tc.outputs["Object"], va.inputs[0]); sc3 = mth("MULTIPLY", oi.outputs["Random"], 40.0); L.new(sc3, va.inputs[1])
     nz_ = N.new("ShaderNodeTexNoise"); nz_.inputs["Scale"].default_value = 1.6; nz_.inputs["Detail"].default_value = 5; L.new(va.outputs[0], nz_.inputs["Vector"]); ge = N.new("ShaderNodeNewGeometry")
-    core = mth("SUBTRACT", 1.0, lw.outputs["Facing"]); nn2 = N.new("ShaderNodeMapRange"); nn2.inputs["From Min"].default_value = 0.34; nn2.inputs["From Max"].default_value = 0.66; L.new(nz_.outputs[0], nn2.inputs["Value"]); al = mth("MULTIPLY", mth("MULTIPLY", mth("POWER", core, 1.6), nn2.outputs[0]), mth("MULTIPLY", oi.outputs["Alpha"], mth("SUBTRACT", 1.0, ge.outputs["Backfacing"])))
+    core = mth("SUBTRACT", 1.0, lw.outputs["Facing"]); nn2 = N.new("ShaderNodeMapRange"); nn2.inputs["From Min"].default_value = 0.34; nn2.inputs["From Max"].default_value = 0.66; sp_ = N.new("ShaderNodeSeparateColor"); L.new(oi.outputs["Color"], sp_.inputs[0]); vb = N.new("ShaderNodeVectorMath"); vb.operation = "ADD"; L.new(tc.outputs["Object"], vb.inputs[0]); L.new(mth("MULTIPLY", sp_.outputs[0], 40.0), vb.inputs[1]); nzb = N.new("ShaderNodeTexNoise"); nzb.inputs["Scale"].default_value = 1.6; nzb.inputs["Detail"].default_value = 5; L.new(vb.outputs[0], nzb.inputs["Vector"]); two = mth("ADD", mth("MULTIPLY", nz_.outputs[0], mth("SUBTRACT", 1.0, sp_.outputs[1])), mth("MULTIPLY", nzb.outputs[0], sp_.outputs[1])); L.new(two, nn2.inputs["Value"]); al = mth("MULTIPLY", mth("MULTIPLY", mth("POWER", core, 1.6), nn2.outputs[0]), mth("MULTIPLY", oi.outputs["Alpha"], mth("SUBTRACT", 1.0, ge.outputs["Backfacing"])))
     em = N.new("ShaderNodeEmission"); em.inputs[0].default_value = (1.0, 0.70, 0.58, 1); em.inputs[1].default_value = 0.80; tp = N.new("ShaderNodeBsdfTransparent"); mx = N.new("ShaderNodeMixShader"); L.new(al, mx.inputs[0]); L.new(tp.outputs[0], mx.inputs[1]); L.new(em.outputs[0], mx.inputs[2]); L.new(mx.outputs[0], N["Material Output"].inputs["Surface"]); mist.use_transparent_shadow = False
     bm = bmesh.new(); bmesh.ops.create_icosphere(bm, subdivisions=4, radius=1.0); bmesh.ops.delete(bm, geom=[v for v in bm.verts if v.co.y > 0.45], context="VERTS"); bme_ = bpy.data.meshes.new("blob"); bm.to_mesh(bme_); bm.free(); bme_.polygons.foreach_set("use_smooth", np.ones(len(bme_.polygons), bool)); bme_.materials.append(mist)
-    def blob(a, s=(1, 1, 1)): o = bpy.data.objects.new("mist", bme_); sc.collection.objects.link(o); o.color = (1, 1, 1, a); o.scale = s; o.visible_shadow = False; o.visible_diffuse = False; o.visible_glossy = False; return o
+    def blob(a, s=(1, 1, 1)): o = bpy.data.objects.new("mist", bme_); sc.collection.objects.link(o); o.color = (0, 0, 1, a); o.scale = s; o.visible_shadow = False; o.visible_diffuse = False; o.visible_glossy = False; return o
     prot = [cloud(k, 0.55 if k < 3 else 0.0) for k in range(6)]
     for p in prot: p.data.materials.append(cm); p.hide_render = True; p.location = (0, 0, -500)
     fwd = Vector(FWD); lat = Vector((-FWD[1], FWD[0], 0)); g = np.random.default_rng(21); moving = []
@@ -437,7 +437,7 @@ def build(preview=False):
     # the moving sea: one strip of pattern of length LP along the flight path, repeated
     ncl = 0
     camy = -25.0
-    pat = []
+    pat = []; reps = {}                                                     # (kind, place in the pattern, repeat) -> object
     for lv in np.arange(-46, 46, 1.0):
         for k in range(4):
             a_ = g.uniform(0, LP); l_ = lv + g.uniform(-0.7, 0.7); s = g.choice([1.5, 2.2, 3.2, 4.6], p=[0.34, 0.34, 0.22, 0.10]) * g.uniform(0.8, 1.2)
@@ -449,7 +449,7 @@ def build(preview=False):
             for sh in (0, -0.5, -1.0):                                     # keep it only if it is ever in the picture
                 w_ = p + fwd * (LP * sh); dy = w_.y - camy
                 if dy > 6 and abs(w_.x) < dy * 0.42 + s * 1.6 + 1 and w_.y < 42: ok = True
-            if ok: o = puff(p.x, p.y, z, s, sz, k, rot); moving.append((o, p.copy(), z)); ncl += 1
+            if ok: o = puff(p.x, p.y, z, s, sz, k, rot); moving.append((o, p.copy(), z)); ncl += 1; reps[("c", a_, l_, rep)] = (o, s, p.copy(), z)
     for _ in range(330):                                                    # the far sea and the towers on the horizon hardly move: they stand still
         y = 36 + 210 * g.random() ** 1.5; x = g.uniform(-1, 1) * (y + 31) * 0.46; s = g.uniform(4, 7) * (1 + y / 90); tall = g.random() < 0.10 and y > 90; puff(x, y, CLOUD_Z - s * 0.62, s * (0.9 if tall else 1.0), s * (1.7 if tall else 0.62), int(g.integers(3, 6)) if tall else int(g.integers(0, 6)), g.uniform(0, TAU)); ncl += 1
     print(f"{ncl} clouds ({len(moving)} moving)", flush=True)
@@ -465,8 +465,24 @@ def build(preview=False):
         a_, l_, s = g.uniform(0, LP), g.uniform(-16, 26), g.uniform(2.0, 4.6); z = CLOUD_Z + g.uniform(-0.3, 0.7)
         for rep in range(-3, 4):
             p = fwd * (a_ + rep * LP) + lat * l_
-            if any(((p + fwd * LP * sh).y > camy + 8 and abs((p + fwd * LP * sh).x) < ((p + fwd * LP * sh).y - camy) * 0.42 + s * 1.5) for sh in (0, -0.5, -1.0)) and p.y < 34: o = blob(0.55, (s * 1.7, s, s * 0.34)); o.rotation_euler = (0, 0, 0.3); moving.append((o, p.copy(), z)); veils.append(o)
+            if any(((p + fwd * LP * sh).y > camy + 8 and abs((p + fwd * LP * sh).x) < ((p + fwd * LP * sh).y - camy) * 0.42 + s * 1.5) for sh in (0, -0.5, -1.0)) and p.y < 34: o = blob(0.55, (s * 1.7, s, s * 0.34)); o.rotation_euler = (0, 0, 0.3); moving.append((o, p.copy(), z)); veils.append(o); reps[("v", a_, l_, rep)] = (o, s, p.copy(), z)
 
+    def random_of(o):                                                                             # Object Info > Random, as Blender derives it from the name
+        M32 = 0xffffffff; h = 0
+        for ch in o.name.encode(): h = (h * 37 + ch) & M32
+        rot = lambda x, k: ((x << k) | (x >> (32 - k))) & M32; a = b = c = (0xdeadbeef + 8 + 13) & M32; a = (a + h) & M32
+        for k in ((14, 11, 25), (16, 4, 14), (24,)):
+            c = ((c ^ b) - rot(b, k[0])) & M32
+            if len(k) == 3: a = ((a ^ c) - rot(c, k[1])) & M32; b = ((b ^ a) - rot(a, k[2])) & M32
+        return c / M32
+    hand = []
+    for (kind, a_, l_, r), (o, s, p, z) in list(reps.items()):
+        prev = reps.get((kind, a_, l_, r - 1))
+        if kind == "v" or not prev: hand.append((o, z, s, kind, "swap" if prev else "out", random_of(prev[0]) if prev else 0.0))
+        if (kind, a_, l_, r + 1) not in reps:
+            n = bpy.data.objects.new("arrive", o.data); sc.collection.objects.link(n); n.scale = o.scale; n.rotation_euler = o.rotation_euler
+            for k in ("visible_shadow", "visible_diffuse", "visible_glossy"): setattr(n, k, getattr(o, k))
+            moving.append((n, p + fwd * LP, z)); hand.append((n, z, s, kind, "in", random_of(o)))
     # ------------------------------------------------------------------ birds
     nbd = 22; bg = np.random.default_rng(5); bird = [(0.35 + bg.normal() * 0.5, -0.9 + bg.normal() * 1.1, 4.4 + bg.uniform(-0.6, 1.5), bg.uniform(1.6, 3.3), int(bg.choice([1, 1, 2])), bg.random(), int(bg.integers(7, 11)), bg.uniform(0.75, 1.15)) for _ in range(nbd)]
     bvx = np.array([(0, 0.45, 0), (0.06, 0.05, 0), (0, -0.40, 0), (-0.06, 0.05, 0), (0.05, 0.22, 0), (0.05, -0.10, 0), (0.50, 0.20, 1), (0.48, -0.06, 1), (1.05, -0.12, 2), (-0.05, 0.22, 0), (-0.05, -0.10, 0), (-0.50, 0.20, 1), (-0.48, -0.06, 1), (-1.05, -0.12, 2), (0.12, -0.55, 0), (-0.12, -0.55, 0)], float); bfc = [(0, 3, 2, 1), (4, 5, 7, 6), (6, 7, 8), (10, 9, 11, 12), (12, 11, 13), (2, 15, 14)]
@@ -509,9 +525,16 @@ def build(preview=False):
         FV = np.concatenate([fl[k].V[::23] for k in (0, 1)]) @ Mn[:3, :3].T + Mn[:3, 3]
         def clear(o): return float(ss(0.75, 1.5, np.sqrt((((FV - np.array(o.location)) / np.array(o.scale)) ** 2).sum(1).min())))      # mist parts where a flipper cuts through
         for o, i, p0, jit, w_ in spray:                                                            # spray leaves the falling water, swells and is left behind
-            a_ = (t * 1 + p0) % 1.0; k = bases[i]; q_ = k[int(len(k) * (0.62 + 0.30 * a_))]; s = (0.35 + 1.1 * a_) * (0.30 + w_ * 1.5); o.location = (q_[0] + jit[0] * (0.3 + a_) - FWD[0] * a_ * 1.4, q_[1] + jit[1] * (0.3 + a_) - FWD[1] * a_ * 1.4, q_[2] + 0.1); o.scale = (s, s, s * 0.85); o.color = (1, 1, 1, 0.85 * math.sin(math.pi * a_) ** 1.2 * clear(o))
+            a_ = (t * 1 + p0) % 1.0; k = bases[i]; q_ = k[int(len(k) * (0.62 + 0.30 * a_))]; s = (0.35 + 1.1 * a_) * (0.30 + w_ * 1.5); o.location = (q_[0] + jit[0] * (0.3 + a_) - FWD[0] * a_ * 1.4, q_[1] + jit[1] * (0.3 + a_) - FWD[1] * a_ * 1.4, q_[2] + 0.1); o.scale = (s, s, s * 0.85); o.color = (0, 0, 1, 0.85 * math.sin(math.pi * a_) ** 1.2 * clear(o))
         for o, p, z in moving: o.location = (p.x - FWD[0] * LP * t, p.y - FWD[1] * LP * t, z)
-        for o in veils: o.color = (1, 1, 1, 0.55 * clear(o))
+        # Repeat r ends the loop where repeat r - 1 began it, so over the last 36 frames each turns into the one it replaces: a veil takes
+        # over its texture, and what has no neighbour (culled at the edge of the view) sinks or fades out, or rises or fades in.
+        w = float(ss(1 - 36 / 125, 1, t))
+        for o in veils: o.color = (0, 0, 1, 0.55 * clear(o))
+        for o, z, s, kind, how, rnd in hand:
+            if how == "in": o.hide_render = w <= 0
+            if kind == "c": o.location.z = z - (2.6 * s + 1.5) * (w if how == "out" else 1 - w)
+            else: o.color = (rnd, {"swap": w, "out": 0, "in": 1}[how], 1, 0.55 * clear(o) * {"swap": 1, "out": 1 - w, "in": w}[how])
         for o, p, s, a_ in wisps: o.location = (p[0], p[1] - 0.30 * math.sin(TAU * t + a_), p[2] + 0.05 * math.sin(TAU * t + a_ + 1)); k = 1 + 0.10 * math.sin(TAU * t + a_ * 2); o.scale = (s * 1.4 * k, s * 0.8, s * 0.55 * k)
         pose_birds(t, M)
     return dict(centre=(-0.30, 0, 0.30), H=11.7, lens=40, fstop=16, elev=8.5, fill=0.86, exposure=0.0, samples=4, look="AgX - High Contrast", focus=(-1.5, -3.0, 1.2), start=0, update=update)

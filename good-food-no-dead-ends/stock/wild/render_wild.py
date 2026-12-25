@@ -69,10 +69,11 @@ if a.sheet:
     sh.save(os.path.join(a.out, f"{a.scene}_sheet.jpg"), quality=90); print("sheet:", os.path.join(a.out, f"{a.scene}_sheet.jpg"))
 elif a.seam:
     im = {}
-    for t in (0.0, 1 / 125, 124 / 125, 1.0):
+    for t in (0.0, 1 / 125, 124 / 125, 1 - 1e-5, 1e-5):   # not 1.0: update() wraps its phase, so 1.0 would only compare frame 1 with itself
         p = os.path.join(a.out, f"{a.scene}_seam.png"); shoot(t, p); im[t] = np.asarray(Image.open(p).convert("L"), np.float32)
     d = lambda x, y: float(np.abs(im[x] - im[y]).mean())
-    print(f"t=1 vs t=0: {d(1.0, 0.0):.3f} (must be ~0) | first step {d(0.0, 1/125):.3f} | last step {d(124/125, 1.0):.3f} (should be alike)")
+    tile = lambda x, y: float(np.abs(im[x] - im[y])[:H // 40 * 40, :W // 40 * 40].reshape(H // 40, 40, W // 40, 40).mean((1, 3)).max())
+    print(f"just before the join vs frame 1: {d(1 - 1e-5, 0.0):.3f}, worst 40 px tile {tile(1 - 1e-5, 0.0):.2f} (the same tiny step away from the join, i.e. render noise: {d(1e-5, 0.0):.3f}, {tile(1e-5, 0.0):.2f}) | first step {d(0.0, 1/125):.3f} | last step {d(124/125, 0.0):.3f} (should be alike)")
 elif a.time:
     print(f"1080p frame: {shoot(0.3, os.path.join(a.out, f'{a.scene}_time.png')):.1f}s (second frame, scene cached: ", end=""); print(f"{shoot(0.31, os.path.join(a.out, f'{a.scene}_time2.png')):.1f}s)")
 else:
