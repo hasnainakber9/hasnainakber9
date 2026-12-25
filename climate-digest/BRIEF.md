@@ -55,7 +55,7 @@ one conversation.
 
 
 1. `git pull` on the working branch.
-2. Run `python3 climate-digest/tools/harvest.py`, which takes about a minute. Read
+2. Run `python3 climate-digest/tools/harvest.py` in the background (it took 8 minutes on 25 Dec 2026). Read
    `climate-digest/harvest/<date>.md`: ENSO numbers, software and product version
    changes, ECMWF forum notices, and ranked literature candidates. Candidates are
    leads only; the keyword score is crude.
@@ -75,6 +75,9 @@ one conversation.
     - Use the "this winter so far" numbers in the climate context line for northern Pakistan.
 7. Write the issue (format below) to `climate-digest/<YYYY-MM-DD>.md`.
 8. Update `climate-digest/opportunities.md` (see "Opportunities" below).
+8b. **Deadline check, before the email goes out:** `git pull` again, then list every tracker row due in the next
+    21 days, in all sections, also the ones that other sessions added. Each row is in the issue, or there is a
+    reason to leave it out. (On 25 Dec 2026 three closings on 31 December were missed.)
 9. Record included items: `python3 climate-digest/tools/mark_seen.py "<doi>|<title>" ...`
 10. Commit with `Climate digest <YYYY-MM-DD>` (include the harvest .md, state/, and
     opportunities.md) and push to the session's working branch.
