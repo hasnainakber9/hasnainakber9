@@ -39,6 +39,30 @@ Status key: 🔎 found · ✍️ drafting · 📤 ready for you to submit · ✅
 | **10 Feb** | EUPeace abstract | `applications/eupeace-2027/` | Submit |
 | **25 Feb** | ISCRAM paper (finished draft) | `applications/iscram-2027/`; paper in the private repo | Read, edit, submit |
 
+## Competitions, built on 24 and 25 December 2026
+
+Every entry is finished or nearly finished and waits for you. Files and form texts are in the private repository `municipal-qa`, folder `competitions/`. Nothing was sent. Each folder has an `ENTRY.md` or `SUBMISSION.md` with the steps. Deadlines are from the official pages, read on 24 December.
+
+| Deadline | Competition | Prize | Folder | You do |
+|---|---|---|---|---|
+| **28 Dec** (to be safe) | [Create AI Agents Championship](https://www.dubaichamberdigital.com/en/create-ai-agents), Dubai | $150,000 in each of four categories | `saaya` | Register now. Upload prototype, deck, video and report in January. Finalists travel to Dubai |
+| **31 Dec** | [Research Software Catalyst Fund](https://researchsoftwarecatalyst.fund/apply/) | up to $50,000 | `research-software-catalyst` | Check the day rate and the time, then send by 30 Dec |
+| **31 Dec** (free), 31 Jan ($5) | [CCCL Film Festival](https://www.ccclfilmfestival.com/en/submit), Asian Short Film | 50,000, 30,000, 20,000 baht | `film` | Upload the film, send the link |
+| **31 Dec** | [DH Awards](https://forms.gle/2W8m4X1kaCkVcMBE8), nominations | none, public vote | `forms` | Ten minutes |
+| apply now, closes 5 Feb | [ClickHouse Data for Good hackathon](https://globalhackathon.clickhouse.com/) | $5,000, 2,500, 1,500 | `forms` | Apply. Code only from 4 Jan |
+| **7 Jan** 23:45 Pacific (8 Jan, 12:45 PKT) | [Chroma Awards](https://chromaawards.com/) | $2,000, 1,000, 500 in each category | `xr-world`, `forty-one-names`, `film` | One category for each work, public links |
+| **11 Jan** 21:00 PKT | [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/) | $5,000, 3,000, 2,000 | `agentic-web` | Put two sites online, record the video |
+| **15 Jan** 18:00 PKT (send by the 14th) | [Akademie Schloss Solitude, Web Residencies](https://www.akademie-solitude.de/en/call-for-web-residencies-no-23-what-if/) | eight times €2,400 | `solitude` | Account, upload |
+| **18 Jan** | [E-PARCC teaching simulation](https://www.maxwell.syr.edu/research/program-for-the-advancement-research-on-conflict-collaboration/e-parcc/annual-teaching-case-simulation-competition) | $5,000 | `eparcc` | One e-mail. A test with friends would make it stronger |
+| **18 Jan** 23:59 PST, **31 Jan** | [Atlas of Design](https://atlasofdesign.org/) and [CaGIS map competition](https://cartogis.org/awards/map-competition/) | a place in the book, an award | `atlas-of-design` | Two forms, one map |
+| **24 Jan** 23:59 UTC | [Z-Axis Awards](https://www.meshy.ai/z-axis-awards), XR track | $5,000, 3,000, 1,000, seven times $300 | `xr-world` | Free account, public page, two sentences of your own |
+| **25 Jan** 17:00 Pacific | [Twilio Voice AI Hackathon](https://twilio.devpost.com) | $30,000 in all | `aman` | Twilio account, number, a filmed call |
+| **30 Jan** | [Molly Hageboeck Award](https://i4di.org/the-2027-molly-hageboeck-award-for-excellence-in-monitoring-evaluation-and-learning-mel/) for monitoring and evaluation | $3,500 | `hageboeck` | Check who may apply, then the form |
+| **31 Jan** 21:59 PKT | [UNDP and Tencent, Youth AI4SDGs](https://forms.cloud.microsoft/e/Np0Rntt5VF) | $5,000 to 10,000 | `undp-ai4sdgs` | Host the page, two-minute video, form |
+| **31 Jan** 23:59 UTC | [Global ACI poster contest](https://global-aci.org/en/contest/) | $2,000, 1,500, 500 | `aci-posters` | Three posters, links to Google Drive |
+| **1 Feb** 23:59 GMT | [Qynari story competition](https://qynari.com/articles/Build-a-story-Win-$10000), then [New Media Writing Prize](https://newmediawritingprize.co.uk/enter-competition/) | $10,000 and five times $500. £1,000 and twice £500 | `forty-one-names` | Build the story on Qynari first, then send the link to both |
+| **15 Mar** | [EU–China Film Festival, AI Cinema](https://www.eucnff.com/ai-cinema/call-for-entries-en/) | €1,000 for each award | `film` | Link and texts |
+
 ## New on 23 December (found by a search agent on the official pages; items marked * read again by me)
 
 | Deadline | What | Pays | You need | AI rule |
