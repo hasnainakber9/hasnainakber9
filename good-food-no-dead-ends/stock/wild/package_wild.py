@@ -24,8 +24,9 @@ for s in names:
         print(f"{s}: {len(frames)} frames, steps near end {np.mean(steps):.2f}, loop seam {np.abs(a(frames[-1]) - a(frames[0])).mean():.2f}")
         pat = os.path.join(src, s, f"{s}_%04d.png")
         for out, loops in ((os.path.join(pack, f"{slug}_loop_1080p_10s.mp4"), 1), (os.path.join(pack, "masters", f"{slug}_loop_1080p_single_5s.mp4"), 0)):
+            if os.path.exists(out) and os.path.getmtime(out) > max(map(os.path.getmtime, frames)): continue   # already encoded from these frames
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", str(loops), "-framerate", "25", "-start_number", "1", "-i", pat,
-                            "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out], check=True)
+                            "-map_metadata", "-1", "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out], check=True)
         rows.append([f"{slug}_loop_1080p_10s.mp4", title + ", seamless loop", kw, ANIMALS, ""])
     else:
         print(f"{s}: only {len(frames)} loop frames, clip skipped")
