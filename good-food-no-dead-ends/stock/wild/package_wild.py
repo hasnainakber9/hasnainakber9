@@ -10,13 +10,13 @@ from PIL import Image
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "animals"))
 src, pack, names = sys.argv[1], sys.argv[2], sys.argv[3:]
 os.makedirs(os.path.join(pack, "masters"), exist_ok=True)
-ANIMALS = 1   # Adobe Stock category: Animals
+ANIMALS = 1   # Adobe Stock category: Animals (a scene can name another in META["category"])
 rows = []
 for s in names:
-    meta = importlib.import_module("scenes." + s).META
+    meta = importlib.import_module(os.environ.get("PACK", "scenes") + "." + s).META
     kw = ", ".join([k.strip() for k in meta["keywords"].split(",") if k.strip()][:49])   # Adobe Stock takes at most 49 keywords
     kw_still = ", ".join(k for k in kw.split(", ") if k not in ("orbit", "360", "seamless loop", "animation", "rotating", "motion"))
-    title = meta["title"].replace(", seamless loop", ""); slug = s.replace("_", "-")
+    cat = meta.get("category", ANIMALS); title = meta["title"].replace(", seamless loop", ""); slug = s.replace("_", "-")
     frames = sorted(glob.glob(os.path.join(src, s, f"{s}_*.png")))
     if len(frames) >= 125:
         a = lambda p: np.asarray(Image.open(p).convert("L").resize((480, 270)), np.float32)
@@ -27,14 +27,14 @@ for s in names:
             if os.path.exists(out) and os.path.getmtime(out) > max(map(os.path.getmtime, frames)): continue   # already encoded from these frames
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", str(loops), "-framerate", "25", "-start_number", "1", "-i", pat,
                             "-map_metadata", "-1", "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out], check=True)
-        rows.append([f"{slug}_loop_1080p_10s.mp4", title + ", seamless loop", kw, ANIMALS, ""])
+        rows.append([f"{slug}_loop_1080p_10s.mp4", title + ", seamless loop", kw, cat, ""])
     else:
         print(f"{s}: only {len(frames)} loop frames, clip skipped")
     for f, sfx in ((1, "a"), (60, "b")):
         p = os.path.join(src, "stills", f"{s}_4k_{f:04d}.png")
         if not os.path.exists(p): print("missing", p); continue
         fn = f"{slug}_4k_{sfx}.jpg"; Image.open(p).convert("RGB").save(os.path.join(pack, fn), quality=95, subsampling=0)
-        rows.append([fn, title + (", 4K" if sfx == "a" else ", another moment, 4K"), kw_still, ANIMALS, ""])
+        rows.append([fn, title + (", 4K" if sfx == "a" else ", another moment, 4K"), kw_still, cat, ""])
 with open(os.path.join(pack, "adobe_stock_metadata.csv"), "w", newline="") as fh:
     w = csv.writer(fh); w.writerow(["Filename", "Title", "Keywords", "Category", "Releases"]); w.writerows(rows)
 print("packed", len(rows), "files into", pack)
