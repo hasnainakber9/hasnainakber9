@@ -14,7 +14,7 @@ and 11 weather stations. Not yet used for a client. Read "Before you sell this" 
 python3 screen.py sample/sites.csv --out out/     # Earth Engine queries, results.json, summary.csv, HTML reports
 node print_pdf.js out/                            # prints every report to out/pdf/ with Chromium (Playwright)
 python3 report.py out/                            # rebuild the HTML from results.json, no network
-python3 -m pytest tests                           # 74 unit tests, no network
+python3 -m pytest tests                           # 76 unit tests, no network
 python3 checks/validate.py                        # the four checks, writes checks/RESULTS.md (a few minutes)
 python3 thresholds.py                             # rewrite thresholds.md from thresholds.py
 ```
@@ -57,7 +57,7 @@ The full rules are in `thresholds.md`. In short:
 3. **Extreme heat.** Days a year at 35, 40 and 45 °C or hotter from ERA5-Land: mean of 1991-2020, mean of
    2016-2025 and trend. A second source (CHIRTS-daily) and a height check catch sites where ERA5-Land reads too cool.
 4. **Heavy rain.** The wettest day of each year from CHIRPS version 3: mean, the 1-in-10 year value and trend.
-5. **Failed rains.** The atlas definition: rain years (July to June) under 75% of the 1981-2010 mean, counted over
+5. **Failed rains.** Rain years (July to June) under 75% of the 1999-2025 mean, counted over
    the last ten rain years.
 6. **Water stress.** WRI Aqueduct 4.0 baseline water stress of the sub-basin.
 7. **Future climate.** Change by the 2040s (2036-2055 against 1995-2014) in days at 40 °C or hotter and in the
@@ -69,6 +69,10 @@ The full rules are in `thresholds.md`. In short:
 
 - **Global Flood Database left out of the default run.** Its licence is non-commercial. The Landsat yearly water
   history replaces it. At the check sites it finds the 2010, 2011, 2012 and 2020 floods (see `checks/RESULTS.md`).
+- **Rain starts in 1999, not 1981 (changed on 25 December 2026).** Version 3 shows storms over Pakistan before July 1998
+  that rain gauges did not record. The likely cause is a gap in the satellite archives (`../chirps-switch/README.md`). The old sample said that Quetta had a 214 mm day in 1992. That day did not happen.
+  Four of the 12 sample sites changed a rating: Gwadar, Skardu and Gilgit for failed rains, Quetta for both rain
+  indicators. "Normal" rain is now the mean of 1999-2025 for both.
 - **CHIRPS version 3, not version 2.** The provider stops producing version 2 after December 2026. Version 3 is
   also closer to the gauge in the 2022 monsoon: at Padidan in August 2022 the station reported 824 mm, version 3
   gives 373 mm and version 2 gives 109 mm.

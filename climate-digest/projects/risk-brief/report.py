@@ -416,11 +416,11 @@ def rain_words(r):
     if not r:
         return []
     t = r["trend"]
-    out = [f"The wettest day of the year brought {num(r['mean_base_mm'])}&nbsp;mm on average in 1991-2020 ({num(r['mean_last10_mm'])}&nbsp;mm in 2016-2025). "
+    out = [f"The wettest day of the year brought {num(r['mean_base_mm'])}&nbsp;mm on average in 1999-2025 ({num(r['mean_last10_mm'])}&nbsp;mm in 2016-2025). "
            f"About one year in ten it reached {num(r['one_in_ten_mm'])}&nbsp;mm or more. The wettest day in the record is "
            f"{num(r['max_mm'])}&nbsp;mm, in {r['max_year']}."]
     if t.get("per_decade") is not None:
-        out.append(f"Trend over 1981-2025: {t['word']} ({signed(t['per_decade'])} mm per decade).")
+        out.append(f"Trend over 1999-2025: {t['word']} ({signed(t['per_decade'])} mm per decade).")
     p = r.get("pentad") or {}
     if p.get("one_in_ten_mm") is not None:
         out.append(f"The wettest five-day step of the year reaches {num(p['one_in_ten_mm'])}&nbsp;mm about one year in ten. "
@@ -431,7 +431,7 @@ def rain_words(r):
 def drought_words(d):
     if not d or d.get("base_mm") is None:
         return []
-    return [f"A normal rain year (July to June, mean of 1981-2010) brings {num(d['base_mm'])}&nbsp;mm at this site. "
+    return [f"A normal rain year (July to June, mean of 1999-2025) brings {num(d['base_mm'])}&nbsp;mm at this site. "
             f"{d['n_dry_last10']} of the last ten rain years brought under 75% of that. "
             f"Over the whole record the count is {d['n_dry_all']} of {d['n_years_all']} years."]
 
@@ -526,7 +526,8 @@ def glance_rows(s):
         rows.append(("Heavy rain", f"{num(r['one_in_ten_mm'])}&nbsp;mm on the wettest day, about 1 year in 10", r["class"]))
     d = i.get("drought")
     if d:
-        rows.append(("Failed rains", f"{d.get('n_dry_last10', 'no data')} of the last 10 rain years under 75% of normal", d["class"]))
+        rows.append(("Failed rains", f"{d.get('n_dry_last10', 'no data')} of the last 10 rain years under 75% of normal"
+                     + (" (not firm: they lie just under the line, see the notes)" if d.get("firm") is False else ""), d["class"]))
     w = i.get("water_stress")
     if w:
         rows.append(("Water stress", f"WRI band: {esc(w.get('label') or 'no data')}", w["class"]))
@@ -590,14 +591,14 @@ def site_page(s, meta):
     r = i.get("rain")
     if r:
         se = r["series"]
-        chart = column_chart(se["years"], se["rx"], "mm", "Wettest day of each year, 1981 to 2025, CHIRPS version 3",
+        chart = column_chart(se["years"], se["rx"], "mm", "Wettest day of each year, 1999 to 2025, CHIRPS version 3",
                              refs=[(r["one_in_ten_mm"], f"1 year in 10: {num(r['one_in_ten_mm'])} mm"), (r["mean_base_mm"], f"mean 1991-2020: {num(r['mean_base_mm'])} mm")],
                              unit_word="mm on the wettest day")
         body.append(section("rain", r["class"], rain_words(r), chart))
     d = i.get("drought")
     if d and d.get("series"):
         se = d["series"]
-        chart = column_chart(se["years"], se["pct"], "% of normal", "Rain in each rain year as a percentage of the 1981 to 2010 mean",
+        chart = column_chart(se["years"], se["pct"], "% of normal", "Rain in each rain year as a percentage of the 1999 to 2025 mean",
                              refs=[(100, "normal: 100%"), (75, "75%: under this the rains failed")], flag=[(p is not None and p < 75) for p in se["pct"]],
                              unit_word="% of normal", year_label=lambda y: f"{y}/{str(y + 1)[2:]}")
         body.append(section("drought", d["class"], drought_words(d), chart,

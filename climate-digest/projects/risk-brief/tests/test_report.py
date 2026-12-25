@@ -69,3 +69,18 @@ def test_chart_helpers():
     svg = report.column_chart([2000, 2001], [1.0, None], "mm", "label", refs=[(0.5, "ref")])
     assert svg.startswith("<svg") and "ref" in svg
     assert "circle" in report.chip("low") and "no data" in report.chip("no data")
+
+
+def test_failed_rains_near_the_line_are_marked_not_firm():
+    """Four years at 72% of normal: 0 failed years with a 70% line, 4 with an 80% line. The report has to say so."""
+    raw = fake_raw()
+    for y in range(1999, 2026):
+        raw["rain"][f"ry_{y}"] = 100.0 if y < 2022 else 70.0          # mean 95.6, so the last four years are at 73%
+    s = screen.derive({"id": "s01", "name": "x", "lat": 28.28, "lon": 68.44, "note": ""}, raw, SETTINGS)
+    assert s["indicators"]["drought"]["n_dry_last10"] == 4 and s["indicators"]["drought"]["firm"] is False
+    assert any("not firm" in f and "with a 70% line the count would be 0" in f for f in s["flags"])
+
+
+def test_failed_rains_far_from_the_line_carry_no_warning():
+    s = screen.derive({"id": "s01", "name": "x", "lat": 28.28, "lon": 68.44, "note": ""}, fake_raw(), SETTINGS)
+    assert "firm" not in s["indicators"]["drought"] and not any("not firm" in f for f in s["flags"])
