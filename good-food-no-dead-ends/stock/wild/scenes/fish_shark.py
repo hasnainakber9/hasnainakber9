@@ -252,7 +252,7 @@ def build(preview=False):
             for q in (np.arange(11) + .5) / 11:
                 u = (UJ + .05) + (UM - .25 - UJ) * q; teeth.append((up, side, u, .17 * (1 - .45 * q)))
     teeth = np.array(teeth); nt_ = len(teeth)
-    EYE = (1.38, .34); rings = [(0.0, 1, .098, (.0, .0, .0)), (.112, 11, .13, (.02, .03, .05)), (.155, 14, .14, (.12, .19, .28))]
+    EYE = (1.38, .34); rings = [(0.0, 1, .082, (.0, .0, .0)), (.100, 11, .13, (.008, .012, .02)), (.145, 14, .14, (.03, .05, .08))]
     eyes = np.array([(side, r, i / k, sz, *c) for side in (-1, 1) for r, k, sz, c in rings for i in range(k)]); ne = len(eyes)
     GU = np.array([2.45, 2.70, 2.95, 3.19, 3.42]); ng_ = 7
     gills = np.array([(side, g, i) for side in (-1, 1) for g in range(5) for i in range(ng_)]); ng = len(gills)

@@ -296,13 +296,14 @@ def build(preview=False):
         out = np.empty((n, 2, nr, NPSI, 3)); marg = None
         ou = np.radians(52 - 38 * lazy * 1.6 + 20 * wide) + 0.20 * gz; ol = np.radians(-(46 - 12 * lazy + 10 * wide)) + 0.12 * gz
         for s, (op, sg) in enumerate(((ou, 1), (ol, -1))):
-            amc = amid - np.radians(24) * wid * sh[:, None]                                          # the upper lid travels most, so a shut eye is a low downward curve
+            amc = amid - np.radians(50) * wid * sh[:, None]                                          # the upper lid travels most, so a shut eye is a low downward curve
             am = amc + (op[:, None] - amc) * wid * (1 - sh[:, None])     # margin angle (n, NPSI)
             am = am + sg * 0.004
             base = np.radians(np.where(np.arange(n) < nb, 118, 176)) * sg
             fr = LID[:, 0][None, :, None]; al = am[:, None, :] + (base[:, None, None] - am[:, None, :]) * np.where(fr < 0, fr * 0.6, fr)
             o = (wid * (1 - sh[:, None]))[:, None, :]
             rho = LID[:, 2][None, :, None] + (LID[:, 1] - LID[:, 2])[None, :, None] * o * (1.0 if s == 0 else 0.7)
+            if s == 1: rho = np.where(rho > 1.06, 1.06 + (rho - 1.06) * 0.45, rho)              # a thin lower lid: two equal pads would read as lips when shut
             rho = rho * Rr[:, None, None]; c = cps[None, None]
             loc = np.stack([np.broadcast_to(sps[None, None], al.shape), c * np.cos(al), c * np.sin(al)], -1) * rho[..., None]
             out[:, s] = np.einsum("nij,nrpj->nrpi", M, loc) + Cn[:, None, None]
@@ -345,8 +346,8 @@ def build(preview=False):
         am, rm = marg; j = (lpsi - psi[0]) / (psi[1] - psi[0]); j0 = np.clip(j.astype(int), 0, NPSI - 2); f = j - j0
         al = am[li, j0] * (1 - f) + am[li, j0 + 1] * f; rr = Rr[li]; L_ = 0.42 * ll * rr ** 0.75 * 0.75
         nrml = np.stack([np.sin(lpsi), np.cos(lpsi) * np.cos(al), np.cos(lpsi) * np.sin(al)], 1); tan = np.stack([np.zeros_like(al), -np.sin(al), np.cos(al)], 1); side = np.cross(nrml, tan)
-        b0 = nrml * (1.10 * rr)[:, None]; u = us[None, :, None]
-        fan = nrml * 0.75 + np.stack([0.55 * np.sin(lpsi), 0 * al, 0 * al], 1)
+        b0 = nrml * ((1.10 + 0.05 * sh[li]) * rr)[:, None]; u = us[None, :, None]
+        fan = nrml * (0.75 + 0.35 * sh[li])[:, None] + np.stack([0.55 * np.sin(lpsi), 0 * al, 0 * al], 1)
         pts = b0[:, None] + L_[:, None, None] * (fan[:, None] * (u - 0.25 * u ** 2) + tan[:, None] * (0.05 * u + 0.75 * u ** 2) * (1 - 1.55 * sh[li])[:, None, None])
         w = (0.020 * rr ** 0.6 * 0.95)[:, None, None, None] * ((1 - us ** 1.6) * 0.95 + 0.05)[None, :, None, None]
         p = pts[:, :, None] + w * (np.cos(ringa)[None, None, :, None] * side[:, None, None] + np.sin(ringa)[None, None, :, None] * tan[:, None, None])

@@ -20,12 +20,13 @@ ap.add_argument("--frames", type=int, default=125); ap.add_argument("--res", def
 ap.add_argument("--only", default=None); ap.add_argument("--tag", default=""); ap.add_argument("--exposure", type=float, default=None)
 ap.add_argument("--phases", default=None, help="comma list of phases for --sheet"); ap.add_argument("--preview", action="store_true")
 ap.add_argument("--sheet", action="store_true"); ap.add_argument("--seam", action="store_true"); ap.add_argument("--time", action="store_true")
+ap.add_argument("--shared", action="store_true", help="long background render: hold one slot and 3 threads, so one preview can run beside it")
 a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
 small = (a.sheet or a.seam)
 
 def lock():
     fs = [open(f"/tmp/wild_render_{i}.lock", "w") for i in (0, 1)]
-    if not small:
+    if not small and not a.shared:
         for f in fs: fcntl.flock(f, fcntl.LOCK_EX)
         return fs
     while True:
@@ -52,7 +53,7 @@ keep = {k: getattr(sc.cycles, k) for k in ("max_bounces", "transmission_bounces"
 kit.render_settings((W, H), a.samples or (8 if small else shot.get("samples", 12)), a.exposure if a.exposure is not None else shot.get("exposure", 0.0), look=shot.get("look", "AgX - Medium High Contrast"))
 for k, v in keep.items(): setattr(sc.cycles, k, v)
 sc.cycles.denoising_prefilter = "FAST"   # the accurate prefilter costs 6-8 s per 1080p frame here
-if small: sc.render.threads_mode = "FIXED"; sc.render.threads = 2
+if small or a.shared: sc.render.threads_mode = "FIXED"; sc.render.threads = 2 if small else 3
 
 def shoot(t, path):
     t1 = time.time(); shot["update"](t, cam); bpy.context.view_layer.update()

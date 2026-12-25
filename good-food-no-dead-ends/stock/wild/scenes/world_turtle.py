@@ -392,7 +392,7 @@ def build(preview=False):
             c_, r = big[g.integers(0, 6)]; v = nrm(g.normal(size=3)); v[2] = abs(v[2]) * (0.9 - 0.4 * flat); v = nrm(v); r2 = r * g.uniform(0.16, 0.46); B.add(kit.sphere(c_ + v * (r - r2 * 0.25), r2), "c", 0.05)
         B.cut(kit.box((0, 0, 1.25), (4, 4, 1.45)), 0.12); ob, V, Nv = kit.mesh("cloudp", B, 0.060 if preview else 0.034, 3)
         cav_ = np.zeros(len(V))
-        for s_, amp, sd in ((4.5, 0.070, 1), (9.5, 0.050, 2), (20.0, 0.026, 3)):                                     # billows, coarse to fine, strong in some places and calm in others
+        for s_, amp, sd in ((3.4, 0.080, 1), (7.5, 0.030, 2), (18.0, 0.010, 3)):                                     # billows, coarse to fine, strong in some places and calm in others
             pts = np.random.default_rng(seed * 10 + sd).uniform(-2, 2, (int((4 * s_ * 0.55) ** 3), 3)); d_, _ = cKDTree(pts).query(V); d_ = d_ / (0.55 / (s_ * 0.55)); cav_ = cav_ + (1 - np.clip(d_, 0, 1.2)) * {1: 0.55, 2: 0.32, 3: 0.18}[sd]; am = 0.35 + 1.3 * ss(0.35, 0.65, fbm(V + seed, 1.7, sd, 2))
             V = V + Nv * (amp * am * (1 - np.clip(d_, 0, 1.3) ** 2))[:, None]; ob.data.vertices.foreach_set("co", V.astype(np.float32).ravel()); ob.data.update(); N_ = np.empty(len(V) * 3); ob.data.vertices.foreach_get("normal", N_); Nv = N_.reshape(-1, 3)
         kit.set_attr(ob, np.clip(cav_, 0, 1.0), "cav"); return ob
@@ -413,10 +413,15 @@ def build(preview=False):
     lit = mth("ADD", mth("ADD", mth("MULTIPLY", dt.outputs["Value"], 0.52), mth("MULTIPLY", sp.outputs["Z"], 0.13)), mth("ADD", mth("MULTIPLY", cav.outputs["Fac"], 0.34), hgt.outputs[0])); lit = mth("ADD", lit, 0.26)
     cr = N.new("ShaderNodeValToRGB"); el = cr.color_ramp.elements; cr.color_ramp.interpolation = "B_SPLINE"
     st = [(0.0, (0.085, 0.10, 0.24)), (0.25, (0.20, 0.18, 0.34)), (0.43, (0.50, 0.30, 0.38)), (0.60, (1.05, 0.50, 0.38)), (0.80, (1.55, 0.80, 0.46)), (1.0, (2.2, 1.32, 0.86))]
+    st = [(p, tuple(v / 2.2 for v in c)) for p, c in st]                         # a colour ramp clips above 1 (gold would turn teal): scale down, emit 2.2x
     el[0].position, el[0].color = 0.0, (*st[0][1], 1); el[1].position, el[1].color = 1.0, (*st[-1][1], 1)
     for p, c in st[1:-1]: el.new(p).color = (*c, 1)
-    L.new(lit, cr.inputs[0]); em = N.new("ShaderNodeEmission"); L.new(cr.outputs[0], em.inputs[0]); em.inputs[1].default_value = 0.72
-    d = N.new("ShaderNodeBsdfDiffuse"); d.inputs[0].default_value = (0.95, 0.83, 0.92, 1); L.new(bp.outputs[0], d.inputs["Normal"]); mx = N.new("ShaderNodeMixShader"); mx.inputs[0].default_value = 0.34; L.new(em.outputs[0], mx.inputs[1]); L.new(d.outputs[0], mx.inputs[2]); L.new(mx.outputs[0], NT_.inputs["Surface"]); haze(cm, dist=85, start=26)
+    L.new(lit, cr.inputs[0]); em = N.new("ShaderNodeEmission"); L.new(cr.outputs[0], em.inputs[0]); em.inputs[1].default_value = 0.62 * 2.2
+    d = N.new("ShaderNodeBsdfDiffuse"); d.inputs[0].default_value = (1.0, 0.70, 0.78, 1); L.new(bp.outputs[0], d.inputs["Normal"]); mx = N.new("ShaderNodeMixShader"); mx.inputs[0].default_value = 0.27; L.new(em.outputs[0], mx.inputs[1]); L.new(d.outputs[0], mx.inputs[2]); L.new(mx.outputs[0], NT_.inputs["Surface"]); haze(cm, dist=60, start=20)
+    # vapour has no outline: each heap melts into what is behind it where it turns away from the camera, raggedly
+    lw = N.new("ShaderNodeLayerWeight"); lw.inputs[0].default_value = 0.5; wn = N.new("ShaderNodeTexNoise"); wn.inputs["Scale"].default_value = 5.0; wn.inputs["Detail"].default_value = 6; L.new(tc.outputs["Object"], wn.inputs["Vector"])
+    op = N.new("ShaderNodeMapRange"); op.interpolation_type = "SMOOTHSTEP"; op.inputs["From Min"].default_value = 0.16; op.inputs["From Max"].default_value = 0.88; L.new(mth("ADD", mth("SUBTRACT", 1.0, lw.outputs["Facing"]), mth("MULTIPLY", mth("SUBTRACT", wn.outputs[0], 0.5), 0.9)), op.inputs["Value"])
+    lp = N.new("ShaderNodeLightPath"); al = mth("MAXIMUM", op.outputs[0], mth("SUBTRACT", 1.0, lp.outputs["Is Camera Ray"])); src = NT_.inputs["Surface"].links[0].from_socket; tp = N.new("ShaderNodeBsdfTransparent"); mt_ = N.new("ShaderNodeMixShader"); L.new(al, mt_.inputs[0]); L.new(tp.outputs[0], mt_.inputs[1]); L.new(src, mt_.inputs[2]); L.new(mt_.outputs[0], NT_.inputs["Surface"])
     # a mist blob: one sphere whose opacity fades to nothing at its own outline, torn by noise
     mist, N, L = kit._new_mat("mist"); lw = N.new("ShaderNodeLayerWeight"); lw.inputs[0].default_value = 0.5; tc = N.new("ShaderNodeTexCoord"); oi = N.new("ShaderNodeObjectInfo"); va = N.new("ShaderNodeVectorMath"); va.operation = "ADD"; L.new(tc.outputs["Object"], va.inputs[0]); sc3 = mth("MULTIPLY", oi.outputs["Random"], 40.0); L.new(sc3, va.inputs[1])
     nz_ = N.new("ShaderNodeTexNoise"); nz_.inputs["Scale"].default_value = 1.6; nz_.inputs["Detail"].default_value = 5; L.new(va.outputs[0], nz_.inputs["Vector"]); ge = N.new("ShaderNodeNewGeometry")
@@ -448,7 +453,7 @@ def build(preview=False):
     for _ in range(330):                                                    # the far sea and the towers on the horizon hardly move: they stand still
         y = 36 + 210 * g.random() ** 1.5; x = g.uniform(-1, 1) * (y + 31) * 0.46; s = g.uniform(4, 7) * (1 + y / 90); tall = g.random() < 0.10 and y > 90; puff(x, y, CLOUD_Z - s * 0.62, s * (0.9 if tall else 1.0), s * (1.7 if tall else 0.62), int(g.integers(3, 6)) if tall else int(g.integers(0, 6)), g.uniform(0, TAU)); ncl += 1
     print(f"{ncl} clouds ({len(moving)} moving)", flush=True)
-    fl_ = rows([(-400, -60, CLOUD_Z - 1.3), (400, -60, CLOUD_Z - 1.3), (400, 600, CLOUD_Z - 1.3), (-400, 600, CLOUD_Z - 1.3)], [(0, 1, 2, 3)], "floor"); fmm = kit.plain("floor_m", (0.85, 0.72, 0.72), 1.0); fl_.data.materials.append(haze(fmm, dist=85, start=26))
+    fl_ = rows([(-400, -60, CLOUD_Z - 1.3), (400, -60, CLOUD_Z - 1.3), (400, 600, CLOUD_Z - 1.3), (-400, 600, CLOUD_Z - 1.3)], [(0, 1, 2, 3)], "floor"); fmm = kit.plain("floor_m", (0.86, 0.44, 0.46), 1.0); fl_.data.materials.append(haze(fmm, dist=85, start=26))
     # small clouds caught on the island: they breathe slowly along the slopes
     wisps = []
     for px, py, pz, s in ((-0.55, -1.9, 2.35, 0.85), (-0.35, 0.6, 2.45, 0.70), (-0.1, 2.3, 2.15, 0.75), (0.4, -3.3, 2.15, 0.90), (-0.2, -0.7, 2.95, 0.55), (0.9, 1.6, 3.1, 0.7), (0.9, -1.9, 3.1, 0.7)): o = blob(0.42); o.parent = body; o.rotation_euler = (0, 0, -HEAD); wisps.append((o, np.array([px, py, pz]), s, g.uniform(0, TAU)))
@@ -456,8 +461,8 @@ def build(preview=False):
     for i in (0, 2, 6, 8, 10):                                                                   # not the one that lands on the flipper
         for k in range(7): spray.append((blob(0.0), i, k / 7, g.uniform(-0.5, 0.5, 2), FALLS[i // 2][2]))
     veils = []                                                                                    # thin veils drifting on the sea with the clouds, same repeat
-    for k in range(16):
-        a_, l_, s = g.uniform(0, LP), g.uniform(-16, 26), g.uniform(2.0, 4.2); z = CLOUD_Z + g.uniform(-0.3, 0.7)
+    for k in range(44):
+        a_, l_, s = g.uniform(0, LP), g.uniform(-16, 26), g.uniform(2.0, 4.6); z = CLOUD_Z + g.uniform(-0.3, 0.7)
         for rep in range(-3, 4):
             p = fwd * (a_ + rep * LP) + lat * l_
             if any(((p + fwd * LP * sh).y > camy + 8 and abs((p + fwd * LP * sh).x) < ((p + fwd * LP * sh).y - camy) * 0.42 + s * 1.5) for sh in (0, -0.5, -1.0)) and p.y < 34: o = blob(0.55, (s * 1.7, s, s * 0.34)); o.rotation_euler = (0, 0, 0.3); moving.append((o, p.copy(), z)); veils.append(o)
