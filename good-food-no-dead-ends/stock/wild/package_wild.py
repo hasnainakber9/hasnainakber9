@@ -16,7 +16,7 @@ for s in names:
     meta = importlib.import_module("scenes." + s).META
     kw = ", ".join([k.strip() for k in meta["keywords"].split(",") if k.strip()][:49])   # Adobe Stock takes at most 49 keywords
     kw_still = ", ".join(k for k in kw.split(", ") if k not in ("orbit", "360", "seamless loop", "animation", "rotating", "motion"))
-    title = meta["title"]; slug = s.replace("_", "-")
+    title = meta["title"].replace(", seamless loop", ""); slug = s.replace("_", "-")
     frames = sorted(glob.glob(os.path.join(src, s, f"{s}_*.png")))
     if len(frames) >= 125:
         a = lambda p: np.asarray(Image.open(p).convert("L").resize((480, 270)), np.float32)

@@ -12,7 +12,7 @@ from mathutils import Matrix
 import kit
 
 META = dict(
-    title="Fluffy magenta creature covered in blinking glossy eyes looking around and staring at the camera, seamless loop, 3D render",
+    title="Fluffy magenta creature covered in blinking glossy eyes looking around and staring at the camera, 3D render",
     keywords="monster, eyes, fluffy, creature, surreal, seamless loop, animation, 3d render, fur, eyeball, weird, funny, "
              "blinking, staring, looking, watching, furry, character, bizarre, strange, crazy, cute monster, creepy, iris, pupil, "
              "eyelid, magenta, pink, teal background, colorful, pop, vivid, surrealism, fantasy, imaginary, alien, hairy, "
