@@ -10,7 +10,7 @@ Datasets (all checked in the Earth Engine catalogue on 23 Dec 2026; licences are
   COPERNICUS/S1_GRD                  Sentinel-1 radar, used for the flood of August-September 2022
   USGS/SRTMGL1_003                   elevation, 30 m (slope filter for the radar method; grid-cell height check)
   ECMWF/ERA5_LAND/DAILY_AGGR         daily maximum air temperature at 2 m, 0.1 degrees (about 9 to 11 km)
-  UCSB-CHC/CHIRPS/V3/DAILY_RNL and PENTAD   rainfall, CHIRPS version 3, 0.05 degrees (about 5.5 km), 1981 onwards
+  UCSB-CHC/CHIRPS/V3/DAILY_RNL and PENTAD   rainfall, CHIRPS version 3, 0.05 degrees (about 5.5 km), used from 1999
                                      (CHIRPS version 2, used in the atlas, stops being produced after December 2026)
   WRI/Aqueduct_Water_Risk/V4/baseline_annual   baseline water stress per sub-basin
   NASA/GDDP-CMIP6                    downscaled daily climate projections, 0.25 degrees (about 25 km)
@@ -35,8 +35,10 @@ HEAT_C = (35, 40, 45)                # degrees Celsius
 HEAT_YEARS = (1991, 2025)            # full calendar years read from ERA5-Land
 BASE_YEARS = (1991, 2020)            # the climate normal period used by WMO
 LAST10 = (2016, 2025)
-RAIN_YEARS = (1981, 2025)            # calendar years of CHIRPS; rain years run July to June and start in these years
-RAIN_BASE = (1981, 2010)             # baseline for "failed rains", as in the atlas
+RAIN_YEARS = (1999, 2025)            # calendar years of CHIRPS; rain years run July to June and start in these years
+#                                      Not from 1981: version 3 shows false storms over Pakistan before July 1998,
+#                                      when global archives lack satellite images from above the Indian Ocean (see ../chirps-switch/README.md)
+RAIN_BASE = (1999, 2025)             # the "normal" for both rain indicators: the whole clean record
 RAIN_LAST10 = (2016, 2025)           # rain years 2016/17 to 2025/26
 DRY_SHARE = 0.75                     # a rain year "fails" when it brings under 75% of the baseline mean
 WATER_YEARS = (2000, 2021)           # Landsat yearly water history used for flood years
@@ -340,9 +342,9 @@ def heat_check(sites):
 
 # ---------------------------------------------------------------- 3 and 4. heavy rain and failed rains
 def rain(sites):
-    """rx_YYYY: the wettest day of calendar year YYYY in mm (CHIRPS v3 daily, ERA5-based split), 1981-2025.
+    """rx_YYYY: the wettest day of calendar year YYYY in mm (CHIRPS v3 daily, ERA5-based split), 1999-2025.
     r5_YYYY: the wettest pentad (CHIRPS's own 5 or 6 day step) of calendar year YYYY in mm.
-    ry_YYYY: rain in the rain year that starts on 1 July YYYY, in mm (CHIRPS v3 pentads), 1981/82-2025/26."""
+    ry_YYYY: rain in the rain year that starts on 1 July YYYY, in mm (CHIRPS v3 pentads), 1999/2000-2025/26."""
     ee = ee_init()
     daily = ee.ImageCollection(IDS["chirps_daily"])
     pentad = ee.ImageCollection(IDS["chirps_pentad"])

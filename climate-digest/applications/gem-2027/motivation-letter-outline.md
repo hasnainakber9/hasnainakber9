@@ -16,7 +16,7 @@ Write the final text yourself. Aim for about 600–800 words unless the portal s
   (1990–2020) with fixed effects and System GMM in R/Stata.
 - **Human–environment research:** BS International Relations (NDU, 2022), thesis *Impact of Economic Developments on
   the Ecology of Gilgit-Baltistan: CPEC and Tourism*. This is the "human–environment interactions" link GEM lists.
-- **Fieldwork:** Research Fellow, Equitech Futures / Civic Tech Institute (2024–2025): mixed-methods research in
+- **Fieldwork:** Research Fellow, Equitech Futures / Civic Tech Institute (March to December 2024): mixed-methods research in
   Gilgit-Baltistan, 40+ interviews in Urdu and Balti.
 - **M&E practice:** indicator frameworks and reporting at The Dawood Foundation (current) and Sapphire Consulting / SEIC.
 - **Community environmental work:** founded Young Shapers (600+ youth in GB and Chitral); Act Clean Fellowship

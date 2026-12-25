@@ -1,0 +1,4 @@
+against,gap,lo90,hi90,share_water_better
+rain,0.379,0.007,0.483,0.953
+runoff,0.291,0.014,0.442,0.968
+mix,0.012,-0.086,0.151,0.649

@@ -69,7 +69,7 @@ one conversation.
    queries, regional sources, opportunities, and the seasonal outlooks below.
 6. Open and verify every item you include: working link, date, and the claims you state.
 6b. **Mountain Watch refresh**, at https://claude.ai/artifact/QfsA2Enstp1NuCEXN6kXXt (skip if Earth Engine is MISSING):
-    - In `climate-digest/projects/mountain-watch/`, run `python3 extract_ee.py todate && python3 analyze.py`.
+    - In `climate-digest/projects/mountain-watch/`, run `python3 extract_ee.py todate_aqua && python3 analyze.py`. (Not `todate`: that is the old Terra feed, which ended in Nov 2026 and would overwrite the Aqua table.)
     - Upload `out/season_now.csv` and `out/season_to_date_history.csv` as assets.
     - `update` the `season_now` and `snow_history` datasets with the new `source.url`, `updated` and `edit`.
     - Use the "this winter so far" numbers in the climate context line for northern Pakistan.
@@ -222,6 +222,11 @@ ARCO-ERA5 on Google Cloud Storage.
 
 Lasting preferences from the user, newest first. The weekly run applies them.
 
+- 2026-12-24: "Keep building more." Between issues, keep turning findings into things that can win or sell.
+- 2026-12-24: If a usage limit stops the work, continue without being asked once it resets. Set a wake-up for this.
+- 2026-12-23: Every new build must be "either grant winning or profit making". Name the funder, prize or buyer in the
+  project README, and say so plainly when there is none.
+- 2026-12-23: Use the Rust geospatial tools the user listed where they help (`tools/rust-gis/`).
 - 2026-11-14: At the user's request, deadline-driven application work (the Apart sprint, then APFSD) moved to one
   dedicated session. This main chat stays the weekly digest plus the Atlas and Mountain Watch projects; the weekly
   run itself still happens here and never opens a new session.
@@ -229,6 +234,11 @@ Lasting preferences from the user, newest first. The weekly run applies them.
 - 2026-11-12: Initial setup. Newcomer framing; HKH/northern Pakistan focus; status line spec;
   opportunities tracker with drafts (user submits); breaking-change alerts; venue-quality flags;
   starter code with each research target; email delivery.
+
+## Data traps found so far
+
+- **CHIRPS version 3 over Pakistan: use 1999 onwards only.** Before July 1998 it shows storms that did not happen
+  (`projects/chirps-switch/`). Do not mix version 2 history with version 3 rain. Version 2 ends with December 2026.
 
 ## Standing checks with a date
 

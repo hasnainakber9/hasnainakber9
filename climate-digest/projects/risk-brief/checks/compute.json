@@ -1,0 +1,15 @@
+{
+ "sites": 2,
+ "eecu_seconds": {
+  "flood_model": 0.3,
+  "water_observed": 2.6,
+  "heat": 782.1,
+  "heat_check": 87.0,
+  "rain": 145.9,
+  "water_stress": 0.7,
+  "coast": 1.0,
+  "future": 1596.0
+ },
+ "total_eecu_hours": 0.727,
+ "usd_at_0_40_per_hour": 0.291
+}

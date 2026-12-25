@@ -67,21 +67,22 @@ TABLE = [
                "buildings. On the coast and in mountain valleys the cell reads cooler than the site."),
     dict(key="rain", name="Heavy rain",
          measure="The wettest day of the year that is reached or passed in about 1 year in 10 (90th percentile of the "
-                 "45 yearly values, 1981-2025)",
+                 "27 yearly values, 1999-2025)",
          low="Under 40 mm", moderate="40 mm to under 70 mm", high="70 mm to under 100 mm", very_high="100 mm or more",
          source="CHIRPS version 3 daily rainfall, ERA5-based daily split (Climate Hazards Center, UC Santa Barbara)",
-         years="1981-2025; mean of 1991-2020 and of 2016-2025; trend over 1981-2025", grid="0.05 degrees, about 5.5 km",
+         years="1999-2025; mean of the whole period and of 2016-2025; trend over 1999-2025", grid="0.05 degrees, about 5.5 km",
          limit="A grid-cell average built from satellites and rain gauges reads far below the rain a single gauge "
                "records in a cloudburst, so use it to rank sites, never to size a drain."),
     dict(key="drought", name="Failed rains",
          measure="Number of the last ten rain years (July to June, 2016/17 to 2025/26) that brought under 75% of the "
-                 "1981-2010 mean rain",
+                 "1999-2025 mean rain",
          low="0 or 1 year", moderate="2 years", high="3 years", very_high="4 or more years",
          source="CHIRPS version 3 pentad rainfall (definition from projects/atlas/layers2.py, moved to version 3 and "
                 "one year later)",
-         years="Baseline 1981-2010; last ten rain years 2016/17-2025/26", grid="0.05 degrees, about 5.5 km",
+         years="Baseline 1999-2025; last ten rain years 2016/17-2025/26", grid="0.05 degrees, about 5.5 km",
          limit="It counts rain that fell at the site. It says nothing about river, canal or groundwater supply, and "
-               "in very dry places a shortfall of a few millimetres already counts as a failed year."),
+               "in very dry places a shortfall of a few millimetres already counts as a failed year. When the rating would "
+               "move two steps with a 70% or an 80% line, the report says that it is not firm."),
     dict(key="water_stress", name="Water stress",
          measure="WRI Aqueduct baseline water stress of the site's sub-basin: water withdrawn as a share of the "
                  "renewable supply",
@@ -307,7 +308,8 @@ things and do not add up.
   and at least {HEAT_CHECK_DAYS} days more, the class is the higher of the two sources and the report says so.
 - **Heat, height.** If the ERA5-Land cell lies more than {HEIGHT_GAP_M} m above or below the site, the report also
   gives a height-adjusted count (6.5 °C per km, a textbook average). The class uses the higher of the two.
-- **1-in-10 year wettest day** is the 90th percentile of the 45 yearly values (1981-2025), with no curve fitted.
+- **1-in-10 year wettest day** is the 90th percentile of the 27 yearly values (1999-2025), with no curve fitted. The record starts
+  in 1999 because CHIRPS version 3 shows false storms over Pakistan before July 1998 (../chirps-switch/README.md).
 - **Trend** is the Theil-Sen slope (the median of all year-to-year slopes) per decade. The report calls it
   "rising" or "falling" only if the Mann-Kendall test gives under a 5% chance that noise alone produced it.
 - **Future climate.** Ten models, one run each: ACCESS-CM2, EC-Earth3, GFDL-ESM4, INM-CM5-0, IPSL-CM6A-LR, MIROC6,

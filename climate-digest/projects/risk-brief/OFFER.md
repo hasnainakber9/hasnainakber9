@@ -82,8 +82,8 @@ No price research was done. These are starting points for the first ten conversa
 | B. Portfolio screen | Up to 25 sites, the same, plus two pages of text the buyer can adapt for their report | Rs 200,000 |
 | C. Consultant pack | Up to 100 sites in 12 months, under the consultant's own cover, 3 working days per batch | Rs 500,000 a year |
 
-Cost side to measure before fixing prices: Earth Engine's paid plan (see README, "Before you sell this"), and your
-own time per screen. Computing 12 sites takes about 5 minutes. Checking coordinates with the client, reading the
+Cost side: computing is cheap, about USD 0.15 a site on Earth Engine's paid "Limited" plan (measured, see README). The
+real cost is your own time per screen. Computing 12 sites takes about 5 minutes. Checking coordinates with the client, reading the
 results and answering questions will take far longer: assume half a day for a small screen until you have timed
 three real ones.
 

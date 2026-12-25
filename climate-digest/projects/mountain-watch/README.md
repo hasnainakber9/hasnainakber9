@@ -14,7 +14,7 @@ Satellite indicators for Pakistan's northern mountains:
 python3 extract_ee.py units ndvi snow todate lakes   # Earth Engine (EE_PROJECT / EE_SERVICE_ACCOUNT_KEY)
 python3 analyze.py                                   # -> out/*.csv (the dashboard's data files)
 ```
-Weekly refresh of the current season: `python3 extract_ee.py todate && python3 analyze.py`. Then
+Weekly refresh of the current season: `python3 extract_ee.py todate_aqua && python3 analyze.py`. Then
 re-upload `out/season_now.csv` and `out/season_to_date_history.csv` to the dashboard and point the
 `season_now` and `snow_history` datasets at the new files.
 

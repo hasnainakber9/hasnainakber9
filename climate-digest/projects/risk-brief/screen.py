@@ -279,7 +279,7 @@ def derive(site, raw, settings):
         y0, y1 = S["rain_years"]
         yrs = list(range(y0, y1 + 1))
         rx, r5, ry = _series(r, "rx", y0, y1), _series(r, "r5", y0, y1), _series(r, "ry", y0, y1)
-        b0, b1 = S["base_years"]
+        b0, b1 = S["rain_base"]
         l0, l1 = S["last10"]
         p90 = T.one_in_ten(rx)
         vals = [(v, y) for v, y in zip(rx, yrs) if v is not None]
@@ -305,6 +305,12 @@ def derive(site, raw, settings):
                 "last10": [{"rain_year": f"{y}/{str(y + 1)[2:]}", "pct_of_normal": _round(p, 0)} for y, p in last],
                 "series": {"years": yrs, "pct": [_round(p, 0) for p in pct]},
             }
+            if all(p is not None for _, p in last):
+                lo, hi = (sum(1 for _, p in last if p < 100 * S["dry_share"] + d) for d in (-5, 5))
+                if T.RANK[T.class_drought(hi)] - T.RANK[T.class_drought(lo)] >= 2:
+                    ind["drought"]["firm"] = False
+                    flags.append(f"The failed-rains rating is not firm here. {hi - lo} of the last ten rain years lie within 5 points of the "
+                                 f"75% line: with a 70% line the count would be {lo}, with an 80% line {hi}.")
         else:
             ind["drought"] = {"class": T.NO_DATA}
 
@@ -376,7 +382,7 @@ def summary_row(s):
         "wettest_day_mean_1991_2020_mm": g("rain", "mean_base_mm"), "wettest_day_trend_mm_per_decade": _round(g("rain", "trend", "per_decade")),
         "wettest_day_trend": g("rain", "trend", "word"),
         "failed_rains_class": g("drought", "class"), "failed_rain_years_of_last_10": g("drought", "n_dry_last10"),
-        "rain_year_mean_1981_2010_mm": g("drought", "base_mm"),
+        "rain_year_mean_1999_2025_mm": g("drought", "base_mm"),
         "water_stress_class": g("water_stress", "class"), "water_stress_label": g("water_stress", "label"),
     })
     for sc in ("ssp245", "ssp585"):

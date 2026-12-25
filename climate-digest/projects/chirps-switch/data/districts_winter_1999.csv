@@ -1,0 +1,127 @@
+district,k,diff,r,same,flagged,caught,e2,e3,dry2,dry3
+Lahore,5,-1.579,0.927,0.6,9,1.0,0.77,0.674,False,False
+Kharmang,5,24.11,0.578,0.4,2,0.4,0.388,0.619,False,False
+Pakpattan,5,15.187,0.884,0.8,11,1.0,0.795,0.693,False,False
+Kohistan,5,4.211,0.899,0.6,5,1.0,0.781,0.717,False,False
+Kurram,5,-3.889,0.859,0.6,9,1.0,0.692,0.772,False,False
+Lakki Marwat,5,-0.098,0.941,0.8,8,1.0,0.907,0.895,False,False
+Mastung,5,3.666,0.869,1.0,8,1.0,0.86,0.677,False,False
+Jhang,5,13.627,0.909,1.0,5,1.0,0.907,0.833,False,False
+Bahawalpur,5,25.906,0.59,0.8,11,1.0,0.878,0.824,False,False
+Bannu,5,4.002,0.935,0.8,8,1.0,0.879,0.862,False,False
+Swat,5,2.661,0.93,0.6,7,1.0,0.774,0.757,False,False
+Nowshera,5,-10.784,0.94,1.0,8,1.0,0.632,0.772,False,False
+Tando Allahyar,5,-39.541,0.509,0.6,19,1.0,0.359,0.416,False,False
+Rajanpur,5,6.273,0.669,0.6,9,1.0,0.822,0.805,False,True
+Gwadar,5,16.964,0.891,1.0,5,1.0,0.784,0.842,False,False
+Kachhi,5,11.051,0.914,1.0,6,1.0,0.935,0.828,False,False
+Buner,5,-5.277,0.955,0.8,6,1.0,0.76,0.792,False,False
+Charsadda,5,-10.029,0.926,0.8,8,1.0,0.602,0.62,False,False
+Matiari,5,-25.542,0.558,0.8,17,1.0,0.403,0.32,False,False
+Kohlu,5,-0.144,0.87,1.0,7,1.0,0.817,0.832,False,False
+Multan,5,13.922,0.683,1.0,8,1.0,0.741,0.772,False,True
+Mianwali,5,-1.753,0.955,1.0,6,1.0,0.896,0.896,False,False
+Qambar Shahdadkot,5,8.382,0.865,0.6,10,1.0,0.9,0.733,False,False
+Loralai,5,5.858,0.906,0.8,7,1.0,0.861,0.846,False,False
+Astore,5,61.9,0.854,0.6,1,0.2,0.655,0.725,False,False
+Nasirabad,5,18.138,0.817,0.8,9,1.0,0.858,0.739,False,False
+Hunza,5,-2.319,0.693,0.4,4,0.8,0.666,0.698,True,True
+Khyber,5,-28.197,0.921,1.0,16,1.0,0.621,0.741,False,False
+Kharan,5,11.094,0.881,0.8,8,1.0,0.836,0.62,False,False
+Umerkot,5,-42.122,0.541,0.4,20,1.0,0.484,0.358,False,False
+Gujrat,5,-3.401,0.966,1.0,6,1.0,0.807,0.752,False,False
+Upper Dir,5,1.473,0.916,0.6,4,0.8,0.785,0.809,False,False
+Naushehro Feroze,5,17.791,0.778,0.4,15,1.0,0.68,0.557,False,False
+Dera Ghazi Khan,5,6.206,0.728,1.0,6,1.0,0.868,0.902,False,False
+Bhakkar,5,3.535,0.945,1.0,5,1.0,0.893,0.843,False,False
+Toba Tek Singh,5,27.844,0.869,1.0,5,1.0,0.885,0.762,False,False
+Hangu,5,-5.339,0.9,0.6,7,1.0,0.702,0.725,False,False
+Sialkot,5,3.293,0.937,0.6,7,1.0,0.84,0.774,False,False
+Skardu,5,49.477,0.758,0.6,0,0.0,0.589,0.711,False,False
+Khushab,5,-1.126,0.958,0.8,6,1.0,0.906,0.94,False,False
+Jhal Magsi,5,16.386,0.869,0.8,7,1.0,0.858,0.8,False,False
+Hyderabad,5,-43.293,0.608,0.6,20,1.0,0.389,0.426,False,False
+Muzaffargarh,5,12.064,0.649,1.0,5,1.0,0.752,0.794,False,False
+Chagai,5,13.442,0.827,0.8,8,1.0,0.872,0.603,False,False
+Dadu,5,7.179,0.804,0.6,13,1.0,0.828,0.596,False,False
+Qilla Saifullah,5,4.235,0.881,0.8,8,1.0,0.811,0.771,False,False
+Chakwal,5,-10.76,0.97,1.0,8,1.0,0.816,0.838,False,False
+Islamabad Capital Territory,5,-7.146,0.933,1.0,7,1.0,0.787,0.774,False,False
+Ghotki,5,3.455,0.547,0.4,15,1.0,0.655,0.623,False,False
+Lasbela,5,-6.982,0.822,0.8,12,1.0,0.802,0.793,False,False
+Rawalpindi,5,-5.081,0.952,1.0,6,1.0,0.822,0.805,False,False
+Haripur,5,-11.281,0.951,0.8,8,1.0,0.774,0.771,False,False
+Sargodha,5,2.827,0.96,1.0,6,1.0,0.94,0.874,False,False
+Kasur,5,1.354,0.923,0.8,9,1.0,0.753,0.641,False,False
+Okara,5,6.474,0.877,0.8,11,1.0,0.781,0.608,False,False
+Sibi,5,2.26,0.929,0.8,7,1.0,0.911,0.87,False,False
+Ziarat,5,-5.342,0.868,0.6,7,1.0,0.788,0.802,False,False
+Layyah,5,11.726,0.928,0.8,6,1.0,0.838,0.789,False,False
+South Waziristan,5,5.2,0.933,1.0,6,1.0,0.888,0.855,False,False
+Swabi,5,-10.254,0.941,1.0,6,1.0,0.729,0.75,False,False
+Ghanche,5,30.596,0.585,0.2,4,0.8,0.526,0.697,False,False
+Jacobabad,5,2.371,0.76,0.6,14,1.0,0.857,0.612,False,False
+Mardan,5,-9.407,0.949,0.8,7,1.0,0.665,0.719,False,False
+Lower Dir,5,1.327,0.926,0.8,4,0.8,0.735,0.79,False,False
+Chitral,5,-0.752,0.954,0.8,8,1.0,0.702,0.669,True,True
+Mandi Bahauddin,5,-4.302,0.958,1.0,9,1.0,0.866,0.779,False,False
+Barkhan,5,7.144,0.783,0.8,6,1.0,0.855,0.895,False,False
+Zhob,5,4.843,0.93,0.8,8,1.0,0.864,0.793,False,False
+North Waziristan,5,4.46,0.906,0.8,7,1.0,0.813,0.804,False,False
+Attock,5,-10.083,0.941,1.0,6,1.0,0.789,0.821,False,False
+Mirpurkhas,5,-39.725,0.488,0.6,20,1.0,0.36,0.343,False,False
+Pishin,5,-4.471,0.813,0.6,8,1.0,0.811,0.621,False,False
+Mansehra,5,13.984,0.942,0.6,2,0.4,0.784,0.773,False,False
+Thatta,5,-12.623,0.788,1.0,14,1.0,0.443,0.527,False,False
+Nagar,5,-8.977,0.764,0.8,7,1.0,0.684,0.769,True,True
+Rahim Yar Khan,5,8.666,0.732,0.8,12,1.0,0.834,0.763,False,False
+Musakhel,5,1.853,0.899,0.8,7,1.0,0.835,0.874,False,False
+Khanewal,5,23.089,0.898,0.8,7,1.0,0.829,0.795,False,False
+Tharparkar,5,-56.031,0.779,0.4,22,1.0,0.561,0.584,False,False
+Dera Ismail Khan,5,5.434,0.951,0.8,5,1.0,0.929,0.897,False,False
+Sukkur,5,0.722,0.757,0.4,15,1.0,0.633,0.562,False,False
+Sanghar,5,-28.128,0.468,0.6,16,1.0,0.463,0.545,False,False
+Peshawar,5,-6.64,0.945,0.8,7,1.0,0.628,0.745,False,False
+Gilgit,5,9.051,0.842,0.6,7,1.0,0.734,0.689,True,False
+Lodhran,5,15.367,0.69,1.0,10,1.0,0.836,0.795,False,True
+Shikarpur,5,0.089,0.807,0.4,14,1.0,0.78,0.631,False,False
+Abbottabad,5,-5.432,0.954,0.8,5,1.0,0.83,0.81,False,False
+Nushki,5,0.884,0.786,0.8,8,1.0,0.879,0.694,False,False
+Kalat,5,11.483,0.906,0.8,7,1.0,0.835,0.748,False,False
+Khairpur,5,3.236,0.736,0.6,15,1.0,0.68,0.521,False,False
+Battagram,5,5.855,0.929,0.8,3,0.6,0.767,0.78,False,False
+Kohat,5,-7.852,0.941,0.8,8,1.0,0.711,0.791,False,False
+Shangla,5,2.197,0.931,0.8,7,1.0,0.731,0.729,False,False
+Azad Kashmir,5,40.076,0.954,0.6,1,0.2,0.842,0.824,False,False
+Sheikhpura,5,-2.81,0.939,1.0,7,1.0,0.794,0.708,False,False
+Panjgur,5,9.135,0.872,0.6,10,1.0,0.67,0.618,False,False
+Shigar,5,4.706,0.791,0.8,4,0.8,0.692,0.771,False,False
+Faisalabad,5,1.769,0.911,1.0,5,1.0,0.833,0.748,False,False
+Narowal,5,4.834,0.813,0.4,5,1.0,0.784,0.761,False,False
+Nawabshah,5,12.79,0.621,1.0,13,1.0,0.528,0.389,False,False
+Badin,5,-55.805,0.476,0.6,22,1.0,0.215,0.31,False,False
+Awaran,5,7.935,0.881,0.8,9,1.0,0.817,0.706,False,False
+Quetta,5,-4.232,0.824,1.0,8,1.0,0.855,0.702,False,False
+Qilla Abdullah,5,-3.5,0.829,0.6,8,1.0,0.842,0.697,False,False
+Karak,5,-4.666,0.938,0.8,8,1.0,0.788,0.813,False,False
+Bahawalnagar,5,13.237,0.814,0.8,10,1.0,0.886,0.746,False,False
+Diamer,5,-13.522,0.871,0.4,9,1.0,0.778,0.747,False,False
+Vihari,5,17.407,0.871,0.8,9,1.0,0.836,0.764,False,False
+Gujranwala,5,-0.482,0.949,0.8,6,1.0,0.821,0.747,False,False
+Karachi,5,-39.665,0.813,0.6,20,1.0,0.636,0.683,False,False
+Sahiwal,5,12.728,0.873,1.0,10,1.0,0.764,0.709,False,False
+Kech,5,8.165,0.907,0.8,8,1.0,0.719,0.707,False,False
+Bajaur,5,-2.1,0.883,0.8,4,0.8,0.658,0.767,False,False
+Jafarabad,5,9.857,0.806,0.8,9,1.0,0.853,0.688,False,False
+Khuzdar,5,3.726,0.923,0.8,7,1.0,0.894,0.871,False,False
+Ghizer,5,1.702,0.922,0.8,8,1.0,0.75,0.692,True,True
+Kashmore,5,-10.455,0.756,0.6,13,1.0,0.814,0.663,False,False
+Jamshoro,5,-24.453,0.71,0.8,16,1.0,0.646,0.514,False,False
+Hafizabad,5,-0.794,0.935,0.8,7,1.0,0.813,0.725,False,False
+Tank,5,6.16,0.93,1.0,7,1.0,0.891,0.864,False,False
+Orakzai,5,-11.423,0.931,0.8,8,1.0,0.683,0.773,False,False
+Mohmand,5,-11.117,0.901,0.6,8,1.0,0.665,0.69,False,False
+Malakand,5,-9.431,0.919,0.8,7,1.0,0.662,0.739,False,False
+Jhelum,5,-8.121,0.972,0.8,7,1.0,0.877,0.829,False,False
+Tando Muhammad Khan,5,-52.246,0.47,0.6,21,1.2,0.332,0.405,False,False
+Dera Bugti,5,0.652,0.783,0.6,9,1.0,0.867,0.807,False,True

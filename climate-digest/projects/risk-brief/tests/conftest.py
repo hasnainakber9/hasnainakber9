@@ -5,7 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 SETTINGS = {"buffer_m": 500, "wide_m": 2000, "return_periods": [10, 100, 500], "heat_c": [35, 40, 45],
             "heat_years": [1991, 2025], "base_years": [1991, 2020], "last10": [2016, 2025], "heat_check_years": [2007, 2016],
-            "rain_years": [1981, 2025], "rain_base": [1981, 2010], "rain_last10": [2016, 2025], "dry_share": 0.75,
+            "rain_years": [1999, 2025], "rain_base": [1999, 2025], "rain_last10": [2016, 2025], "dry_share": 0.75,
             "water_years": [2000, 2021], "future_base": [1995, 2014], "future_2040s": [2036, 2055],
             "scenarios": ["ssp245", "ssp585"], "models": ["A", "B", "C", "D", "E"], "datasets": {}}
 
@@ -16,7 +16,7 @@ def fake_raw(hot=90, flood22=0.3, rain=60.0):
     for y in range(1991, 2026):
         heat.update({f"h35_{y}": 180, f"h40_{y}": hot, f"h45_{y}": 10})
     rainrow = {}
-    for i, y in enumerate(range(1981, 2026)):
+    for i, y in enumerate(range(1999, 2026)):
         rainrow.update({f"rx_{y}": rain + (i % 5), f"r5_{y}": 2 * rain, f"ry_{y}": 100.0 if y < 2022 else 50.0})
     water = {"occ_site": 0, "occ_max500": 3, "perm_share500": 0.0, "s1_site": 0, "s1_share500": 0.0, "s1_share2km": flood22}
     for y in range(2000, 2022):

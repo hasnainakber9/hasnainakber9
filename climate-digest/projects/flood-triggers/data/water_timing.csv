@@ -1,0 +1,451 @@
+sensor,seen_to,province,year,water
+terra,28 Aug,Punjab,2001,0.0385250285579886
+terra,28 Aug,Sindh,2001,0.1328183756650731
+terra,28 Aug,Khyber Pakhtunkhwa,2001,0.03339319545416858
+terra,28 Aug,Balochistan,2001,0.13516808050698909
+terra,28 Aug,Gilgit-Baltistan,2001,0.0
+terra,28 Aug,Azad Kashmir,2001,0.0
+terra,28 Aug,Punjab,2002,0.02154177963987751
+terra,28 Aug,Sindh,2002,0.9994678115823513
+terra,28 Aug,Khyber Pakhtunkhwa,2002,0.020577417791491536
+terra,28 Aug,Balochistan,2002,0.0
+terra,28 Aug,Gilgit-Baltistan,2002,0.0
+terra,28 Aug,Azad Kashmir,2002,0.0
+terra,28 Aug,Punjab,2003,0.07867028889672685
+terra,28 Aug,Sindh,2003,1.6084231233819581
+terra,28 Aug,Khyber Pakhtunkhwa,2003,0.14309940700464552
+terra,28 Aug,Balochistan,2003,0.3656683715436965
+terra,28 Aug,Gilgit-Baltistan,2003,0.0
+terra,28 Aug,Azad Kashmir,2003,0.0
+terra,28 Aug,Punjab,2004,0.025767428266192705
+terra,28 Aug,Sindh,2004,0.5360212806636933
+terra,28 Aug,Khyber Pakhtunkhwa,2004,0.03611571634543537
+terra,28 Aug,Balochistan,2004,0.0
+terra,28 Aug,Gilgit-Baltistan,2004,1.1189564159454746
+terra,28 Aug,Azad Kashmir,2004,0.0
+terra,28 Aug,Punjab,2005,0.5851298324030014
+terra,28 Aug,Sindh,2005,1.7550222267396736
+terra,28 Aug,Khyber Pakhtunkhwa,2005,0.05633679093037833
+terra,28 Aug,Balochistan,2005,0.01118009632231818
+terra,28 Aug,Gilgit-Baltistan,2005,0.0
+terra,28 Aug,Azad Kashmir,2005,0.0
+terra,28 Aug,Punjab,2006,0.6127525573781252
+terra,28 Aug,Sindh,2006,1.2315641101977464
+terra,28 Aug,Khyber Pakhtunkhwa,2006,0.28892654186531735
+terra,28 Aug,Balochistan,2006,1.0429759038592585
+terra,28 Aug,Gilgit-Baltistan,2006,0.0
+terra,28 Aug,Azad Kashmir,2006,0.011330845745885654
+terra,28 Aug,Punjab,2007,0.049952049334074634
+terra,28 Aug,Sindh,2007,2.5348026996966033
+terra,28 Aug,Khyber Pakhtunkhwa,2007,0.0227443204723738
+terra,28 Aug,Balochistan,2007,1.9312668635397319
+terra,28 Aug,Gilgit-Baltistan,2007,0.0
+terra,28 Aug,Azad Kashmir,2007,0.0
+terra,28 Aug,Punjab,2008,0.07928183977586292
+terra,28 Aug,Sindh,2008,0.316745484970032
+terra,28 Aug,Khyber Pakhtunkhwa,2008,0.08401464327233751
+terra,28 Aug,Balochistan,2008,0.11868983634961257
+terra,28 Aug,Gilgit-Baltistan,2008,0.0
+terra,28 Aug,Azad Kashmir,2008,0.0
+terra,28 Aug,Punjab,2009,0.045189304337367245
+terra,28 Aug,Sindh,2009,0.6635110146710373
+terra,28 Aug,Khyber Pakhtunkhwa,2009,0.02663798056840766
+terra,28 Aug,Balochistan,2009,0.03463964272418612
+terra,28 Aug,Gilgit-Baltistan,2009,0.02195131698251633
+terra,28 Aug,Azad Kashmir,2009,0.00010305426562748196
+terra,28 Aug,Punjab,2010,6.545869414470339
+terra,28 Aug,Sindh,2010,21.80574289813288
+terra,28 Aug,Khyber Pakhtunkhwa,2010,0.6133970917736662
+terra,28 Aug,Balochistan,2010,27.460877160265195
+terra,28 Aug,Gilgit-Baltistan,2010,0.06041671664611737
+terra,28 Aug,Azad Kashmir,2010,0.001827442386764882
+terra,28 Aug,Punjab,2011,0.17034868353389343
+terra,28 Aug,Sindh,2011,1.3604330691291777
+terra,28 Aug,Khyber Pakhtunkhwa,2011,0.007764601280008017
+terra,28 Aug,Balochistan,2011,0.3990329876184057
+terra,28 Aug,Gilgit-Baltistan,2011,0.0
+terra,28 Aug,Azad Kashmir,2011,0.0
+terra,28 Aug,Punjab,2012,0.043504833298587606
+terra,28 Aug,Sindh,2012,0.14504399556442982
+terra,28 Aug,Khyber Pakhtunkhwa,2012,0.10565430363921875
+terra,28 Aug,Balochistan,2012,0.09700445357656835
+terra,28 Aug,Gilgit-Baltistan,2012,0.0
+terra,28 Aug,Azad Kashmir,2012,0.00790218691329587
+terra,28 Aug,Punjab,2013,0.6776020269694364
+terra,28 Aug,Sindh,2013,1.9612631659059407
+terra,28 Aug,Khyber Pakhtunkhwa,2013,0.04270415978871391
+terra,28 Aug,Balochistan,2013,3.1168311285428896
+terra,28 Aug,Gilgit-Baltistan,2013,0.0
+terra,28 Aug,Azad Kashmir,2013,0.03955908991126448
+terra,28 Aug,Punjab,2014,0.008267081236708334
+terra,28 Aug,Sindh,2014,0.28602069677251163
+terra,28 Aug,Khyber Pakhtunkhwa,2014,0.0023749403968511434
+terra,28 Aug,Balochistan,2014,0.007105202609571533
+terra,28 Aug,Gilgit-Baltistan,2014,0.0
+terra,28 Aug,Azad Kashmir,2014,0.03783453086217697
+terra,28 Aug,Punjab,2015,1.0003082348828891
+terra,28 Aug,Sindh,2015,9.243383938623737
+terra,28 Aug,Khyber Pakhtunkhwa,2015,0.03737358216523346
+terra,28 Aug,Balochistan,2015,0.08205008655154293
+terra,28 Aug,Gilgit-Baltistan,2015,0.0
+terra,28 Aug,Azad Kashmir,2015,0.28807592822234407
+terra,28 Aug,Punjab,2016,0.04682384912593359
+terra,28 Aug,Sindh,2016,0.23272039358524846
+terra,28 Aug,Khyber Pakhtunkhwa,2016,0.05404629691531003
+terra,28 Aug,Balochistan,2016,0.1537089244488912
+terra,28 Aug,Gilgit-Baltistan,2016,0.03846539966360103
+terra,28 Aug,Azad Kashmir,2016,0.36312779277336477
+terra,28 Aug,Punjab,2017,0.057923356389092066
+terra,28 Aug,Sindh,2017,0.2711646047761669
+terra,28 Aug,Khyber Pakhtunkhwa,2017,0.0008229729567368054
+terra,28 Aug,Balochistan,2017,0.13363037373691478
+terra,28 Aug,Gilgit-Baltistan,2017,1.1189564159454743
+terra,28 Aug,Azad Kashmir,2017,0.04721972642684144
+terra,28 Aug,Punjab,2018,0.012550477584251379
+terra,28 Aug,Sindh,2018,0.2008343014877168
+terra,28 Aug,Khyber Pakhtunkhwa,2018,0.0022870674455291898
+terra,28 Aug,Balochistan,2018,0.1727628259690854
+terra,28 Aug,Gilgit-Baltistan,2018,0.0
+terra,28 Aug,Azad Kashmir,2018,0.0
+terra,28 Aug,Punjab,2019,0.2182082553228178
+terra,28 Aug,Sindh,2019,0.26409857124282404
+terra,28 Aug,Khyber Pakhtunkhwa,2019,0.05389111391057082
+terra,28 Aug,Balochistan,2019,0.1708812476688251
+terra,28 Aug,Gilgit-Baltistan,2019,1.1189564159454746
+terra,28 Aug,Azad Kashmir,2019,0.011230772372331293
+terra,28 Aug,Punjab,2020,0.023315674696855575
+terra,28 Aug,Sindh,2020,0.4639428344432185
+terra,28 Aug,Khyber Pakhtunkhwa,2020,0.015780267040952235
+terra,28 Aug,Balochistan,2020,1.1127247631628256
+terra,28 Aug,Gilgit-Baltistan,2020,0.0
+terra,28 Aug,Azad Kashmir,2020,0.057106937949429996
+terra,28 Aug,Punjab,2021,0.03147630839785013
+terra,28 Aug,Sindh,2021,0.1825486581533336
+terra,28 Aug,Khyber Pakhtunkhwa,2021,0.008229452802458214
+terra,28 Aug,Balochistan,2021,0.3825891005062788
+terra,28 Aug,Gilgit-Baltistan,2021,0.0
+terra,28 Aug,Azad Kashmir,2021,0.0
+terra,28 Aug,Punjab,2022,0.18783255705088495
+terra,28 Aug,Sindh,2022,4.443680234835177
+terra,28 Aug,Khyber Pakhtunkhwa,2022,0.6947276252345709
+terra,28 Aug,Balochistan,2022,6.018030483429921
+terra,28 Aug,Gilgit-Baltistan,2022,0.0
+terra,28 Aug,Azad Kashmir,2022,0.0
+terra,28 Aug,Punjab,2023,0.511312439141455
+terra,28 Aug,Sindh,2023,0.5192467534789689
+terra,28 Aug,Khyber Pakhtunkhwa,2023,0.01891480316019979
+terra,28 Aug,Balochistan,2023,0.40982070767218276
+terra,28 Aug,Gilgit-Baltistan,2023,0.02195131698251633
+terra,28 Aug,Azad Kashmir,2023,0.03903465732862412
+terra,28 Aug,Punjab,2024,0.26398897390093795
+terra,28 Aug,Sindh,2024,2.700187895164877
+terra,28 Aug,Khyber Pakhtunkhwa,2024,0.12208941498267964
+terra,28 Aug,Balochistan,2024,4.674059126684175
+terra,28 Aug,Gilgit-Baltistan,2024,0.02195131698251633
+terra,28 Aug,Azad Kashmir,2024,0.13902436863422027
+terra,28 Aug,Punjab,2025,0.0676892123107708
+terra,28 Aug,Sindh,2025,0.6833523626720623
+terra,28 Aug,Khyber Pakhtunkhwa,2025,0.0686281134858074
+terra,28 Aug,Balochistan,2025,0.1225861063164775
+terra,28 Aug,Gilgit-Baltistan,2025,0.02195131698251633
+terra,28 Aug,Azad Kashmir,2025,0.012615010004152752
+terra,14 Sep,Punjab,2001,0.04178992905595726
+terra,14 Sep,Sindh,2001,0.016834395968962693
+terra,14 Sep,Khyber Pakhtunkhwa,2001,0.027426505057374102
+terra,14 Sep,Balochistan,2001,0.043471318553577075
+terra,14 Sep,Gilgit-Baltistan,2001,0.0
+terra,14 Sep,Azad Kashmir,2001,0.0
+terra,14 Sep,Punjab,2002,0.055421123206604445
+terra,14 Sep,Sindh,2002,0.5947714652496368
+terra,14 Sep,Khyber Pakhtunkhwa,2002,0.021646546270601634
+terra,14 Sep,Balochistan,2002,0.0
+terra,14 Sep,Gilgit-Baltistan,2002,1.1574218156090754
+terra,14 Sep,Azad Kashmir,2002,0.004165241727342163
+terra,14 Sep,Punjab,2003,0.06546250572280583
+terra,14 Sep,Sindh,2003,1.364371032850011
+terra,14 Sep,Khyber Pakhtunkhwa,2003,0.14787728014581716
+terra,14 Sep,Balochistan,2003,0.37334350263630334
+terra,14 Sep,Gilgit-Baltistan,2003,0.0
+terra,14 Sep,Azad Kashmir,2003,0.0
+terra,14 Sep,Punjab,2004,0.029270337508860926
+terra,14 Sep,Sindh,2004,0.41054419385362667
+terra,14 Sep,Khyber Pakhtunkhwa,2004,0.03167239908647744
+terra,14 Sep,Balochistan,2004,0.0
+terra,14 Sep,Gilgit-Baltistan,2004,1.1189564159454746
+terra,14 Sep,Azad Kashmir,2004,0.0
+terra,14 Sep,Punjab,2005,0.49905568187615656
+terra,14 Sep,Sindh,2005,1.3083471312787702
+terra,14 Sep,Khyber Pakhtunkhwa,2005,0.05289898411744875
+terra,14 Sep,Balochistan,2005,0.02134854603123991
+terra,14 Sep,Gilgit-Baltistan,2005,0.0
+terra,14 Sep,Azad Kashmir,2005,0.0
+terra,14 Sep,Punjab,2006,0.8182949135063711
+terra,14 Sep,Sindh,2006,1.5116574582751734
+terra,14 Sep,Khyber Pakhtunkhwa,2006,0.33320454168413277
+terra,14 Sep,Balochistan,2006,1.0004210085197933
+terra,14 Sep,Gilgit-Baltistan,2006,0.0
+terra,14 Sep,Azad Kashmir,2006,0.004393551031062304
+terra,14 Sep,Punjab,2007,0.07155427111048648
+terra,14 Sep,Sindh,2007,2.031539730997314
+terra,14 Sep,Khyber Pakhtunkhwa,2007,0.02289665033844875
+terra,14 Sep,Balochistan,2007,2.0400844227492576
+terra,14 Sep,Gilgit-Baltistan,2007,0.0
+terra,14 Sep,Azad Kashmir,2007,0.0
+terra,14 Sep,Punjab,2008,0.11637305040709105
+terra,14 Sep,Sindh,2008,0.23551316032563227
+terra,14 Sep,Khyber Pakhtunkhwa,2008,0.062024705026386656
+terra,14 Sep,Balochistan,2008,0.05894938560462304
+terra,14 Sep,Gilgit-Baltistan,2008,0.0
+terra,14 Sep,Azad Kashmir,2008,0.004165241727342162
+terra,14 Sep,Punjab,2009,0.07538842152933167
+terra,14 Sep,Sindh,2009,0.6232113640034289
+terra,14 Sep,Khyber Pakhtunkhwa,2009,0.01921970386751699
+terra,14 Sep,Balochistan,2009,0.010688473529854152
+terra,14 Sep,Gilgit-Baltistan,2009,0.024621761770094078
+terra,14 Sep,Azad Kashmir,2009,0.0008655599876131397
+terra,14 Sep,Punjab,2010,7.274704481549299
+terra,14 Sep,Sindh,2010,31.89067182731614
+terra,14 Sep,Khyber Pakhtunkhwa,2010,0.6541722495243187
+terra,14 Sep,Balochistan,2010,44.5318119727865
+terra,14 Sep,Gilgit-Baltistan,2010,0.06308716143369511
+terra,14 Sep,Azad Kashmir,2010,0.051342314683716216
+terra,14 Sep,Punjab,2011,0.547942669300315
+terra,14 Sep,Sindh,2011,3.397890617735967
+terra,14 Sep,Khyber Pakhtunkhwa,2011,0.03336680779330874
+terra,14 Sep,Balochistan,2011,0.7356240487381069
+terra,14 Sep,Gilgit-Baltistan,2011,0.0
+terra,14 Sep,Azad Kashmir,2011,0.0
+terra,14 Sep,Punjab,2012,0.16250919676842102
+terra,14 Sep,Sindh,2012,0.29849398109163344
+terra,14 Sep,Khyber Pakhtunkhwa,2012,0.05274941973981192
+terra,14 Sep,Balochistan,2012,0.1579793640919355
+terra,14 Sep,Gilgit-Baltistan,2012,0.0
+terra,14 Sep,Azad Kashmir,2012,0.006925867719433752
+terra,14 Sep,Punjab,2013,0.696700820724678
+terra,14 Sep,Sindh,2013,2.1257083444397966
+terra,14 Sep,Khyber Pakhtunkhwa,2013,0.04598281502374616
+terra,14 Sep,Balochistan,2013,3.1388245928720133
+terra,14 Sep,Gilgit-Baltistan,2013,0.0
+terra,14 Sep,Azad Kashmir,2013,0.04331596847165178
+terra,14 Sep,Punjab,2014,0.07246807380842261
+terra,14 Sep,Sindh,2014,0.15516713294686169
+terra,14 Sep,Khyber Pakhtunkhwa,2014,0.008280708186322065
+terra,14 Sep,Balochistan,2014,0.026241373024834976
+terra,14 Sep,Gilgit-Baltistan,2014,0.0
+terra,14 Sep,Azad Kashmir,2014,0.21838082297309516
+terra,14 Sep,Punjab,2015,0.8582881299982086
+terra,14 Sep,Sindh,2015,9.012371356362296
+terra,14 Sep,Khyber Pakhtunkhwa,2015,0.028543171982536853
+terra,14 Sep,Balochistan,2015,0.02297945422769792
+terra,14 Sep,Gilgit-Baltistan,2015,0.0
+terra,14 Sep,Azad Kashmir,2015,0.3313797320699407
+terra,14 Sep,Punjab,2016,0.05290950005019279
+terra,14 Sep,Sindh,2016,0.1908298952912741
+terra,14 Sep,Khyber Pakhtunkhwa,2016,0.059211577736962846
+terra,14 Sep,Balochistan,2016,0.20682961609127884
+terra,14 Sep,Gilgit-Baltistan,2016,0.06290754992072996
+terra,14 Sep,Azad Kashmir,2016,0.334795784071315
+terra,14 Sep,Punjab,2017,0.03786785820533564
+terra,14 Sep,Sindh,2017,0.42647685496393667
+terra,14 Sep,Khyber Pakhtunkhwa,2017,0.0026332660378339395
+terra,14 Sep,Balochistan,2017,0.12989595045035543
+terra,14 Sep,Gilgit-Baltistan,2017,1.1189564159454746
+terra,14 Sep,Azad Kashmir,2017,0.0023282919527342983
+terra,14 Sep,Punjab,2018,0.011175835304207474
+terra,14 Sep,Sindh,2018,0.2386813814800283
+terra,14 Sep,Khyber Pakhtunkhwa,2018,0.013258165965373814
+terra,14 Sep,Balochistan,2018,0.10066620717438007
+terra,14 Sep,Gilgit-Baltistan,2018,0.0
+terra,14 Sep,Azad Kashmir,2018,0.0
+terra,14 Sep,Punjab,2019,0.2521101048362893
+terra,14 Sep,Sindh,2019,0.9002267465513035
+terra,14 Sep,Khyber Pakhtunkhwa,2019,0.0553743319749086
+terra,14 Sep,Balochistan,2019,0.21729404907184494
+terra,14 Sep,Gilgit-Baltistan,2019,1.1189564159454746
+terra,14 Sep,Azad Kashmir,2019,0.011151294405778802
+terra,14 Sep,Punjab,2020,0.13475363741367177
+terra,14 Sep,Sindh,2020,1.266073431744882
+terra,14 Sep,Khyber Pakhtunkhwa,2020,0.04910774559648108
+terra,14 Sep,Balochistan,2020,3.687094652644168
+terra,14 Sep,Gilgit-Baltistan,2020,0.0
+terra,14 Sep,Azad Kashmir,2020,0.2091800072852566
+terra,14 Sep,Punjab,2021,0.04668493641102367
+terra,14 Sep,Sindh,2021,0.23187055056113468
+terra,14 Sep,Khyber Pakhtunkhwa,2021,0.014479231804786415
+terra,14 Sep,Balochistan,2021,0.27677877465820433
+terra,14 Sep,Gilgit-Baltistan,2021,0.0
+terra,14 Sep,Azad Kashmir,2021,0.0
+terra,14 Sep,Punjab,2022,0.8805384944737997
+terra,14 Sep,Sindh,2022,47.31676505791118
+terra,14 Sep,Khyber Pakhtunkhwa,2022,1.443448085408396
+terra,14 Sep,Balochistan,2022,44.53005453683143
+terra,14 Sep,Gilgit-Baltistan,2022,0.0
+terra,14 Sep,Azad Kashmir,2022,0.0
+terra,14 Sep,Punjab,2023,0.9558300847551087
+terra,14 Sep,Sindh,2023,1.6164515131424986
+terra,14 Sep,Khyber Pakhtunkhwa,2023,0.05646093224150066
+terra,14 Sep,Balochistan,2023,0.39192847996993235
+terra,14 Sep,Gilgit-Baltistan,2023,0.0
+terra,14 Sep,Azad Kashmir,2023,0.24722613406358418
+terra,14 Sep,Punjab,2024,0.2813588631359959
+terra,14 Sep,Sindh,2024,4.37661569104999
+terra,14 Sep,Khyber Pakhtunkhwa,2024,0.18516718711143484
+terra,14 Sep,Balochistan,2024,11.236122065149333
+terra,14 Sep,Gilgit-Baltistan,2024,0.0
+terra,14 Sep,Azad Kashmir,2024,0.09346708917150194
+terra,14 Sep,Punjab,2025,2.208597658884664
+terra,14 Sep,Sindh,2025,1.0969730066780867
+terra,14 Sep,Khyber Pakhtunkhwa,2025,0.12570451498189217
+terra,14 Sep,Balochistan,2025,0.3491984147699665
+terra,14 Sep,Gilgit-Baltistan,2025,0.02444215025712894
+terra,14 Sep,Azad Kashmir,2025,0.07366570625216241
+terra,30 Sep,Punjab,2001,0.04375815061510747
+terra,30 Sep,Sindh,2001,0.2158069323660855
+terra,30 Sep,Khyber Pakhtunkhwa,2001,0.020882840061192533
+terra,30 Sep,Balochistan,2001,0.03031520536570357
+terra,30 Sep,Gilgit-Baltistan,2001,0.0
+terra,30 Sep,Azad Kashmir,2001,0.0
+terra,30 Sep,Punjab,2002,0.07029006389918052
+terra,30 Sep,Sindh,2002,0.8109230371287482
+terra,30 Sep,Khyber Pakhtunkhwa,2002,0.028176874227205058
+terra,30 Sep,Balochistan,2002,0.007257818139149943
+terra,30 Sep,Gilgit-Baltistan,2002,1.1574218156090756
+terra,30 Sep,Azad Kashmir,2002,0.0043921273947379914
+terra,30 Sep,Punjab,2003,0.05361626297904253
+terra,30 Sep,Sindh,2003,1.2755394381242853
+terra,30 Sep,Khyber Pakhtunkhwa,2003,0.1447963812351783
+terra,30 Sep,Balochistan,2003,0.24329096017185659
+terra,30 Sep,Gilgit-Baltistan,2003,0.024621761770094074
+terra,30 Sep,Azad Kashmir,2003,0.0
+terra,30 Sep,Punjab,2004,0.023238192211970786
+terra,30 Sep,Sindh,2004,0.34735527212574313
+terra,30 Sep,Khyber Pakhtunkhwa,2004,0.04558894248958514
+terra,30 Sep,Balochistan,2004,0.0
+terra,30 Sep,Gilgit-Baltistan,2004,1.1189564159454746
+terra,30 Sep,Azad Kashmir,2004,0.0
+terra,30 Sep,Punjab,2005,0.4783492724599155
+terra,30 Sep,Sindh,2005,1.2345825526244412
+terra,30 Sep,Khyber Pakhtunkhwa,2005,0.07255005972193758
+terra,30 Sep,Balochistan,2005,0.007366979943115585
+terra,30 Sep,Gilgit-Baltistan,2005,0.0
+terra,30 Sep,Azad Kashmir,2005,0.0
+terra,30 Sep,Punjab,2006,0.8439837255054183
+terra,30 Sep,Sindh,2006,1.375370384030567
+terra,30 Sep,Khyber Pakhtunkhwa,2006,0.328938744003642
+terra,30 Sep,Balochistan,2006,0.960027253238065
+terra,30 Sep,Gilgit-Baltistan,2006,0.0
+terra,30 Sep,Azad Kashmir,2006,0.0035495151550811
+terra,30 Sep,Punjab,2007,0.0638014074817555
+terra,30 Sep,Sindh,2007,1.817196128576118
+terra,30 Sep,Khyber Pakhtunkhwa,2007,0.08167162857844695
+terra,30 Sep,Balochistan,2007,2.0163767480423997
+terra,30 Sep,Gilgit-Baltistan,2007,0.0
+terra,30 Sep,Azad Kashmir,2007,0.0
+terra,30 Sep,Punjab,2008,0.10288897085130005
+terra,30 Sep,Sindh,2008,0.2838636563154492
+terra,30 Sep,Khyber Pakhtunkhwa,2008,0.05878695893857756
+terra,30 Sep,Balochistan,2008,0.12434926328813113
+terra,30 Sep,Gilgit-Baltistan,2008,0.0
+terra,30 Sep,Azad Kashmir,2008,0.004165241727342163
+terra,30 Sep,Punjab,2009,0.0827949871615038
+terra,30 Sep,Sindh,2009,0.4777227725352181
+terra,30 Sep,Khyber Pakhtunkhwa,2009,0.02428355740633018
+terra,30 Sep,Balochistan,2009,0.010125824595666513
+terra,30 Sep,Gilgit-Baltistan,2009,0.024621761770094074
+terra,30 Sep,Azad Kashmir,2009,2.1524111631935527e-05
+terra,30 Sep,Punjab,2010,7.300676020073659
+terra,30 Sep,Sindh,2010,39.366190847205864
+terra,30 Sep,Khyber Pakhtunkhwa,2010,0.6782721004712904
+terra,30 Sep,Balochistan,2010,45.30751598832535
+terra,30 Sep,Gilgit-Baltistan,2010,0.06308716143369511
+terra,30 Sep,Azad Kashmir,2010,0.050498278807735004
+terra,30 Sep,Punjab,2011,0.689917352760768
+terra,30 Sep,Sindh,2011,13.044143082015902
+terra,30 Sep,Khyber Pakhtunkhwa,2011,0.027704853751069486
+terra,30 Sep,Balochistan,2011,1.3291584027329473
+terra,30 Sep,Gilgit-Baltistan,2011,0.0
+terra,30 Sep,Azad Kashmir,2011,0.01651004472681396
+terra,30 Sep,Punjab,2012,0.417995657372025
+terra,30 Sep,Sindh,2012,1.7463941520059376
+terra,30 Sep,Khyber Pakhtunkhwa,2012,0.10390275470885918
+terra,30 Sep,Balochistan,2012,16.794204632093358
+terra,30 Sep,Gilgit-Baltistan,2012,0.0
+terra,30 Sep,Azad Kashmir,2012,0.0036693437756137597
+terra,30 Sep,Punjab,2013,0.6619045642549943
+terra,30 Sep,Sindh,2013,1.818471395156487
+terra,30 Sep,Khyber Pakhtunkhwa,2013,0.043541014673237455
+terra,30 Sep,Balochistan,2013,2.893502301303052
+terra,30 Sep,Gilgit-Baltistan,2013,0.0
+terra,30 Sep,Azad Kashmir,2013,0.14738291279560092
+terra,30 Sep,Punjab,2014,0.5281780906537437
+terra,30 Sep,Sindh,2014,0.1437979883457401
+terra,30 Sep,Khyber Pakhtunkhwa,2014,0.009031633324188545
+terra,30 Sep,Balochistan,2014,0.045011745034223595
+terra,30 Sep,Gilgit-Baltistan,2014,0.0
+terra,30 Sep,Azad Kashmir,2014,0.4077622485238939
+terra,30 Sep,Punjab,2015,0.8002843753953782
+terra,30 Sep,Sindh,2015,8.541115085641941
+terra,30 Sep,Khyber Pakhtunkhwa,2015,0.02787288619658117
+terra,30 Sep,Balochistan,2015,0.010329587169566895
+terra,30 Sep,Gilgit-Baltistan,2015,0.0
+terra,30 Sep,Azad Kashmir,2015,0.2664698793820903
+terra,30 Sep,Punjab,2016,0.04891837383064057
+terra,30 Sep,Sindh,2016,0.19320043775126525
+terra,30 Sep,Khyber Pakhtunkhwa,2016,0.058044392043222655
+terra,30 Sep,Balochistan,2016,0.18490852748599787
+terra,30 Sep,Gilgit-Baltistan,2016,0.06290754992072997
+terra,30 Sep,Azad Kashmir,2016,0.2998880231910462
+terra,30 Sep,Punjab,2017,0.03843013603791549
+terra,30 Sep,Sindh,2017,0.2229341461466952
+terra,30 Sep,Khyber Pakhtunkhwa,2017,0.0031029263802752425
+terra,30 Sep,Balochistan,2017,0.08413870054245308
+terra,30 Sep,Gilgit-Baltistan,2017,1.1189564159454748
+terra,30 Sep,Azad Kashmir,2017,0.01729415525676861
+terra,30 Sep,Punjab,2018,0.008470017456500209
+terra,30 Sep,Sindh,2018,0.12438494719251698
+terra,30 Sep,Khyber Pakhtunkhwa,2018,0.012412783675398517
+terra,30 Sep,Balochistan,2018,0.10015239941250458
+terra,30 Sep,Gilgit-Baltistan,2018,0.0
+terra,30 Sep,Azad Kashmir,2018,0.012937151848540971
+terra,30 Sep,Punjab,2019,0.3568363794950712
+terra,30 Sep,Sindh,2019,0.8175438212705916
+terra,30 Sep,Khyber Pakhtunkhwa,2019,0.06017683893729442
+terra,30 Sep,Balochistan,2019,0.17707274624036778
+terra,30 Sep,Gilgit-Baltistan,2019,1.1189564159454746
+terra,30 Sep,Azad Kashmir,2019,0.014779379274085997
+terra,30 Sep,Punjab,2020,0.16347816131042087
+terra,30 Sep,Sindh,2020,2.605750343024533
+terra,30 Sep,Khyber Pakhtunkhwa,2020,0.04556945163703799
+terra,30 Sep,Balochistan,2020,3.6432867507249456
+terra,30 Sep,Gilgit-Baltistan,2020,0.0
+terra,30 Sep,Azad Kashmir,2020,0.14917921698657416
+terra,30 Sep,Punjab,2021,0.3156746704329392
+terra,30 Sep,Sindh,2021,0.4411000213317806
+terra,30 Sep,Khyber Pakhtunkhwa,2021,0.019982729302250955
+terra,30 Sep,Balochistan,2021,0.2930586110267106
+terra,30 Sep,Gilgit-Baltistan,2021,0.0
+terra,30 Sep,Azad Kashmir,2021,0.0
+terra,30 Sep,Punjab,2022,0.910388464968339
+terra,30 Sep,Sindh,2022,54.428103476698084
+terra,30 Sep,Khyber Pakhtunkhwa,2022,1.4616810331129424
+terra,30 Sep,Balochistan,2022,46.75218785556916
+terra,30 Sep,Gilgit-Baltistan,2022,0.0
+terra,30 Sep,Azad Kashmir,2022,0.04950834942968469
+terra,30 Sep,Punjab,2023,0.9527243413704488
+terra,30 Sep,Sindh,2023,1.4513567531491305
+terra,30 Sep,Khyber Pakhtunkhwa,2023,0.04418930497903788
+terra,30 Sep,Balochistan,2023,0.2720960736232462
+terra,30 Sep,Gilgit-Baltistan,2023,0.0
+terra,30 Sep,Azad Kashmir,2023,0.41051250857764837
+terra,30 Sep,Punjab,2024,0.24362141560206077
+terra,30 Sep,Sindh,2024,4.344274131689867
+terra,30 Sep,Khyber Pakhtunkhwa,2024,0.18467734918464193
+terra,30 Sep,Balochistan,2024,10.89965930947595
+terra,30 Sep,Gilgit-Baltistan,2024,0.0
+terra,30 Sep,Azad Kashmir,2024,0.1083088618780118
+terra,30 Sep,Punjab,2025,6.191582719677003
+terra,30 Sep,Sindh,2025,2.2774678713935543
+terra,30 Sep,Khyber Pakhtunkhwa,2025,0.19084790054214806
+terra,30 Sep,Balochistan,2025,0.33721115188069234
+terra,30 Sep,Gilgit-Baltistan,2025,0.024442150257128942
+terra,30 Sep,Azad Kashmir,2025,0.21175460256709672

@@ -1,0 +1,223 @@
+sensor,seen_to,province,year,water
+aqua,31 Oct,Punjab,2003,0.4667273363625853
+aqua,31 Oct,Sindh,2003,3.8762174559474682
+aqua,31 Oct,Khyber Pakhtunkhwa,2003,0.47362526919798054
+aqua,31 Oct,Balochistan,2003,0.43994137765800556
+aqua,31 Oct,Gilgit-Baltistan,2003,0.06726706187404315
+aqua,31 Oct,Azad Kashmir,2003,0.0
+aqua,31 Oct,Punjab,2004,0.08816232271843959
+aqua,31 Oct,Sindh,2004,1.4511683502106691
+aqua,31 Oct,Khyber Pakhtunkhwa,2004,0.376507571624203
+aqua,31 Oct,Balochistan,2004,0.08004526413596014
+aqua,31 Oct,Gilgit-Baltistan,2004,0.0
+aqua,31 Oct,Azad Kashmir,2004,0.0
+aqua,31 Oct,Punjab,2005,0.7950877433478493
+aqua,31 Oct,Sindh,2005,2.2961378366650242
+aqua,31 Oct,Khyber Pakhtunkhwa,2005,0.24005196896233852
+aqua,31 Oct,Balochistan,2005,0.0071974366516794515
+aqua,31 Oct,Gilgit-Baltistan,2005,0.05192041238637766
+aqua,31 Oct,Azad Kashmir,2005,0.0
+aqua,31 Oct,Punjab,2006,1.5723091151907485
+aqua,31 Oct,Sindh,2006,6.596973883234822
+aqua,31 Oct,Khyber Pakhtunkhwa,2006,0.6114755274972495
+aqua,31 Oct,Balochistan,2006,3.6538481142305184
+aqua,31 Oct,Gilgit-Baltistan,2006,0.0
+aqua,31 Oct,Azad Kashmir,2006,0.023115694653228186
+aqua,31 Oct,Punjab,2007,0.498757058759731
+aqua,31 Oct,Sindh,2007,5.1158319775060805
+aqua,31 Oct,Khyber Pakhtunkhwa,2007,0.22626300450312312
+aqua,31 Oct,Balochistan,2007,2.645560175637452
+aqua,31 Oct,Gilgit-Baltistan,2007,0.0
+aqua,31 Oct,Azad Kashmir,2007,0.004832002104027523
+aqua,31 Oct,Punjab,2008,1.0677276427790505
+aqua,31 Oct,Sindh,2008,1.7838097390055696
+aqua,31 Oct,Khyber Pakhtunkhwa,2008,0.29093527203023767
+aqua,31 Oct,Balochistan,2008,0.4657624604544193
+aqua,31 Oct,Gilgit-Baltistan,2008,0.0
+aqua,31 Oct,Azad Kashmir,2008,0.0008055221070987641
+aqua,31 Oct,Punjab,2009,0.11782842542485382
+aqua,31 Oct,Sindh,2009,0.7140210288199834
+aqua,31 Oct,Khyber Pakhtunkhwa,2009,0.06699024522787124
+aqua,31 Oct,Balochistan,2009,0.06972229434167813
+aqua,31 Oct,Gilgit-Baltistan,2009,0.024621761770094078
+aqua,31 Oct,Azad Kashmir,2009,0.013862864272716416
+aqua,31 Oct,Punjab,2010,11.176554153359259
+aqua,31 Oct,Sindh,2010,46.83116109372163
+aqua,31 Oct,Khyber Pakhtunkhwa,2010,1.8280928100912812
+aqua,31 Oct,Balochistan,2010,52.41570567222108
+aqua,31 Oct,Gilgit-Baltistan,2010,1.3987783758114523
+aqua,31 Oct,Azad Kashmir,2010,0.11411111990086363
+aqua,31 Oct,Punjab,2011,2.0309829478639405
+aqua,31 Oct,Sindh,2011,38.326491758725794
+aqua,31 Oct,Khyber Pakhtunkhwa,2011,0.1125114465886082
+aqua,31 Oct,Balochistan,2011,1.4740494312740076
+aqua,31 Oct,Gilgit-Baltistan,2011,1.1189564159454748
+aqua,31 Oct,Azad Kashmir,2011,0.10327622044638347
+aqua,31 Oct,Punjab,2012,1.7550395911023382
+aqua,31 Oct,Sindh,2012,8.36711802127623
+aqua,31 Oct,Khyber Pakhtunkhwa,2012,0.36797183364264646
+aqua,31 Oct,Balochistan,2012,31.335336491709892
+aqua,31 Oct,Gilgit-Baltistan,2012,0.038465399663601046
+aqua,31 Oct,Azad Kashmir,2012,0.03723679332530894
+aqua,31 Oct,Punjab,2013,2.2414502061586994
+aqua,31 Oct,Sindh,2013,5.253992045721671
+aqua,31 Oct,Khyber Pakhtunkhwa,2013,0.09400372116307755
+aqua,31 Oct,Balochistan,2013,3.824414960919142
+aqua,31 Oct,Gilgit-Baltistan,2013,0.0
+aqua,31 Oct,Azad Kashmir,2013,0.0865062232011546
+aqua,31 Oct,Punjab,2014,2.6664856886746255
+aqua,31 Oct,Sindh,2014,0.496538262304389
+aqua,31 Oct,Khyber Pakhtunkhwa,2014,0.014875712582346016
+aqua,31 Oct,Balochistan,2014,0.32348316478366324
+aqua,31 Oct,Gilgit-Baltistan,2014,0.0
+aqua,31 Oct,Azad Kashmir,2014,0.7007629933123395
+aqua,31 Oct,Punjab,2015,0.910267384240191
+aqua,31 Oct,Sindh,2015,12.675554815399444
+aqua,31 Oct,Khyber Pakhtunkhwa,2015,0.14040783090672798
+aqua,31 Oct,Balochistan,2015,0.1901574204775066
+aqua,31 Oct,Gilgit-Baltistan,2015,0.0
+aqua,31 Oct,Azad Kashmir,2015,0.35225377670625324
+aqua,31 Oct,Punjab,2016,2.2676586375850856
+aqua,31 Oct,Sindh,2016,0.8626725955240407
+aqua,31 Oct,Khyber Pakhtunkhwa,2016,0.06568549136984704
+aqua,31 Oct,Balochistan,2016,0.8783656121062188
+aqua,31 Oct,Gilgit-Baltistan,2016,1.1189564159454746
+aqua,31 Oct,Azad Kashmir,2016,0.33113062513388875
+aqua,31 Oct,Punjab,2017,0.30889095368980657
+aqua,31 Oct,Sindh,2017,0.4947159658758565
+aqua,31 Oct,Khyber Pakhtunkhwa,2017,0.06340937404937493
+aqua,31 Oct,Balochistan,2017,0.7007375160026019
+aqua,31 Oct,Gilgit-Baltistan,2017,0.06127815612466417
+aqua,31 Oct,Azad Kashmir,2017,0.002531845536007295
+aqua,31 Oct,Punjab,2018,0.3643322396746669
+aqua,31 Oct,Sindh,2018,1.2864554834131439
+aqua,31 Oct,Khyber Pakhtunkhwa,2018,0.06047316224824215
+aqua,31 Oct,Balochistan,2018,0.4156483500651507
+aqua,31 Oct,Gilgit-Baltistan,2018,0.0
+aqua,31 Oct,Azad Kashmir,2018,0.0
+aqua,31 Oct,Punjab,2019,1.7310307843726223
+aqua,31 Oct,Sindh,2019,3.6736395796314265
+aqua,31 Oct,Khyber Pakhtunkhwa,2019,0.10569999325822278
+aqua,31 Oct,Balochistan,2019,1.0536855767940334
+aqua,31 Oct,Gilgit-Baltistan,2019,0.0
+aqua,31 Oct,Azad Kashmir,2019,0.08441672217777388
+aqua,31 Oct,Punjab,2020,1.1038145730657711
+aqua,31 Oct,Sindh,2020,7.161170108369358
+aqua,31 Oct,Khyber Pakhtunkhwa,2020,0.1736603195775433
+aqua,31 Oct,Balochistan,2020,7.875193737349493
+aqua,31 Oct,Gilgit-Baltistan,2020,1.1189564159454748
+aqua,31 Oct,Azad Kashmir,2020,0.1288277673839278
+aqua,31 Oct,Punjab,2021,0.7958306240709234
+aqua,31 Oct,Sindh,2021,1.2398451822114833
+aqua,31 Oct,Khyber Pakhtunkhwa,2021,0.007194839413749916
+aqua,31 Oct,Balochistan,2021,1.9536784196325212
+aqua,31 Oct,Gilgit-Baltistan,2021,0.0
+aqua,31 Oct,Azad Kashmir,2021,0.0
+aqua,31 Oct,Punjab,2022,1.797605010293754
+aqua,31 Oct,Sindh,2022,90.91402073169189
+aqua,31 Oct,Khyber Pakhtunkhwa,2022,0.9190440497740857
+aqua,31 Oct,Balochistan,2022,57.80202361637031
+aqua,31 Oct,Gilgit-Baltistan,2022,0.0
+aqua,31 Oct,Azad Kashmir,2022,0.0
+aqua,31 Oct,Punjab,2023,2.2804221191271683
+aqua,31 Oct,Sindh,2023,2.3846221549013586
+aqua,31 Oct,Khyber Pakhtunkhwa,2023,0.08960751246143764
+aqua,31 Oct,Balochistan,2023,1.7203121717625134
+aqua,31 Oct,Gilgit-Baltistan,2023,1.2971654992230814
+aqua,31 Oct,Azad Kashmir,2023,0.19021556628151987
+aqua,31 Oct,Punjab,2024,1.830524081551325
+aqua,31 Oct,Sindh,2024,9.553889819852555
+aqua,31 Oct,Khyber Pakhtunkhwa,2024,0.18338716790311854
+aqua,31 Oct,Balochistan,2024,21.340055544585738
+aqua,31 Oct,Gilgit-Baltistan,2024,0.0
+aqua,31 Oct,Azad Kashmir,2024,0.052172497631192076
+aqua,31 Oct,Punjab,2025,10.502429577080203
+aqua,31 Oct,Sindh,2025,4.524046052015088
+aqua,31 Oct,Khyber Pakhtunkhwa,2025,0.30449209450944803
+aqua,31 Oct,Balochistan,2025,1.4005275415000078
+aqua,31 Oct,Gilgit-Baltistan,2025,0.13974368361400574
+aqua,31 Oct,Azad Kashmir,2025,0.2071944414956623
+viirs,31 Oct,Punjab,2012,7.728202563807336
+viirs,31 Oct,Sindh,2012,54.47385614385818
+viirs,31 Oct,Khyber Pakhtunkhwa,2012,1.3950204290603885
+viirs,31 Oct,Balochistan,2012,30.500736021217538
+viirs,31 Oct,Gilgit-Baltistan,2012,0.0031319399660288245
+viirs,31 Oct,Azad Kashmir,2012,1.9595620894827475
+viirs,31 Oct,Punjab,2013,17.13343561903199
+viirs,31 Oct,Sindh,2013,11.181196483697008
+viirs,31 Oct,Khyber Pakhtunkhwa,2013,0.8592552458570384
+viirs,31 Oct,Balochistan,2013,7.349544845598534
+viirs,31 Oct,Gilgit-Baltistan,2013,0.12337020599487511
+viirs,31 Oct,Azad Kashmir,2013,2.261676513000272
+viirs,31 Oct,Punjab,2014,3.5376343916784814
+viirs,31 Oct,Sindh,2014,3.7212757098656626
+viirs,31 Oct,Khyber Pakhtunkhwa,2014,0.41664598393845675
+viirs,31 Oct,Balochistan,2014,1.9070568818547404
+viirs,31 Oct,Gilgit-Baltistan,2014,0.46551235811140806
+viirs,31 Oct,Azad Kashmir,2014,1.1864225592364341
+viirs,31 Oct,Punjab,2015,1.776133667360641
+viirs,31 Oct,Sindh,2015,21.445303488695423
+viirs,31 Oct,Khyber Pakhtunkhwa,2015,0.6483831357588039
+viirs,31 Oct,Balochistan,2015,1.9572666015883626
+viirs,31 Oct,Gilgit-Baltistan,2015,0.0
+viirs,31 Oct,Azad Kashmir,2015,0.17136551052729487
+viirs,31 Oct,Punjab,2016,4.1266767147056616
+viirs,31 Oct,Sindh,2016,3.754066247314137
+viirs,31 Oct,Khyber Pakhtunkhwa,2016,0.4776249716683809
+viirs,31 Oct,Balochistan,2016,3.563778886643851
+viirs,31 Oct,Gilgit-Baltistan,2016,0.09673190792960981
+viirs,31 Oct,Azad Kashmir,2016,0.3825565216450941
+viirs,31 Oct,Punjab,2017,0.633267737640836
+viirs,31 Oct,Sindh,2017,3.2229094543890375
+viirs,31 Oct,Khyber Pakhtunkhwa,2017,0.09203788614630976
+viirs,31 Oct,Balochistan,2017,0.6914373761775239
+viirs,31 Oct,Gilgit-Baltistan,2017,0.23075804783875445
+viirs,31 Oct,Azad Kashmir,2017,0.040961628766920485
+viirs,31 Oct,Punjab,2018,2.6013795922110092
+viirs,31 Oct,Sindh,2018,7.173228782625416
+viirs,31 Oct,Khyber Pakhtunkhwa,2018,0.7332738474102323
+viirs,31 Oct,Balochistan,2018,16.020954089804682
+viirs,31 Oct,Gilgit-Baltistan,2018,0.02444215025712894
+viirs,31 Oct,Azad Kashmir,2018,0.9802613284353151
+viirs,31 Oct,Punjab,2019,5.016344516600623
+viirs,31 Oct,Sindh,2019,43.12022135482313
+viirs,31 Oct,Khyber Pakhtunkhwa,2019,0.9442342879785424
+viirs,31 Oct,Balochistan,2019,9.743414469153619
+viirs,31 Oct,Gilgit-Baltistan,2019,0.0
+viirs,31 Oct,Azad Kashmir,2019,0.02561499008709084
+viirs,31 Oct,Punjab,2020,2.1069610656241453
+viirs,31 Oct,Sindh,2020,18.550851744990602
+viirs,31 Oct,Khyber Pakhtunkhwa,2020,0.5375757452363198
+viirs,31 Oct,Balochistan,2020,9.406127907275172
+viirs,31 Oct,Gilgit-Baltistan,2020,0.034391098863147056
+viirs,31 Oct,Azad Kashmir,2020,0.5147741972475832
+viirs,31 Oct,Punjab,2021,1.2861185101131227
+viirs,31 Oct,Sindh,2021,2.802741323086039
+viirs,31 Oct,Khyber Pakhtunkhwa,2021,0.6588789643747424
+viirs,31 Oct,Balochistan,2021,1.9582463941102406
+viirs,31 Oct,Gilgit-Baltistan,2021,0.2562628510376819
+viirs,31 Oct,Azad Kashmir,2021,0.2930139903268746
+viirs,31 Oct,Punjab,2022,25.194436056308746
+viirs,31 Oct,Sindh,2022,561.0136531428572
+viirs,31 Oct,Khyber Pakhtunkhwa,2022,6.492537122212936
+viirs,31 Oct,Balochistan,2022,92.48778232294076
+viirs,31 Oct,Gilgit-Baltistan,2022,34.39672584746255
+viirs,31 Oct,Azad Kashmir,2022,5.338379798650031
+viirs,31 Oct,Punjab,2023,3.375859636000938
+viirs,31 Oct,Sindh,2023,7.805491476708905
+viirs,31 Oct,Khyber Pakhtunkhwa,2023,0.34339225671140755
+viirs,31 Oct,Balochistan,2023,15.854382729499038
+viirs,31 Oct,Gilgit-Baltistan,2023,0.0
+viirs,31 Oct,Azad Kashmir,2023,0.3095998009820425
+viirs,31 Oct,Punjab,2024,9.189859164670606
+viirs,31 Oct,Sindh,2024,81.56376786302886
+viirs,31 Oct,Khyber Pakhtunkhwa,2024,1.373468430906244
+viirs,31 Oct,Balochistan,2024,15.917874005067977
+viirs,31 Oct,Gilgit-Baltistan,2024,0.0
+viirs,31 Oct,Azad Kashmir,2024,0.33057282896594997
+viirs,31 Oct,Punjab,2025,15.05309342119725
+viirs,31 Oct,Sindh,2025,11.256711691424554
+viirs,31 Oct,Khyber Pakhtunkhwa,2025,0.7375913645118986
+viirs,31 Oct,Balochistan,2025,42.20871644419977
+viirs,31 Oct,Gilgit-Baltistan,2025,0.05451305873372709
+viirs,31 Oct,Azad Kashmir,2025,0.7019432929658349
