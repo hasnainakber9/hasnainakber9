@@ -22,7 +22,7 @@ The last five were never used to set anything. They are single floods, so they h
 - **A satellite adds nothing here once teams report back.** With a trained model on all signals, two rounds find 56.8%. Without the satellite signals they find 56.3% (difference 0.5, −1.7 to 2.7). Three quarters of the ground in these floods is hidden from the radar. On the Indus plain, where it is not, the map alone is a good guide ([`../flood-benchmark/`](../flood-benchmark/)).
 - **More rounds are better than two.** With the trained model, stopping once gains 3.4 points (1.4 to 5.3), which the plan called neither worth it nor useless. Ten rounds gain 8.2 (6.1 to 10.3).
 - **Visiting a few places only to learn pays off a little** (+1.7, 0.6 to 2.9). My written guess was that it would not.
-- **The check:** when the places of a flood swap positions, the gain is gone (−1.5). It comes from neighbours and from nothing else.
+- **The check:** when the places of a flood swap positions, the gain should be gone, because it can only come from neighbours. In the first test (trained model, two rounds) it falls from 3.4 to −1.5 points. In the version in the table (people and positions only, ten rounds) it falls from 12.5 to −1.3 (−2.3 to −0.3, mean of five swaps, each between −1.6 and −1.0). The second check was not in the plan. It was added on 25 December 2026, after a reader noticed that it was missing.
 
 ## With driving, late reports and wrong counts
 A second test gives every plan the same number of working hours: 3 hours for a visit, and driving at 35 km an hour (planned as Amendment 2). The simple version, on the 122 floods:
@@ -53,10 +53,10 @@ Assessing in stages is not a new idea. [Adsanver, Çoban and Balcik (2024)](http
 - The real teams had found 32% of the damaged homes after the first fifth of villages. That is no fair comparison: they worked in many districts at once and went where roads were open.
 
 ## Files
-`points.py` (middle point of each area), `run.py` (first test, `--shuffle` for the check), `simple.py` (the version without a model), `drive.py` (driving, late and wrong reports), `page/engine.js` (the same in JavaScript), `test_engine.py` (page 59.2% against 59.3% in Python), `test_page.py` (21 checks in a browser), `out/` (every flood).
+`points.py` (middle point of each area), `run.py` (first test, `--shuffle` for the check), `simple.py` (the version without a model), `simple_swapped.py` (the check for it), `drive.py` (driving, late and wrong reports), `page/engine.js` (the same in JavaScript), `test_engine.py` (page 59.2% against 59.3% in Python), `test_page.py` (21 checks in a browser), `out/` (every flood).
 
 ```bash
 python3 points.py ZCTA.parquet MUNICIPALITIES.parquet && python3 run.py && python3 run.py --shuffle
-python3 simple.py ROUND7.xlsx SDN_ADMIN2.geojson && python3 test_engine.py && cd page && python3 build.py && cd .. && python3 test_page.py
+python3 simple.py ROUND7.xlsx SDN_ADMIN2.geojson && python3 simple_swapped.py && python3 test_engine.py && cd page && python3 build.py && cd .. && python3 test_page.py
 ```
 Data: FloodHomes (`../flood-benchmark/dataset/`), village assessments of IOM's Displacement Tracking Matrix (not copied here), OCHA boundaries and counts for Sudan.
