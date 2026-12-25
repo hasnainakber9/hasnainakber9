@@ -14,12 +14,17 @@ Nothing here is uploaded anywhere yet. Uploading is your call.
 | `tortoise_dry_grassland_4k_a.jpg`, `_b.jpg` | 3840×2160 stills | Upload to photo/illustration stock |
 | `adobe_stock_metadata.csv` | Title + keywords + category for every file, in Adobe Stock's CSV format | Upload in the Adobe Stock contributor portal |
 
-## Rights and declarations (same answers on every site)
+## Rights and declarations
 
-- **Made with generative AI? No.** Every model, material and environment was built in our own code
-  (three.js geometry exported to glTF, then Blender procedural materials, hair curves, sky and sun).
-  No downloaded models, textures, HDRIs or AI image/video generators were used. Leave every "created with generative AI"
-  box **unchecked**.
+- **Generative AI label: tick it on Adobe Stock.** *(Corrected 25 Dec 2026; this guide used to say the opposite.)* No AI image or
+  video generator was used, and no downloaded models or textures: every picture is a Blender render. But an AI assistant (Claude)
+  wrote the modelling code. Adobe's community experts, asked about exactly this workflow, all said to
+  [label it as generative AI](https://community.adobe.com/questions-38/labeling-question-3d-renders-made-in-blender-with-ai-written-scripts-1658424).
+  That is forum advice, not an official ruling; Adobe's contributor support can give one.
+- **Pond5 and Shutterstock: don't upload yet.** [Pond5](https://www.pond5.com/help/en/articles/10086182-does-pond5-allow-ai-generated-content-for-licensing)
+  and [Shutterstock](https://submit.shutterstock.com/help/en/articles/10594622-content-policy-updates-ai-generated-content) don't accept
+  AI-generated content. Whether AI-written code counts isn't spelled out, so get a yes in writing from their support first.
+  Ask iStock the same question.
 - **Releases:** none needed. No people, no recognisable property, no logos or trademarks.
 - **Type:** mark as **3D render / CGI / illustration**, not as a photograph. Don't present them as real wildlife
   footage. Reviewers reject that, and it would mislead buyers.
@@ -29,16 +34,15 @@ Nothing here is uploaded anywhere yet. Uploading is your call.
 
 1. contributor.stock.adobe.com, then Upload. Drag in the 2 MP4s and 4 JPGs (MP4 within 5–60 s and up to 3.9 GB is accepted).
 2. On the upload page choose **Upload CSV** and pick `adobe_stock_metadata.csv`. Titles and keywords fill in automatically.
-3. For each file, check that it's marked as an illustration (the 3D renders), and leave the generative AI box unticked.
+3. For each file, check that it's marked as an illustration (the 3D renders), and tick the generative AI box.
 4. Submit. Review usually takes from a few days to a couple of weeks.
 
 ## Other places
 
-- **Pond5:** you set your own price. Upload the same MP4s. It also accepts a higher-quality master. If you want,
-  I can export ProRes 422 HQ versions from the original frames (large files, so not committed here).
-- **Shutterstock / iStock (Getty) / Storyblocks:** the 10 s clips also clear iStock's 6 s minimum. Reuse the CSV titles and keywords.
+- **Pond5, Shutterstock, iStock (Getty), Storyblocks:** check their AI rules first (see above). Then the same MP4s, titles and keywords work.
+  ProRes 422 HQ versions can be exported from the original frames for sites that take a better master.
 - **Fab / itch.io / Gumroad / Etsy (digital download):** sell the `masters/` single loops plus the 4K stills as a small
-  "nature loop" pack. These sites don't review, so the price and description are up to us.
+  "nature loop" pack. These sites don't review, so the price and description are up to us. Answer any AI-disclosure question the same way as above.
 
 ## Rendering it again / making more
 
