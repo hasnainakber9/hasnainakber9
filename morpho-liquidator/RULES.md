@@ -104,10 +104,24 @@ node or paid RPC for this lane. The code stays in the repository as a record and
 the base for any re-entry. The only exception is the gate 2 listener below, and only
 after gate 1 is ratified.
 
-**12-hour re-check (started 2026-12-24).** At the owner's request the read-only
-scanner runs once more for 12 hours, with a refreshed market list
-(`.github/workflows/morpho-recheck.yml`). It is an observation only: 12 hours cannot
-satisfy the 7-day gate, and it does not reopen the lane or lift the freeze.
+**12-hour re-check (2026-12-24T22:06Z to 2026-12-25T10:07Z).** At the owner's request
+the read-only scanner ran once more for 12 hours, with a refreshed market list
+(`.github/workflows/morpho-recheck.yml`,
+[run 51675384593](https://github.com/hasnainakber9/hasnainakber9/actions/runs/51675384593)).
+It is an observation only: 12 hours cannot satisfy the 7-day gate, and it does not
+reopen the lane or lift the freeze.
+
+- 4,017 cycles, none failed, 100% coverage. No liquidatable position seen, zero
+  candidates. The chain shows 4 Morpho liquidations on Base in those hours, $206
+  repaid in total and none eligible.
+- Since the lane closed, one event did not fit the November pattern. On 2026-12-04,
+  22:45 to 23:12 UTC, cbETH/USDC had over 1,200 eligible liquidations, and most of
+  the positions had already been liquidatable for more than one block (over 800 of
+  them for a minute or longer). The same-block finding holds for calm markets, not
+  for a crash.
+- That was not an open prize for this scanner. For most of the event, selling the
+  seized cbETH on Uniswap v3, the only venue it quotes, lost $270-400 per $1,000.
+  Winners sold through other venues in the same transaction.
 
 ### Conditional re-entry
 
