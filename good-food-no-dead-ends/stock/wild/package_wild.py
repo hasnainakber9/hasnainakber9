@@ -2,7 +2,7 @@
 4K JPG stills and one Adobe Stock metadata CSV (Filename, Title, Keywords, Category, Releases).
 
 <python-with-bpy> package_wild.py <renders_dir> <pack_dir> scene1 scene2 ...
-renders_dir holds <scene>/<scene>_NNNN.png (125-frame loop) and stills/<scene>_4k_0001.png, _0060.png.
+renders_dir holds <scene>/<scene>_NNNN.png (125-frame loop, or META["frames"]) and stills/<scene>_4k_0001.png, _0060.png.
 """
 import csv, glob, importlib, os, subprocess, sys
 import numpy as np
@@ -13,23 +13,25 @@ os.makedirs(os.path.join(pack, "masters"), exist_ok=True)
 ANIMALS = 1   # Adobe Stock category: Animals (a scene can name another in META["category"])
 rows = []
 for s in names:
-    meta = importlib.import_module(os.environ.get("PACK", "scenes") + "." + s).META
+    mod = os.environ.get("PACK", "scenes"); meta = importlib.import_module("hot.nebula").VARIANTS[s]["META"] if s.startswith("nebula_") else importlib.import_module(mod + "." + s).META
     kw = ", ".join([k.strip() for k in meta["keywords"].split(",") if k.strip()][:49])   # Adobe Stock takes at most 49 keywords
     kw_still = ", ".join(k for k in kw.split(", ") if k not in ("orbit", "360", "seamless loop", "animation", "rotating", "motion"))
     cat = meta.get("category", ANIMALS); title = meta["title"].replace(", seamless loop", ""); slug = s.replace("_", "-")
     frames = sorted(glob.glob(os.path.join(src, s, f"{s}_*.png")))
-    if len(frames) >= 125:
+    want = meta.get("frames", 125)                                    # 125 = a 5 s loop, delivered played twice; 250 = already 10 s
+    if len(frames) >= want:
         a = lambda p: np.asarray(Image.open(p).convert("L").resize((480, 270)), np.float32)
         steps = [np.abs(a(frames[i]) - a(frames[i + 1])).mean() for i in range(len(frames) - 6, len(frames) - 1)]
         print(f"{s}: {len(frames)} frames, steps near end {np.mean(steps):.2f}, loop seam {np.abs(a(frames[-1]) - a(frames[0])).mean():.2f}")
-        pat = os.path.join(src, s, f"{s}_%04d.png")
-        for out, loops in ((os.path.join(pack, f"{slug}_loop_1080p_10s.mp4"), 1), (os.path.join(pack, "masters", f"{slug}_loop_1080p_single_5s.mp4"), 0)):
+        pat = os.path.join(src, s, f"{s}_%04d.png"); res = "4k" if Image.open(frames[0]).width >= 3840 else "1080p"; name = f"{slug}_loop_{res}_10s.mp4"
+        for out, loops in ([(os.path.join(pack, name), 0)] if want == 250 else [(os.path.join(pack, name), 1), (os.path.join(pack, "masters", f"{slug}_loop_{res}_single_5s.mp4"), 0)]):
             if os.path.exists(out) and os.path.getmtime(out) > max(map(os.path.getmtime, frames)): continue   # already encoded from these frames
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", str(loops), "-framerate", "25", "-start_number", "1", "-i", pat,
-                            "-map_metadata", "-1", "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out], check=True)
-        rows.append([f"{slug}_loop_1080p_10s.mp4", title + ", seamless loop", kw, cat, ""])
+                            "-map_metadata", "-1", "-c:v", "libx264", "-preset", "slow", "-crf", "17" if res == "4k" else "16", "-maxrate", "70M", "-bufsize", "140M", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out], check=True)
+        rows.append([name, title + ", seamless loop", kw, cat, ""])
     else:
         print(f"{s}: only {len(frames)} loop frames, clip skipped")
+    if s.startswith("nebula_"): continue                              # delivered as 4K video only
     for f, sfx in ((1, "a"), (60, "b")):
         p = os.path.join(src, "stills", f"{s}_4k_{f:04d}.png")
         if not os.path.exists(p): print("missing", p); continue

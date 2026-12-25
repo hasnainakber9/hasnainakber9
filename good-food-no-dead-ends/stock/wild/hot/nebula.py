@@ -14,9 +14,9 @@ COMMON = ("nebula, space, galaxy, cosmos, universe, stars, seamless loop, 4k, mo
           "sci-fi, abstract, background, starfield, interstellar, cosmic, outer space, milky way, night sky, 3d render, looping, travel, science, "
           "dust, gas cloud, glowing, stellar, celestial, meditation, astrology, backdrop, visual, stage background, wallpaper, fantasy")
 VARIANTS = dict(
-    nebula_violet=dict(seed=11, L=(1, 0, 1), thr=0.645, dens=36, gain=2.2, glowk=.012, expo=1.0, pal=[(.03, .10, .55), (.10, .32, 1.0), (.55, .16, .95), (1.0, .20, .55), (1.0, .62, .45)],
+    nebula_violet=dict(seed=11, L=(1, 0, 1), thr=0.60, dens=34, gain=2.6, glowk=.02, expo=1.0, carve=.22, core=1.0, pal=[(.02, .06, .50), (.07, .24, 1.0), (.42, .12, 1.0), (1.0, .16, .62), (1.0, .46, .84)], glow=[(1.0, .72, .86), (.95, .16, .66), (.16, .10, .62)],
         META=dict(title="Flying through a violet and blue nebula in deep space with glowing stars, seamless loop, 4K background", category=16, keywords=COMMON + ", blue, purple, violet, pink")),
-    nebula_ember=dict(seed=29, L=(0, 1, 1), thr=0.645, dens=36, gain=2.2, glowk=.012, expo=1.0, pal=[(.01, .16, .30), (.03, .50, .62), (.95, .16, .05), (1.0, .40, .06), (1.0, .74, .34)],
+    nebula_ember=dict(seed=29, L=(0, 1, 1), thr=0.60, dens=34, gain=2.6, glowk=.02, expo=1.0, carve=.22, core=1.0, pal=[(.00, .07, .20), (.01, .26, .42), (.70, .10, .05), (1.0, .34, .05), (1.0, .76, .40)], glow=[(1.0, .80, .48), (1.0, .36, .06), (.03, .16, .30)],
         META=dict(title="Flying through a golden and teal nebula with star clusters in outer space, seamless loop, 4K background", category=16, keywords=COMMON + ", gold, orange, teal, amber")),
 )
 
@@ -32,7 +32,7 @@ def volumes(V):
     samp = lambda f: ndi.map_coordinates(f, at, order=1, mode="grid-wrap")
     big = grf(rng, 4.4); ridge = samp(np.exp(-np.abs(grf(rng, 3.7)) * 1.5)); ridge2 = samp(np.exp(-np.abs(grf(rng, 3.4, 5)) * 1.6))
     st = .40 * (.5 + .5 * np.tanh(big * .9)) + .42 * ridge + .22 * ridge2
-    det = np.exp(-np.abs(ndi.gaussian_filter(grf(rng, 3.3, 3), .8, mode="wrap")[::2, ::2, ::2]) * 1.7); det = (det - det.mean()) / det.std() * .5
+    det = np.exp(-np.abs(ndi.gaussian_filter(grf(rng, 3.3, 3), 1.7, mode="wrap")[::2, ::2, ::2]) * 1.7); det = (det - det.mean()) / det.std() * .5
     col = .5 + .5 * np.tanh(grf(rng, 4.8) * .75 + .25 * grf(rng, 3.6))
     # young stars light the gas around them: sources in half-clear places, light falls off with distance and is eaten by dense gas
     src = np.zeros((N, N, N), np.float32); P = []
@@ -43,7 +43,9 @@ def volumes(V):
     ker = np.exp(-r / .10) / (1 + (r / .060) ** 2); L = np.fft.irfftn(np.fft.rfftn(src) * np.fft.rfftn(ker.astype(np.float32)), s=(N, N, N), axes=(0, 1, 2))
     L = np.clip(L, 0, None) * np.exp(-1.2 * np.clip(ndi.gaussian_filter(st, 5, mode="wrap") - .55, 0, 1) * 4); L = L / np.quantile(L, .97)
     st = (st - st.min()) / (st.max() - st.min()); print("structure quantiles", np.quantile(st, [.1, .5, .8, .95]).round(2), flush=True)
-    return np.ascontiguousarray(np.stack([st, st * 0, np.clip(col, 0, 1), 1.5 * np.tanh(L / 1.5)], -1).astype(np.float32)), np.array(P) / N, src[tuple(np.array(P).T)], np.ascontiguousarray(det.astype(np.float32))
+    # light from the bright core dead ahead: how much gas lies between each point and it (whole-voxel shifts along the flight line, so it still repeats)
+    blk = np.clip(st - V["thr"] + .04, 0, None); ax = [i for i in range(3) if V["L"][i]]; sh = sum(np.roll(blk, (-i,) * len(ax), ax) for i in range(2, 44, 3)); core = np.exp(-sh * 1.9)
+    return np.ascontiguousarray(np.stack([st, core, np.clip(col, 0, 1), 1.5 * np.tanh(L / 1.5)], -1).astype(np.float32)), np.array(P) / N, src[tuple(np.array(P).T)], np.ascontiguousarray(det.astype(np.float32))
 
 class Nebula:
     def __init__(self, name):
@@ -54,17 +56,24 @@ class Nebula:
         n = 900; self.sp = rng.random((n, 3)); self.sb = rng.pareto(1.6, n) * .10 + .03; self.sc = rng.random(n); self.sph = rng.random(n) * TAU
         self.sp = np.concatenate([self.sp, self.suns]); self.sb = np.concatenate([self.sb, 3.0 * self.sunw]); self.sc = np.concatenate([self.sc, np.full(len(self.suns), .5)]); self.sph = np.concatenate([self.sph, np.zeros(len(self.suns))])
         m = 5200; self.bg = np.concatenate([rng.uniform(-1.15, 1.15, (m, 2)), (rng.pareto(1.9, m)[:, None] * .035 + .012), rng.random((m, 1)), rng.random((m, 1)) * TAU], 1)
+        # what lies at infinity, straight ahead: a glowing core in thin far cloud, drawn once and only ever rolled with the camera
+        h, w = 540, 1152; Y, X = np.mgrid[0:h, 0:w]; X = (X + .5 - w / 2) / (h / 2); Y = (Y + .5 - h / 2) / (h / 2); q = np.fft.fftfreq(1152)[:, None] ** 2 + np.fft.rfftfreq(1152)[None] ** 2
+        def cloud(beta): f = np.fft.irfft2(np.fft.rfft2(rng.standard_normal((1152, 1152))) * np.where(q > 0, np.maximum(q, 1e-7) ** (-beta / 4), 0)); f = f[:h, :w]; return (f - f.mean()) / f.std()
+        c1, c2 = cloud(3.6), cloud(3.0); rr = np.hypot(X * .80 + .06 * c1, Y * 1.05 + .06 * c2); wisp = np.exp(-np.abs(c2) * 1.3); g0, g1, g2 = (np.array(c_)[None, None] for c_ in V["glow"])
+        self.back = ((3.2 * np.exp(-(rr / .050) ** 1.25) + .22 * np.exp(-rr / .10))[..., None] * g0 + (.70 * np.exp(-rr / .17) * (.6 + .7 * wisp))[..., None] * g1 + (.075 * np.exp(-rr / .95) * (.35 + .9 * wisp) * np.clip(.8 + .35 * c1, .1, 2))[..., None] * g2).astype(np.float32)
         off = np.stack(np.meshgrid(*[np.arange(-2, 5)] * 3, indexing="ij"), -1).reshape(-1, 3); self.off = off
     def frame(self, t, W, H, fi=0):
         a = .055 * np.sin(TAU * t); R = np.array([[np.cos(a), np.sin(a), 0], [-np.sin(a), np.cos(a), 0], [0, 0, 1]]); M = R @ self.B
         pos = (.13, .37, .21) + self.L * (t % 1.0); th = .52 if W >= H else .80; V = self.V
         GW, GH = (W * 2 // 3, H * 2 // 3) if max(W, H) > 2000 else (W, H)   # the gas is soft: marched at 1440p and enlarged under stars drawn at full size
-        out = np.zeros((GH, GW, 4), np.float32); pal = np.array(V["pal"], np.float32); prm = np.array([V["thr"], V["dens"], V["gain"], self.far, V["glowk"], .15], np.float32)
+        out = np.zeros((GH, GW, 4), np.float32); pal = np.array(V["pal"], np.float32); prm = np.array([V["thr"], V["dens"], V["gain"], self.far, V["glowk"], .15, V["carve"], V["core"]], np.float32)
         fp = lambda x, ty: x.ctypes.data_as(ctypes.POINTER(ty)); pd = np.ascontiguousarray(pos % 1.0, np.float64); Mf = np.ascontiguousarray(M, np.float32)
         self.lib.render(fp(self.vol, ctypes.c_float), N, fp(self.det, ctypes.c_float), N // 2, GW, GH, fp(pd, ctypes.c_double), fp(Mf, ctypes.c_float), ctypes.c_float(th), fp(pal, ctypes.c_float), fp(prm, ctypes.c_float), fi, fp(out, ctypes.c_float))
         out = np.stack([ndi.uniform_filter(out[..., c_], 3, mode="nearest") for c_ in range(4)], -1)                      # evens out the interleaved sampling pattern
         if GW != W: out = np.stack([np.asarray(Image.fromarray(out[..., c_]).resize((W, H), Image.BICUBIC)) for c_ in range(4)], -1)
-        T = np.clip(out[..., 3], 0, 1); im = np.clip(out[..., :3], 0, None); deep = np.array([.0016, .0022, .0065], np.float32); im = im + T[..., None] * deep
+        T = np.clip(out[..., 3], 0, 1); im = np.clip(out[..., :3], 0, None); deep = np.array([.0016, .0022, .0065], np.float32)
+        h, w = self.back.shape[:2]; yy, xx = np.mgrid[0:H // 4, 0:W // 4]; xx = (xx + .5 - W / 8) * 540 * 4 / H; yy = (yy + .5 - H / 8) * 540 * 4 / H; cs, sn = np.cos(a), np.sin(a); at = [yy * cs - xx * sn + h / 2 - .5, xx * cs + yy * sn + w / 2 - .5]
+        bk = np.stack([np.asarray(Image.fromarray(ndi.map_coordinates(self.back[..., c_], at, order=1, mode="nearest").astype(np.float32)).resize((W, H), Image.BICUBIC)) for c_ in range(3)], -1); im = im + T[..., None] * (deep + np.clip(bk, 0, None))
         # stars: those in the cloud stream past, the distant ones stand still
         P = (self.sp[None] + self.off[:, None] - pd % 1.0).reshape(-1, 3); idx = np.tile(np.arange(len(self.sp)), len(self.off)); c = P @ M.T; k = (c[:, 2] > .05) & (c[:, 2] < self.far); c, idx = c[k], idx[k]
         x = c[:, 0] / c[:, 2] / th * H / 2 + W / 2; y = H / 2 - c[:, 1] / c[:, 2] / th * H / 2; z = c[:, 2]

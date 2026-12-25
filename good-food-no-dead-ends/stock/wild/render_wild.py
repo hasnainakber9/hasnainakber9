@@ -17,7 +17,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.join(HERE, "..", "animals"), os.path.join(HERE, "..")]
 ap = argparse.ArgumentParser()
 ap.add_argument("scene"); ap.add_argument("out")
-ap.add_argument("--frames", type=int, default=125); ap.add_argument("--res", default=None); ap.add_argument("--samples", type=int, default=None)
+ap.add_argument("--frames", type=int, default=None); ap.add_argument("--res", default=None); ap.add_argument("--samples", type=int, default=None)
 ap.add_argument("--only", default=None); ap.add_argument("--tag", default=""); ap.add_argument("--exposure", type=float, default=None)
 ap.add_argument("--phases", default=None, help="comma list of phases for --sheet"); ap.add_argument("--preview", action="store_true")
 ap.add_argument("--sheet", action="store_true"); ap.add_argument("--seam", action="store_true"); ap.add_argument("--time", action="store_true")
@@ -42,7 +42,8 @@ import numpy as np, bpy, kit
 from PIL import Image
 W, H = (int(x) for x in (a.res or ("640x360" if small else "1920x1080")).split("x"))
 bpy.ops.wm.read_factory_settings(use_empty=True)
-t0 = time.time(); shot = importlib.import_module(os.environ.get("PACK", "scenes") + "." + a.scene).build(preview=a.preview); print(f"built in {time.time() - t0:.1f}s", flush=True)
+mod = importlib.import_module(os.environ.get("PACK", "scenes") + "." + a.scene); a.frames = a.frames or mod.META.get("frames", 125)
+t0 = time.time(); shot = mod.build(preview=a.preview); print(f"built in {time.time() - t0:.1f}s", flush=True)
 sc = bpy.context.scene
 cam = kit.camera(shot["centre"], shot["H"], lens=shot.get("lens", 85), fstop=shot.get("fstop", 8), elev=shot.get("elev", 18), fill=shot.get("fill", 0.6), res=(W, H), dist=shot.get("dist"))
 if shot.get("start"):
