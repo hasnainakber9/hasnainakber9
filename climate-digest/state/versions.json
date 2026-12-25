@@ -39,20 +39,20 @@
   "gcsfs": "2026.12.0",
   "geopandas": "1.2.1",
   "h5netcdf": "1.9.0",
-  "icechunk": "2.5.0",
+  "icechunk": "2.6.0",
   "kerchunk": "0.2.10",
-  "netCDF4": "1.7.5.1.post1",
+  "netCDF4": "1.7.6",
   "odc-stac": "0.5.3",
   "pystac-client": "0.9.1",
   "regionmask": "0.13.0",
-  "rioxarray": "0.25.2",
-  "virtualizarr": "2.8.0",
+  "rioxarray": "0.25.3",
+  "virtualizarr": "2.9.0",
   "xarray": "2026.12.0",
-  "xclim": "1.0.1",
+  "xclim": "1.0.2",
   "xee": "0.1.2",
   "xesmf": "0.9.2",
   "xskillscore": "0.0.29",
-  "zarr": "3.4.2"
+  "zarr": "3.5.0"
  },
- "updated": "2026-12-18"
+ "updated": "2026-12-25"
 }

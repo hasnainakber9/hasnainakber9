@@ -69,7 +69,7 @@ one conversation.
    queries, regional sources, opportunities, and the seasonal outlooks below.
 6. Open and verify every item you include: working link, date, and the claims you state.
 6b. **Mountain Watch refresh**, at https://claude.ai/artifact/QfsA2Enstp1NuCEXN6kXXt (skip if Earth Engine is MISSING):
-    - In `climate-digest/projects/mountain-watch/`, run `python3 extract_ee.py todate && python3 analyze.py`.
+    - In `climate-digest/projects/mountain-watch/`, run `python3 extract_ee.py todate_aqua && python3 analyze.py`. (Not `todate`: that is the old Terra feed, which ended in Nov 2026 and would overwrite the Aqua table.)
     - Upload `out/season_now.csv` and `out/season_to_date_history.csv` as assets.
     - `update` the `season_now` and `snow_history` datasets with the new `source.url`, `updated` and `edit`.
     - Use the "this winter so far" numbers in the climate context line for northern Pakistan.
