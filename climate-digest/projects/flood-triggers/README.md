@@ -10,3 +10,6 @@ python3 stress.py && python3 practical.py && python3 build_page.py
 python3 extract_variants.py timing    # also: sensors. Earth Engine, a few minutes
 ```
 `ASIA_HOUSE_NOTE.md` has a paragraph for the fellowship proposal. Sources: MODIS and VIIRS (NASA), CHIRPS version 3 (UC Santa Barbara), ERA5-Land (Copernicus), GHSL population (European Commission), HydroSHEDS (WWF), losses from the Federal Flood Commission and NDMA.
+
+Why the satellite trigger counts only unusual water: in Punjab's rice districts most July water is paddies filled for
+planting. The test is in [../paddy-water](../paddy-water/).

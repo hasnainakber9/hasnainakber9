@@ -76,6 +76,14 @@ used 1981 to 2025. With those years the old threshold fires 11.3 times in the mo
 9, and the winter trend changes sign in 62 of 126 districts. Those numbers are worse because the false storms are in
 them.
 
+## Where the money is
+
+- **A service.** Anyone in South Asia with a drought trigger or a crop insurance contract on version 2 has to set it again
+  in January 2027. That is a paid job and fits next to the [risk screen](../risk-brief/). I have not spoken to a buyer.
+- **An abstract, ready to send:** [EO4Agri](../../applications/eo4agri-2027/abstract-rainfall-triggers.md), 15 January, no
+  fee. IUGG 2027 (16 February) offers USD 500 for travel to authors from countries like Pakistan.
+- **A note to the makers of CHIRPS** is in [NOTE_TO_CHC.md](NOTE_TO_CHC.md). Nobody has sent it.
+
 ## Limits
 
 - ERA5-Land is a weather model, not the truth. It is weak on monsoon rain.
@@ -85,7 +93,8 @@ them.
   and 0.26 for version 3, and the difference could be zero).
 - The count of false rain depends on my cut-offs, which are in the code. Other cut-offs give other areas. The drop in
   1998 stays, because it is 14-fold.
-- I tested Pakistan only. The satellite gap covered a wider area, so check any country between about 50°E and 90°E.
+- I tested Pakistan only. The satellite gap was centred on 70°E and was wider than Pakistan, so check other countries in
+  South and Central Asia too.
 
 ## What it changed in this repository
 

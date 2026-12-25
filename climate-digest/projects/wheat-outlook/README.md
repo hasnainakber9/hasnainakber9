@@ -77,3 +77,7 @@ Large files are not committed: the portal's district shapes (19 MB) and two PDFs
 - **ONI**: Oceanic Niño Index, the 3-month sea temperature gap in the central Pacific. **RONI** removes the warming of the tropics.
 - **NDVI**: a satellite measure of how green the land is.
 - **Rain-fed (barani)**: half or more of the district's wheat area has no irrigation.
+
+**Check on 25 December 2026.** Version 3 of CHIRPS shows false storms over Pakistan before July 1998
+([test](../chirps-switch/)). Twenty districts are hit in the harvest year 1992. None of them is rain-fed, so the result
+above does not change.

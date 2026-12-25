@@ -1,7 +1,7 @@
 # EO4Agri 2027 (ESA-ESRIN, Frascati, 26–29 Apr 2027): abstract draft
 
-**Status:** 📤 ready for you to review and submit. **Deadline 9 Jan 2027** (official page, checked 23 Dec 2026; no time zone given).
-Notification end of January. The home page does not state a word limit: check it in the submission form.
+**Status:** 📤 ready for you to review and submit. **Deadline 15 Jan 2027** (moved from 9 Jan; official page, checked 25 Dec 2026; no time zone given).
+Notification end of February. A second abstract, on rainfall data for drought triggers, is in `abstract-rainfall-triggers.md`. The home page does not state a word limit: check it in the submission form.
 No registration fee was listed when checked on 18 Dec; no travel support is listed, so attending is self-funded.
 Every number comes from `projects/enso-indus-ndvi/results.md`.
 

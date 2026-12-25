@@ -49,7 +49,8 @@ def get(url, params=None, timeout=40, tries=3, as_json=True):
         try:
             r = S.get(url, params=params, timeout=timeout)
             if r.status_code == 429:
-                time.sleep(5 * (i + 1))
+                wait = r.headers.get("Retry-After", "")
+                time.sleep(min(int(wait), 30) if wait.isdigit() else 5 * (i + 1))
                 continue
             r.raise_for_status()
             return r.json() if as_json else r.text
@@ -117,7 +118,7 @@ def crossref(start, end):
             kind = {"posted-content": "preprint", "journal-article": "paper"}.get(w.get("type"), w.get("type"))
             out.append(item("crossref", kind, w["title"][0], f"https://doi.org/{w['DOI']}",
                             w["created"]["date-time"][:10], venue, w.get("abstract", ""), w["DOI"].lower()))
-        time.sleep(0.5)
+        time.sleep(1.1)  # Crossref: one list request a second for anonymous use (since July 2026)
     return out
 
 

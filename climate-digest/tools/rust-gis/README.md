@@ -56,9 +56,10 @@ Things the test showed that are worth knowing:
   The median difference here is 0.35 degrees.
 - Flow accumulation only counts cells inside the tile. The Indus enters this tile with a large
   basin upstream that the numbers do not include.
-- The WhiteboxTools Python wrapper returns success even when a tool wrote no file. That happened
-  once in about twenty runs here and did not repeat. `examples/whitebox_hand.py` checks each
-  output file and tries once more.
+- WhiteboxTools 2.4.0 crashes at random in about 1 of 100 runs, and its Python wrapper hides it. On 25 December I ran
+  `FillDepressions` 600 times on the same tile: 5 runs stopped with "Error unwrapping 'output'" and exit code 101, and
+  wrote no file. The wrapper does not look at the exit code, so it returns 0 (success). The same command works on the
+  next try. `examples/whitebox_hand.py` checks each output file and tries once more. Do the same in your own scripts.
 - The fill result changes by a few cells between runs, because WhiteboxTools runs in parallel.
 
 The elevation tile comes from Earth Engine through `tools/ee_auth.py`. The service account can
