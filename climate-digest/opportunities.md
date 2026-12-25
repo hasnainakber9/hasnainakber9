@@ -61,7 +61,9 @@ Every entry is finished or nearly finished and waits for you. Files and form tex
 | **31 Jan** 21:59 PKT | [UNDP and Tencent, Youth AI4SDGs](https://forms.cloud.microsoft/e/Np0Rntt5VF) | $5,000 to 10,000 | `undp-ai4sdgs` | Host the page, two-minute video, form |
 | **31 Jan** 23:59 UTC | [Global ACI poster contest](https://global-aci.org/en/contest/) | $2,000, 1,500, 500 | `aci-posters` | Three posters, links to Google Drive |
 | **1 Feb** 23:59 GMT | [Qynari story competition](https://qynari.com/articles/Build-a-story-Win-$10000), then [New Media Writing Prize](https://newmediawritingprize.co.uk/enter-competition/) | $10,000 and five times $500. £1,000 and twice £500 | `forty-one-names` | Build the story on Qynari first, then send the link to both |
+| **12 Mar** | [IASC Data Analysis Competition](https://iasc-isi.org/2026/11/03/call-for-entries-to-the-2027-iasc-data-analysis-competition/) | travel grants up to €1,500, 800, 400, only if you present in Lusaka in July | `iasc-poster` | Poster and description, one form |
 | **15 Mar** | [EU–China Film Festival, AI Cinema](https://www.eucnff.com/ai-cinema/call-for-entries-en/) | €1,000 for each award | `film` | Link and texts |
+| **17 Mar** 23:59 Geneva time (18 Mar, 03:59 PKT) | [GCSP Prize for Transformative Futures](https://www.cognitoforms.com/GenevaCentreForSecurityPolicy/_2027GCSPPrizeForTransformativeFuturesInPeaceAndSecurity) | two months in Geneva, worth CHF 15,000 | `gcsp-flood-witness` | Read the sources, then the form with five pictures |
 
 ## New on 23 December (found by a search agent on the official pages; items marked * read again by me)
 
