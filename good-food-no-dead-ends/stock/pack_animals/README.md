@@ -18,7 +18,9 @@ in a natural setting. Nothing is uploaded yet. Uploading is your call.
 
 ## Files
 
-- `<animal>_4k_a.jpg`, `<animal>_4k_b.jpg`: two angles per animal, 3840×2160.
+- `<animal>_4k_a.jpg`, `<animal>_4k_b.jpg`: two angles per animal, 3840×2160. The flamingo and the jellyfish have only `_a`.
+- `extras/`: the second flamingo and jellyfish stills, which look almost the same as the first. **Don't upload these to stock sites.**
+  Adobe [counts sending identical or almost identical files as spam](https://helpx.adobe.com/stock/contributor/get-started/manage-your-account/account-submission-guidelines.html), and accounts can be blocked for it.
 - `<animal>_orbit_loop_1080p_10s.mp4`: a seamless 360° camera orbit, played twice (10 s, 25 fps).
 - `masters/<animal>_orbit_loop_1080p_single_5s.mp4`: one orbit (5 s), for web/game loops and digital-download packs.
 - `adobe_stock_metadata.csv`: title, keywords (up to 49) and category (Animals) for every file.

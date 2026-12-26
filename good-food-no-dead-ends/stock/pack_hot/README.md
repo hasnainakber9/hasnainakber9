@@ -25,7 +25,9 @@ Ramadan and Eid dates depend on the moon sighting.
 
 - `<clip>_loop_1080p_10s.mp4`: 10 seconds, 25 fps, 1920x1080, loops with no visible jump. This is the one to upload. The nebulas are `_loop_4k_10s.mp4`.
 - `masters/<clip>_loop_1080p_single_5s.mp4`: one pass (5 s), for digital-download packs. Gold waves and the nebulas have none, because one pass already lasts 10 s.
-- `<clip>_4k_a.jpg`, `<clip>_4k_b.jpg`: two 3840x2160 stills from each Blender scene.
+- `<clip>_4k_a.jpg`: one 3840x2160 still from each Blender scene. Gold waves also has a `_4k_b.jpg`, because its two stills are clearly different pictures.
+- `extras/`: second stills that look almost the same as the first. **Don't upload these to stock sites.** They are fine in a digital-download pack.
+  Adobe [counts sending identical or almost identical files as spam](https://helpx.adobe.com/stock/contributor/get-started/manage-your-account/account-submission-guidelines.html), and accounts can be blocked for it.
 - `adobe_stock_metadata.csv`: title, keywords and category for every file.
 
 ## Before uploading

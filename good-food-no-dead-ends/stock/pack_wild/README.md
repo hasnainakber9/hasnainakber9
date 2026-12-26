@@ -17,7 +17,9 @@ Eight original scenes, each modelled in our own code and path-traced in Blender 
 
 - `<scene>_loop_1080p_10s.mp4`: the seamless loop played twice (10 s, 25 fps, 1920×1080). This is the one to upload.
 - `masters/<scene>_loop_1080p_single_5s.mp4`: one pass (5 s), for web, game and VJ loops and digital-download packs.
-- `<scene>_4k_a.jpg`, `<scene>_4k_b.jpg`: two moments from each scene, 3840×2160.
+- `<scene>_4k_a.jpg`: one still from each scene, 3840×2160. The scarab and the dragon eye also have a `_4k_b.jpg`, because their two stills are clearly different pictures.
+- `extras/`: second stills that look almost the same as the first. **Don't upload these to stock sites.** They are fine in a digital-download pack.
+  Adobe [counts sending identical or almost identical files as spam](https://helpx.adobe.com/stock/contributor/get-started/manage-your-account/account-submission-guidelines.html), and accounts can be blocked for it.
 - `adobe_stock_metadata.csv`: title, keywords and category for every file.
 
 ## Rights and declarations

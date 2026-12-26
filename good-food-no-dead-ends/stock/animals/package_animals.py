@@ -33,7 +33,9 @@ for s in names:
     for f, sfx in ((1, "a"), (40, "b")):
         p = os.path.join(src, "stills", f"{s}_4k_{f:04d}.png")
         if not os.path.exists(p): print("missing", p); continue
-        fn = f"{slug}_4k_{sfx}.jpg"; Image.open(p).convert("RGB").save(os.path.join(pack, fn), quality=95, subsampling=0)
+        extra = sfx == "b" and s in ("flamingo", "jellyfish"); out = os.path.join(pack, "extras") if extra else pack; os.makedirs(out, exist_ok=True)   # those two look the same from both angles; stock sites count that as spam
+        fn = f"{slug}_4k_{sfx}.jpg"; Image.open(p).convert("RGB").save(os.path.join(out, fn), quality=95, subsampling=0)
+        if extra: continue
         rows.append([fn, title + (", 4K" if sfx == "a" else ", another angle, 4K"), kw_still, ANIMALS, ""])
 with open(os.path.join(pack, "adobe_stock_metadata.csv"), "w", newline="") as fh:
     w = csv.writer(fh); w.writerow(["Filename", "Title", "Keywords", "Category", "Releases"]); w.writerows(rows)
