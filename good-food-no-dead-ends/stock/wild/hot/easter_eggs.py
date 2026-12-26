@@ -45,7 +45,7 @@ def build(preview=False):
     rng = np.random.default_rng(3)
     for x, y, z, s, ph in ((-3.6, 8, 3.25, 1.0, 0), (3.5, 8.4, 3.55, 1.15, 2), (-.6, 9.5, 2.55, .65, 4), (5.6, 9.6, 2.45, .7, 1), (-6.2, 9.6, 2.5, .8, 3)):
         c = kit.Body(); [c.add(kit.ellipsoid((q, rng.normal(0, .06), abs(rng.normal(0, .08)) + .22 * math.cos(q * 1.25)), (.48 - .16 * abs(q) / 1.1,) * 3), k=.10) for q in np.linspace(-1.0, 1.0, 6)]; c.cut(kit.box((0, 0, .75), (3, 2, .86), round_=.05), k=.12)
-        o, _, _ = kit.mesh("cloud", c, .045 if preview else .028, 6); o.data.materials.append(wm); o.scale = (s,) * 3; o.location = (x, y, z); clouds.append((o, x, ph))
+        o, _, _ = kit.mesh("cloud", c, .045 if preview else .028, 6); o.data.materials.append(wm); o.scale = (s,) * 3; o.location = (x, y, z); o.visible_shadow = False; clouds.append((o, x, ph))   # no hard shadow of one cloud on the next
     hill = lambda x, y: .28 * np.exp(-((x + 2.6) / 1.7) ** 2 - ((y - 2.2) / 1.8) ** 2) + .24 * np.exp(-((x - 2.9) / 1.6) ** 2 - ((y - 2.6) / 1.7) ** 2) + .05 * np.sin(x * 1.3 + 1) * np.cos(y * .9) - .02 * np.maximum(y - 3.5, 0) ** 2
     gm = kit.plain("lawn", (.22, .50, .085), rough=.9); gr = kit.ground_mesh("lawn", 16, 160, hill, gm); far = kit.plain("lawn2", (.34, .62, .20), rough=.95)
     kit.ground_mesh("hill2", 1, 90, lambda x, y: .5 * np.exp(-((x + .15) / .22) ** 2 - (y / .3) ** 2) + .42 * np.exp(-((x - .22) / .20) ** 2 - (y / .3) ** 2) - .08, far); h2 = bpy.context.object; h2.scale = (18, 5, 1.7); h2.location = (0, 7.2, -.35)
@@ -80,6 +80,14 @@ def build(preview=False):
     lay = [(-.95, -.30, .92, 0, 12, 0), (1.0, -.25, .95, 1, -14, 1.3), (-1.72, .10, .80, 2, 16, 2.0), (1.80, .20, .82, 6, -10, 2.9), (-.52, -.95, .62, 3, -20, 3.6), (.62, -.90, .64, 4, 22, 4.4), (-2.55, -.35, .74, 5, -14, 5.1), (2.60, -.45, .72, 3, 18, .6), (-1.55, -.95, .52, 6, 14, 1.1), (1.62, -1.0, .54, 2, -18, 2.4), (-2.45, 1.25, .85, 4, 10, 3.1), (2.65, 1.35, .88, 0, -12, 4.0), (-3.35, .7, .8, 1, -8, 5.7), (3.5, .75, .8, 5, 12, .2)]
     eggs = []
     for x, y, s, k, tilt, ph in lay: p = empty((x, y, float(hill(np.array([x]), np.array([y]))[0]) + .43 * s)); p.rotation_euler = (math.radians(-6), math.radians(tilt), 0); q = inst(E[k], scale=s, parent=p); q.hide_render = False; eggs.append((p, q, p.location.z, ph, {0: 9, 1: 2, 2: 9, 3: 9, 4: 1, 5: 12, 6: 12}[k]))
+    hz = lambda x, y: float(hill(np.array([x]), np.array([y]))[0])
+    for o, _, _ in fl:                                                 # slide any flower that grew into an egg out to its edge
+        x, y, z = o.location; up = z - hz(x, y); r = .52 * o.scale[0]; moved = False
+        for _ in range(12):
+            for ex, ey, s, *_ in lay:
+                d = math.hypot(x - ex, y - ey); need = .40 * s + r
+                if d < need: k = need / max(d, 1e-3); x, y, moved = ex + (x - ex) * k, ey + (y - ey) * k, True
+        if moved: o.location = (x, y, hz(x, y) + up)
     # butterflies of light: small drifting petals
     pt = mesh("fleck", [(0, 0, -.5), (.32, .06, 0), (0, 0, .5), (-.32, .06, 0)], [(0, 1, 2, 3)], glow("fleckm", (1, .72, .78), .95)); hide(pt); fall = Drift(pt, 34, (-3.6, -1.2, .1), (3.6, 4.0, 3.9), (.03, .065), 4, -1, 1, .35)
     studio_world((.62, .80, 1.0), .62, [(-1, (.20, .42, .10)), (-.1, (.34, .56, .20)), (.05, (.95, .85, .78)), (.35, (.95, .95, 1.0)), (.6, (.50, .74, 1.0)), (1, (1.2, 1.2, 1.2))]); kit.sun(46, -38, 2.7, 5, (1, .92, .80)); kit.area("front", (2.5, -6, 3), (0, 0, .8), 4, 170, (1, .92, .90))
