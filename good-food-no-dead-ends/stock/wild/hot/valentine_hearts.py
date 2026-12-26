@@ -21,4 +21,4 @@ def build(preview=False):
     kit.area("key", (-4.5, -6, 6), (0, 2, 0), 2.6, 620, (1, .95, .92)); kit.area("fill", (5, -5, -1), (0, 2, 0), 3.5, 200, (1, .74, .76)); kit.area("rim", (3, 7.5, 5), (0, 1.5, 0), 2.5, 260, (1, .86, .84))
     def update(t, cam):
         for d in D: d.pose(t)
-    return dict(centre=(0, 0, 0), H=4.1, lens=38, fstop=.22, elev=0, fill=1.0, focus=(0, .6, 0), exposure=-.10, samples=28, view="Khronos PBR Neutral", update=update)
+    return dict(centre=(0, 0, 0), H=4.1, lens=38, fstop=.22, elev=0, fill=1.0, focus=(0, .6, 0), exposure=-.10, samples=28, view="Khronos PBR Neutral", cycles=dict(denoising_prefilter="ACCURATE"), update=update)   # the fast prefilter leaves speckle on the blurred rims

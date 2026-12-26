@@ -11,7 +11,7 @@ import bpy
 import kit
 from mathutils import Matrix, Vector
 
-META = dict(
+META = dict(stills=('Blue and violet dragon eye with slit pupil framed by crimson reptile scales, macro', 'Yellow and orange dragon eye with slit pupil framed by green reptile scales, macro'),
     title="Endless zoom into a dragon eye, each slit pupil opening onto another scaled reptile eye, seamless loop, 3D render",
     keywords="dragon eye, infinite zoom, reptile eye, seamless loop, animation, 3d render, surreal, slit pupil, eye, iris, "
              "scales, macro, close up, hypnotic, dragon, fantasy, creature, monster, tunnel, fractal, droste effect, recursive, "

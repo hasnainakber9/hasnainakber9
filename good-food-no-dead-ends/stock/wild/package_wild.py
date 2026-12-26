@@ -12,11 +12,12 @@ from hd_colour import BT709
 src, pack, names = sys.argv[1], sys.argv[2], sys.argv[3:]
 os.makedirs(os.path.join(pack, "masters"), exist_ok=True)
 ANIMALS = 1   # Adobe Stock category: Animals (a scene can name another in META["category"])
+VIDEO_ONLY = {"orbit", "360", "seamless loop", "animation", "rotating", "motion", "looping", "loop", "endless loop", "motion background", "vj loop", "vj", "slow motion", "zoom", "endless zoom", "infinite zoom", "visual loop", "motion graphics", "animated"}   # wrong on a still
 rows = []
 for s in names:
     mod = os.environ.get("PACK", "scenes"); meta = importlib.import_module("hot.nebula").VARIANTS[s]["META"] if s.startswith("nebula_") else importlib.import_module(mod + "." + s).META
     kw = ", ".join([k.strip() for k in meta["keywords"].split(",") if k.strip()][:49])   # Adobe Stock takes at most 49 keywords
-    kw_still = ", ".join(k for k in kw.split(", ") if k not in ("orbit", "360", "seamless loop", "animation", "rotating", "motion"))
+    kw_still = ", ".join(k for k in kw.split(", ") if k not in VIDEO_ONLY)
     cat = meta.get("category", ANIMALS); title = meta["title"].replace(", seamless loop", ""); slug = s.replace("_", "-")
     frames = sorted(glob.glob(os.path.join(src, s, f"{s}_*.png")))
     want = meta.get("frames", 250 if s.startswith("nebula_") else 125)   # 125 = a 5 s loop, delivered played twice; 250 = already 10 s
@@ -39,7 +40,7 @@ for s in names:
         p = os.path.join(src, "stills", f"{s}_4k_{f:04d}.png")
         if not os.path.exists(p): print("missing", p); continue
         fn = f"{slug}_4k_{sfx}.jpg"; Image.open(p).convert("RGB").save(os.path.join(pack, fn), quality=95, subsampling=0)
-        rows.append([fn, title + (", 4K" if sfx == "a" else ", another moment, 4K"), kw_still, cat, ""])
+        rows.append([fn, (meta["stills"][sfx == "b"] + ", 3D render, 4K") if "stills" in meta else title + (", 4K" if sfx == "a" else ", another moment, 4K"), kw_still, cat, ""])
 with open(os.path.join(pack, "adobe_stock_metadata.csv"), "w", newline="") as fh:
     w = csv.writer(fh); w.writerow(["Filename", "Title", "Keywords", "Category", "Releases"]); w.writerows(rows)
 print("packed", len(rows), "files into", pack)

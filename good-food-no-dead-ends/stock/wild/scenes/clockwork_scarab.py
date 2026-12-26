@@ -10,7 +10,7 @@ import bpy
 import kit
 from mathutils import Matrix, Vector
 
-META = dict(
+META = dict(stills=('Jewelled clockwork scarab beetle with emerald enamel wing cases and gold filigree on a dark background', 'Clockwork scarab beetle with open enamel wing cases, brass gears inside and stained glass wings'),
     title="Clockwork scarab beetle opening enamel wing cases over turning gears and stained glass wings, seamless loop, 3D render",
     keywords="clockwork, scarab, beetle, steampunk, mechanical insect, gears, seamless loop, animation, 3d render, surreal, "
              "clockwork beetle, jewelled, enamel, guilloche, gold, brass, teal, lapis, ruby, stained glass, wings, wings opening, "

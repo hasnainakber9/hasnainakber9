@@ -9,7 +9,7 @@ import numpy as np
 import bpy
 import kit
 
-META = dict(
+META = dict(stills=('Fox made of glossy cubes running over dark water while its body breaks into glowing embers, full moon', 'Running fox made of glossy cubes with embers trailing from its tail, full moon and sunset sea'),
     title="Fox made of glossy cubes running in slow motion while its body breaks into glowing embers and rebuilds, seamless loop, 3D render",
     keywords="fox, voxel, cubes, running fox, red fox, disintegration, embers, particles, surreal, seamless loop, animation, "
              "3d render, glowing, dissolve, transformation, abstract animal, digital, data, blocks, geometric, orange, "
