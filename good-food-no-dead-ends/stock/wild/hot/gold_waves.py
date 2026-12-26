@@ -5,7 +5,7 @@ import numpy as np
 import bpy
 import kit
 from hot.common import *
-META = dict(category=16, frames=250, title="Luxury black and gold wave background with flowing silk fabric and golden lines, seamless loop, 3D render",
+META = dict(category=8, frames=250, title="Luxury black and gold wave background with flowing silk fabric and golden lines, seamless loop, 3D render",
     keywords="gold, black, luxury, wave, background, silk, golden, abstract, elegant, satin, fabric, lines, flowing, premium, seamless loop, 3d render, animation, "
              "award, awards ceremony, stage, glitter, particles, shiny, cloth, smooth, curve, motion background, looping, vip, invitation, backdrop, wallpaper, presentation, "
              "rich, glamour, fashion, jewelry, celebration, event, title, copy space, modern, dark, texture, drapery, business, banner")
