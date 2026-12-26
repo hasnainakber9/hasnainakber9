@@ -19,16 +19,18 @@ for s in names:
     kw_still = ", ".join(k for k in kw.split(", ") if k not in ("orbit", "360", "seamless loop", "animation", "rotating", "motion"))
     cat = meta.get("category", ANIMALS); title = meta["title"].replace(", seamless loop", ""); slug = s.replace("_", "-")
     frames = sorted(glob.glob(os.path.join(src, s, f"{s}_*.png")))
-    want = meta.get("frames", 125)                                    # 125 = a 5 s loop, delivered played twice; 250 = already 10 s
+    want = meta.get("frames", 250 if s.startswith("nebula_") else 125)   # 125 = a 5 s loop, delivered played twice; 250 = already 10 s
     if len(frames) >= want:
         a = lambda p: np.asarray(Image.open(p).convert("L").resize((480, 270)), np.float32)
         steps = [np.abs(a(frames[i]) - a(frames[i + 1])).mean() for i in range(len(frames) - 6, len(frames) - 1)]
         print(f"{s}: {len(frames)} frames, steps near end {np.mean(steps):.2f}, loop seam {np.abs(a(frames[-1]) - a(frames[0])).mean():.2f}")
         pat = os.path.join(src, s, f"{s}_%04d.png"); res = "4k" if Image.open(frames[0]).width >= 3840 else "1080p"; name = f"{slug}_loop_{res}_10s.mp4"
+        # 60M over 10 s with a 1 s buffer stays under 83 MB: GitHub refuses files over 100 MB
         for out, loops in ([(os.path.join(pack, name), 0)] if want == 250 else [(os.path.join(pack, name), 1), (os.path.join(pack, "masters", f"{slug}_loop_{res}_single_5s.mp4"), 0)]):
             if os.path.exists(out) and os.path.getmtime(out) > max(map(os.path.getmtime, frames)): continue   # already encoded from these frames
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", str(loops), "-framerate", "25", "-start_number", "1", "-i", pat,
-                            "-map_metadata", "-1", "-c:v", "libx264", "-preset", "slow", "-crf", "17" if res == "4k" else "16", "-maxrate", "70M", "-bufsize", "140M", *BT709, "-movflags", "+faststart", out], check=True)
+                            "-map_metadata", "-1", "-c:v", "libx264", "-preset", "slow", "-crf", "17" if res == "4k" else "16", "-maxrate", "60M", "-bufsize", "60M", *BT709, "-movflags", "+faststart", out[:-4] + ".part.mp4"], check=True)
+            os.replace(out[:-4] + ".part.mp4", out)                   # a stopped encode never looks finished
         rows.append([name, title + ", seamless loop", kw, cat, ""])
     else:
         print(f"{s}: only {len(frames)} loop frames, clip skipped")
