@@ -13,7 +13,7 @@ Nothing is uploaded yet. Uploading is your call.
 | 5 | Valentine hearts | Glossy hearts float up on soft pink | 14 Feb | yes |
 | 6 | Easter eggs | White bunny and painted eggs in a spring meadow | 28 Mar 2027 | yes |
 | 7 | Blossom podium | Empty pink product stage, petals falling | Mother's Day, and all year | yes |
-| 8 | AI chip | Light pulses run through a circuit board | all year | rendering |
+| 8 | AI chip | Light pulses run through a circuit board | all year | yes |
 | 9 | Gold waves | Black and gold silk flows | all year | yes |
 | 10 | Violet nebula | Endless flight through violet and blue gas, 4K | all year | yes |
 | 11 | Ember nebula | Endless flight through gold, orange and blue gas, 4K | all year | yes |
