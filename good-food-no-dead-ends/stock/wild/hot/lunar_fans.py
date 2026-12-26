@@ -8,7 +8,7 @@ from hot.goat_gold import cloud2d
 META = dict(category=8, title="Chinese New Year background with red paper fans, lanterns and plum blossom, empty centre for text, seamless loop, 3D render",
     keywords="chinese new year, lunar new year, background, red, gold, paper fan, lantern, plum blossom, spring festival, copy space, seamless loop, 3d render, animation, "
              "celebration, holiday, asian, festive, frame, greeting, template, festival, petals, flowers, prosperity, luck, traditional, decoration, motion background, looping, "
-             "china, oriental, tet, vietnamese new year, mid autumn festival, stage, podium, empty, luxury, elegant, 2027, invitation, culture, banner")
+             "china, oriental, tet, vietnamese new year, stage, podium, empty, luxury, elegant, 2027, invitation, culture, banner")
 
 def blossom(petal, brass):
     """Five-petalled plum flower, about 1 across, facing the camera."""

@@ -8,7 +8,7 @@ from hot.common import *
 META = dict(category=8, frames=250, title="Luxury black and gold wave background with flowing silk fabric and golden lines, seamless loop, 3D render",
     keywords="gold, black, luxury, wave, background, silk, golden, abstract, elegant, satin, fabric, lines, flowing, premium, seamless loop, 3d render, animation, "
              "award, awards ceremony, stage, glitter, particles, shiny, cloth, smooth, curve, motion background, looping, vip, invitation, backdrop, wallpaper, presentation, "
-             "rich, glamour, fashion, jewelry, celebration, event, title, copy space, modern, dark, texture, drapery, business, banner")
+             "rich, glamour, fashion, celebration, event, title, copy space, modern, dark, texture, drapery, business, banner")
 # (wavelengths across x and y, cycles per loop, height, phase); drop keeps the back sheet clear of the front one: with less it pokes through somewhere in the loop
 SHEETS = [dict(z=0.0, y=0.0, w=[(.55, .10, 1, .42, 0.0), (1.05, -.32, -1, .17, 1.3), (.28, .55, 1, .26, 2.6), (1.9, .55, 1, .055, .7)], n=26),
           dict(z=-1.05, y=2.55, drop=.32, w=[(.42, -.12, -1, .40, 2.0), (.95, .30, 1, .20, .4), (.25, .42, 1, .18, 4.1), (1.7, -.5, -1, .05, 2.2)], n=20)]

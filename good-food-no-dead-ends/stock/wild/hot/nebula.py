@@ -17,7 +17,7 @@ VARIANTS = dict(
     nebula_violet=dict(seed=11, L=(1, 0, 1), thr=0.60, dens=34, gain=2.6, glowk=.02, expo=1.0, carve=.22, core=1.0, pal=[(.02, .06, .50), (.07, .24, 1.0), (.42, .12, 1.0), (1.0, .16, .62), (1.0, .46, .84)], glow=[(1.0, .72, .86), (.95, .16, .66), (.16, .10, .62)],
         META=dict(title="Flying through a violet and blue nebula in deep space with glowing stars, seamless loop, 4K background", category=16, keywords=COMMON + ", blue, purple, violet, pink")),
     nebula_ember=dict(seed=29, L=(0, 1, 1), thr=0.60, dens=34, gain=2.6, glowk=.02, expo=1.0, carve=.22, core=1.0, pal=[(.00, .07, .20), (.01, .26, .42), (.70, .10, .05), (1.0, .34, .05), (1.0, .76, .40)], glow=[(1.0, .80, .48), (1.0, .36, .06), (.03, .16, .30)],
-        META=dict(title="Flying through a golden and teal nebula with star clusters in outer space, seamless loop, 4K background", category=16, keywords=COMMON + ", gold, orange, teal, amber")),
+        META=dict(title="Flying through a golden orange and blue nebula with star clusters in outer space, seamless loop, 4K background", category=16, keywords=COMMON + ", gold, orange, blue, amber")),
 )
 
 def grf(rng, beta, kmin=1.0):
