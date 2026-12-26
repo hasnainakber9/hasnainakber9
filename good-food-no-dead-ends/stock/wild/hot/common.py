@@ -165,12 +165,16 @@ def lantern_cn(red, brass, light=(1.0, .10, .02), name="lantern", tassel=True, s
         tube(name + "_tas", S, .0040, red, parent=root, res=1); tube(name + "_cord2", [[(0, 0, bot - .08), (0, 0, z - .02)]], .006, brass, parent=root)
     return root
 def heart_mesh(name, mat, n=56):
-    """Plump heart, about 1 tall, facing the camera."""
-    from skimage.measure import marching_cubes
-    g = np.linspace(-1.35, 1.35, n * 2); X, Y, Z = np.meshgrid(g, g * .62, g, indexing="ij"); Zq = Z * 1.0 + .12
-    f = (X ** 2 + 2.6 * Y ** 2 + Zq ** 2 - 1) ** 3 - X ** 2 * Zq ** 3 - .10 * Y ** 2 * Zq ** 3
-    f = np.cbrt(f); V, F, _, _ = marching_cubes(f, 0.0, spacing=(g[1] - g[0], (g[1] - g[0]) * .62, g[1] - g[0]), gradient_direction="ascent"); V = V - [1.35, 1.35 * .62, 1.35]; V = kit._taubin(V, F, 14) * .42
-    return mesh(name, V, F[:, ::-1] if _inward(V, F) else F, mat)
+    """Plump heart, about 1 tall, facing the camera. A sphere mesh pushed out to the heart surface along each ray: the even
+    triangles keep reflections clean, where a voxel surface left ripples in the gloss. n sets the detail (sphere level 5 or 6)."""
+    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=7 if n >= 56 else 6, radius=1); o = bpy.context.object; D, F = _arrays(o); bpy.data.objects.remove(o)
+    D = D / np.linalg.norm(D, axis=1, keepdims=True); f = lambda r: ((r * r * (D[:, 0] ** 2 + 2.6 * D[:, 1] ** 2 + D[:, 2] ** 2) - 1) ** 3 - r ** 5 * (D[:, 0] ** 2 + .10 * D[:, 1] ** 2) * D[:, 2] ** 3)
+    lo, hi = np.zeros(len(D)), np.full(len(D), 1.6)                    # f < 0 inside; the heart is star-shaped about its middle, so one crossing per ray
+    for _ in range(40): m = (lo + hi) / 2; ins = f(m) < 0; lo = np.where(ins, m, lo); hi = np.where(ins, hi, m)
+    V = D * lo[:, None] - [0, 0, .12]; V = kit._taubin(V, F, 60) * .42   # soften the cleft and the tip
+    return mesh(name, V, F, mat)
+def _arrays(o):
+    me = o.data; V = np.empty(len(me.vertices) * 3); me.vertices.foreach_get("co", V); F = np.empty(len(me.polygons) * 3, int); me.polygons.foreach_get("vertices", F); return V.reshape(-1, 3), F.reshape(-1, 3)
 def _inward(V, F): return np.einsum("ij,ij->i", np.cross(V[F[:, 1]] - V[F[:, 0]], V[F[:, 2]] - V[F[:, 0]]), V[F].mean(1)).sum() < 0
 def ball(name, mat, r=1.0, sub=3):
     bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=sub, radius=r); o = bpy.context.object; o.name = name; o.data.materials.append(mat)
