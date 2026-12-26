@@ -9,7 +9,7 @@ Nothing is uploaded yet. Uploading is your call.
 | 1 | Eid arch | Gold lanterns sway around an emerald arch, crescent and mosque behind | Ramadan about 8 Feb, Eid about 9-10 Mar 2027 | yes |
 | 2 | Golden goat | Gold goat statue among red lanterns and clouds | Lunar New Year, 6 Feb 2027 | yes |
 | 3 | Lunar fans | Red fans and plum blossom, empty centre for text | Lunar New Year, 6 Feb 2027 | yes |
-| 4 | Ramadan night | Lanterns and a mosque in the dunes under a giant crescent | Ramadan, about 8 Feb 2027 | rendering |
+| 4 | Ramadan night | Lanterns and a mosque in the dunes under a giant crescent | Ramadan, about 8 Feb 2027 | yes |
 | 5 | Valentine hearts | Glossy hearts float up on soft pink | 14 Feb | rendering |
 | 6 | Easter eggs | White bunny and painted eggs in a spring meadow | 28 Mar 2027 | rendering |
 | 7 | Blossom podium | Empty pink product stage, petals falling | Mother's Day, and all year | rendering |
