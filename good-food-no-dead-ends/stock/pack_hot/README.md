@@ -6,14 +6,14 @@ Nothing is uploaded yet. Uploading is your call.
 
 | # | Clip | What happens | When buyers need it | Ready |
 |---|---|---|---|---|
-| 1 | Eid arch | Gold lanterns sway around an emerald arch, crescent and mosque behind | Ramadan about 8 Feb, Eid about 9-10 Mar 2027 | yes |
+| 1 | Eid arch | Gold lanterns sway around an emerald arch, crescent and mosque behind | Ramadan about 8 Feb, Eid about 9-10 Mar 2027 | rendering |
 | 2 | Golden goat | Gold goat statue among red lanterns and clouds | Lunar New Year, 6 Feb 2027 | yes |
 | 3 | Lunar fans | Red fans and plum blossom, empty centre for text | Lunar New Year, 6 Feb 2027 | yes |
-| 4 | Ramadan night | Lanterns and a mosque in the dunes under a giant crescent | Ramadan, about 8 Feb 2027 | yes |
+| 4 | Ramadan night | Lanterns and a mosque in the dunes under a giant crescent | Ramadan, about 8 Feb 2027 | rendering |
 | 5 | Valentine hearts | Glossy hearts float up on soft pink | 14 Feb | yes |
 | 6 | Easter eggs | White bunny and painted eggs in a spring meadow | 28 Mar 2027 | yes |
 | 7 | Blossom podium | Empty pink product stage, petals falling | Mother's Day, and all year | yes |
-| 8 | AI chip | Light pulses run through a circuit board | all year | yes |
+| 8 | AI chip | Light pulses run through a circuit board | all year | rendering |
 | 9 | Gold waves | Black and gold silk flows | all year | yes |
 | 10 | Violet nebula | Endless flight through violet and blue gas, 4K | all year | yes |
 | 11 | Ember nebula | Endless flight through gold, orange and blue gas, 4K | all year | yes |
