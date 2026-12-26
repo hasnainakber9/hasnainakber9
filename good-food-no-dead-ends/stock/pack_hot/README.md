@@ -14,7 +14,7 @@ Nothing is uploaded yet. Uploading is your call.
 | 6 | Easter eggs | White bunny and painted eggs in a spring meadow | 28 Mar 2027 | yes |
 | 7 | Blossom podium | Empty pink product stage, petals falling | Mother's Day, and all year | yes |
 | 8 | AI chip | Light pulses run through a circuit board | all year | yes |
-| 9 | Gold waves | Black and gold silk flows | all year | rendering |
+| 9 | Gold waves | Black and gold silk flows | all year | yes |
 | 10 | Violet nebula | Endless flight through violet and blue gas, 4K | all year | yes |
 | 11 | Ember nebula | Endless flight through gold and teal gas, 4K | all year | yes |
 
