@@ -8,6 +8,7 @@ import csv, glob, importlib, os, subprocess, sys
 import numpy as np
 from PIL import Image
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from hd_colour import BT709
 src, pack, names = sys.argv[1], sys.argv[2], sys.argv[3:]
 os.makedirs(os.path.join(pack, "masters"), exist_ok=True)
 ANIMALS = 1   # Adobe Stock category: Animals
@@ -25,7 +26,7 @@ for s in names:
         pat = os.path.join(src, s, f"{s}_%04d.png")
         for out, loops in ((os.path.join(pack, f"{slug}_orbit_loop_1080p_10s.mp4"), 1), (os.path.join(pack, "masters", f"{slug}_orbit_loop_1080p_single_5s.mp4"), 0)):
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", str(loops), "-framerate", "25", "-start_number", "1", "-i", pat,
-                            "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out], check=True)
+                            "-c:v", "libx264", "-preset", "slow", "-crf", "16", *BT709, "-movflags", "+faststart", out], check=True)
         rows.append([f"{slug}_orbit_loop_1080p_10s.mp4", title + ", seamless 360 orbit loop", kw, ANIMALS, ""])
     else:
         print(f"{s}: only {len(frames)} loop frames, clip skipped")

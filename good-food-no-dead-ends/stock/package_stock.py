@@ -8,6 +8,7 @@ import csv, glob, os, subprocess, sys
 from PIL import Image
 import numpy as np
 
+from hd_colour import BT709
 src, pack = sys.argv[1], sys.argv[2]
 os.makedirs(pack, exist_ok=True)
 
@@ -51,7 +52,7 @@ for name, c in CLIPS.items():
     for out, loops in ((os.path.join(pack, c["file"]), 1), (os.path.join(pack, "masters", c["file"].replace("_10s", "_single_5s")), 0)):
         os.makedirs(os.path.dirname(out), exist_ok=True)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", str(loops), "-framerate", "25", "-start_number", "1", "-i", pattern,
-                        "-c:v", "libx264", "-preset", "slow", "-crf", "14", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out], check=True)
+                        "-c:v", "libx264", "-preset", "slow", "-crf", "14", *BT709, "-movflags", "+faststart", out], check=True)
     rows.append([c["file"], c["title"], c["keywords"], c["category"], ""])
 
 for stem, (fn, title, clip) in STILLS.items():

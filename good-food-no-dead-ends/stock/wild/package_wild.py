@@ -7,7 +7,8 @@ renders_dir holds <scene>/<scene>_NNNN.png (125-frame loop, or META["frames"]) a
 import csv, glob, importlib, os, subprocess, sys
 import numpy as np
 from PIL import Image
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "animals"))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")); sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "animals"))
+from hd_colour import BT709
 src, pack, names = sys.argv[1], sys.argv[2], sys.argv[3:]
 os.makedirs(os.path.join(pack, "masters"), exist_ok=True)
 ANIMALS = 1   # Adobe Stock category: Animals (a scene can name another in META["category"])
@@ -27,7 +28,7 @@ for s in names:
         for out, loops in ([(os.path.join(pack, name), 0)] if want == 250 else [(os.path.join(pack, name), 1), (os.path.join(pack, "masters", f"{slug}_loop_{res}_single_5s.mp4"), 0)]):
             if os.path.exists(out) and os.path.getmtime(out) > max(map(os.path.getmtime, frames)): continue   # already encoded from these frames
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", str(loops), "-framerate", "25", "-start_number", "1", "-i", pat,
-                            "-map_metadata", "-1", "-c:v", "libx264", "-preset", "slow", "-crf", "17" if res == "4k" else "16", "-maxrate", "70M", "-bufsize", "140M", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out], check=True)
+                            "-map_metadata", "-1", "-c:v", "libx264", "-preset", "slow", "-crf", "17" if res == "4k" else "16", "-maxrate", "70M", "-bufsize", "140M", *BT709, "-movflags", "+faststart", out], check=True)
         rows.append([name, title + ", seamless loop", kw, cat, ""])
     else:
         print(f"{s}: only {len(frames)} loop frames, clip skipped")
