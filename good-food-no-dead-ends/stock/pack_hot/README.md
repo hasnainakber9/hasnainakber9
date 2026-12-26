@@ -16,7 +16,7 @@ Nothing is uploaded yet. Uploading is your call.
 | 8 | AI chip | Light pulses run through a circuit board | all year | yes |
 | 9 | Gold waves | Black and gold silk flows | all year | rendering |
 | 10 | Violet nebula | Endless flight through violet and blue gas, 4K | all year | yes |
-| 11 | Ember nebula | Endless flight through gold and teal gas, 4K | all year | rendering |
+| 11 | Ember nebula | Endless flight through gold and teal gas, 4K | all year | yes |
 
 The subjects are informed bets. No stock site publishes real sales rankings, so none of these is a proven seller.
 Ramadan and Eid dates depend on the moon sighting.
