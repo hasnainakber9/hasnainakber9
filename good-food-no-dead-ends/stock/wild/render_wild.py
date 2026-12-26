@@ -57,7 +57,7 @@ keep = {k: getattr(sc.cycles, k) for k in ("max_bounces", "transmission_bounces"
 kit.render_settings((W, H), a.samples or (8 if small else shot.get("samples", 12)), a.exposure if a.exposure is not None else shot.get("exposure", 0.0), look=shot.get("look", "AgX - Medium High Contrast"))
 for k, v in keep.items(): setattr(sc.cycles, k, v)
 if shot.get("view"): sc.view_settings.look = "None"; sc.view_settings.view_transform = shot["view"]   # e.g. "Khronos PBR Neutral" keeps saturated reds red
-sc.cycles.denoising_prefilter = "FAST"   # the accurate prefilter costs 6-8 s per 1080p frame here
+sc.cycles.denoising_prefilter = "ACCURATE"   # 6-8 s more per 1080p frame than FAST, which leaves speckle on blurred or brushed shiny surfaces
 for k, v in {**shot.get("cycles", {}), **dict(kv.split("=") for kv in a.set.split(",") if kv)}.items():   # a scene can ask for more care: cycles=dict(...)
     old = getattr(sc.cycles, k); setattr(sc.cycles, k, v if isinstance(old, str) else type(old)(float(v)))
 if small or a.shared: sc.render.threads_mode = "FIXED"; sc.render.threads = 2 if small else 3
