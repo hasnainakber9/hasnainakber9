@@ -23,6 +23,7 @@ ap.add_argument("--phases", default=None, help="comma list of phases for --sheet
 ap.add_argument("--sheet", action="store_true"); ap.add_argument("--seam", action="store_true"); ap.add_argument("--time", action="store_true")
 ap.add_argument("--shared", action="store_true", help="long background render: hold one slot and 3 threads, so one preview can run beside it")
 ap.add_argument("--crop", default=None, help="x0,y0,x1,y1 as fractions from the bottom left: render only that part")
+ap.add_argument("--set", default="", help="Cycles settings to try out, e.g. denoising_prefilter=ACCURATE,sample_clamp_direct=6")
 a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
 small = (a.sheet or a.seam)
 
@@ -57,6 +58,8 @@ kit.render_settings((W, H), a.samples or (8 if small else shot.get("samples", 12
 for k, v in keep.items(): setattr(sc.cycles, k, v)
 if shot.get("view"): sc.view_settings.look = "None"; sc.view_settings.view_transform = shot["view"]   # e.g. "Khronos PBR Neutral" keeps saturated reds red
 sc.cycles.denoising_prefilter = "FAST"   # the accurate prefilter costs 6-8 s per 1080p frame here
+for k, v in {**shot.get("cycles", {}), **dict(kv.split("=") for kv in a.set.split(",") if kv)}.items():   # a scene can ask for more care: cycles=dict(...)
+    old = getattr(sc.cycles, k); setattr(sc.cycles, k, v if isinstance(old, str) else type(old)(float(v)))
 if small or a.shared: sc.render.threads_mode = "FIXED"; sc.render.threads = 2 if small else 3
 
 if a.crop:
