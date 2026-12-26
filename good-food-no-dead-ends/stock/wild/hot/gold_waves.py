@@ -9,9 +9,9 @@ META = dict(category=8, frames=250, title="Luxury black and gold wave background
     keywords="gold, black, luxury, wave, background, silk, golden, abstract, elegant, satin, fabric, lines, flowing, premium, seamless loop, 3d render, animation, "
              "award, awards ceremony, stage, glitter, particles, shiny, cloth, smooth, curve, motion background, looping, vip, invitation, backdrop, wallpaper, presentation, "
              "rich, glamour, fashion, jewelry, celebration, event, title, copy space, modern, dark, texture, drapery, business, banner")
-# (wavelengths across x and y, cycles per loop, height, phase)
+# (wavelengths across x and y, cycles per loop, height, phase); drop keeps the back sheet clear of the front one: with less it pokes through somewhere in the loop
 SHEETS = [dict(z=0.0, y=0.0, w=[(.55, .10, 1, .42, 0.0), (1.05, -.32, -1, .17, 1.3), (.28, .55, 1, .26, 2.6), (1.9, .55, 1, .055, .7)], n=26),
-          dict(z=-1.05, y=2.55, w=[(.42, -.12, -1, .40, 2.0), (.95, .30, 1, .20, .4), (.25, .42, 1, .18, 4.1), (1.7, -.5, -1, .05, 2.2)], n=20)]
+          dict(z=-1.05, y=2.55, drop=.32, w=[(.42, -.12, -1, .40, 2.0), (.95, .30, 1, .20, .4), (.25, .42, 1, .18, 4.1), (1.7, -.5, -1, .05, 2.2)], n=20)]
 def height(S, X, Y, t):
     h = 0; dy = 0
     for kx, ky, c, a, p in S["w"]: q = TAU * (X * kx / 2.2 + Y * ky / 2.2 - c * t) + p; h = h + a * np.sin(q); dy = dy + a * .20 * np.cos(q)
@@ -27,7 +27,7 @@ def build(preview=False):
         out.append((S, ob, cu, vs, u))
     def width(x_, t, S): return HW * (1 + .22 * np.sin(TAU * (x_ * .11 - t) + S["z"] * 5) + .10 * np.sin(TAU * (x_ * .23 + t) + 1))
     def pos(S, X, V, t):
-        W = width(X, t, S); base = .55 * np.sin(TAU * (X * .075) + .8 + 2.1 * S["y"]) + .12 * np.sin(TAU * (X * .12 - t) + 2); Y = V * W * .92; h, dy = height(S, X, Y, t); return X, S["y"] + Y + dy + base, S["z"] + h
+        W = width(X, t, S); base = .55 * np.sin(TAU * (X * .075) + .8 + 2.1 * S["y"]) + .12 * np.sin(TAU * (X * .12 - t) + 2); Y = V * W * .92; h, dy = height(S, X, Y, t); return X, S["y"] + Y + dy + base, S["z"] - S.get("drop", 0) + h
     mote = ball("mote", gold("dustg", (1, .66, .28), .25), 1, 2); dust = Drift(mote, 170, (-4.6, -2.6, -.2), (4.6, 3.8, 2.6), (.004, .017), 8, +1, 0, .35); spark = ball("spark", glow("spark", (1, .62, .22), 4.5), 1, 1); sp2 = Drift(spark, 90, (-4.6, -2.8, -.2), (4.6, 3.8, 2.6), (.003, .010), 18, +1, 0, .35)
     studio_world((.20, .13, .07), .05, [(-1, (0, 0, 0)), (.0, (.010, .007, .004)), (.18, (.05, .032, .016)), (.40, (.55, .38, .20)), (.50, (1.5, 1.12, .70)), (.58, (.20, .13, .07)), (.80, (.03, .02, .012)), (.90, (.75, .55, .34)), (1, (.9, .66, .42))])
     kit.area("key", (-5, 4.5, 4.2), (0, 0, 0), 1.6, 330, (1, .80, .54)); kit.area("streak", (4.5, 5.5, 3.0), (.5, .5, 0), 1.0, 260, (1, .74, .44)); kit.area("front", (2.0, -5, 4.5), (0, 0, 0), 2.5, 90, (1, .86, .66))
@@ -37,4 +37,4 @@ def build(preview=False):
             for sp, v in zip(cu.data.splines, vs): q = np.stack(pos(S, u, np.full(len(u), v), t), 1); q[:, 2] += .0035; sp.points.foreach_set("co", np.concatenate([q, np.ones((len(u), 1))], 1).astype(np.float32).ravel())
             cu.data.update_tag()
         dust.pose(t); sp2.pose(t)
-    return dict(centre=(0, .75, .02), H=3.2, lens=52, fstop=.45, elev=34, fill=1.0, focus=(0, -.35, .2), exposure=.30, samples=14, look="AgX - High Contrast", update=update)
+    return dict(centre=(0, .75, .02), H=3.2, lens=52, fstop=2.8, elev=34, fill=1.0, focus=(0, -.35, .2), exposure=.30, samples=14, look="AgX - High Contrast", update=update)
