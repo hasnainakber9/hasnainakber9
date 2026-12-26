@@ -102,7 +102,7 @@ def build(preview=False):
         if len(leds) >= 46: break
     mote = ball("mote", glow("mote", (.10, .55, 1.0), 5), 1, 1); dust = Drift(mote, 90, (-4, -2.6, .1), (4, 5, 2.8), (.004, .013), 8, +1, 0, .3)
     studio_world((.03, .10, .30), .25, [(-1, (0, 0, 0)), (.0, (.006, .020, .055)), (.12, (.03, .12, .32)), (.35, (.012, .035, .10)), (.62, (.10, .26, .55)), (.72, (.02, .05, .12)), (1, (.05, .12, .28))])
-    kit.area("key", (-3.5, -2.0, 5.5), (0, .3, 0), 2.5, 150, (.55, .76, 1.0)); kit.area("rim", (3.8, 6.0, 3.0), (0, .4, 0), 2.0, 210, (.45, .30, 1.0)).visible_glossy = False; kit.area("back", (-4, 9, 4.5), (0, 3, 0), 4.0, 260, (.10, .42, 1.0)).visible_glossy = False; core = point((0, 0, .75), 14, (.10, .48, 1.0), .35)
+    kit.area("key", (-3.5, -2.0, 5.5), (0, .3, 0), 2.5, 150, (.55, .76, 1.0)); kit.area("rim", (3.8, 6.0, 3.0), (0, .4, 0), 2.0, 210, (.45, .30, 1.0)).visible_glossy = False; kit.area("back", (-4, 9, 4.5), (0, 3, 0), 4.0, 260, (.10, .42, 1.0)).visible_glossy = False; core = point((0, 0, .75), 14, (.10, .48, 1.0), .35); core.visible_glossy = False   # else the lid mirrors it as a disc under the letters
     def update(t, cam):
         clock.outputs[0].default_value = t % 1.0
         for o, ph, a in lit: v = 1 - a + a * math.sin(TAU * t + ph); o.color = (v, v, v, 1)
