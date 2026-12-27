@@ -198,6 +198,18 @@ def derive(site, raw, settings):
         if f.get("fl_spurious"):
             flags.append("The flood maps mark modelled depths near this site as unreliable (very deep water in a small channel). Read the depth with care.")
 
+    # ---- flash floods: not rated, but said plainly where the flood maps cannot see them
+    v = raw.get("small_rivers") or {}
+    if f and v and (v.get("relief_5km") or 0) >= T.HILLY_M and ind["flood_model"]["class"] == "low":
+        up = v.get("up_km2") or 0
+        ind["flood_model"].update({"flash_floods_covered": False, "stream_km2": _round(up, 0 if up >= 10 else 1), "relief_5km_m": _round(v["relief_5km"], 0)})
+        stream = (f"The large river within {S['buffer_m']} m (it drains about {round(up, -2):,.0f} km²) is in the maps, but its side streams are not." if up >= T.MAPS_START_KM2 else
+                  f"The largest stream within {S['buffer_m']} m drains about {up:.0f} km²." if up >= 10 else
+                  f"No stream that drains 10 km² or more passes within {S['buffer_m']} m, but smaller ones can flood too.")
+        flags.append(f"Flash floods are not covered at this site. The flood maps start at rivers that drain about {T.MAPS_START_KM2} km², and satellites "
+                     f"rarely catch a flood that is gone in hours. {stream} So a low flood rating here does not mean safe. "
+                     "Ask people who live there about past floods.")
+
     # ---- flood water seen by satellite
     w = raw.get("water_observed") or {}
     if w:
@@ -371,6 +383,7 @@ def summary_row(s):
         "river_flood_modelled_class": g("flood_model", "class"),
         "depth_1in10_within_500m_m": g("flood_model", "near_m", "10"), "depth_1in100_within_500m_m": g("flood_model", "near_m", "100"),
         "depth_1in500_within_500m_m": g("flood_model", "near_m", "500"), "depth_1in100_at_site_m": g("flood_model", "site_m", "100"),
+        "flash_floods_covered": "no" if g("flood_model", "flash_floods_covered") is False else None,
         "flood_seen_class": g("flood_seen", "class"),
         "flood_years_seen": " ".join(str(y["year"]) for y in (g("flood_seen", "years") or [])),
         "flood_2022_share_within_2km_pct": _pct(g("flood_seen", "radar_2022", "share_2km")),
@@ -465,7 +478,7 @@ def main(argv=None):
         return 2
     print(f"{len(sites)} sites to screen, {len(rejected)} rows left out.")
 
-    parts = ["flood_model", "water_observed", "heat", "heat_check", "rain"]
+    parts = ["flood_model", "small_rivers", "water_observed", "heat", "heat_check", "rain"]
     if not a.no_water_stress:
         parts.append("water_stress")
     if not a.no_coast:

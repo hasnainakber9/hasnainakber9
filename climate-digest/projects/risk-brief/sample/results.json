@@ -3,7 +3,7 @@
   "tool": "Climate risk screen for sites in Pakistan",
   "version": "0.1",
   "client": "",
-  "created": "2026-12-25",
+  "created": "2026-12-27",
   "settings": {
    "buffer_m": 500,
    "wide_m": 2000,
@@ -76,6 +76,7 @@
    ],
    "datasets": {
     "flood_model": "JRC/CEMS_GLOFAS/FloodHazard/v2_1",
+    "rivers": "WWF/HydroSHEDS/15ACC",
     "gsw": "JRC/GSW1_4/GlobalSurfaceWater",
     "gsw_yearly": "JRC/GSW1_4/YearlyHistory",
     "s1": "COPERNICUS/S1_GRD",
@@ -92,6 +93,7 @@
   },
   "seconds_per_part": {
    "flood_model": 0.0,
+   "small_rivers": 0.0,
    "water_observed": 0.0,
    "heat": 0.0,
    "heat_check": 0.0,
@@ -2467,6 +2469,7 @@
    "lat": 33.9022,
    "lon": 72.8576,
    "flags": [
+    "Flash floods are not covered at this site. The flood maps start at rivers that drain about 500 km\u00b2, and satellites rarely catch a flood that is gone in hours. No stream that drains 10 km\u00b2 or more passes within 500 m, but smaller ones can flood too. So a low flood rating here does not mean safe. Ask people who live there about past floods.",
     "ERA5-Land reads far cooler here than the second source (CHIRTS-daily), as it does on coasts and in highland basins. The heat class uses the second source."
    ],
    "indicators": {
@@ -2483,7 +2486,10 @@
       "500": 0.0
      },
      "permanent_water_share_500m": 0.0,
-     "spurious": false
+     "spurious": false,
+     "flash_floods_covered": false,
+     "stream_km2": 0.4,
+     "relief_5km_m": 173.0
     },
     "flood_seen": {
      "class": "low",
@@ -5422,6 +5428,7 @@
    "lat": 35.2871,
    "lon": 75.6553,
    "flags": [
+    "Flash floods are not covered at this site. The flood maps start at rivers that drain about 500 km\u00b2, and satellites rarely catch a flood that is gone in hours. No stream that drains 10 km\u00b2 or more passes within 500 m, but smaller ones can flood too. So a low flood rating here does not mean safe. Ask people who live there about past floods.",
     "The ERA5-Land cell lies on average 478 m above the site, so it reads too cool. A height-adjusted count is shown as well.",
     "The failed-rains rating is not firm here. 4 of the last ten rain years lie within 5 points of the 75% line: with a 70% line the count would be 1, with an 80% line 5."
    ],
@@ -5439,7 +5446,10 @@
       "500": 0.0
      },
      "permanent_water_share_500m": 0.0,
-     "spurious": false
+     "spurious": false,
+     "flash_floods_covered": false,
+     "stream_km2": 5.4,
+     "relief_5km_m": 2589.0
     },
     "flood_seen": {
      "class": "low",
@@ -6018,6 +6028,7 @@
    "lat": 35.9208,
    "lon": 74.314,
    "flags": [
+    "Flash floods are not covered at this site. The flood maps start at rivers that drain about 500 km\u00b2, and satellites rarely catch a flood that is gone in hours. The large river within 500 m (it drains about 12,800 km\u00b2) is in the maps, but its side streams are not. So a low flood rating here does not mean safe. Ask people who live there about past floods.",
     "The ERA5-Land cell lies on average 929 m above the site, so it reads too cool. A height-adjusted count is shown as well."
    ],
    "indicators": {
@@ -6034,7 +6045,10 @@
       "500": 0.0
      },
      "permanent_water_share_500m": 0.037,
-     "spurious": false
+     "spurious": false,
+     "flash_floods_covered": false,
+     "stream_km2": 12819.0,
+     "relief_5km_m": 2395.0
     },
     "flood_seen": {
      "class": "low",
@@ -6612,6 +6626,7 @@
    "lat": 30.1916,
    "lon": 67.0008,
    "flags": [
+    "Flash floods are not covered at this site. The flood maps start at rivers that drain about 500 km\u00b2, and satellites rarely catch a flood that is gone in hours. The largest stream within 500 m drains about 25 km\u00b2. So a low flood rating here does not mean safe. Ask people who live there about past floods.",
     "ERA5-Land reads far cooler here than the second source (CHIRTS-daily), as it does on coasts and in highland basins. The heat class uses the second source."
    ],
    "indicators": {
@@ -6628,7 +6643,10 @@
       "500": 0.0
      },
      "permanent_water_share_500m": 0.0,
-     "spurious": false
+     "spurious": false,
+     "flash_floods_covered": false,
+     "stream_km2": 25.0,
+     "relief_5km_m": 676.0
     },
     "flood_seen": {
      "class": "low",

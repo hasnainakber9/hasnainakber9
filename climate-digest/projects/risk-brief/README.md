@@ -14,8 +14,9 @@ and 11 weather stations. Not yet used for a client. Read "Before you sell this" 
 python3 screen.py sample/sites.csv --out out/     # Earth Engine queries, results.json, summary.csv, HTML reports
 node print_pdf.js out/                            # prints every report to out/pdf/ with Chromium (Playwright)
 python3 report.py out/                            # rebuild the HTML from results.json, no network
-python3 -m pytest tests                           # 76 unit tests, no network
+python3 -m pytest tests                           # 78 unit tests, no network
 python3 checks/validate.py                        # the four checks, writes checks/RESULTS.md (a few minutes)
+python3 checks/flash_floods.py                    # what the flood maps miss, writes checks/FLASH_FLOODS.md (15 seconds)
 python3 thresholds.py                             # rewrite thresholds.md from thresholds.py
 ```
 
@@ -39,7 +40,7 @@ on the same sites reads the cache and takes about 1 second. Printing the 13 PDFs
 | `report.py` | One HTML report per site and a portfolio summary. Inline SVG charts, no scripts, no network |
 | `print_pdf.js` | Prints the HTML reports to PDF |
 | `tests/` | Class cut points, the CSV reader (bad coordinates, sites outside Pakistan), the report builder |
-| `checks/` | `validate.py` and its results in `RESULTS.md` |
+| `checks/` | `validate.py` with `RESULTS.md`, `flash_floods.py` with `FLASH_FLOODS.md` and its list of places |
 | `sample/` | The demonstration: 12 public places, HTML and PDF reports, `summary.csv`, `results.json` |
 | `page/index.html` | One-file landing page |
 | `OFFER.md` | Who needs this, prices to test, a pilot, a statement of work, two outreach messages |
@@ -64,6 +65,12 @@ The full rules are in `thresholds.md`. In short:
    wettest day of the year, for SSP2-4.5 and SSP5-8.5: median and range over ten NEX-GDDP-CMIP6 models.
 8. **Coast.** Distance to the sea and ground height for sites within 20 km of the sea, with a note on sea-level
    rise and no local sea-level number.
+
+**Flash floods are not rated, and the report now says so (added on 27 December 2026).** The flood maps show water near 92% of
+mountain streams that drain 500 km² or more, but near only 13% of smaller ones. Nine of twelve places that were hit in 2022
+and 2025, such as the villages in Buner, get "low" on both flood ratings. So every hilly site with a low river flood rating now carries
+a note: low does not mean safe there. I also tested whether height above the river or a nearby stream could give a rating. It
+could not. See [`checks/FLASH_FLOODS.md`](checks/FLASH_FLOODS.md).
 
 ### Changes from the brief, and why
 
@@ -94,7 +101,9 @@ The full rules are in `thresholds.md`. In short:
    station 88 days, ERA5-Land 83 (5% low). Lahore City 27 and 28 (4% high). Sibi 128 and 101 (21% low). Karachi
    Airport 9 and 2. At 45 °C or hotter ERA5-Land is far too low everywhere: Jacobabad 27 days at the station, 7 in
    ERA5-Land.
-4. **Unit tests.** 74 pass.
+4. **Unit tests.** 78 pass.
+5. **Flash floods** (`checks/FLASH_FLOODS.md`). Not covered. Nine of twelve places that were hit are rated "low" for river
+   floods and for flood water seen. The note appears at all nine, and at 219 of 250 random villages of the same districts.
 
 ## Sources and licences
 
@@ -104,6 +113,7 @@ For the Earth Engine copies the terms are those shown on the Earth Engine catalo
 | Dataset | Used for | Licence as stated | Commercial use | Link |
 |---|---|---|---|---|
 | JRC Global River Flood Hazard Maps v2.1 | Modelled flood depth | "Available without restriction on use or distribution" (JRC, no limitations) | Yes, with credit | https://developers.google.com/earth-engine/datasets/catalog/JRC_CEMS_GLOFAS_FloodHazard_v2_1 and https://data.jrc.ec.europa.eu/access-rights/no-limitations |
+| HydroSHEDS v1, 15 arc-seconds (WWF) | Size of the nearest stream, for the flash flood note | "Free for non-commercial and commercial use", with a citation | Yes, with credit | https://developers.google.com/earth-engine/datasets/catalog/WWF_HydroSHEDS_15ACC |
 | JRC Global Surface Water v1.4 (occurrence, yearly history) | Water seen 2000-2021 | Copernicus Programme: "free of charge, without restriction of use"; credit "Source: EC JRC/Google" | Yes, with credit | https://developers.google.com/earth-engine/datasets/catalog/JRC_GSW1_4_YearlyHistory |
 | Copernicus Sentinel-1 GRD | Flood of 2022 | Copernicus Sentinel data legal notice: free, full and open; reproduction, distribution and adaptation allowed | Yes, with the notice "Contains modified Copernicus Sentinel data" | https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice |
 | SRTM 30 m (NASA JPL) | Slope filter, grid-cell height | "May be used for any purpose without prior permission" | Yes | https://developers.google.com/earth-engine/datasets/catalog/USGS_SRTMGL1_003 |

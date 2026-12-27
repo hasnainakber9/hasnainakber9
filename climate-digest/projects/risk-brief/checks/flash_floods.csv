@@ -1,0 +1,263 @@
+kind,name,latitude,longitude,event,source,height_above_river_m
+flooded,Qadar Nagar (Buner),34.64372,72.48418,15 August 2025,https://reliefweb.int/report/pakistan/pakistan-rapid-needs-assessment-report-district-buner-20-august-2025,21.4
+flooded,Malik Pur (Buner),34.61566,72.44443,15 August 2025,https://reliefweb.int/report/pakistan/rapid-needs-assessment-report-flash-flood-district-buner-khyber-pakhtunkhwa-kp-august-2025,13.9
+flooded,Gokand (Buner),34.64793,72.52137,15 August 2025,https://reliefweb.int/report/pakistan/pakistan-rapid-needs-assessment-report-district-buner-20-august-2025,39.3
+flooded,Batai (Buner),34.54996,72.66946,15 August 2025,https://reliefweb.int/report/pakistan/pakistan-rapid-needs-assessment-report-district-buner-20-august-2025,42.2
+flooded,"Pacha Kalle, Pir Baba (Buner)",34.59717,72.45278,15 August 2025,https://reliefweb.int/report/pakistan/rapid-needs-assessment-report-flash-flood-district-buner-khyber-pakhtunkhwa-kp-august-2025,8.0
+flooded,Jabrarai (Bajaur),34.89361,71.47821,15 August 2025,https://radio.gov.pk/15-08-2025/kp-15-killed-in-rain-related-incidents,44.4
+flooded,Mingora (Swat),34.7795,72.36265,15 August 2025,https://www.euronews.com/2025/08/15/flash-floods-in-india-and-pakistan-kill-over-200-people-scores-remain-missing,1.3
+flooded,Bahrain (Swat),35.20926,72.5485,August 2022,https://tribune.com.pk/story/2373387/deadly-floods-uproot-millions,18.9
+flooded,Madyan (Swat),35.14105,72.5382,August 2022,https://tribune.com.pk/story/2373387/deadly-floods-uproot-millions,7.7
+flooded,Kalam (Swat),35.4818,72.57809,August 2022,https://tribune.com.pk/story/2373387/deadly-floods-uproot-millions,4.3
+flooded,Khalti (Ghizer),36.2394,73.3274,14 August 2025,https://arabnews.com/node/2611878/amp,43.7
+flooded,Babusar,35.20129,74.04763,21 July 2025,https://dailytimes.com.pk/1340391/flash-floods-in-babusar-leave-3-dead-15-tourists-missing,32.7
+random,Badogai (Buner),34.57057,72.33001,,,136.1
+random,Konwan (Buner),34.60943,72.47595,,,30.4
+random,Ghurdarra (Buner),34.60751,72.54128,,,25.2
+random,Tamaku (Buner),34.60612,72.58712,,,63.2
+random,Baishunai (Buner),34.63307,72.43135,,,9.6
+random,Narkat (Buner),34.36464,72.69012,,,24.0
+random,Miandade (Buner),34.3651,72.70189,,,186.0
+random,Bud (Buner),34.42997,72.53235,,,23.7
+random,Batai (Buner),34.35559,72.66057,,,87.4
+random,Langar (Buner),34.3395,72.65815,,,39.4
+random,Karin (Buner),34.583,72.57911,,,169.2
+random,Amnawar (Buner),34.51106,72.55766,,,19.0
+random,Rial (Buner),34.48956,72.65872,,,57.9
+random,Narbatol (Buner),34.60831,72.45607,,,25.9
+random,Gharai (Buner),34.37144,72.62247,,,92.1
+random,Jalale (Buner),34.40926,72.72637,,,37.9
+random,Cham (Buner),34.48616,72.36226,,,15.3
+random,Totalai (Buner),34.19177,72.49886,,,4.2
+random,Shahwai (Buner),34.38644,72.71167,,,19.5
+random,Kotwal (Buner),34.60892,72.67013,,,131.2
+random,Serai (Buner),34.54894,72.65992,,,15.4
+random,Ghundakai (Buner),34.55938,72.40676,,,3.5
+random,Banj Banda (Buner),34.66979,72.48124,,,238.8
+random,Kuz Tiraj (Buner),34.63468,72.6911,,,193.7
+random,Muradu (Buner),34.64081,72.65683,,,40.6
+random,Rajkand (Buner),34.54671,72.70643,,,113.8
+random,Nawe Kalle (Buner),34.45501,72.40571,,,9.1
+random,Demkai (Buner),34.41496,72.72204,,,46.1
+random,Hajiabad (Buner),34.43556,72.48604,,,15.9
+random,Takhtaband (Buner),34.47664,72.50842,,,20.8
+random,Chuhan (Buner),34.34021,72.60697,,,317.8
+random,Manjaral (Buner),34.56371,72.53062,,,32.2
+random,Kandar (Buner),34.42095,72.70165,,,42.0
+random,Lande (Buner),34.50303,72.40969,,,33.5
+random,Palang (Buner),34.50572,72.65104,,,15.6
+random,Nasir Garhi (Buner),34.39636,72.74848,,,174.4
+random,Paturra (Buner),34.50248,72.32006,,,5.9
+random,Bangoborai (Buner),34.55053,72.60632,,,5.8
+random,Bilgah (Buner),34.52014,72.67913,,,188.9
+random,Nasapai (Buner),34.54361,72.62952,,,0.0
+random,Parshala (Buner),34.52791,72.57919,,,4.2
+random,But (Buner),34.35436,72.68052,,,47.9
+random,Shahtut (Buner),34.64246,72.63857,,,198.4
+random,Dehlai (Buner),34.47221,72.68737,,,78.5
+random,Juz (Buner),34.63638,72.39992,,,36.7
+random,Amazo Karo (Buner),34.40719,72.58838,,,7.4
+random,Kalel (Buner),34.67882,72.48223,,,52.4
+random,Nawagai (Buner),34.66303,72.55653,,,226.8
+random,Dmana (Buner),34.46923,72.6944,,,18.6
+random,Tangai (Buner),34.64511,72.63907,,,360.5
+random,Bāshkal (Swat),35.12944,72.5875,,,71.3
+random,Jawanr (Swat),34.74991,72.23669,,,12.0
+random,Gadakot (Swat),34.75668,72.44452,,,321.9
+random,Khil Gal (Swat),35.62126,72.68361,,,0.1
+random,Gashu Banal (Swat),35.71308,72.66001,,,96.9
+random,Gorei (Swat),35.41719,72.60206,,,48.6
+random,Kohistāni Bānda (Swat),35.12222,72.39028,,,168.7
+random,Sarle Banda (Swat),34.99264,72.50607,,,199.7
+random,Melegai (Swat),34.72902,72.40284,,,228.0
+random,Bangai Banda (Swat),34.63527,72.25289,,,98.9
+random,Spalmai Banda (Swat),34.85904,72.32031,,,218.1
+random,Hamwarai (Swat),34.91365,72.49392,,,148.4
+random,Pul Banda (Swat),35.68118,72.39894,,,21.8
+random,Baknai (Swat),35.40722,72.59583,,,253.0
+random,Arianai (Swat),35.45499,72.60041,,,26.0
+random,Saidra (Swat),35.07932,72.32662,,,49.1
+random,Baroch Baihk (Swat),35.65464,72.36229,,,10.3
+random,Manglaur (Swat),34.80645,72.43988,,,4.1
+random,Tsukai (Swat),35.33194,72.57361,,,349.9
+random,Chuwa (Swat),34.5887,72.14645,,,178.7
+random,Hamidabad (Swat),34.70262,72.21741,,,5.7
+random,Ghalo Patai (Swat),34.62232,72.25417,,,29.2
+random,Siakas Banda (Swat),35.09472,72.26548,,,51.0
+random,Sarmai (Swat),35.11237,72.31683,,,14.4
+random,Ugdai (Swat),34.77292,72.31314,,,6.7
+random,Kuz Bela (Swat),35.22636,72.60432,,,37.3
+random,Shin (Swat),35.02296,72.47405,,,88.0
+random,Murai (Swat),34.83637,72.54122,,,10.4
+random,Doangar (Swat),35.78852,72.61188,,,15.1
+random,Rai Binal (Swat),35.44118,72.64416,,,40.7
+random,Kuzsar Banda (Swat),34.6969,72.45192,,,285.1
+random,Band Kalle (Swat),35.50584,72.59849,,,2.9
+random,Paindai (Swat),35.05013,72.41036,,,43.4
+random,Banpakia (Swat),35.02083,72.55556,,,90.1
+random,Baruj (Swat),35.17705,72.45412,,,117.3
+random,Rahimabad (Swat),34.76902,72.3504,,,9.8
+random,Kuh (Swat),34.99557,72.55557,,,157.3
+random,Sutanr (Swat),35.10505,72.52328,,,48.9
+random,Aos Banda (Swat),35.26198,72.61885,,,61.1
+random,Rajidan (Swat),35.19993,72.53053,,,33.8
+random,Burai (Swat),34.95672,72.50964,,,46.7
+random,Awarai (Swat),35.04272,72.3163,,,131.2
+random,Zarinal (Swat),35.34992,72.61067,,,40.2
+random,Babar (Swat),35.5398,72.66692,,,19.9
+random,Nawagai (Swat),34.65608,72.25601,,,14.4
+random,Kuz Tikai (Swat),35.29167,72.56667,,,26.4
+random,Khemdarra (Swat),34.79897,72.2482,,,18.5
+random,Ganderai (Swat),34.83773,72.46311,,,42.7
+random,Derah Banal (Swat),35.78888,72.6293,,,0.0
+random,Darar (Swat),35.23212,72.65403,,,18.3
+random,Shahid Abai (Bajaur),34.64874,71.60964,,,3.7
+random,Gulai Chinai (Bajaur),34.70321,71.59799,,,33.4
+random,Tangai (Bajaur),34.76986,71.37103,,,15.8
+random,Kuhi (Bajaur),34.66737,71.59799,,,1.4
+random,Aman Kot (Bajaur),34.65844,71.61447,,,8.0
+random,Majal (Bajaur),34.69165,71.75914,,,173.3
+random,Musrai Mena (Bajaur),34.54443,71.56481,,,30.6
+random,Karkani (Bajaur),34.74532,71.30892,,,3.7
+random,Khajura Banda (Bajaur),34.61487,71.55972,,,45.9
+random,Narao Tangai (Bajaur),34.86716,71.43762,,,101.2
+random,Qazafi (Bajaur),34.79791,71.66202,,,2.5
+random,Batwar Salarzai (Bajaur),34.92564,71.51414,,,68.1
+random,Gang (Bajaur),34.76176,71.49496,,,17.9
+random,Darga (Bajaur),34.84028,71.57472,,,3.8
+random,Chargo Stanadar (Bajaur),34.76506,71.7125,,,11.4
+random,Sara Shah (Bajaur),34.70985,71.59165,,,4.9
+random,Katapro (Bajaur),34.75763,71.57674,,,16.7
+random,Mena (Bajaur),34.86579,71.38506,,,29.1
+random,Nakai (Bajaur),34.85433,71.59475,,,36.6
+random,Dambara (Bajaur),34.74076,71.65018,,,21.9
+random,Kharai Kamangara (Bajaur),34.70246,71.28773,,,39.0
+random,Manogai Seri (Bajaur),34.76718,71.31836,,,52.0
+random,Chargo Shaga (Bajaur),34.79863,71.54594,,,3.0
+random,Kuhi Kas (Bajaur),34.72764,71.5549,,,9.3
+random,Gabar (Bajaur),34.90853,71.50685,,,56.3
+random,Manzai (Bajaur),34.67762,71.42606,,,5.5
+random,Gulzaman Banda (Bajaur),34.57563,71.6018,,,82.5
+random,Bakaro (Bajaur),34.79778,71.33679,,,51.7
+random,Bakai (Bajaur),34.65827,71.35861,,,12.9
+random,Okshin (Bajaur),34.90459,71.461,,,55.2
+random,Qambar (Bajaur),34.62158,71.60744,,,22.2
+random,Gulbahar (Bajaur),34.72521,71.48404,,,3.0
+random,Kausar (Bajaur),34.69549,71.34844,,,31.2
+random,Bondai (Bajaur),34.71932,71.67141,,,7.5
+random,Belot (Bajaur),34.78556,71.43203,,,19.0
+random,Latai (Bajaur),34.92171,71.46296,,,25.9
+random,Tangai Loe Kalle (Bajaur),34.79109,71.50549,,,48.5
+random,Lerflowzoo (Bajaur),34.7838,71.41996,,,9.3
+random,Pore Shah (Bajaur),34.75301,71.71152,,,20.7
+random,Rai (Bajaur),34.74616,71.27778,,,2.2
+random,Bandagai (Bajaur),34.87811,71.43203,,,190.5
+random,Khari Kammar (Bajaur),34.84851,71.41863,,,15.0
+random,Shago (Bajaur),34.72042,71.42527,,,2.4
+random,Kambela (Bajaur),34.69102,71.71972,,,12.0
+random,Mullah Kalle (Bajaur),34.7823,71.61227,,,2.8
+random,Kats (Bajaur),34.85927,71.40778,,,2.4
+random,Awarai Banda (Bajaur),34.63641,71.63353,,,252.3
+random,Hajiabad (Bajaur),34.73912,71.47296,,,42.1
+random,Kuthkanra (Bajaur),34.52697,71.60832,,,16.5
+random,Gurgurai (Bajaur),34.63267,71.60241,,,41.0
+random,Lewanal (Shangla),34.90556,72.7,,,120.7
+random,Kafer Banda (Shangla),34.8104,72.66761,,,391.1
+random,Darkalai Banda (Shangla),34.83437,72.78599,,,32.5
+random,Sorai Kas (Shangla),35.01349,72.64401,,,33.0
+random,Māl Sar Bānda (Shangla),34.90833,72.73889,,,325.2
+random,Chailai Pathan (Shangla),34.89808,72.75358,,,103.8
+random,Kuz Kana (Shangla),34.91764,72.75657,,,49.9
+random,Jappu (Shangla),34.54689,72.76307,,,284.2
+random,Bar Kalle (Shangla),34.81168,72.9384,,,159.4
+random,Alagram (Shangla),34.78701,72.68035,,,140.7
+random,Paizal (Shangla),34.78032,72.87098,,,459.9
+random,Gumbad (Shangla),34.75511,72.62409,,,27.7
+random,Qasima (Shangla),34.57186,72.78614,,,40.7
+random,Npal Dhor (Shangla),34.85096,72.80311,,,40.6
+random,Hussainabad (Shangla),34.85887,72.80145,,,117.2
+random,Zor Butial (Shangla),34.92148,72.87426,,,2.9
+random,Bar Karora (Shangla),34.89163,72.76992,,,183.9
+random,Darad Banda (Shangla),34.91811,72.78539,,,154.5
+random,Ladar (Shangla),35.02647,72.77582,,,84.9
+random,Mashkatai (Shangla),35.02578,72.67805,,,140.9
+random,Bar Garang (Shangla),34.83075,72.82036,,,435.5
+random,Gagar (Shangla),34.66391,72.64058,,,82.3
+random,Kuz Hal Banda (Shangla),34.94338,72.75635,,,137.2
+random,Bar Kana (Shangla),34.96119,72.74673,,,77.2
+random,Toka Banda (Shangla),34.81425,72.89837,,,175.5
+random,Mulla Banda (Shangla),34.81503,72.7559,,,254.2
+random,Larai (Shangla),34.99091,72.64889,,,112.9
+random,Jailab Banda (Shangla),34.81015,72.91437,,,254.9
+random,Kar (Shangla),35.0367,72.6767,,,140.5
+random,Khet (Shangla),34.91082,72.85064,,,144.5
+random,Bara (Shangla),35.03651,72.70718,,,410.2
+random,Tariqa (Shangla),34.57719,72.75056,,,191.8
+random,Bareghai (Shangla),34.93575,72.87047,,,38.7
+random,Gamiar (Shangla),34.75989,72.6431,,,29.6
+random,Kuz Kabulgram (Shangla),34.63947,72.78974,,,4.5
+random,Kormang (Shangla),34.97827,72.83155,,,133.7
+random,Manwan (Shangla),34.88278,72.6501,,,197.7
+random,Peshal (Shangla),34.80622,72.59162,,,141.1
+random,Ajmer (Shangla),35.07599,72.75684,,,73.1
+random,Matal (Shangla),34.66509,72.72619,,,107.0
+random,Begomar (Shangla),34.96022,72.86014,,,34.0
+random,Lal Sar Banda (Shangla),34.73944,72.72258,,,129.0
+random,Kagor (Shangla),34.67074,72.6332,,,192.8
+random,Karin (Shangla),34.6764,72.69541,,,116.6
+random,Burimar Banda (Shangla),34.83376,72.86533,,,347.7
+random,Ranial (Shangla),34.89614,72.7974,,,27.4
+random,Wale (Shangla),35.01911,72.77609,,,96.5
+random,Chaman (Shangla),34.88377,72.86146,,,469.3
+random,Shah Pur (Shangla),34.94861,72.74867,,,57.5
+random,Larai (Shangla),34.93137,72.61989,,,108.4
+random,Chhelish (Ghizer),36.59517,73.27087,,,66.0
+random,Jabba Baihk (Ghizer),35.97638,73.0566,,,24.1
+random,Mushko (Ghizer),36.23723,73.54258,,,4.7
+random,Sandhi (Ghizer),36.42759,73.37701,,,1.2
+random,Bitnki (Ghizer),36.50116,73.19189,,,59.4
+random,Serbal (Ghizer),36.15546,72.90398,,,33.7
+random,Phudoro Shal (Ghizer),36.36767,73.78202,,,190.1
+random,Chillinji (Ghizer),36.7859,74.00546,,,0.0
+random,Munjawar (Ghizer),36.50887,73.916,,,47.4
+random,Lato Harai (Ghizer),36.07487,73.59179,,,2.3
+random,Khushroi Jarab (Ghizer),36.4282,74.0124,,,6.2
+random,Damalgan (Ghizer),36.27812,73.40587,,,12.1
+random,Sultanabad (Ghizer),36.40986,73.35364,,,0.2
+random,Shaimus (Ghizer),36.12945,73.81341,,,47.7
+random,Hamochal (Ghizer),36.09327,74.02075,,,0.7
+random,Durnak (Ghizer),36.25652,73.60285,,,16.7
+random,Hostugh Neru (Ghizer),36.07343,73.01392,,,44.7
+random,Lasht (Ghizer),36.56416,73.17816,,,10.8
+random,Akhun Khel Baihk (Ghizer),35.93242,73.22696,,,1.2
+random,Bianz Shal (Ghizer),36.28697,72.9024,,,2.6
+random,Ratankush (Ghizer),36.3937,73.14254,,,23.6
+random,Sanoghar (Ghizer),36.11504,73.75957,,,281.2
+random,Khalti (Ghizer),36.2394,73.3274,,,43.7
+random,Mushk (Ghizer),36.54097,73.17927,,,12.2
+random,Gutumi Harai (Ghizer),36.08902,73.58765,,,4.0
+random,Balor Khan di Baihk (Ghizer),35.92815,73.67289,,,9.6
+random,Pakhor (Ghizer),36.39104,73.85137,,,7.3
+random,Dalkor (Ghizer),36.3696,73.7936,,,8.7
+random,Naltar (Ghizer),36.32426,74.03046,,,155.5
+random,Herizdam (Ghizer),36.11668,72.78773,,,95.6
+random,Ghamun Shal (Ghizer),36.33506,72.89535,,,6.5
+random,Tapis (Ghizer),36.47602,73.29869,,,32.0
+random,Jaffar di Baihk (Ghizer),35.95679,73.69789,,,2.6
+random,Muhammad Amir Baihk (Ghizer),35.93306,73.22918,,,7.0
+random,Haim (Ghizer),36.23214,73.69922,,,30.5
+random,Chinar (Ghizer),36.36235,73.85024,,,6.2
+random,Tashi (Ghizer),36.39954,73.48978,,,18.4
+random,Batel (Ghizer),35.978,73.3781,,,259.1
+random,Gholo Mushk (Ghizer),36.59041,73.1794,,,2.9
+random,Ishkoman (Ghizer),36.51505,73.85052,,,20.7
+random,Dal Sandhi (Ghizer),36.44053,73.36903,,,17.2
+random,Games (Ghizer),36.2483,73.34909,,,27.0
+random,Dugo Harai (Ghizer),35.92439,73.88436,,,113.5
+random,Huelti (Ghizer),36.4185,73.35845,,,16.6
+random,Ethe Haral (Ghizer),35.99343,73.76052,,,26.6
+random,Bilhanz (Ghizer),36.52986,73.99419,,,4.7
+random,Hasis (Ghizer),36.28129,73.78045,,,65.8
+random,Dadar Lasht (Ghizer),36.1624,72.7286,,,67.0
+random,Ishkamitar (Ghizer),36.5342,73.7805,,,72.3
+random,Shainal (Ghizer),35.98904,73.507,,,120.9

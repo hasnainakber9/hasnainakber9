@@ -84,3 +84,28 @@ def test_failed_rains_near_the_line_are_marked_not_firm():
 def test_failed_rains_far_from_the_line_carry_no_warning():
     s = screen.derive({"id": "s01", "name": "x", "lat": 28.28, "lon": 68.44, "note": ""}, fake_raw(), SETTINGS)
     assert "firm" not in s["indicators"]["drought"] and not any("not firm" in f for f in s["flags"])
+
+
+def flood_case(relief, up, depth):
+    raw = fake_raw()
+    raw["flood_model"].update({"fl_site_rp100": 0, "fl_site_rp500": 0, "fl_max_rp100": depth, "fl_max_rp500": depth})
+    raw["small_rivers"] = {"up_km2": up, "relief_5km": relief}
+    return screen.derive({"id": "s01", "name": "Hill village", "lat": 34.6, "lon": 72.4, "note": ""}, raw, SETTINGS)
+
+
+def test_hill_site_with_low_river_rating_gets_the_flash_flood_note(tmp_path):
+    s = flood_case(1469, 59.4, 0)                                    # like Malik Pur in Buner, hit in August 2025
+    assert s["indicators"]["flood_model"]["class"] == "low" and s["indicators"]["flood_model"]["flash_floods_covered"] is False
+    note = [f for f in s["flags"] if f.startswith("Flash floods are not covered")]
+    assert len(note) == 1 and "drains about 59 km²" in note[0] and "does not mean safe" in note[0]
+    assert "not covered, see the notes" in report.glance_rows(s)[0][1]
+    assert "say nothing about flash floods" in " ".join(report.flood_words(s["indicators"]["flood_model"], None))
+    assert screen.summary_row(s)["flash_floods_covered"] == "no"
+    assert "(it drains about 12,800 km²) is in the maps, but its side streams are not" in " ".join(flood_case(2395, 12819, 0)["flags"])   # Gilgit
+    assert "smaller ones can flood too" in " ".join(flood_case(1580, 1.6, 0)["flags"])                    # Qadar Nagar: only a tiny stream on the map
+
+
+def test_no_flash_flood_note_in_the_plains_or_where_the_river_is_rated():
+    for s in (flood_case(13, 35.2, 0), flood_case(1929, 2939, 17.5)):                                      # flat land; a large mapped river
+        assert "flash_floods_covered" not in s["indicators"]["flood_model"] and not any("Flash floods" in f for f in s["flags"])
+        assert screen.summary_row(s)["flash_floods_covered"] is None

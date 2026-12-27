@@ -354,7 +354,9 @@ def flood_words(fm, fs):
     if fm:
         n, s = fm["near_m"], fm["site_m"]
         if not any((n.get(k) or 0) >= T.FLOOD_WET_M for k in ("10", "100", "500")):
-            out.append("The river flood maps show no water at the site or within 500 m, even in the 1-in-500 year flood.")
+            out.append("The river flood maps show no water at the site or within 500 m, even in the 1-in-500 year flood."
+                       + (f" But the maps start at rivers that drain about {T.MAPS_START_KM2} km². They say nothing about flash floods from smaller ones."
+                          if fm.get("flash_floods_covered") is False else ""))
         else:
             out.append(f"In the 1-in-100 year flood the maps put up to {num(n.get('100'), 1, 'm')} of water within 500 m of the site "
                        f"and {num(s.get('100'), 1, 'm')} at the site's own cell. In the 1-in-10 year flood the deepest water "
@@ -512,7 +514,8 @@ def glance_rows(s):
     rows = []
     fm = i.get("flood_model")
     if fm:
-        rows.append(("River flood (modelled)", f"{num(fm['near_m'].get('100'), 1, 'm')} within 500 m in the 1-in-100 year flood", fm["class"]))
+        rows.append(("River flood (modelled)", f"{num(fm['near_m'].get('100'), 1, 'm')} within 500 m in the 1-in-100 year flood"
+                     + (". Flash floods from small rivers are not covered, see the notes" if fm.get("flash_floods_covered") is False else ""), fm["class"]))
     fs = i.get("flood_seen")
     if fs:
         yrs = ", ".join(str(y["year"]) for y in fs["years"]) or "none"
@@ -640,7 +643,7 @@ def method_block(meta):
             '<h3>Data credits</h3><p class="small">Flood maps and surface water: European Commission, Joint Research Centre (source: EC JRC/Google). '
             'Contains modified Copernicus Sentinel data (2021, 2022). Generated using Copernicus Climate Change Service information (2026); '
             'neither the European Commission nor ECMWF is responsible for any use of it. Rainfall and second heat source: Climate Hazards Center, '
-            'UC Santa Barbara (CHIRPS v3, CHIRTS-daily). Water stress: World Resources Institute, Aqueduct 4.0. Climate projections: NASA NEX-GDDP-CMIP6. '
+            'UC Santa Barbara (CHIRPS v3, CHIRTS-daily). Water stress: World Resources Institute, Aqueduct 4.0. Size of streams: HydroSHEDS (Lehner, Verdin and Jarvis 2008; © World Wildlife Fund). Climate projections: NASA NEX-GDDP-CMIP6. '
             'Elevation: Copernicus DEM, © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA, all rights reserved; '
             'SRTM (NASA JPL). Processing: Google Earth Engine.</p></section>')
 

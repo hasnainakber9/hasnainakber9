@@ -26,6 +26,7 @@ def fake_raw(hot=90, flood22=0.3, rain=60.0):
     return {
         "flood_model": {"fl_site_rp10": 0, "fl_site_rp100": 0.2, "fl_site_rp500": 0.6, "fl_max_rp10": 0.0, "fl_max_rp100": 0.7,
                         "fl_max_rp500": 1.2, "fl_perm500": 0.0, "fl_spurious": 0},
+        "small_rivers": {"up_km2": 0.8, "relief_5km": 13.0},
         "water_observed": water, "heat": heat, "heat_check": {"ch35": 200.0, "ch40": 100.0, "ch45": 20.0}, "rain": rainrow,
         "water_stress": {"aq_bws_label": "Extremely High (>80%)", "aq_bws_raw": 2.5, "aq_bws_cat": 4, "aq_pfaf_id": 1, "aq_dist_m": 0},
         "future": {"models": models}, "coast": {"sea_km": None, "elev_m": 60.0},

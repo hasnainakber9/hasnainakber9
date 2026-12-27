@@ -5,6 +5,7 @@ Nothing in this file classifies anything: classes come from thresholds.py.
 
 Datasets (all checked in the Earth Engine catalogue on 23 Dec 2026; licences are listed in README.md):
   JRC/CEMS_GLOFAS/FloodHazard/v2_1   modelled river flood depth, 7 return periods, 3 arc-seconds (about 90 m)
+  WWF/HydroSHEDS/15ACC               area drained by each stream cell, 15 arc-seconds (added 27 Dec 2026, for the flash flood note)
   JRC/GSW1_4/GlobalSurfaceWater      surface water occurrence 1984-2021 from Landsat, 30 m
   JRC/GSW1_4/YearlyHistory           water class per year 1984-2021 from Landsat, 30 m
   COPERNICUS/S1_GRD                  Sentinel-1 radar, used for the flood of August-September 2022
@@ -15,7 +16,7 @@ Datasets (all checked in the Earth Engine catalogue on 23 Dec 2026; licences are
   WRI/Aqueduct_Water_Risk/V4/baseline_annual   baseline water stress per sub-basin
   NASA/GDDP-CMIP6                    downscaled daily climate projections, 0.25 degrees (about 25 km)
   UCSB-CHG/CHIRTS/DAILY              second source for heat, daily maximum temperature, 0.05 degrees, 1983-2016
-  COPERNICUS/DEM/GLO30_2024_1        elevation and ocean mask, 30 m (coast section)
+  COPERNICUS/DEM/GLO30_2024_1        elevation and ocean mask, 30 m (coast section, flash flood note)
 Optional, off by default because its licence is non-commercial (CC BY-NC 4.0):
   GLOBAL_FLOOD_DB/MODIS_EVENTS/V1    Global Flood Database, 913 flood events 2000-2018, 250 m
 """
@@ -59,6 +60,7 @@ THREADS = int(os.environ.get("THREADS", "5"))
 
 IDS = {
     "flood_model": "JRC/CEMS_GLOFAS/FloodHazard/v2_1",
+    "rivers": "WWF/HydroSHEDS/15ACC",
     "gsw": "JRC/GSW1_4/GlobalSurfaceWater",
     "gsw_yearly": "JRC/GSW1_4/YearlyHistory",
     "s1": "COPERNICUS/S1_GRD",
@@ -174,6 +176,21 @@ def flood_model(sites):
         lambda: _rows(extra.select("fl_perm500").reduceRegions(buf, ee.Reducer.mean().setOutputs(["fl_perm500"]), crs=proj)),
     ]
     return _merge(*_parallel(jobs))
+
+
+# ---------------------------------------------------------------- 1a-2. small rivers that the flood maps leave out
+def small_rivers(sites):
+    """up_km2: the area drained by the largest stream within 500 m (HydroSHEDS, cells of about 450 m).
+    relief_5km: highest minus lowest ground within 5 km, in metres (Copernicus GLO-30 read at 90 m). The screen uses it
+    to tell hilly sites, where flash floods happen, from the plains, where HydroSHEDS draws streams that do not exist."""
+    ee = ee_init()
+    acc = ee.Image(IDS["rivers"]).select("b1")
+    km2 = acc.multiply(ee.Image.pixelArea().reproject(acc.projection())).divide(1e6).rename("up_km2")
+    dem = ee.ImageCollection(IDS["dem"]).select("DEM").mosaic().setDefaultProjection("EPSG:4326", None, 30)
+    jobs = [lambda: _rows(km2.reduceRegions(_buffers(ee, sites, BUFFER_M), ee.Reducer.max().setOutputs(["up_km2"]), 100)),
+            lambda: _rows(dem.reduceRegions(_buffers(ee, sites, 5000), ee.Reducer.minMax(), 90))]
+    return {sid: {"up_km2": r.get("up_km2"), "relief_5km": r["max"] - r["min"] if r.get("max") is not None else None}
+            for sid, r in _merge(*_parallel(jobs)).items()}
 
 
 # ---------------------------------------------------------------- 1b. water that satellites saw

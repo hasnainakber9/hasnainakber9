@@ -16,6 +16,8 @@ NO_DATA = "no data"
 # ---------------------------------------------------------------- the numbers
 FLOOD_DEPTH_M = 0.5          # modelled depth that counts as deep water (about knee height)
 FLOOD_WET_M = 0.1            # smallest depth the JRC maps show
+MAPS_START_KM2 = 500        # the flood maps show almost no river that drains less than this (measured: checks/FLASH_FLOODS.md)
+HILLY_M = 150               # ground that differs by this much within 5 km counts as hilly: the flash flood note appears
 FLOOD_YEAR_SHARE_2KM = 0.02  # a flood year: water on 2% or more of normally dry land within 2 km ...
 FLOOD_YEAR_SHARE_500M = 0.05  # ... or on 5% or more within 500 m
 FLOOD_WIDE_SHARE = 0.25      # one flood year counts as "high" when water covered 25% or more within 2 km
@@ -44,7 +46,8 @@ TABLE = [
          source="JRC Global River Flood Hazard Maps v2.1 (Copernicus Emergency Management Service)",
          years="Model release of 2024; return periods of 10, 100 and 500 years", grid="3 arc-seconds, about 90 m",
          limit="It models large rivers only. It leaves out hill torrents, rain ponding, blocked drains, canal and "
-               "embankment breaches and the sea, and it is not a substitute for a surveyed flood study."),
+               "embankment breaches and the sea, and it is not a substitute for a surveyed flood study. In the mountains "
+               "the maps start at rivers that drain about 500 km²: smaller rivers show no flood at all."),
     dict(key="flood_seen", name="Flood water seen by satellite",
          measure="Number of years from 2000 to 2022 in which satellites saw water on normally dry land near the site "
                  "(2% or more of the land within 2 km, or 5% or more within 500 m)",
