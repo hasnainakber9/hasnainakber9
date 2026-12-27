@@ -1,0 +1,15 @@
+{
+ "cropland_km2": 13984,
+ "flood_26_to_31_july_2026_km2": 1041,
+ "of_it_labelled_flood": 0.927,
+ "of_it_on_fields_wet_in_july_in_more_than_a_fifth_of_years": 0.942,
+ "cropland_wet_in_july_in_more_than_a_fifth_of_years": 0.688,
+ "whole_july_km2": {
+  "2021": 525,
+  "2022": 320,
+  "2023": 321,
+  "2024": 477,
+  "2025": 532,
+  "2026": 1065
+ }
+}

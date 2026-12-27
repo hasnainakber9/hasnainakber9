@@ -1,0 +1,691 @@
+district,sensor,month,cropland_km2,usual_km2,usual_marked,usual_recurring,marked,recurring
+Lahore,modis,June,947,0.0,0.0,0.0,0.3,0.0
+Lahore,modis,July,947,53.9,0.0,0.0,0.0,0.0
+Lahore,modis,August,947,12.2,0.7,0.2,1.4,0.2
+Lahore,modis,September,947,2.2,0.1,0.1,0.5,0.1
+Lahore,modis,October,947,0.7,0.0,0.0,0.1,0.0
+Lahore,viirs,June,947,0.0,0.0,0.0,0.0,0.0
+Lahore,viirs,July,947,53.9,0.0,0.0,0.0,0.0
+Lahore,viirs,August,947,12.2,1.3,0.3,1.3,0.3
+Lahore,viirs,September,947,2.2,0.0,0.0,0.1,0.0
+Lahore,viirs,October,947,0.7,0.0,0.0,0.3,0.0
+Pakpattan,modis,June,2728,0.0,0.0,0.0,2.1,0.0
+Pakpattan,modis,July,2728,0.3,0.0,0.0,16.9,0.0
+Pakpattan,modis,August,2728,11.0,0.0,0.0,0.0,0.0
+Pakpattan,modis,September,2728,1.6,0.0,0.0,0.0,0.0
+Pakpattan,modis,October,2728,0.0,0.0,0.0,0.0,0.0
+Pakpattan,viirs,June,2728,0.0,0.0,0.0,0.0,0.0
+Pakpattan,viirs,July,2728,0.3,0.0,0.0,0.1,0.0
+Pakpattan,viirs,August,2728,11.0,0.0,0.0,0.0,0.0
+Pakpattan,viirs,September,2728,1.6,0.0,0.0,0.0,0.0
+Pakpattan,viirs,October,2728,0.0,0.0,0.0,0.0,0.0
+Kurram,modis,June,108,0.0,0.0,0.0,0.0,0.0
+Kurram,modis,July,108,0.4,0.0,0.0,0.7,0.0
+Kurram,modis,August,108,0.3,0.0,0.0,0.0,0.0
+Kurram,modis,September,108,0.0,0.0,0.0,0.3,0.0
+Kurram,modis,October,108,0.0,0.0,0.0,2.5,0.0
+Kurram,viirs,June,108,0.0,0.0,0.0,0.0,0.0
+Kurram,viirs,July,108,0.4,0.0,0.0,0.0,0.0
+Kurram,viirs,August,108,0.3,0.0,0.0,0.0,0.0
+Kurram,viirs,September,108,0.0,0.0,0.0,0.0,0.0
+Kurram,viirs,October,108,0.0,0.0,0.0,0.7,0.0
+Lakki Marwat,modis,June,116,0.0,0.0,0.0,0.0,0.0
+Lakki Marwat,modis,July,116,0.0,0.0,0.0,0.0,0.0
+Lakki Marwat,modis,August,116,0.0,0.0,0.0,0.0,0.0
+Lakki Marwat,modis,September,116,0.0,0.0,0.0,0.0,0.0
+Lakki Marwat,modis,October,116,0.0,0.0,0.0,0.0,0.0
+Lakki Marwat,viirs,June,116,0.0,0.0,0.0,0.0,0.0
+Lakki Marwat,viirs,July,116,0.0,0.0,0.0,0.0,0.0
+Lakki Marwat,viirs,August,116,0.0,0.0,0.0,0.0,0.0
+Lakki Marwat,viirs,September,116,0.0,0.0,0.0,0.0,0.0
+Lakki Marwat,viirs,October,116,0.0,0.0,0.0,0.0,0.0
+Jhang,modis,June,6856,0.6,0.1,0.0,2.4,0.0
+Jhang,modis,July,6856,147.2,8.8,1.7,11.7,1.9
+Jhang,modis,August,6856,121.2,7.6,2.2,10.5,2.5
+Jhang,modis,September,6856,12.6,0.9,0.9,1.9,0.9
+Jhang,modis,October,6856,1.8,0.0,0.0,0.7,0.0
+Jhang,viirs,June,6856,0.6,0.1,0.0,0.2,0.0
+Jhang,viirs,July,6856,147.2,17.6,3.1,27.0,5.0
+Jhang,viirs,August,6856,121.2,6.3,3.2,7.6,3.6
+Jhang,viirs,September,6856,12.6,0.8,0.8,0.8,0.8
+Jhang,viirs,October,6856,1.8,0.0,0.0,0.1,0.0
+Bahawalpur,modis,June,6179,0.3,0.0,0.0,1.5,0.1
+Bahawalpur,modis,July,6179,3.5,0.0,0.0,98.5,0.0
+Bahawalpur,modis,August,6179,39.8,0.8,0.0,4.2,0.0
+Bahawalpur,modis,September,6179,20.7,0.3,0.0,2.7,0.1
+Bahawalpur,modis,October,6179,0.1,0.0,0.0,5.5,0.1
+Bahawalpur,viirs,June,6179,0.3,0.0,0.0,1.1,0.0
+Bahawalpur,viirs,July,6179,3.5,0.3,0.0,2.0,0.0
+Bahawalpur,viirs,August,6179,39.8,0.2,0.1,1.9,0.1
+Bahawalpur,viirs,September,6179,20.7,0.1,0.0,2.2,0.0
+Bahawalpur,viirs,October,6179,0.1,0.0,0.0,3.2,0.1
+Bannu,modis,June,430,0.0,0.0,0.0,0.0,0.0
+Bannu,modis,July,430,0.0,0.0,0.0,0.0,0.0
+Bannu,modis,August,430,0.0,0.0,0.0,0.0,0.0
+Bannu,modis,September,430,0.0,0.0,0.0,0.0,0.0
+Bannu,modis,October,430,0.0,0.0,0.0,44.4,0.0
+Bannu,viirs,June,430,0.0,0.0,0.0,0.0,0.0
+Bannu,viirs,July,430,0.0,0.0,0.0,0.0,0.0
+Bannu,viirs,August,430,0.0,0.0,0.0,0.0,0.0
+Bannu,viirs,September,430,0.0,0.0,0.0,0.0,0.0
+Bannu,viirs,October,430,0.0,0.0,0.0,0.0,0.0
+Tando Allahyar,modis,June,1218,0.0,0.0,0.0,0.0,0.0
+Tando Allahyar,modis,July,1218,0.0,0.0,0.0,0.0,0.0
+Tando Allahyar,modis,August,1218,0.0,0.0,0.0,0.0,0.0
+Tando Allahyar,modis,September,1218,0.0,0.0,0.0,0.0,0.0
+Tando Allahyar,modis,October,1218,0.0,0.0,0.0,0.0,0.0
+Tando Allahyar,viirs,June,1218,0.0,0.0,0.0,0.0,0.0
+Tando Allahyar,viirs,July,1218,0.0,0.0,0.0,0.0,0.0
+Tando Allahyar,viirs,August,1218,0.0,0.0,0.0,0.0,0.0
+Tando Allahyar,viirs,September,1218,0.0,0.0,0.0,0.0,0.0
+Tando Allahyar,viirs,October,1218,0.0,0.0,0.0,0.0,0.0
+Rajanpur,modis,June,3154,48.8,3.1,0.5,9.1,0.5
+Rajanpur,modis,July,3154,225.4,36.0,30.4,44.4,32.7
+Rajanpur,modis,August,3154,442.1,70.8,61.0,71.8,61.1
+Rajanpur,modis,September,3154,143.5,18.4,13.9,29.8,17.7
+Rajanpur,modis,October,3154,20.9,2.3,0.5,5.7,0.5
+Rajanpur,viirs,June,3154,48.8,4.3,0.6,9.8,0.6
+Rajanpur,viirs,July,3154,225.4,50.8,43.5,60.8,47.1
+Rajanpur,viirs,August,3154,442.1,88.2,76.8,89.6,77.4
+Rajanpur,viirs,September,3154,143.5,26.0,21.3,38.0,25.6
+Rajanpur,viirs,October,3154,20.9,2.8,0.5,7.6,0.5
+Matiari,modis,June,569,0.1,0.0,0.0,0.0,0.0
+Matiari,modis,July,569,10.4,0.0,0.0,0.0,0.0
+Matiari,modis,August,569,112.8,53.7,52.8,53.9,52.8
+Matiari,modis,September,569,106.2,68.3,66.4,69.6,67.3
+Matiari,modis,October,569,14.4,4.2,4.2,5.5,5.3
+Matiari,viirs,June,569,0.1,0.0,0.0,0.0,0.0
+Matiari,viirs,July,569,10.4,0.0,0.0,0.0,0.0
+Matiari,viirs,August,569,112.8,57.2,55.3,57.4,55.4
+Matiari,viirs,September,569,106.2,69.7,66.5,71.5,67.4
+Matiari,viirs,October,569,14.4,4.1,3.9,5.4,5.0
+Multan,modis,June,3110,3.2,0.0,0.0,0.0,0.0
+Multan,modis,July,3110,26.5,0.0,0.0,0.0,0.0
+Multan,modis,August,3110,60.4,2.1,0.1,2.4,0.1
+Multan,modis,September,3110,33.5,1.9,0.1,2.9,0.1
+Multan,modis,October,3110,1.5,0.0,0.0,0.1,0.0
+Multan,viirs,June,3110,3.2,0.0,0.0,0.0,0.0
+Multan,viirs,July,3110,26.5,6.2,0.5,17.3,0.5
+Multan,viirs,August,3110,60.4,0.7,0.0,0.9,0.1
+Multan,viirs,September,3110,33.5,0.1,0.0,0.3,0.0
+Multan,viirs,October,3110,1.5,0.0,0.0,0.0,0.0
+Mianwali,modis,June,2439,47.8,6.3,1.6,13.5,1.8
+Mianwali,modis,July,2439,166.8,53.7,46.6,58.9,47.3
+Mianwali,modis,August,2439,140.4,75.5,65.0,90.2,67.2
+Mianwali,modis,September,2439,19.2,5.0,2.3,26.6,14.2
+Mianwali,modis,October,2439,3.5,0.8,0.2,8.7,0.6
+Mianwali,viirs,June,2439,47.8,6.1,1.6,12.9,1.8
+Mianwali,viirs,July,2439,166.8,59.1,50.6,65.5,51.7
+Mianwali,viirs,August,2439,140.4,78.7,67.4,94.0,70.2
+Mianwali,viirs,September,2439,19.2,6.7,3.7,52.3,33.2
+Mianwali,viirs,October,2439,3.5,0.0,0.0,1.4,0.0
+Qambar Shahdadkot,modis,June,3874,64.3,0.0,0.0,0.0,0.0
+Qambar Shahdadkot,modis,July,3874,1460.6,183.5,1.0,190.4,1.0
+Qambar Shahdadkot,modis,August,3874,1423.4,21.2,5.4,21.7,5.4
+Qambar Shahdadkot,modis,September,3874,102.8,10.9,8.1,15.0,8.9
+Qambar Shahdadkot,modis,October,3874,32.8,3.8,3.2,6.0,3.6
+Qambar Shahdadkot,viirs,June,3874,64.3,1.0,0.0,4.0,0.0
+Qambar Shahdadkot,viirs,July,3874,1460.6,252.8,1.0,263.1,1.0
+Qambar Shahdadkot,viirs,August,3874,1423.4,81.8,9.8,85.9,10.0
+Qambar Shahdadkot,viirs,September,3874,102.8,10.0,7.7,13.0,8.1
+Qambar Shahdadkot,viirs,October,3874,32.8,2.7,2.5,3.2,2.7
+Nasirabad,modis,June,2154,0.0,0.0,0.0,0.0,0.0
+Nasirabad,modis,July,2154,249.6,7.6,0.0,9.3,0.0
+Nasirabad,modis,August,2154,44.2,0.0,0.0,0.2,0.0
+Nasirabad,modis,September,2154,11.0,0.0,0.0,0.0,0.0
+Nasirabad,modis,October,2154,0.0,0.0,0.0,0.0,0.0
+Nasirabad,viirs,June,2154,0.0,0.0,0.0,0.0,0.0
+Nasirabad,viirs,July,2154,249.6,3.4,0.0,3.5,0.0
+Nasirabad,viirs,August,2154,44.2,0.3,0.0,0.6,0.0
+Nasirabad,viirs,September,2154,11.0,0.0,0.0,0.0,0.0
+Nasirabad,viirs,October,2154,0.0,0.0,0.0,0.4,0.0
+Khyber,modis,June,322,0.0,0.0,0.0,0.0,0.0
+Khyber,modis,July,322,1.5,0.0,0.0,0.0,0.0
+Khyber,modis,August,322,1.2,0.0,0.0,0.0,0.0
+Khyber,modis,September,322,0.0,0.0,0.0,0.2,0.0
+Khyber,modis,October,322,0.0,0.0,0.0,0.0,0.0
+Khyber,viirs,June,322,0.0,0.0,0.0,0.0,0.0
+Khyber,viirs,July,322,1.5,0.0,0.0,0.0,0.0
+Khyber,viirs,August,322,1.2,0.0,0.0,0.0,0.0
+Khyber,viirs,September,322,0.0,0.0,0.0,0.0,0.0
+Khyber,viirs,October,322,0.0,0.0,0.0,0.0,0.0
+Umerkot,modis,June,744,0.0,0.0,0.0,0.0,0.0
+Umerkot,modis,July,744,0.4,0.0,0.0,0.0,0.0
+Umerkot,modis,August,744,1.4,0.0,0.0,0.0,0.0
+Umerkot,modis,September,744,0.0,0.0,0.0,0.0,0.0
+Umerkot,modis,October,744,0.0,0.0,0.0,0.1,0.0
+Umerkot,viirs,June,744,0.0,0.0,0.0,0.0,0.0
+Umerkot,viirs,July,744,0.4,0.0,0.0,0.0,0.0
+Umerkot,viirs,August,744,1.4,0.0,0.0,0.0,0.0
+Umerkot,viirs,September,744,0.0,0.0,0.0,0.0,0.0
+Umerkot,viirs,October,744,0.0,0.0,0.0,0.0,0.0
+Gujrat,modis,June,2974,0.7,0.1,0.0,1.8,0.2
+Gujrat,modis,July,2974,287.2,61.6,1.6,100.8,1.7
+Gujrat,modis,August,2974,144.9,10.3,0.3,14.0,0.3
+Gujrat,modis,September,2974,0.7,0.2,0.0,1.2,0.1
+Gujrat,modis,October,2974,0.4,0.3,0.0,1.6,0.3
+Gujrat,viirs,June,2974,0.7,0.0,0.0,0.5,0.2
+Gujrat,viirs,July,2974,287.2,53.6,1.3,62.8,1.3
+Gujrat,viirs,August,2974,144.9,10.6,0.2,12.8,0.2
+Gujrat,viirs,September,2974,0.7,0.2,0.0,0.2,0.0
+Gujrat,viirs,October,2974,0.4,0.0,0.0,0.2,0.1
+Naushehro Feroze,modis,June,2475,0.0,0.0,0.0,0.0,0.0
+Naushehro Feroze,modis,July,2475,1.2,0.0,0.0,0.0,0.0
+Naushehro Feroze,modis,August,2475,41.8,0.9,0.6,1.0,0.7
+Naushehro Feroze,modis,September,2475,25.1,1.9,1.2,2.3,1.2
+Naushehro Feroze,modis,October,2475,1.2,0.4,0.3,1.1,0.6
+Naushehro Feroze,viirs,June,2475,0.0,0.0,0.0,0.0,0.0
+Naushehro Feroze,viirs,July,2475,1.2,0.0,0.0,0.0,0.0
+Naushehro Feroze,viirs,August,2475,41.8,0.3,0.0,0.3,0.0
+Naushehro Feroze,viirs,September,2475,25.1,1.5,0.8,1.7,0.9
+Naushehro Feroze,viirs,October,2475,1.2,0.2,0.2,0.3,0.2
+Dera Ghazi Khan,modis,June,2999,24.9,2.4,0.1,14.6,0.1
+Dera Ghazi Khan,modis,July,2999,147.1,10.7,4.5,19.5,6.9
+Dera Ghazi Khan,modis,August,2999,105.0,12.0,6.2,16.8,6.3
+Dera Ghazi Khan,modis,September,2999,11.3,1.6,0.5,11.1,0.6
+Dera Ghazi Khan,modis,October,2999,4.5,1.2,1.0,3.6,1.0
+Dera Ghazi Khan,viirs,June,2999,24.9,2.1,0.1,13.1,0.1
+Dera Ghazi Khan,viirs,July,2999,147.1,14.9,5.3,27.8,8.6
+Dera Ghazi Khan,viirs,August,2999,105.0,12.2,7.0,17.2,7.0
+Dera Ghazi Khan,viirs,September,2999,11.3,2.2,0.7,11.8,0.9
+Dera Ghazi Khan,viirs,October,2999,4.5,1.4,0.9,2.6,0.9
+Bhakkar,modis,June,2438,1.1,0.3,0.0,1.6,0.0
+Bhakkar,modis,July,2438,6.5,1.4,0.0,1.9,0.0
+Bhakkar,modis,August,2438,2.7,1.2,0.2,2.2,0.2
+Bhakkar,modis,September,2438,0.8,0.1,0.0,1.2,0.0
+Bhakkar,modis,October,2438,0.0,0.0,0.0,0.9,0.0
+Bhakkar,viirs,June,2438,1.1,0.4,0.0,1.6,0.0
+Bhakkar,viirs,July,2438,6.5,2.3,0.1,2.9,0.1
+Bhakkar,viirs,August,2438,2.7,1.2,0.2,2.4,0.2
+Bhakkar,viirs,September,2438,0.8,0.1,0.0,1.3,0.0
+Bhakkar,viirs,October,2438,0.0,0.0,0.0,0.4,0.0
+Toba Tek Singh,modis,June,2793,0.0,0.0,0.0,0.0,0.0
+Toba Tek Singh,modis,July,2793,10.9,0.0,0.0,0.0,0.0
+Toba Tek Singh,modis,August,2793,5.7,0.0,0.0,0.0,0.0
+Toba Tek Singh,modis,September,2793,0.4,0.0,0.0,0.0,0.0
+Toba Tek Singh,modis,October,2793,0.0,0.0,0.0,0.0,0.0
+Toba Tek Singh,viirs,June,2793,0.0,0.0,0.0,0.0,0.0
+Toba Tek Singh,viirs,July,2793,10.9,0.0,0.0,0.1,0.0
+Toba Tek Singh,viirs,August,2793,5.7,0.0,0.0,0.0,0.0
+Toba Tek Singh,viirs,September,2793,0.4,0.0,0.0,0.0,0.0
+Toba Tek Singh,viirs,October,2793,0.0,0.0,0.0,0.0,0.0
+Sialkot,modis,June,2538,2.3,0.2,0.2,1.6,0.2
+Sialkot,modis,July,2538,1408.8,250.1,18.9,263.4,18.9
+Sialkot,modis,August,2538,633.7,44.8,8.5,63.4,8.8
+Sialkot,modis,September,2538,0.5,0.3,0.2,0.5,0.2
+Sialkot,modis,October,2538,0.3,0.1,0.1,1.2,0.1
+Sialkot,viirs,June,2538,2.3,0.1,0.1,0.2,0.1
+Sialkot,viirs,July,2538,1408.8,223.9,20.6,233.1,20.6
+Sialkot,viirs,August,2538,633.7,32.5,6.0,38.0,6.2
+Sialkot,viirs,September,2538,0.5,0.1,0.1,0.1,0.1
+Sialkot,viirs,October,2538,0.3,0.1,0.1,0.2,0.1
+Khushab,modis,June,1461,0.0,0.0,0.0,0.0,0.0
+Khushab,modis,July,1461,123.8,46.2,0.0,54.3,0.0
+Khushab,modis,August,1461,9.7,0.7,0.0,5.9,0.0
+Khushab,modis,September,1461,0.0,0.0,0.0,0.0,0.0
+Khushab,modis,October,1461,0.0,0.0,0.0,1.0,0.0
+Khushab,viirs,June,1461,0.0,0.0,0.0,0.0,0.0
+Khushab,viirs,July,1461,123.8,43.6,0.0,50.4,0.0
+Khushab,viirs,August,1461,9.7,1.4,0.0,9.9,0.0
+Khushab,viirs,September,1461,0.0,0.0,0.0,0.0,0.0
+Khushab,viirs,October,1461,0.0,0.0,0.0,0.0,0.0
+Jhal Magsi,modis,June,583,0.0,0.0,0.0,0.0,0.0
+Jhal Magsi,modis,July,583,7.1,0.0,0.0,0.0,0.0
+Jhal Magsi,modis,August,583,177.8,0.0,0.0,0.0,0.0
+Jhal Magsi,modis,September,583,47.6,0.2,0.2,0.2,0.2
+Jhal Magsi,modis,October,583,0.5,0.2,0.2,1.6,1.0
+Jhal Magsi,viirs,June,583,0.0,0.0,0.0,0.0,0.0
+Jhal Magsi,viirs,July,583,7.1,0.0,0.0,0.0,0.0
+Jhal Magsi,viirs,August,583,177.8,0.0,0.0,0.0,0.0
+Jhal Magsi,viirs,September,583,47.6,0.0,0.0,0.0,0.0
+Jhal Magsi,viirs,October,583,0.5,0.0,0.0,0.2,0.2
+Hyderabad,modis,June,1481,3.4,0.0,0.0,0.0,0.0
+Hyderabad,modis,July,1481,34.0,0.0,0.0,0.0,0.0
+Hyderabad,modis,August,1481,28.5,10.7,10.1,10.7,10.1
+Hyderabad,modis,September,1481,21.7,12.3,11.1,13.0,11.2
+Hyderabad,modis,October,1481,9.6,4.5,4.2,5.0,4.5
+Hyderabad,viirs,June,1481,3.4,0.0,0.0,0.0,0.0
+Hyderabad,viirs,July,1481,34.0,0.0,0.0,0.0,0.0
+Hyderabad,viirs,August,1481,28.5,12.0,10.5,12.4,10.5
+Hyderabad,viirs,September,1481,21.7,13.1,11.2,13.8,11.2
+Hyderabad,viirs,October,1481,9.6,4.7,4.3,5.9,4.6
+Muzaffargarh,modis,June,5671,92.0,27.8,14.0,45.1,14.5
+Muzaffargarh,modis,July,5671,251.6,33.6,20.2,42.8,21.4
+Muzaffargarh,modis,August,5671,397.8,65.3,30.3,72.1,30.4
+Muzaffargarh,modis,September,5671,127.6,26.5,15.5,64.7,17.5
+Muzaffargarh,modis,October,5671,33.1,6.2,3.3,30.5,3.9
+Muzaffargarh,viirs,June,5671,92.0,30.6,16.1,50.8,16.7
+Muzaffargarh,viirs,July,5671,251.6,52.9,25.4,73.8,26.5
+Muzaffargarh,viirs,August,5671,397.8,66.7,29.4,72.8,29.6
+Muzaffargarh,viirs,September,5671,127.6,23.0,14.5,50.3,15.9
+Muzaffargarh,viirs,October,5671,33.1,6.1,2.9,30.0,3.5
+Dadu,modis,June,1570,17.3,0.0,0.0,0.0,0.0
+Dadu,modis,July,1570,208.5,20.3,0.0,20.3,0.0
+Dadu,modis,August,1570,229.7,8.6,4.6,9.0,4.7
+Dadu,modis,September,1570,112.9,9.3,5.0,11.3,5.1
+Dadu,modis,October,1570,15.2,1.8,1.8,3.0,2.5
+Dadu,viirs,June,1570,17.3,0.0,0.0,0.0,0.0
+Dadu,viirs,July,1570,208.5,49.6,0.4,50.0,0.4
+Dadu,viirs,August,1570,229.7,9.0,3.8,9.6,3.8
+Dadu,viirs,September,1570,112.9,7.7,3.7,9.2,3.7
+Dadu,viirs,October,1570,15.2,2.0,1.9,2.7,2.1
+Chakwal,modis,June,1412,0.0,0.0,0.0,0.3,0.0
+Chakwal,modis,July,1412,1.3,0.0,0.0,0.0,0.0
+Chakwal,modis,August,1412,0.7,0.0,0.0,0.9,0.0
+Chakwal,modis,September,1412,0.0,0.0,0.0,4.0,0.0
+Chakwal,modis,October,1412,0.0,0.0,0.0,1.6,0.0
+Chakwal,viirs,June,1412,0.0,0.0,0.0,0.0,0.0
+Chakwal,viirs,July,1412,1.3,0.0,0.0,0.0,0.0
+Chakwal,viirs,August,1412,0.7,0.0,0.0,0.0,0.0
+Chakwal,viirs,September,1412,0.0,0.0,0.0,0.0,0.0
+Chakwal,viirs,October,1412,0.0,0.0,0.0,1.9,0.0
+Islamabad Capital Territory,modis,June,266,0.0,0.0,0.0,0.1,0.0
+Islamabad Capital Territory,modis,July,266,0.5,0.0,0.0,0.0,0.0
+Islamabad Capital Territory,modis,August,266,0.5,0.0,0.0,0.0,0.0
+Islamabad Capital Territory,modis,September,266,0.0,0.0,0.0,0.0,0.0
+Islamabad Capital Territory,modis,October,266,0.0,0.0,0.0,0.0,0.0
+Islamabad Capital Territory,viirs,June,266,0.0,0.0,0.0,0.0,0.0
+Islamabad Capital Territory,viirs,July,266,0.5,0.0,0.0,0.0,0.0
+Islamabad Capital Territory,viirs,August,266,0.5,0.0,0.0,0.0,0.0
+Islamabad Capital Territory,viirs,September,266,0.0,0.0,0.0,0.0,0.0
+Islamabad Capital Territory,viirs,October,266,0.0,0.0,0.0,0.0,0.0
+Ghotki,modis,June,2315,2.3,0.0,0.0,0.1,0.0
+Ghotki,modis,July,2315,60.8,2.7,2.7,2.7,2.7
+Ghotki,modis,August,2315,24.0,6.0,5.9,6.0,5.9
+Ghotki,modis,September,2315,21.2,6.1,5.9,6.6,6.3
+Ghotki,modis,October,2315,5.9,0.3,0.1,1.2,0.5
+Ghotki,viirs,June,2315,2.3,0.0,0.0,0.0,0.0
+Ghotki,viirs,July,2315,60.8,5.4,5.3,5.4,5.3
+Ghotki,viirs,August,2315,24.0,6.0,5.9,6.0,5.9
+Ghotki,viirs,September,2315,21.2,6.7,6.1,7.0,6.3
+Ghotki,viirs,October,2315,5.9,0.4,0.1,0.9,0.4
+Rawalpindi,modis,June,3364,0.0,0.0,0.0,0.4,0.0
+Rawalpindi,modis,July,3364,8.2,0.0,0.0,0.5,0.0
+Rawalpindi,modis,August,3364,7.3,0.0,0.0,0.4,0.0
+Rawalpindi,modis,September,3364,0.3,0.0,0.0,0.9,0.0
+Rawalpindi,modis,October,3364,0.0,0.0,0.0,2.3,0.1
+Rawalpindi,viirs,June,3364,0.0,0.0,0.0,0.0,0.0
+Rawalpindi,viirs,July,3364,8.2,0.0,0.0,0.1,0.0
+Rawalpindi,viirs,August,3364,7.3,0.0,0.0,0.1,0.0
+Rawalpindi,viirs,September,3364,0.3,0.0,0.0,0.1,0.0
+Rawalpindi,viirs,October,3364,0.0,0.0,0.0,1.0,0.0
+Haripur,modis,June,588,0.0,0.0,0.0,0.0,0.0
+Haripur,modis,July,588,1.4,0.0,0.0,0.0,0.0
+Haripur,modis,August,588,3.0,0.1,0.0,0.2,0.0
+Haripur,modis,September,588,0.5,0.1,0.0,0.1,0.0
+Haripur,modis,October,588,0.0,0.0,0.0,0.0,0.0
+Haripur,viirs,June,588,0.0,0.0,0.0,0.0,0.0
+Haripur,viirs,July,588,1.4,0.0,0.0,0.0,0.0
+Haripur,viirs,August,588,3.0,0.2,0.1,0.2,0.1
+Haripur,viirs,September,588,0.5,0.0,0.0,0.1,0.1
+Haripur,viirs,October,588,0.0,0.0,0.0,0.1,0.0
+Sargodha,modis,June,5161,1.7,0.1,0.0,0.5,0.0
+Sargodha,modis,July,5161,48.7,1.9,0.0,5.2,0.0
+Sargodha,modis,August,5161,12.4,1.8,0.1,8.6,0.1
+Sargodha,modis,September,5161,3.4,0.9,0.0,2.7,0.0
+Sargodha,modis,October,5161,1.1,0.9,0.0,4.1,0.0
+Sargodha,viirs,June,5161,1.7,0.2,0.0,0.3,0.0
+Sargodha,viirs,July,5161,48.7,4.0,0.0,6.9,0.0
+Sargodha,viirs,August,5161,12.4,1.5,0.1,4.3,0.1
+Sargodha,viirs,September,5161,3.4,0.3,0.0,0.4,0.0
+Sargodha,viirs,October,5161,1.1,0.5,0.0,1.5,0.0
+Kasur,modis,June,3348,0.0,0.0,0.0,0.1,0.0
+Kasur,modis,July,3348,108.4,0.1,0.0,0.9,0.0
+Kasur,modis,August,3348,10.4,0.0,0.0,0.1,0.0
+Kasur,modis,September,3348,2.5,0.0,0.0,0.0,0.0
+Kasur,modis,October,3348,1.1,0.0,0.0,0.0,0.0
+Kasur,viirs,June,3348,0.0,0.0,0.0,0.0,0.0
+Kasur,viirs,July,3348,108.4,0.0,0.0,0.0,0.0
+Kasur,viirs,August,3348,10.4,0.0,0.0,0.0,0.0
+Kasur,viirs,September,3348,2.5,0.0,0.0,0.0,0.0
+Kasur,viirs,October,3348,1.1,0.0,0.0,0.0,0.0
+Okara,modis,June,3836,0.0,0.0,0.0,0.0,0.0
+Okara,modis,July,3836,22.3,0.0,0.0,15.5,0.0
+Okara,modis,August,3836,15.1,0.2,0.0,0.2,0.0
+Okara,modis,September,3836,1.7,0.0,0.0,0.0,0.0
+Okara,modis,October,3836,0.0,0.0,0.0,2.3,0.0
+Okara,viirs,June,3836,0.0,0.0,0.0,0.0,0.0
+Okara,viirs,July,3836,22.3,0.0,0.0,0.0,0.0
+Okara,viirs,August,3836,15.1,0.0,0.0,0.0,0.0
+Okara,viirs,September,3836,1.7,0.0,0.0,0.1,0.0
+Okara,viirs,October,3836,0.0,0.0,0.0,0.0,0.0
+Layyah,modis,June,3262,37.6,13.4,4.1,32.6,4.9
+Layyah,modis,July,3262,99.6,20.4,8.7,28.3,8.7
+Layyah,modis,August,3262,111.7,25.1,10.4,33.0,10.4
+Layyah,modis,September,3262,27.7,6.1,1.7,17.2,2.0
+Layyah,modis,October,3262,4.7,1.0,0.2,9.8,0.3
+Layyah,viirs,June,3262,37.6,13.5,4.3,33.0,5.3
+Layyah,viirs,July,3262,99.6,32.6,16.3,43.6,16.4
+Layyah,viirs,August,3262,111.7,22.9,8.2,30.9,8.3
+Layyah,viirs,September,3262,27.7,7.6,2.1,24.2,2.5
+Layyah,viirs,October,3262,4.7,1.0,0.3,6.9,0.3
+Jacobabad,modis,June,2082,189.9,4.8,0.3,5.6,0.3
+Jacobabad,modis,July,2082,1111.0,71.7,22.4,73.5,22.4
+Jacobabad,modis,August,2082,339.5,2.3,0.7,2.3,0.8
+Jacobabad,modis,September,2082,36.9,1.6,1.6,2.4,2.3
+Jacobabad,modis,October,2082,22.0,2.5,2.2,4.2,3.5
+Jacobabad,viirs,June,2082,189.9,35.5,5.5,37.8,5.5
+Jacobabad,viirs,July,2082,1111.0,180.9,35.3,181.9,35.3
+Jacobabad,viirs,August,2082,339.5,10.5,2.7,10.9,2.8
+Jacobabad,viirs,September,2082,36.9,1.7,1.6,2.3,1.9
+Jacobabad,viirs,October,2082,22.0,2.7,2.3,4.3,3.3
+Mandi Bahauddin,modis,June,2481,2.0,0.0,0.0,2.5,0.0
+Mandi Bahauddin,modis,July,2481,257.3,24.8,0.6,31.1,0.6
+Mandi Bahauddin,modis,August,2481,46.1,3.6,0.1,7.0,0.1
+Mandi Bahauddin,modis,September,2481,3.1,0.1,0.0,1.2,0.0
+Mandi Bahauddin,modis,October,2481,2.7,0.8,0.1,3.2,0.7
+Mandi Bahauddin,viirs,June,2481,2.0,0.1,0.0,1.5,0.1
+Mandi Bahauddin,viirs,July,2481,257.3,17.3,0.1,23.4,0.1
+Mandi Bahauddin,viirs,August,2481,46.1,8.2,0.1,14.2,0.1
+Mandi Bahauddin,viirs,September,2481,3.1,0.1,0.0,1.0,0.0
+Mandi Bahauddin,viirs,October,2481,2.7,0.5,0.1,1.3,0.5
+North Waziristan,modis,June,103,0.0,0.0,0.0,0.0,0.0
+North Waziristan,modis,July,103,0.0,0.0,0.0,0.0,0.0
+North Waziristan,modis,August,103,0.0,0.0,0.0,0.0,0.0
+North Waziristan,modis,September,103,0.0,0.0,0.0,0.0,0.0
+North Waziristan,modis,October,103,0.0,0.0,0.0,0.0,0.0
+North Waziristan,viirs,June,103,0.0,0.0,0.0,0.0,0.0
+North Waziristan,viirs,July,103,0.0,0.0,0.0,0.0,0.0
+North Waziristan,viirs,August,103,0.0,0.0,0.0,0.0,0.0
+North Waziristan,viirs,September,103,0.0,0.0,0.0,0.0,0.0
+North Waziristan,viirs,October,103,0.0,0.0,0.0,0.0,0.0
+Attock,modis,June,1321,0.0,0.0,0.0,0.0,0.0
+Attock,modis,July,1321,0.5,0.0,0.0,0.5,0.0
+Attock,modis,August,1321,0.5,0.0,0.0,0.0,0.0
+Attock,modis,September,1321,0.0,0.0,0.0,0.0,0.0
+Attock,modis,October,1321,0.0,0.0,0.0,0.0,0.0
+Attock,viirs,June,1321,0.0,0.0,0.0,0.0,0.0
+Attock,viirs,July,1321,0.5,0.0,0.0,0.0,0.0
+Attock,viirs,August,1321,0.5,0.0,0.0,0.0,0.0
+Attock,viirs,September,1321,0.0,0.0,0.0,0.0,0.0
+Attock,viirs,October,1321,0.0,0.0,0.0,0.0,0.0
+Mirpurkhas,modis,June,1361,0.0,0.0,0.0,0.0,0.0
+Mirpurkhas,modis,July,1361,2.0,0.0,0.0,0.0,0.0
+Mirpurkhas,modis,August,1361,12.1,0.0,0.0,0.0,0.0
+Mirpurkhas,modis,September,1361,0.4,0.0,0.0,0.0,0.0
+Mirpurkhas,modis,October,1361,0.0,0.0,0.0,0.1,0.0
+Mirpurkhas,viirs,June,1361,0.0,0.0,0.0,0.0,0.0
+Mirpurkhas,viirs,July,1361,2.0,0.0,0.0,0.0,0.0
+Mirpurkhas,viirs,August,1361,12.1,0.0,0.0,0.0,0.0
+Mirpurkhas,viirs,September,1361,0.4,0.0,0.0,0.0,0.0
+Mirpurkhas,viirs,October,1361,0.0,0.0,0.0,0.0,0.0
+Thatta,modis,June,1472,19.6,0.0,0.0,0.7,0.0
+Thatta,modis,July,1472,700.3,0.0,0.0,0.0,0.0
+Thatta,modis,August,1472,344.9,0.3,0.3,0.3,0.3
+Thatta,modis,September,1472,13.2,1.1,0.8,2.8,1.0
+Thatta,modis,October,1472,1.3,0.1,0.0,2.1,0.1
+Thatta,viirs,June,1472,19.6,0.0,0.0,0.0,0.0
+Thatta,viirs,July,1472,700.3,0.0,0.0,0.0,0.0
+Thatta,viirs,August,1472,344.9,0.0,0.0,0.0,0.0
+Thatta,viirs,September,1472,13.2,1.1,0.6,1.3,0.7
+Thatta,viirs,October,1472,1.3,0.2,0.0,1.9,0.2
+Rahim Yar Khan,modis,June,6272,26.3,3.3,0.6,4.0,0.6
+Rahim Yar Khan,modis,July,6272,62.2,6.8,5.4,7.7,6.0
+Rahim Yar Khan,modis,August,6272,90.3,10.4,8.7,10.4,8.7
+Rahim Yar Khan,modis,September,6272,43.6,7.3,5.3,8.5,5.5
+Rahim Yar Khan,modis,October,6272,9.8,1.1,0.1,3.5,0.1
+Rahim Yar Khan,viirs,June,6272,26.3,2.4,0.5,2.8,0.5
+Rahim Yar Khan,viirs,July,6272,62.2,7.5,5.2,8.9,6.2
+Rahim Yar Khan,viirs,August,6272,90.3,10.5,8.5,10.5,8.5
+Rahim Yar Khan,viirs,September,6272,43.6,8.2,6.0,9.6,6.2
+Rahim Yar Khan,viirs,October,6272,9.8,1.0,0.1,3.5,0.1
+Khanewal,modis,June,4466,1.7,0.3,0.0,0.4,0.0
+Khanewal,modis,July,4466,15.4,0.3,0.1,1.5,0.1
+Khanewal,modis,August,4466,61.0,1.5,0.5,3.9,0.5
+Khanewal,modis,September,4466,13.4,0.7,0.5,1.7,0.5
+Khanewal,modis,October,4466,3.9,0.6,0.4,1.6,0.4
+Khanewal,viirs,June,4466,1.7,0.0,0.0,0.0,0.0
+Khanewal,viirs,July,4466,15.4,3.6,0.6,14.4,0.7
+Khanewal,viirs,August,4466,61.0,0.3,0.3,0.3,0.3
+Khanewal,viirs,September,4466,13.4,0.2,0.2,0.3,0.2
+Khanewal,viirs,October,4466,3.9,0.5,0.3,1.0,0.3
+Dera Ismail Khan,modis,June,1733,16.4,6.2,0.5,25.4,0.6
+Dera Ismail Khan,modis,July,1733,41.3,13.9,3.2,21.6,3.3
+Dera Ismail Khan,modis,August,1733,41.0,13.8,3.3,23.4,3.4
+Dera Ismail Khan,modis,September,1733,13.7,5.6,0.3,14.6,0.4
+Dera Ismail Khan,modis,October,1733,5.1,0.2,0.0,12.8,0.0
+Dera Ismail Khan,viirs,June,1733,16.4,6.9,0.5,22.9,0.5
+Dera Ismail Khan,viirs,July,1733,41.3,19.6,3.4,30.2,3.4
+Dera Ismail Khan,viirs,August,1733,41.0,15.0,3.4,24.8,3.4
+Dera Ismail Khan,viirs,September,1733,13.7,6.1,0.4,19.5,0.5
+Dera Ismail Khan,viirs,October,1733,5.1,0.0,0.0,5.3,0.0
+Sukkur,modis,June,1051,5.0,0.0,0.0,0.0,0.0
+Sukkur,modis,July,1051,41.4,1.3,1.3,1.8,1.8
+Sukkur,modis,August,1051,146.3,31.5,30.1,31.6,30.1
+Sukkur,modis,September,1051,64.9,20.0,19.0,26.2,23.9
+Sukkur,modis,October,1051,5.4,0.2,0.2,0.3,0.2
+Sukkur,viirs,June,1051,5.0,0.0,0.0,0.0,0.0
+Sukkur,viirs,July,1051,41.4,3.9,3.8,5.1,4.7
+Sukkur,viirs,August,1051,146.3,45.6,42.4,45.8,42.4
+Sukkur,viirs,September,1051,64.9,17.2,16.4,24.3,21.9
+Sukkur,viirs,October,1051,5.4,0.1,0.1,0.2,0.1
+Sanghar,modis,June,3954,6.2,0.0,0.0,0.1,0.0
+Sanghar,modis,July,3954,0.0,0.0,0.0,0.0,0.0
+Sanghar,modis,August,3954,0.3,0.0,0.0,0.0,0.0
+Sanghar,modis,September,3954,0.3,0.0,0.0,0.0,0.0
+Sanghar,modis,October,3954,0.0,0.0,0.0,0.0,0.0
+Sanghar,viirs,June,3954,6.2,0.0,0.0,0.0,0.0
+Sanghar,viirs,July,3954,0.0,0.0,0.0,0.0,0.0
+Sanghar,viirs,August,3954,0.3,0.0,0.0,0.0,0.0
+Sanghar,viirs,September,3954,0.3,0.0,0.0,0.0,0.0
+Sanghar,viirs,October,3954,0.0,0.0,0.0,0.2,0.0
+Peshawar,modis,June,279,0.0,0.0,0.0,0.0,0.0
+Peshawar,modis,July,279,0.0,0.0,0.0,0.0,0.0
+Peshawar,modis,August,279,0.0,0.0,0.0,0.0,0.0
+Peshawar,modis,September,279,0.0,0.0,0.0,1.5,0.0
+Peshawar,modis,October,279,0.0,0.0,0.0,16.5,0.0
+Peshawar,viirs,June,279,0.0,0.0,0.0,0.0,0.0
+Peshawar,viirs,July,279,0.0,0.0,0.0,0.0,0.0
+Peshawar,viirs,August,279,0.0,0.0,0.0,0.0,0.0
+Peshawar,viirs,September,279,0.0,0.0,0.0,0.0,0.0
+Peshawar,viirs,October,279,0.0,0.0,0.0,0.0,0.0
+Lodhran,modis,June,3104,0.0,0.0,0.0,0.0,0.0
+Lodhran,modis,July,3104,0.0,0.0,0.0,0.0,0.0
+Lodhran,modis,August,3104,0.0,0.0,0.0,0.1,0.0
+Lodhran,modis,September,3104,0.0,0.0,0.0,0.0,0.0
+Lodhran,modis,October,3104,0.0,0.0,0.0,0.0,0.0
+Lodhran,viirs,June,3104,0.0,0.0,0.0,0.0,0.0
+Lodhran,viirs,July,3104,0.0,0.0,0.0,0.0,0.0
+Lodhran,viirs,August,3104,0.0,0.0,0.0,0.0,0.0
+Lodhran,viirs,September,3104,0.0,0.0,0.0,0.0,0.0
+Lodhran,viirs,October,3104,0.0,0.0,0.0,0.0,0.0
+Shikarpur,modis,June,1793,3.7,0.0,0.0,0.0,0.0
+Shikarpur,modis,July,1793,164.9,1.2,0.5,1.4,0.5
+Shikarpur,modis,August,1793,284.4,32.1,27.2,34.9,27.2
+Shikarpur,modis,September,1793,64.9,21.6,20.0,34.9,27.3
+Shikarpur,modis,October,1793,28.1,5.2,4.5,11.2,9.2
+Shikarpur,viirs,June,1793,3.7,0.0,0.0,0.0,0.0
+Shikarpur,viirs,July,1793,164.9,1.0,0.4,1.1,0.4
+Shikarpur,viirs,August,1793,284.4,42.1,33.5,45.7,33.7
+Shikarpur,viirs,September,1793,64.9,20.6,19.0,27.9,23.5
+Shikarpur,viirs,October,1793,28.1,4.5,3.6,9.2,7.8
+Khairpur,modis,June,2523,0.0,0.0,0.0,0.1,0.0
+Khairpur,modis,July,2523,4.7,0.0,0.0,0.0,0.0
+Khairpur,modis,August,2523,40.8,2.9,2.7,2.9,2.7
+Khairpur,modis,September,2523,15.3,2.7,2.6,3.8,2.7
+Khairpur,modis,October,2523,0.6,0.0,0.0,0.1,0.1
+Khairpur,viirs,June,2523,0.0,0.0,0.0,0.0,0.0
+Khairpur,viirs,July,2523,4.7,0.0,0.0,0.0,0.0
+Khairpur,viirs,August,2523,40.8,3.4,2.8,3.4,2.8
+Khairpur,viirs,September,2523,15.3,1.9,1.7,1.9,1.7
+Khairpur,viirs,October,2523,0.6,0.0,0.0,0.1,0.0
+Kohat,modis,June,193,0.0,0.0,0.0,0.0,0.0
+Kohat,modis,July,193,0.0,0.0,0.0,0.0,0.0
+Kohat,modis,August,193,0.0,0.0,0.0,0.0,0.0
+Kohat,modis,September,193,0.0,0.0,0.0,4.1,0.0
+Kohat,modis,October,193,0.0,0.0,0.0,3.2,0.0
+Kohat,viirs,June,193,0.0,0.0,0.0,0.0,0.0
+Kohat,viirs,July,193,0.0,0.0,0.0,0.0,0.0
+Kohat,viirs,August,193,0.0,0.0,0.0,0.0,0.0
+Kohat,viirs,September,193,0.0,0.0,0.0,0.0,0.0
+Kohat,viirs,October,193,0.0,0.0,0.0,0.0,0.0
+Azad Kashmir,modis,June,1648,0.3,0.0,0.0,0.1,0.0
+Azad Kashmir,modis,July,1648,37.8,0.6,0.6,3.1,0.9
+Azad Kashmir,modis,August,1648,46.2,8.5,8.5,9.1,9.1
+Azad Kashmir,modis,September,1648,18.6,13.3,13.1,15.7,15.3
+Azad Kashmir,modis,October,1648,4.8,3.2,3.2,7.8,7.2
+Azad Kashmir,viirs,June,1648,0.3,0.0,0.0,0.0,0.0
+Azad Kashmir,viirs,July,1648,37.8,0.1,0.1,0.1,0.1
+Azad Kashmir,viirs,August,1648,46.2,8.7,8.7,9.3,9.2
+Azad Kashmir,viirs,September,1648,18.6,12.9,12.9,14.8,14.8
+Azad Kashmir,viirs,October,1648,4.8,3.4,3.4,7.3,7.1
+Sheikhpura,modis,June,5728,44.2,2.3,0.3,7.1,1.2
+Sheikhpura,modis,July,5728,3275.3,395.3,16.4,404.1,16.4
+Sheikhpura,modis,August,5728,624.6,28.2,3.0,52.7,3.0
+Sheikhpura,modis,September,5728,21.5,1.0,0.0,4.7,0.0
+Sheikhpura,modis,October,5728,3.1,0.8,0.0,2.7,0.0
+Sheikhpura,viirs,June,5728,44.2,0.6,0.0,1.3,0.0
+Sheikhpura,viirs,July,5728,3275.3,374.4,17.7,382.4,17.7
+Sheikhpura,viirs,August,5728,624.6,12.9,1.1,29.7,1.1
+Sheikhpura,viirs,September,5728,21.5,0.6,0.0,1.3,0.0
+Sheikhpura,viirs,October,5728,3.1,0.8,0.0,1.6,0.0
+Faisalabad,modis,June,5034,0.9,0.0,0.0,0.1,0.0
+Faisalabad,modis,July,5034,169.0,0.2,0.1,0.2,0.1
+Faisalabad,modis,August,5034,32.8,0.1,0.0,0.3,0.0
+Faisalabad,modis,September,5034,7.8,0.1,0.1,0.5,0.1
+Faisalabad,modis,October,5034,0.4,0.0,0.0,0.0,0.0
+Faisalabad,viirs,June,5034,0.9,0.0,0.0,0.0,0.0
+Faisalabad,viirs,July,5034,169.0,0.0,0.0,0.0,0.0
+Faisalabad,viirs,August,5034,32.8,0.0,0.0,0.0,0.0
+Faisalabad,viirs,September,5034,7.8,0.0,0.0,0.0,0.0
+Faisalabad,viirs,October,5034,0.4,0.0,0.0,0.0,0.0
+Narowal,modis,June,2506,2.7,0.0,0.0,1.4,0.0
+Narowal,modis,July,2506,688.8,104.2,21.3,178.9,21.3
+Narowal,modis,August,2506,281.7,5.1,0.7,7.3,0.7
+Narowal,modis,September,2506,0.4,0.0,0.0,0.0,0.0
+Narowal,modis,October,2506,0.0,0.0,0.0,0.1,0.0
+Narowal,viirs,June,2506,2.7,0.0,0.0,0.0,0.0
+Narowal,viirs,July,2506,688.8,118.7,23.4,126.3,23.4
+Narowal,viirs,August,2506,281.7,9.6,3.3,10.7,3.3
+Narowal,viirs,September,2506,0.4,0.0,0.0,0.0,0.0
+Narowal,viirs,October,2506,0.0,0.0,0.0,0.0,0.0
+Nawabshah,modis,June,2589,0.2,0.0,0.0,0.2,0.0
+Nawabshah,modis,July,2589,3.3,0.0,0.0,0.2,0.0
+Nawabshah,modis,August,2589,69.6,3.5,2.9,3.6,3.0
+Nawabshah,modis,September,2589,61.6,6.6,4.9,7.8,4.9
+Nawabshah,modis,October,2589,4.4,0.2,0.1,1.2,0.1
+Nawabshah,viirs,June,2589,0.2,0.0,0.0,0.0,0.0
+Nawabshah,viirs,July,2589,3.3,0.0,0.0,0.0,0.0
+Nawabshah,viirs,August,2589,69.6,3.9,2.9,4.3,3.0
+Nawabshah,viirs,September,2589,61.6,5.4,4.7,7.2,4.7
+Nawabshah,viirs,October,2589,4.4,0.0,0.0,0.2,0.0
+Badin,modis,June,2608,89.3,0.0,0.0,0.3,0.0
+Badin,modis,July,2608,1117.6,0.0,0.0,0.0,0.0
+Badin,modis,August,2608,782.9,1.0,0.0,1.1,0.0
+Badin,modis,September,2608,8.9,0.6,0.1,1.3,0.3
+Badin,modis,October,2608,1.3,0.6,0.1,0.8,0.1
+Badin,viirs,June,2608,89.3,0.0,0.0,0.0,0.0
+Badin,viirs,July,2608,1117.6,0.0,0.0,0.0,0.0
+Badin,viirs,August,2608,782.9,0.4,0.0,0.8,0.0
+Badin,viirs,September,2608,8.9,0.8,0.1,1.1,0.1
+Badin,viirs,October,2608,1.3,0.6,0.1,0.7,0.1
+Bahawalnagar,modis,June,6649,0.0,0.0,0.0,2.8,0.0
+Bahawalnagar,modis,July,6649,125.4,4.2,0.0,15.3,0.0
+Bahawalnagar,modis,August,6649,99.2,0.9,0.1,2.1,0.1
+Bahawalnagar,modis,September,6649,15.1,0.9,0.1,2.7,0.1
+Bahawalnagar,modis,October,6649,2.2,1.1,0.2,9.0,0.6
+Bahawalnagar,viirs,June,6649,0.0,0.0,0.0,0.7,0.0
+Bahawalnagar,viirs,July,6649,125.4,0.0,0.0,0.3,0.0
+Bahawalnagar,viirs,August,6649,99.2,0.6,0.0,0.7,0.0
+Bahawalnagar,viirs,September,6649,15.1,0.6,0.0,1.0,0.0
+Bahawalnagar,viirs,October,6649,2.2,0.6,0.1,4.2,0.5
+Vihari,modis,June,3390,0.1,0.0,0.0,0.5,0.0
+Vihari,modis,July,3390,0.3,0.0,0.0,0.9,0.0
+Vihari,modis,August,3390,0.3,0.0,0.0,1.3,0.0
+Vihari,modis,September,3390,0.3,0.0,0.0,0.0,0.0
+Vihari,modis,October,3390,0.3,0.0,0.0,0.0,0.0
+Vihari,viirs,June,3390,0.1,0.0,0.0,0.0,0.0
+Vihari,viirs,July,3390,0.3,0.0,0.0,0.0,0.0
+Vihari,viirs,August,3390,0.3,0.0,0.0,0.0,0.0
+Vihari,viirs,September,3390,0.3,0.0,0.0,0.0,0.0
+Vihari,viirs,October,3390,0.3,0.0,0.0,0.0,0.0
+Gujranwala,modis,June,3212,234.5,20.8,3.9,28.6,3.9
+Gujranwala,modis,July,3212,2425.0,211.7,21.3,218.4,21.3
+Gujranwala,modis,August,3212,241.8,22.8,5.4,42.9,6.3
+Gujranwala,modis,September,3212,17.3,3.3,2.2,4.7,2.2
+Gujranwala,modis,October,3212,12.8,6.6,3.6,11.2,4.1
+Gujranwala,viirs,June,3212,234.5,15.7,3.8,16.7,3.8
+Gujranwala,viirs,July,3212,2425.0,233.5,19.9,239.5,19.9
+Gujranwala,viirs,August,3212,241.8,23.5,7.1,37.8,8.0
+Gujranwala,viirs,September,3212,17.3,2.6,1.6,3.5,1.8
+Gujranwala,viirs,October,3212,12.8,5.0,2.9,7.3,3.3
+Sahiwal,modis,June,2922,0.0,0.0,0.0,0.1,0.0
+Sahiwal,modis,July,2922,3.9,0.1,0.0,10.6,0.0
+Sahiwal,modis,August,2922,28.2,0.1,0.0,0.1,0.0
+Sahiwal,modis,September,2922,6.7,0.0,0.0,0.3,0.0
+Sahiwal,modis,October,2922,0.0,0.0,0.0,0.0,0.0
+Sahiwal,viirs,June,2922,0.0,0.0,0.0,0.0,0.0
+Sahiwal,viirs,July,2922,3.9,0.0,0.0,0.3,0.0
+Sahiwal,viirs,August,2922,28.2,0.0,0.0,0.0,0.0
+Sahiwal,viirs,September,2922,6.7,0.0,0.0,0.0,0.0
+Sahiwal,viirs,October,2922,0.0,0.0,0.0,0.0,0.0
+Jafarabad,modis,June,2058,117.0,15.5,1.8,15.9,1.8
+Jafarabad,modis,July,2058,652.7,70.7,19.1,72.7,19.1
+Jafarabad,modis,August,2058,601.3,11.2,5.3,11.8,5.3
+Jafarabad,modis,September,2058,56.3,10.1,4.6,15.8,5.0
+Jafarabad,modis,October,2058,24.3,7.1,3.5,16.0,4.2
+Jafarabad,viirs,June,2058,117.0,30.3,2.0,33.6,2.0
+Jafarabad,viirs,July,2058,652.7,133.0,22.1,133.3,22.1
+Jafarabad,viirs,August,2058,601.3,24.0,9.3,26.2,9.7
+Jafarabad,viirs,September,2058,56.3,9.4,3.9,15.0,4.2
+Jafarabad,viirs,October,2058,24.3,7.2,3.6,17.6,4.2
+Kashmore,modis,June,2046,249.0,40.7,6.6,44.5,6.6
+Kashmore,modis,July,2046,856.2,34.2,18.0,36.3,18.4
+Kashmore,modis,August,2046,301.3,73.3,68.3,74.9,69.0
+Kashmore,modis,September,2046,167.3,52.7,49.1,64.9,55.8
+Kashmore,modis,October,2046,68.3,16.0,15.0,22.0,17.5
+Kashmore,viirs,June,2046,249.0,70.9,8.4,76.0,8.4
+Kashmore,viirs,July,2046,856.2,129.1,34.1,132.9,35.6
+Kashmore,viirs,August,2046,301.3,86.0,79.2,88.5,79.7
+Kashmore,viirs,September,2046,167.3,61.2,56.7,74.5,63.1
+Kashmore,viirs,October,2046,68.3,20.7,18.6,29.0,21.9
+Jamshoro,modis,June,132,0.0,0.0,0.0,0.0,0.0
+Jamshoro,modis,July,132,3.5,0.0,0.0,0.0,0.0
+Jamshoro,modis,August,132,44.0,13.4,12.9,13.4,12.9
+Jamshoro,modis,September,132,39.0,16.7,15.5,16.9,15.6
+Jamshoro,modis,October,132,2.7,0.3,0.3,0.4,0.3
+Jamshoro,viirs,June,132,0.0,0.0,0.0,0.0,0.0
+Jamshoro,viirs,July,132,3.5,0.0,0.0,0.0,0.0
+Jamshoro,viirs,August,132,44.0,14.1,12.8,14.2,12.8
+Jamshoro,viirs,September,132,39.0,17.9,16.6,18.5,16.8
+Jamshoro,viirs,October,132,2.7,0.4,0.4,0.6,0.6
+Hafizabad,modis,June,2388,58.0,5.4,2.5,10.5,2.6
+Hafizabad,modis,July,2388,1476.7,22.5,4.6,23.0,4.6
+Hafizabad,modis,August,2388,35.4,1.8,1.6,1.9,1.6
+Hafizabad,modis,September,2388,12.7,3.1,2.4,3.3,2.4
+Hafizabad,modis,October,2388,10.0,6.2,4.9,7.8,4.9
+Hafizabad,viirs,June,2388,58.0,5.3,2.6,5.9,2.6
+Hafizabad,viirs,July,2388,1476.7,33.7,3.5,34.0,3.5
+Hafizabad,viirs,August,2388,35.4,2.6,2.1,2.6,2.1
+Hafizabad,viirs,September,2388,12.7,2.6,2.3,2.6,2.3
+Hafizabad,viirs,October,2388,10.0,5.2,4.3,5.5,4.3
+Jhelum,modis,June,1878,0.1,0.0,0.0,2.9,0.1
+Jhelum,modis,July,1878,17.1,4.2,0.0,9.8,0.0
+Jhelum,modis,August,1878,6.6,0.2,0.0,0.8,0.0
+Jhelum,modis,September,1878,0.7,0.0,0.0,0.1,0.0
+Jhelum,modis,October,1878,0.0,0.0,0.0,0.7,0.0
+Jhelum,viirs,June,1878,0.1,0.0,0.0,1.7,0.2
+Jhelum,viirs,July,1878,17.1,3.3,0.1,5.9,0.1
+Jhelum,viirs,August,1878,6.6,0.4,0.0,1.0,0.0
+Jhelum,viirs,September,1878,0.7,0.0,0.0,0.1,0.0
+Jhelum,viirs,October,1878,0.0,0.0,0.0,0.3,0.0
+Tando Muhammad Khan,modis,June,954,31.8,0.2,0.0,0.2,0.0
+Tando Muhammad Khan,modis,July,954,416.4,0.6,0.0,0.6,0.0
+Tando Muhammad Khan,modis,August,954,226.8,0.0,0.0,0.0,0.0
+Tando Muhammad Khan,modis,September,954,0.9,0.0,0.0,0.4,0.1
+Tando Muhammad Khan,modis,October,954,0.2,0.0,0.0,0.4,0.1
+Tando Muhammad Khan,viirs,June,954,31.8,0.0,0.0,0.2,0.0
+Tando Muhammad Khan,viirs,July,954,416.4,0.0,0.0,0.0,0.0
+Tando Muhammad Khan,viirs,August,954,226.8,0.0,0.0,0.0,0.0
+Tando Muhammad Khan,viirs,September,954,0.9,0.0,0.0,0.1,0.0
+Tando Muhammad Khan,viirs,October,954,0.2,0.0,0.0,0.0,0.0
+Dera Bugti,modis,June,301,41.6,11.1,0.5,11.9,0.5
+Dera Bugti,modis,July,301,122.7,5.7,1.4,5.7,1.4
+Dera Bugti,modis,August,301,28.0,3.1,1.0,3.5,1.0
+Dera Bugti,modis,September,301,23.8,8.4,2.9,9.6,2.9
+Dera Bugti,modis,October,301,20.2,9.3,4.0,11.2,4.1
+Dera Bugti,viirs,June,301,41.6,15.5,0.5,17.2,0.5
+Dera Bugti,viirs,July,301,122.7,24.6,2.4,24.6,2.4
+Dera Bugti,viirs,August,301,28.0,5.8,1.4,6.6,1.4
+Dera Bugti,viirs,September,301,23.8,9.1,2.9,10.4,2.9
+Dera Bugti,viirs,October,301,20.2,10.8,4.2,13.6,4.3
