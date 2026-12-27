@@ -93,8 +93,9 @@ them.
   and 0.26 for version 3, and the difference could be zero).
 - The count of false rain depends on my cut-offs, which are in the code. Other cut-offs give other areas. The drop in
   1998 stays, because it is 14-fold.
-- I tested Pakistan only. The satellite gap was centred on 70°E and was wider than Pakistan, so check other countries in
-  South and Central Asia too.
+- This page covers Pakistan only. **The same test for 71 countries is in [trigger-switch](../trigger-switch/)** (27 December).
+  In most of them the error goes the other way: old levels fire too rarely. Ten other countries have false storms before
+  July 1998 too.
 
 ## What it changed in this repository
 

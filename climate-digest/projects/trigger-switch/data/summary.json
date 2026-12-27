@@ -1,0 +1,65 @@
+{
+ "all": {
+  "countries": 71,
+  "areas": 5329,
+  "too_often": 0.13342090448489397,
+  "too_rarely": 0.4974666916869957,
+  "never": 0.04522424469881779,
+  "same": 0.7220032943433206,
+  "countries_with_false_storms": [
+   "Somalia",
+   "Djibouti",
+   "Eritrea",
+   "Afghanistan",
+   "Pakistan",
+   "India",
+   "Uzbekistan",
+   "Iran",
+   "Iraq",
+   "Syria",
+   "Myanmar"
+  ],
+  "other_settings": {
+   "once in 3": {
+    "areas": 5329,
+    "too_rarely": 0.4511,
+    "too_often": 0.0803,
+    "never": 0.0197
+   },
+   "once in 5": {
+    "areas": 5329,
+    "too_rarely": 0.4975,
+    "too_often": 0.1334,
+    "never": 0.0452
+   },
+   "once in 10": {
+    "areas": 5329,
+    "too_rarely": 0.501,
+    "too_often": 0.1974,
+    "never": 0.0983
+   },
+   "once in 5, from 1999 everywhere": {
+    "areas": 5331,
+    "too_rarely": 0.4793,
+    "too_often": 0.1681,
+    "never": 0.0782
+   },
+   "once in 5, from 1981 everywhere": {
+    "areas": 5328,
+    "too_rarely": 0.5064,
+    "too_often": 0.1244,
+    "never": 0.04
+   },
+   "once in 5, level in percent of each version's own mean": {
+    "areas": 5329,
+    "too_rarely": 0.0803,
+    "too_often": 0.1053,
+    "never": 0.0008
+   }
+  }
+ },
+ "last_month": [
+  2026,
+  11
+ ]
+}

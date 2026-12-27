@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trigger switch check</title>
+<meta name="claude:search" content="A checking tool for drought triggers that use CHIRPS satellite rain, with two live programmes (Mauritania, Malawi) replayed. A world map shows where trigger levels set on version 2 would fire too rarely or too often on version 3. The reader picks a country, season and district, types their own level in millimetres and gets the level that keeps the same payout rate, with a map, a chart of past seasons and a table to copy. White page with a cobalt title band.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a0d18);--ink:light-dark(#0b0e18,#eef1fb);--soft:light-dark(#4a5268,#aab3cc);--zone:light-dark(#eef2ff,#131a30);--line:light-dark(#cfd7ee,#2b3557);--blue:light-dark(#1240e0,#7f9dff);--strip:#1240e0;
+--rare:#e34948;--often:#2a78d6;--ok:light-dark(#a9b1c2,#626b82);--none:light-dark(#e4e8f2,#20273c);--mute:light-dark(#b9c1d3,#4a5371)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,4.6vw,50px);line-height:1.05;max-width:24ch}h2{font-size:clamp(24px,3vw,34px)}h3{font-size:18px;line-height:1.3}
+p{margin:0;max-width:68ch}a{color:inherit}
+.band{padding-block:clamp(26px,3.6vw,52px);padding-inline:max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.strip{background:var(--strip);color:#fff;padding-block:clamp(22px,3vw,40px)}.strip .in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px 48px;align-items:end}
+.zone{background:var(--zone)}
+figure{margin:0}img{display:block;width:100%;height:auto}
+.key{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 28px;margin-top:22px}.key div{border-top:6px solid var(--c);padding-top:10px}.key .num{font-size:clamp(34px,5vw,56px);display:block}.key span:last-child{color:var(--soft);font-size:15px;line-height:1.4;display:block}
+.wide{overflow-x:auto}#world{cursor:pointer;touch-action:manipulation}
+small,.note{font-size:14px;color:var(--soft);line-height:1.5}
+.head{display:grid;gap:10px;margin-bottom:22px}
+form{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px 16px}
+label{font-size:14px;font-weight:600;display:grid;gap:5px;align-content:end}
+.w3{grid-column:span 3}.w2{grid-column:span 2}.w4{grid-column:span 4}
+select,input,button{font:16px/1.2 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:4px;min-height:44px;padding:8px 10px;width:100%}
+button{width:auto;font-weight:600;cursor:pointer;padding-inline:16px}button.go{background:var(--strip);border-color:var(--strip);color:#fff}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.warn{margin-top:14px;padding:12px 14px;background:var(--bg);border:2px solid var(--rare);border-radius:4px;max-width:none}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:28px 36px;margin-top:26px}
+.panel{background:var(--bg);border-radius:6px;padding:clamp(14px,2vw,24px)}
+#map{display:block;width:100%;height:auto;max-height:430px}#map path{stroke:var(--bg);stroke-width:.7;vector-effect:non-scaling-stroke;cursor:pointer}#map path.on{stroke:var(--ink);stroke-width:3}
+.rare{fill:var(--rare)}.often{fill:var(--often)}.ok{fill:var(--ok)}.none{fill:var(--none)}
+.lab{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:12px;font-size:14px;color:var(--soft)}.lab i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.ans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 20px;margin:14px 0 6px}.ans div{border-top:3px solid var(--ink);padding-top:8px}.ans .num{font-size:clamp(26px,3.4vw,38px);display:block}.ans span:last-child{font-size:14px;color:var(--soft);line-height:1.35;display:block}
+.ans .hot{border-color:var(--blue)}.ans .hot .num{color:var(--blue)}
+svg text{fill:var(--soft);font:13px Inter,system-ui,sans-serif}svg .b{fill:var(--ink);font-weight:600}
+#chart{display:block;width:100%;height:390px;touch-action:pan-y}
+#tip{position:fixed;z-index:5;pointer-events:none;background:var(--ink);color:var(--bg);font-size:14px;line-height:1.4;padding:7px 10px;border-radius:4px;max-width:260px}#tip[hidden]{display:none}
+.scroll{overflow:auto;max-height:470px;border-top:1px solid var(--line)}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:9px 10px;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}
+th{position:sticky;top:0;background:var(--bg);font-size:14px;padding:0}th button{border:0;background:none;padding:8px 10px;font-size:14px;min-height:44px;width:100%;text-align:inherit}
+tbody tr{cursor:pointer}tbody tr:hover,tbody tr.on{background:var(--zone)}td i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:8px;background:var(--c)}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.maps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 28px;margin-block:22px}.maps figcaption{margin-bottom:8px}.live{gap:30px 48px}.live p{margin-top:8px}.live svg{display:block;width:100%;margin-top:4px}.kinds{max-width:760px;margin-top:12px}.kinds th{position:static;padding:9px 10px;background:none}.kinds tbody tr{cursor:auto}.kinds tbody tr:hover{background:none}.kinds td:first-child,.kinds th:first-child{padding-left:0}
+ol{margin:18px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 28px;counter-reset:s}ol li{border-top:3px solid #fff;padding-top:12px;font-size:16px}ol h3{margin-bottom:6px}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 48px;margin-top:16px}.cols p+p{margin-top:10px}
+@media(max-width:900px){.strip .in,.two{grid-template-columns:minmax(0,1fr)}.w2,.w3,.w4{grid-column:span 6}ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.wide{margin-inline:-16px}#world{width:920px;max-width:none}.maps,.cols,ol{grid-template-columns:minmax(0,1fr)}.key{gap:10px 14px}.key span:last-child{font-size:14px}th,td{padding:9px 6px}th button{padding:8px 6px}table{font-size:14px}.ans{gap:10px 12px}}
+</style>
+</head>
+<body>
+<header class="band strip"><div class="in">
+<h1>In half of 5,329 districts, old drought triggers fire too rarely on the new rain data</h1>
+<p>The satellite rain record CHIRPS version 2 ends with December 2026. After that only version 3 is updated. This page takes the rain level that fired once in five seasons on version 2, and feeds it with version 3 rain, in 5,329 districts of 71 countries. It shows how the count of payouts would change.</p>
+</div></header>
+<section class="band" style="padding-top:clamp(18px,2.4vw,32px)"><div class="in">
+<figure><div class="wide"><img id="world" src="world.png" width="2735" height="822" alt="World map of 5,329 districts. Most of Africa south of the Sahel, Central America, the Andes and west India are red: old triggers fire too rarely there. The northern Sahel, Afghanistan, Turkmenistan and north-west India are blue: they fire too often."></div>
+<div class="key">
+<div style="--c:var(--rare)"><span class="num">50%</span><span>of districts: fires at most two thirds as often as planned</span></div>
+<div style="--c:var(--ok)"><span class="num">37%</span><span>close to the plan</span></div>
+<div style="--c:var(--often)"><span class="num">13%</span><span>fires at least one and a half times as often</span></div>
+</div></figure>
+<p class="note" style="margin-top:16px;max-width:none">Main rainy season of each country, 1981 to 2025. In 11 countries from 1999, because of false storms before that (see below). Pale land was not tested. Click a country to check it.</p>
+</div></section>
+<section class="band zone" id="check"><div class="in">
+<div class="head"><h2>Check your own trigger</h2><p>Pick the season your plan or contract uses. If you know your level in millimetres, type it in. Otherwise the page uses the level that fits your payout rate.</p></div>
+<form id="f">
+<label class="w4">Country<select id="country"></select></label>
+<label class="w2">First month<select id="m1"></select></label>
+<label class="w2">Last month<select id="m2"></select></label>
+<label class="w2">Fires once in<select id="every"><option value="3">3 seasons</option><option value="4">4 seasons</option><option value="5">5 seasons</option><option value="7">7 seasons</option><option value="10">10 seasons</option></select></label>
+<label class="w2">Seasons from<select id="from"><option>1981</option><option>1991</option><option>1999</option></select></label>
+<label class="w4">District or province<select id="area"></select></label>
+<label class="w4">Your level in mm, if you have one<input id="own" inputmode="numeric" autocomplete="off" placeholder="for example 250"></label>
+</form>
+<p class="warn" id="warn" hidden></p>
+<div class="two">
+<div class="panel"><h3 id="mapt">Loading the first country</h3><svg id="map" role="img" aria-label="Map of the districts, coloured by how often the old level fires on version 3 rain"></svg>
+<div class="lab"><span><i style="--c:var(--rare)"></i>too rarely</span><span><i style="--c:var(--ok)"></i>close to plan</span><span><i style="--c:var(--often)"></i>too often</span><span><i style="--c:var(--none)"></i>too dry to use</span></div></div>
+<div class="panel"><h3 id="who"></h3><div class="ans" id="ans"></div><svg id="chart" role="img"></svg><p class="note" id="say"></p></div>
+</div>
+<div class="panel" style="margin-top:28px"><div class="bar"><h3 id="tabt"></h3><button class="go" id="copy" type="button">Copy table as CSV</button></div>
+<div class="scroll"><table><thead><tr><th><button type="button" data-s="n">Area</button></th><th><button type="button" data-s="o">Old level, mm</button></th><th><button type="button" data-s="f">Fires on version 3</button></th><th><button type="button" data-s="w">New level, mm</button></th></tr></thead><tbody id="rows"></tbody></table></div></div>
+</div></section>
+<section class="band"><div class="in">
+<h2>Two programmes that run today</h2>
+<p style="margin-top:10px">Both have published their rules, so I could replay them on both versions.</p>
+<div class="maps live">
+<div><h3>Mauritania: 2.5 million dollars, limits in millimetres</h3>
+<p>This UN drought plan is valid for 2026 and 2027. It pays when the country's rain since 1 July is below a limit on one of five dates. On version 2, I get the same years as the UN's own table: 2002, 2011, 2014, 2017 and 2019. On version 3, the same limits also pay in 2007 and 2021. That is seven years in 25 instead of five.</p></div>
+<div><svg id="mrt" role="img" aria-label="Years 2001 to 2026 in two rows. Version 2 pays in 2002, 2011, 2014, 2017, 2019 and 2026. Version 3 pays in these years and also in 2007 and 2021."></svg>
+<p class="note">Filled years pay. In 2026 the rain falls below a limit on 20 August on version 2 and on 20 July on version 3. The money had already been released in spring, because of the rain forecast.</p></div>
+<div><h3>Malawi: driest 30 days, in percent of average</h3>
+<p>This cash programme covers eight districts and is insured. It pays when 30 days bring less than a set share of normal rain. The handbook does not name the CHIRPS version, but the averages it prints match version 2. Over 45 seasons the rule pays 54 times on version 2 and 66 times on version 3. In Nsanje it pays ten times instead of five.</p></div>
+<div><svg id="mwi" role="img" aria-label="Drought of 2023/24 in eight districts of Malawi: driest 30 days in percent of average. On version 2 only Mwanza is below its limit. On version 3 Blantyre, Thyolo, Chiradzulu, Mwanza and Nsanje are below."></svg>
+<p class="note">The drought of 2023/24, a declared disaster. A district pays when its dot is left of its limit. On version 2, four districts stay one to five points above their limit. On version 3 they pay. The programme also has a second index and an evidence review, and it did pay that year.</p></div>
+</div>
+<h3 style="margin-top:34px">The kind of trigger decides the direction</h3>
+<p style="margin-top:8px">Version 3 has more rain in a season, but also bigger swings from month to month. So a level for the whole season fires less often, and a level for the driest month fires more often.</p>
+<table class="kinds"><thead><tr><th>Main rainy season, once in five seasons</th><th>Too rarely</th><th>Too often</th></tr></thead><tbody>
+<tr><td>Season total, in millimetres</td><td>50%</td><td>13%</td></tr>
+<tr><td>Season total, in percent of each version's own average</td><td>8%</td><td>11%</td></tr>
+<tr><td>Driest month, in percent of the old average</td><td>17%</td><td>31%</td></tr>
+<tr><td>Driest month, in percent of each version's own average</td><td>3%</td><td>39%</td></tr></tbody></table>
+<p class="note" style="margin-top:10px">Driest month: 5,054 districts that have at least two months with 30 mm or more in an average year.</p>
+</div></section>
+<section class="band zone"><div class="in">
+<h2>Storms that only version 3 sees</h2>
+<p style="margin-top:10px">In some months version 3 shows heavy rain where version 2 and the weather model ERA5-Land show almost none. Before July 1998 this covered 47,000 km² in an average month worldwide. Since then it is 15,000 km². The change is sharpest between Arabia and Myanmar.</p>
+<div class="maps"><figure><figcaption><h3>January 1981 to June 1998</h3></figcaption><img src="storms_before.png" width="1680" height="984" alt="Map of Africa and Asia. Dense pink and purple points over Arabia, Iraq, Afghanistan, Pakistan and Myanmar."></figure><figure><figcaption><h3>July 1998 to November 2026</h3></figcaption><img src="storms_since.png" width="1680" height="984" alt="The same map since July 1998. Only scattered pale points are left."></figure></div>
+<div class="lab"><span><i style="--c:#f4a6c8"></i>at least one such month</span><span><i style="--c:#e13c82"></i>1.5 or more months in ten years</span><span><i style="--c:#8c0a4b"></i>3 or more months in ten years</span></div>
+<p style="margin-top:16px"><b>Start your reference years in 1999 in these countries:</b> Afghanistan, Djibouti, Eritrea, India, Iran, Iraq, Myanmar, Pakistan, Somalia, Syria, Uzbekistan. For Pakistan, rain gauges confirm that the ten worst months are false. For the other countries this page has no gauge check. In Haiti, version 3 alone shows such rain in both periods, so 1999 does not solve it.</p>
+</div></section>
+<section class="band strip"><div style="display:block" class="in">
+<h2>Before you use January's rain</h2>
+<ol><li><h3>Do not mix</h3>Never compare version 3 rain with a level in millimetres that was set on version 2.</li>
+<li><h3>Set the level again</h3>Take the same season and payout rate, and compute the level from version 3's own past.</li>
+<li><h3>Percent of average: season totals only</h3>With each version's own average, 8% of districts fire too rarely and 11% too often. For the driest month it makes things worse.</li>
+<li><h3>Look at the years</h3>Even with a new level, about one in four dry seasons is a different year. Tell the people who are covered.</li></ol>
+</div></section>
+<section class="band"><div class="in">
+<h2>How it was tested, and its limits</h2>
+<div class="cols"><div>
+<p>Rain is the average over a district or province, summed per season, in whole millimetres. The old level is the driest fifth of seasons in version 2: for 45 seasons, the ninth driest. When two seasons tie at that level, it fires ten times, and the new level is set for ten. "Too rarely" means two thirds of the planned number or fewer. "Too often" means one and a half times or more. Places with under 50 mm in an average season are left out.</p>
+<p>The rules were set before the first look at the trigger results. The rule for the 11 countries was set after seeing the storm counts. With payouts once in 3 or once in 10 seasons, 45% and 50% of districts fire too rarely.</p></div><div>
+<p>This page does not say which version is closer to the truth in your district. Compare with rain gauges or harvest records before you sign. Real triggers often use smaller areas, ten-day windows or a crop model. For those, run the same test on your own units with the open code.</p>
+<p class="note">Rain: CHIRPS versions 2 and 3, Climate Hazards Center, UC Santa Barbara. ERA5-Land: contains modified Copernicus Climate Change Service information 2026. Borders: geoBoundaries (CC BY 4.0), shown as in that source. Code, tables and tests: <a href="https://github.com/hasnainakber9/hasnainakber9/tree/main/climate-digest/projects/trigger-switch">github.com/hasnainakber9/hasnainakber9</a>, folder climate-digest/projects/trigger-switch.</p></div></div>
+</div></section>
+<div id="tip" hidden></div>
+<script src="calc.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),M='January February March April May June July August September October November December'.split(' ');
+const S={c:'KEN',a:3,b:5,n:5,y:1981,d:null,own:'',sort:'n',up:1};
+let I=null,D=null,R=null,cur='',ask=0;
+$('m1').innerHTML=$('m2').innerHTML=M.map((m,i)=>`<option value="${i+1}">${m}</option>`).join('');
+const info=()=>I.countries.find(c=>c.i===S.c),name=i=>D[i]?.n;
+const season=()=>S.a===S.b?M[S.a-1]:`${M[S.a-1]} to ${M[S.b-1]}`;
+const cls=r=>!r.usable?'none':r.fires/r.k<=2/3+1e-9?'rare':r.fires/r.k>=1.5?'often':'ok';
+function keep(){try{localStorage.setItem('trigger-switch',JSON.stringify(S))}catch{}}
+function put(){for(const[k,v]of[['country',S.c],['m1',S.a],['m2',S.b],['every',S.n],['from',S.y]])$(k).value=v;if($('own')!==document.activeElement)$('own').value=S.own}
+async function open(c,fresh){hide();S.c=c;const t=++ask,k=info();if(fresh){const[a,b]=k.s[0].split('-');S.a=+a;S.b=+b;S.y=k.y;S.d=null;S.own=''}put();
+ $('mapt').textContent=`Loading ${k.n}`;
+ let d;try{const r=await fetch(`data/${c}.json`);if(!r.ok)throw 0;d=await r.json()}catch{if(t===ask)$('mapt').textContent=`Could not load ${k.n}. Choose it again to retry.`;return}
+ if(t!==ask)return;D=d.map(x=>({n:x.n,d:x.d,a:Calc.decode(x.a),b:Calc.decode(x.b)}));cur=c;
+ $('area').innerHTML=D.map((x,i)=>`<option value="${i}">${esc(x.n)}</option>`).join('');
+ $('map').setAttribute('viewBox',`-6 -6 ${k.w+12} ${k.h+12}`);$('map').innerHTML=D.map((x,i)=>`<path data-i="${i}" d="${/^[Mlz\d\s-]*$/.test(x.d)?x.d:''}"/>`).join('');
+ run()}
+function run(){if(!D)return;R=D.map(x=>Calc.check(x.a,x.b,I.first,S.a,S.b,S.y,2025,S.n));
+ if(S.d===null||!D[S.d]){const w=R.map((r,i)=>[cls(r)==='rare'?0:cls(r)==='none'?2:1,Math.abs(r.fires-r.k*.4),i]).sort((p,q)=>p[0]-q[0]||p[1]-q[1]);S.d=w[0][2]}
+ $('area').value=S.d;const k=info(),n={rare:0,ok:0,often:0,none:0};R.forEach((r,i)=>{const c=cls(r);n[c]++;const p=$('map').children[i];p.setAttribute('class',c+(i===S.d?' on':''))});
+ const u=R.length-n.none,p=x=>Math.round(100*x/u);
+ $('mapt').textContent=u?`${k.n}, ${season()}: ${p(n.rare)}% fire too rarely, ${p(n.often)}% too often`:`${k.n}, ${season()}: too dry for a rain trigger`;
+ const w=$('warn'),bad=k.y===1999&&S.y<1999;w.hidden=!bad;if(bad)w.textContent=`Version 3 shows false storms in ${k.n} before July 1998. Start the seasons in 1999.`;
+ $('tabt').textContent=`All ${R.length} areas of ${k.n}`;rows();one();put();keep()}
+function rows(){const v={n:i=>D[i].n.toLowerCase(),o:i=>R[i].old,f:i=>R[i].fires,w:i=>R[i].neu}[S.sort];
+ const q=R.map((_,i)=>i).sort((a,b)=>{const x=v(a),y=v(b);return(x<y?-1:x>y?1:0)*S.up||a-b});
+ $('rows').innerHTML=q.map(i=>{const r=R[i],c=cls(r);return`<tr data-i="${i}"${i===S.d?' class="on"':''}><td><i style="--c:var(--${c})"></i>${esc(D[i].n)}</td>`+(c==='none'?'<td>too dry</td><td></td><td></td>':`<td>${r.old}</td><td>${r.fires===r.k?r.k+', as planned':r.fires+' instead of '+r.k}</td><td>${r.neu}</td>`)+'</tr>'}).join('')}
+const own=()=>{const v=parseFloat(String(S.own).replace(',','.'));return v>0?v:null};
+function one(){const r=R[S.d],x=D[S.d],k=info(),L=own();$('who').textContent=`${x.n}, ${season()}`;
+ if(!r.usable){$('ans').innerHTML='';$('say').textContent=`An average season brings ${Math.round(r.mean)} mm. That is too little for a rain trigger. Choose other months.`;draw();return}
+ const e=L?Calc.level(r,L):{level:r.old,planned:r.k,fires:r.fires,neu:r.neu};
+ const t=(n,s)=>`<div${s?' class="hot"':''}><span class="num">${n}</span>`;
+ $('ans').innerHTML=t(`${e.level} mm`)+`<span>${L?'your level':'old level'}. Fired in ${e.planned} of ${r.seasons} seasons on version 2</span></div>`+t(e.fires)+`<span>times it fires on version 3, instead of ${e.planned}</span></div>`+t(e.neu===null?'none':`${e.neu} mm`,1)+`<span>${e.neu===null?'your level never fired on version 2':'new level that keeps the payout rate'}</span></div>`;
+ let s='';if(e.neu!==null){const g=Calc.range(r.b,e.planned),m=Calc.mean(r.a),h=Calc.mean(r.b),A=r.years.filter((_,i)=>r.a[i]<=e.level),B=r.years.filter((_,i)=>r.b[i]<=e.neu),a=A.filter(y=>!B.includes(y)),b=B.filter(y=>!A.includes(y));
+  s=`With other past seasons of the same kind the new level could be ${g[0]} to ${g[1]} mm (8 in 10 random draws). As percent of each version's own average: ${Math.round(100*e.level/m)}% before, ${Math.round(100*e.neu/h)}% now. `+(a.length?`Dry years that change: ${a.join(', ')} no longer count, ${b.join(', ')} now do.`:'The same dry years count in both versions.')}
+ $('say').textContent=s;draw()}
+function draw(){const g=$('chart'),r=R?.[S.d];if(!r?.usable){g.innerHTML='';return}const W=g.clientWidth,H=390,L=own(),e=L?Calc.level(r,L):{level:r.old,neu:r.neu},n=r.years.length,l=2,rt=2,bw=(W-l-rt)/n,mx=Math.max(...r.a,...r.b),ph=140;let o='';
+ const part=(v,y0,t,lv)=>{o+=`<text class="b" x="${l}" y="${y0-ph-14}">${t}</text>`;v.forEach((q,i)=>{const h=Math.max(2,ph*q/mx),f=q<=e.level,miss=!f&&v===r.b&&e.neu!==null&&q<=e.neu,x=l+i*bw+bw*.14,w=bw*.72;o+=`<path d="M${x} ${y0}v${-h+2}q0-2 2-2h${Math.max(0,w-4)}q2 0 2 2v${h-2}z" style="fill:var(--${f?'blue':miss?'bg':'mute'});${miss?'stroke:var(--blue);stroke-width:2':''}"/>`});
+  o+=`<line x1="${l}" x2="${W-rt}" y1="${y0}" y2="${y0}" style="stroke:var(--line)"/>`;for(const[z,s,d]of lv){const y=y0-ph*z/mx;o+=`<line x1="${l}" x2="${W-rt}" y1="${y}" y2="${y}" style="stroke:var(--ink);stroke-width:2;${d?'stroke-dasharray:5 4':''}"/>`;}};
+ part(r.a,170,'Version 2 rain. Blue seasons fire',[[e.level,'old',0]]);part(r.b,352,`Version 3 rain, same level (solid line)${e.neu!==null&&e.neu!==e.level?'; dashed: new level':''}`,[[e.level,'old',0]].concat(e.neu!==null&&e.neu!==e.level?[[e.neu,'new',1]]:[]));
+ const st=W<420?10:5;r.years.forEach((y,i)=>{const x=l+i*bw+bw/2;if(y%st===0)o+=`<text x="${x>W-20?W-2:x}" y="374" text-anchor="${x>W-20?'end':x<20?'start':'middle'}">${y}</text>`});
+ g.innerHTML=o;g.setAttribute('aria-label',`Bars of season rain in ${D[S.d].n} for ${n} seasons, version 2 above version 3, with the trigger level as a line`);g._bw=bw}
+const tip=$('tip'),show=(e,h)=>{tip.innerHTML=h;tip.hidden=false;const w=tip.offsetWidth;tip.style.left=Math.max(8,Math.min(innerWidth-w-8,e.clientX+14))+'px';tip.style.top=Math.max(8,e.clientY-tip.offsetHeight-12)+'px'},hide=()=>tip.hidden=true;
+$('chart').addEventListener('pointermove',e=>{const r=R?.[S.d],b=$('chart').getBoundingClientRect(),i=Math.floor((e.clientX-b.left-2)/$('chart')._bw);if(!r?.usable||!r.years[i]&&r.years[i]!==0)return hide();show(e,`<b>${r.years[i]}${S.a>S.b?'–'+(r.years[i]+1):''}</b><br>Version 2: ${r.a[i]} mm<br>Version 3: ${r.b[i]} mm`)});
+$('map').addEventListener('pointermove',e=>{const i=e.target.dataset?.i;if(i===undefined||!R)return hide();const r=R[i];show(e,`<b>${esc(D[i].n)}</b><br>`+(r.usable?`Fires ${r.fires} times instead of ${r.k}<br>Level ${r.old} to ${r.neu} mm`:'Too dry for a rain trigger'))});
+for(const i of['chart','map'])$(i).addEventListener('pointerleave',hide);
+const pick=i=>{S.d=+i;S.own='';run()};
+$('map').addEventListener('click',e=>{const i=e.target.dataset?.i;if(i!==undefined)pick(i)});
+$('rows').addEventListener('click',e=>{const t=e.target.closest('tr');if(t){pick(t.dataset.i);$('who').scrollIntoView({block:'nearest'})}});
+document.querySelector('thead').addEventListener('click',e=>{const s=e.target.dataset.s;if(!s)return;S.up=S.sort===s?-S.up:1;S.sort=s;rows();keep()});
+$('f').addEventListener('submit',e=>e.preventDefault());
+$('f').addEventListener('change',e=>{const i=e.target.id,v=e.target.value;if(i==='country')return open(v,1);if(i==='area')return pick(v);if(i==='own')return;S[{m1:'a',m2:'b',every:'n',from:'y'}[i]]=+v;run()});
+$('own').addEventListener('input',e=>{S.own=e.target.value;if(R){one();keep()}});
+$('copy').addEventListener('click',async e=>{const b=e.target,k=info(),t=['country,district,first_month,last_month,seasons,planned_payouts,old_level_mm_v2,fires_on_v3,new_level_mm_v3'].concat(R.map((r,i)=>[k.n,`"${D[i].n.replace(/"/g,'""')}"`,S.a,S.b,r.seasons,r.k].concat(r.usable?[r.old,r.fires,r.neu]:['','','']).join(','))).join('\n');
+ try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch{b.textContent='Copy was refused by the browser'}setTimeout(()=>b.textContent='Copy table as CSV',2500)});
+$('world').addEventListener('click',e=>{if(!I)return;const b=e.target.getBoundingClientRect(),x=(e.clientX-b.left)/b.width,y=(e.clientY-b.top)/b.height,g=I.where,c=g.rows[Math.floor(y*g.rows.length)];let n=Math.floor(x*g.w),k=0;for(const[l,i]of c){if(n<l){k=i;break}n-=l}if(k){open(I.countries[k-1].i,1);$('check').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}});
+const ro=new ResizeObserver(()=>draw());ro.observe($('chart'));
+async function start(d){try{Object.assign(S,JSON.parse(localStorage.getItem('trigger-switch')||'{}'))}catch{}if(d?.c)Object.assign(S,d);
+ try{const r=await fetch('data/countries.json');if(!r.ok)throw 0;I=await r.json()}catch{$('mapt').textContent='Could not load the list of countries. Reload the page to try again.';return}
+ const g={};I.countries.forEach(c=>(g[c.r]??=[]).push(c));$('country').innerHTML=Object.entries(g).map(([r,l])=>`<optgroup label="${esc(r)}">`+l.sort((a,b)=>a.n.localeCompare(b.n)).map(c=>`<option value="${c.i}">${esc(c.n)}</option>`).join('')+'</optgroup>').join('');
+ if(!info())S.c='KEN';const w=document.querySelector('.wide');w.scrollLeft=w.scrollWidth*.24;open(S.c,0)}
+let L=null;
+function live(){if(!L)return;const m=L.mauritania,n=m.years.length,g=$('mrt'),w=g.clientWidth,x0=76,s=(w-x0)/n;let o='';
+ [['Version 2',m.years_v2,2],['Version 3',m.years_v3,38]].forEach(([l,h,y])=>{o+=`<text class="b" x="0" y="${y+17}">${l}</text>`;m.years.forEach((a,i)=>{o+=`<rect x="${x0+i*s+1}" y="${y}" width="${s-2}" height="26" rx="3" class="${h.includes(a)?'often':'none'}"/>`})});
+ m.years.forEach((a,i)=>{const p=m.years_v2.includes(a);if(p||m.years_v3.includes(a))o+=`<text x="${i===n-1?w:x0+i*s+s/2}" y="82" text-anchor="${i===n-1?'end':'middle'}"${p?'':' class="b"'}>${String(a).slice(2)}</text>`});
+ g.style.height='90px';g.innerHTML=o;
+ const f=$('mwi'),W=f.clientWidth,k=(W-122)/70,X=v=>98+v*k,H=32,z=30+L.malawi.length*H;let q='';
+ [0,20,40,60].forEach(v=>q+=`<line x1="${X(v)}" x2="${X(v)}" y1="26" y2="${z}" style="stroke:var(--line)"/><text x="${X(v)}" y="${z+18}" text-anchor="middle">${v}%</text>`);
+ q+=`<circle cx="7" cy="9" r="6" style="fill:var(--soft)"/><text x="18" y="14">version 2</text><circle cx="97" cy="9" r="6" class="often"/><text x="108" y="14">version 3</text><line x1="186" x2="186" y1="0" y2="18" style="stroke:var(--ink);stroke-width:3"/><text x="194" y="14">limit</text>`;
+ L.malawi.forEach((d,i)=>{const y=44+i*H,c=(v,e)=>`<circle cx="${X(v)}" cy="${y}" r="7" style="stroke:var(--bg);stroke-width:2;${e}"`;q+=`<text class="b" x="0" y="${y+5}">${esc(d.n)}</text><line x1="${X(d.a)}" x2="${X(d.b)}" y1="${y}" y2="${y}" style="stroke:var(--mute);stroke-width:3"/>${c(d.a,'fill:var(--soft)')}/>${c(d.b,'')} class="often"/><line x1="${X(d.l)}" x2="${X(d.l)}" y1="${y-13}" y2="${y+13}" style="stroke:var(--ink);stroke-width:3"/>`});
+ f.style.height=z+26+'px';f.innerHTML=q}
+new ResizeObserver(live).observe($('mrt'));
+fetch('data/live.json').then(r=>r.ok?r.json():null).then(d=>{L=d;live()}).catch(()=>{});
+const h=window.claude?.hot;h?.snapshot?.(()=>({...S}));h?.ready?h.ready(start):start(h?.data);
+}
+</script>
+</body>
+</html>

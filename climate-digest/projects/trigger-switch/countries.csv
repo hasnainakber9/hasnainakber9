@@ -1,0 +1,72 @@
+iso3,country,region,level,season1,season2
+NER,Niger,West Africa,2,6-9,
+BFA,Burkina Faso,West Africa,2,6-9,
+TCD,Chad,West Africa,2,6-9,
+MLI,Mali,West Africa,2,6-9,
+MRT,Mauritania,West Africa,2,6-9,
+SEN,Senegal,West Africa,2,6-9,
+GMB,Gambia,West Africa,2,6-9,
+NGA,Nigeria,West Africa,1,6-9,
+GHA,Ghana,West Africa,1,4-7,
+TGO,Togo,West Africa,2,4-7,
+BEN,Benin,West Africa,2,4-7,
+CIV,Côte d'Ivoire,West Africa,2,4-7,
+CMR,Cameroon,West Africa,2,6-9,
+CAF,Central African Republic,West Africa,2,6-9,
+ETH,Ethiopia,East Africa,2,6-9,3-5
+SOM,Somalia,East Africa,2,4-6,10-12
+KEN,Kenya,East Africa,1,3-5,10-12
+UGA,Uganda,East Africa,2,3-5,8-11
+TZA,Tanzania,East Africa,2,3-5,11-4
+RWA,Rwanda,East Africa,2,9-12,2-5
+BDI,Burundi,East Africa,2,9-12,2-5
+SSD,South Sudan,East Africa,2,6-9,
+SDN,Sudan,East Africa,2,6-9,
+DJI,Djibouti,East Africa,2,7-9,10-2
+ERI,Eritrea,East Africa,2,6-9,
+MWI,Malawi,Southern Africa,2,11-3,
+MOZ,Mozambique,Southern Africa,2,11-3,
+ZMB,Zambia,Southern Africa,2,11-3,
+ZWE,Zimbabwe,Southern Africa,2,11-3,
+MDG,Madagascar,Southern Africa,2,11-3,
+LSO,Lesotho,Southern Africa,2,11-3,
+SWZ,Eswatini,Southern Africa,2,11-3,
+BWA,Botswana,Southern Africa,2,11-3,
+NAM,Namibia,Southern Africa,2,11-3,
+AGO,Angola,Southern Africa,2,11-3,
+COD,DR Congo,Southern Africa,2,9-12,2-5
+AFG,Afghanistan,Asia,1,11-4,
+PAK,Pakistan,Asia,2,6-9,11-3
+NPL,Nepal,Asia,2,6-9,
+BGD,Bangladesh,Asia,2,6-9,
+IND,India,Asia,1,6-9,
+LKA,Sri Lanka,Asia,2,10-1,4-7
+TJK,Tajikistan,Asia,2,11-4,
+UZB,Uzbekistan,Asia,2,11-4,
+TKM,Turkmenistan,Asia,2,11-4,
+KGZ,Kyrgyzstan,Asia,2,11-4,
+IRN,Iran,Asia,1,11-4,
+IRQ,Iraq,Asia,2,11-4,
+SYR,Syria,Asia,2,11-4,
+YEM,Yemen,Asia,1,7-9,3-5
+PHL,Philippines,Asia,2,6-10,
+IDN,Indonesia,Asia,1,11-3,
+VNM,Viet Nam,Asia,1,5-10,
+KHM,Cambodia,Asia,2,5-10,
+LAO,Laos,Asia,2,5-10,
+MMR,Myanmar,Asia,2,6-9,
+TLS,Timor-Leste,Asia,2,12-3,
+GTM,Guatemala,Latin America,1,5-8,9-11
+HND,Honduras,Latin America,1,5-8,9-11
+SLV,El Salvador,Latin America,1,5-8,9-11
+NIC,Nicaragua,Latin America,2,5-8,9-11
+HTI,Haiti,Latin America,2,4-6,8-10
+DOM,Dominican Republic,Latin America,2,5-10,
+PER,Peru,Latin America,2,12-3,
+BOL,Bolivia,Latin America,2,12-3,
+PRY,Paraguay,Latin America,1,10-3,
+COL,Colombia,Latin America,1,3-5,9-11
+ECU,Ecuador,Latin America,1,1-4,
+PNG,Papua New Guinea,Pacific,2,12-3,
+FJI,Fiji,Pacific,2,11-4,
+VUT,Vanuatu,Pacific,2,11-4,

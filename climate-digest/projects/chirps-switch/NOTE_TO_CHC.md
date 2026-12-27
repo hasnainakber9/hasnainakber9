@@ -19,8 +19,14 @@ December 1987, 36 stations have 2.8 mm on average, version 3 has 44.7 mm and ver
 The timing fits the Indian Ocean gap in geostationary coverage. In June 1982 and February 1992 the false rain sits in a sharp
 band near the edge of the view of the Japanese satellite. I cannot prove the cause.
 
-Do you know about this? Would you advise users in this region to start in 1999? The code and the numbers are open:
-https://github.com/hasnainakber9/hasnainakber9/tree/claude/amazing-shannon-x2h4mr/climate-digest/projects/chirps-switch
+I then ran the same test for 71 countries. The false storms also show up in Afghanistan, Iran, Iraq, Syria, Myanmar and a few
+others, and nearly stop in July 1998. A second result may matter more for your users. I took the version 2 level that marks
+the driest fifth of seasons and fed it with version 3 rain. In half of 5,329 districts it then fires at most two thirds as
+often as planned, because version 3 is wetter.
+
+Do you know about the storms? Would you advise users in this region to start in 1999? And would a short warning about old
+levels fit on your version 3 page? The code and the numbers are open:
+https://github.com/hasnainakber9/hasnainakber9/tree/main/climate-digest/projects/trigger-switch
 
 Kind regards,
 [[TODO: your name]]
