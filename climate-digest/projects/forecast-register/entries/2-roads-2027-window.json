@@ -1,0 +1,12 @@
+{
+ "id": "roads-2027-window",
+ "title": "Mountain roads 2027: first snow-free day",
+ "files": [
+  "pass-outlook/out/outlook_2027.csv"
+ ],
+ "forecast": "Babusar 15 May to 23 June, Deosai 25 May to 22 June, Shandur 14 April to 14 May, Burzil 13 June to 17 July, Khunjerab 27 April to 18 June",
+ "baseline": "8 of 10 past years were inside",
+ "rule": "Satellite date D1 of pass-outlook/PLAN.md, same script. Count how many of the five dates fall inside the window (columns usual_p10 to usual_p90). Expected 4. If 2 or fewer fall inside, the windows are too narrow for an El Niño winter.",
+ "score_after": "2027-08-01",
+ "note": "The outlook reruns on 1 February, 1 March and 1 April get their own entries."
+}

@@ -1,0 +1,12 @@
+{
+ "id": "roads-2027-elnino",
+ "title": "Mountain roads 2027: do El Niño winters delay the roads?",
+ "files": [
+  "pass-outlook/out/outlook_2027.csv"
+ ],
+ "forecast": "No. The usual date will be nearer to the truth than the date of the five most similar winters (usual date + 14 days at Babusar and Deosai, + 21 Shandur, + 11 Burzil, − 7 Khunjerab)",
+ "baseline": "the average of the five most similar winters",
+ "rule": "Mean absolute error in days over the five roads, truth D1: usual_median against usual_median + m3_shift_days. The smaller error wins.",
+ "score_after": "2027-08-01",
+ "note": "In 26 past years this shift did not help. By the ONI index, this autumn had the strongest El Niño since 1950, so the bet can be lost."
+}

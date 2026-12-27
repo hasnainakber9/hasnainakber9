@@ -1,0 +1,12 @@
+{
+ "id": "wheat-2027-range",
+ "title": "Wheat 2027: yield in 103 districts",
+ "files": [
+  "wheat-outlook/out/outlook_2027.csv"
+ ],
+ "forecast": "Trend yield of each district, with a range that should hold 8 of 10 districts. On average 2.70 t/ha",
+ "baseline": "last known yield of the district",
+ "rule": "First official district yields for 2026-27 (Pakistan Bureau of Statistics or the provincial crop reporting services). (1) Share of districts inside trend_yield_2027_t_ha x (1 + past_anomaly_p10_pct/100) to x (1 + past_anomaly_p90_pct/100): 65 to 95% counts as right. (2) Mean absolute error of the trend against last_yield_t_ha: the smaller one wins.",
+ "score_after": "2027-09-01",
+ "note": "District numbers usually come late. If none exist by the end of 2028, there is no score and the register will say so."
+}

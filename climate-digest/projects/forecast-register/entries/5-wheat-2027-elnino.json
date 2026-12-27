@@ -1,0 +1,12 @@
+{
+ "id": "wheat-2027-elnino",
+ "title": "Wheat 2027: does the El Niño equation help?",
+ "files": [
+  "wheat-outlook/out/outlook_2027.csv"
+ ],
+ "forecast": "No. The plain trend will be nearer than the trend changed by the El Niño equation (about −3% in the middle district)",
+ "baseline": "trend x (1 + not_reliable_d3b_oni_pct/100)",
+ "rule": "Mean absolute error over all districts with an official yield for 2026-27. The smaller error wins.",
+ "score_after": "2027-09-01",
+ "note": "The equation did not pass the test in the wheat project. A win for it here would be one year, not proof."
+}

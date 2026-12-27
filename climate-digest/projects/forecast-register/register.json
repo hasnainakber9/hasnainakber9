@@ -1,0 +1,94 @@
+[
+ {
+  "id": "paraguay-2026-12",
+  "title": "Paraguay flood: which districts are reported next",
+  "files": [
+   "sealed/paraguay-2026-12/PRY_2026-12-23.csv",
+   "sealed/paraguay-2026-12/README.md"
+  ],
+  "forecast": "172 districts in order, list C (satellite and people together) is the main bet",
+  "baseline": "chance (0.5), and the lists A and B alone",
+  "rule": "As written in the sealed README: chance that a newly reported district (Desastres Anunciados, 23 December to 10 January) stands higher on the list than one that stays unreported. 0.65 or more: helps. Below 0.55: does not. Fewer than 8 new districts: no score.",
+  "score_after": "2027-01-11",
+  "note": "Written and pushed on 23 December 2026 (see the git history). Sealed here four days later, without looking at newer reports.",
+  "sealed_utc": "2026-12-27 11:38",
+  "hashes": {
+   "sealed/paraguay-2026-12/PRY_2026-12-23.csv": "d2dcf63eb94b7ae5e07d0abc7b6a006978d07c6caeab7d23b83290c31b96b3f6",
+   "sealed/paraguay-2026-12/README.md": "d206ce62fb1edd7db6b76327ed74811bfee124739cb32d14ae46e730940dbbec"
+  },
+  "previous": null,
+  "seal": "f871533e7df569c9fe0af6ec734c0bee145fb519f8249493171d5abb3b197ec1"
+ },
+ {
+  "id": "roads-2027-window",
+  "title": "Mountain roads 2027: first snow-free day",
+  "files": [
+   "sealed/roads-2027-window/outlook_2027.csv"
+  ],
+  "forecast": "Babusar 15 May to 23 June, Deosai 25 May to 22 June, Shandur 14 April to 14 May, Burzil 13 June to 17 July, Khunjerab 27 April to 18 June",
+  "baseline": "8 of 10 past years were inside",
+  "rule": "Satellite date D1 of pass-outlook/PLAN.md, same script. Count how many of the five dates fall inside the window (columns usual_p10 to usual_p90). Expected 4. If 2 or fewer fall inside, the windows are too narrow for an El Niño winter.",
+  "score_after": "2027-08-01",
+  "note": "The outlook reruns on 1 February, 1 March and 1 April get their own entries.",
+  "sealed_utc": "2026-12-27 11:38",
+  "hashes": {
+   "sealed/roads-2027-window/outlook_2027.csv": "4b312ecb0c64dd03fdbbda0d156d537116a44a6a95ad0d402989dcd237de22ae"
+  },
+  "previous": "f871533e7df569c9fe0af6ec734c0bee145fb519f8249493171d5abb3b197ec1",
+  "seal": "98e0fd252acbb9ae36b03e3c49add6003b258a4ed9578d60e456566879f95336"
+ },
+ {
+  "id": "roads-2027-elnino",
+  "title": "Mountain roads 2027: do El Niño winters delay the roads?",
+  "files": [
+   "sealed/roads-2027-elnino/outlook_2027.csv"
+  ],
+  "forecast": "No. The usual date will be nearer to the truth than the date of the five most similar winters (usual date + 14 days at Babusar and Deosai, + 21 Shandur, + 11 Burzil, − 7 Khunjerab)",
+  "baseline": "the average of the five most similar winters",
+  "rule": "Mean absolute error in days over the five roads, truth D1: usual_median against usual_median + m3_shift_days. The smaller error wins.",
+  "score_after": "2027-08-01",
+  "note": "In 26 past years this shift did not help. By the ONI index, this autumn had the strongest El Niño since 1950, so the bet can be lost.",
+  "sealed_utc": "2026-12-27 11:38",
+  "hashes": {
+   "sealed/roads-2027-elnino/outlook_2027.csv": "4b312ecb0c64dd03fdbbda0d156d537116a44a6a95ad0d402989dcd237de22ae"
+  },
+  "previous": "98e0fd252acbb9ae36b03e3c49add6003b258a4ed9578d60e456566879f95336",
+  "seal": "c8bfbd4f565cba43d673b92a20de1574003e40fb094fd4a3292b7217b26cb475"
+ },
+ {
+  "id": "wheat-2027-range",
+  "title": "Wheat 2027: yield in 103 districts",
+  "files": [
+   "sealed/wheat-2027-range/outlook_2027.csv"
+  ],
+  "forecast": "Trend yield of each district, with a range that should hold 8 of 10 districts. On average 2.70 t/ha",
+  "baseline": "last known yield of the district",
+  "rule": "First official district yields for 2026-27 (Pakistan Bureau of Statistics or the provincial crop reporting services). (1) Share of districts inside trend_yield_2027_t_ha x (1 + past_anomaly_p10_pct/100) to x (1 + past_anomaly_p90_pct/100): 65 to 95% counts as right. (2) Mean absolute error of the trend against last_yield_t_ha: the smaller one wins.",
+  "score_after": "2027-09-01",
+  "note": "District numbers usually come late. If none exist by the end of 2028, there is no score and the register will say so.",
+  "sealed_utc": "2026-12-27 11:38",
+  "hashes": {
+   "sealed/wheat-2027-range/outlook_2027.csv": "c0d6e5a102885b8b819f5e7bd07158763c278c9839b2884d2d11147266de6405"
+  },
+  "previous": "c8bfbd4f565cba43d673b92a20de1574003e40fb094fd4a3292b7217b26cb475",
+  "seal": "73e12e15407387d7895b973cc03d0626ab52dc28bf94b4f7a64153450616c23d"
+ },
+ {
+  "id": "wheat-2027-elnino",
+  "title": "Wheat 2027: does the El Niño equation help?",
+  "files": [
+   "sealed/wheat-2027-elnino/outlook_2027.csv"
+  ],
+  "forecast": "No. The plain trend will be nearer than the trend changed by the El Niño equation (about −3% in the middle district)",
+  "baseline": "trend x (1 + not_reliable_d3b_oni_pct/100)",
+  "rule": "Mean absolute error over all districts with an official yield for 2026-27. The smaller error wins.",
+  "score_after": "2027-09-01",
+  "note": "The equation did not pass the test in the wheat project. A win for it here would be one year, not proof.",
+  "sealed_utc": "2026-12-27 11:38",
+  "hashes": {
+   "sealed/wheat-2027-elnino/outlook_2027.csv": "c0d6e5a102885b8b819f5e7bd07158763c278c9839b2884d2d11147266de6405"
+  },
+  "previous": "73e12e15407387d7895b973cc03d0626ab52dc28bf94b4f7a64153450616c23d",
+  "seal": "2bc0dcbfde00e53be821e33e82aa21b481fe54fe4ba3fe7d3cfd8f41527564bb"
+ }
+]

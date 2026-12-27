@@ -225,6 +225,8 @@ ARCO-ERA5 on Google Cloud Storage.
 
 Lasting preferences from the user, newest first. The weekly run applies them.
 
+- 2026-12-27: "What else can be built from the last conversations and last Friday's updates? Just keep building them." After an issue, turn its best items into finished work
+  without waiting for a yes, one after another, and report briefly at the end.
 - 2026-12-24: "Keep building more." Between issues, keep turning findings into things that can win or sell.
 - 2026-12-24: If a usage limit stops the work, continue without being asked once it resets. Set a wake-up for this.
 - 2026-12-23: Every new build must be "either grant winning or profit making". Name the funder, prize or buyer in the
@@ -245,5 +247,7 @@ Lasting preferences from the user, newest first. The weekly run applies them.
 
 ## Standing checks with a date
 
+- **Every forecast goes into `projects/forecast-register/`** before its result is known (`python3 seal.py add`). Run `python3 seal.py check` on Fridays. Road outlook reruns (1 February,
+  1 March, 1 April) and the wheat rerun (8 to 12 March) get new entries. The old ones stay.
 - **From 8 January 2027:** score the Paraguay forecast. Rules and lists are fixed in `projects/flood-list/forecast/README.md`. Get the newest daily report of Desastres Anunciados, match it with
   `projects/flood-list/match_paraguay.py`, score lists A, B and C, and write the result into that README, good or bad. Keep the report itself out of the repo.

@@ -29,7 +29,7 @@ Status key: 🔎 found · ✍️ drafting · 📤 ready for you to submit · ✅
 | **15 Jan** 11:59 pm US Central | I-GUIDE Spatial AI Challenge abstract | `applications/spatial-ai-challenge-2027/abstract-floods.md` (new, recommended) | Read, paste into the form |
 | **15 Jan** | WWRP 2027 (WMO), two abstracts | `applications/wwrp-2027/`, the first one now with the world test | Submit in Oxford Abstracts |
 | **15 Jan** (send by the 14th) | **NHH Bergen, five paid PhD posts** | `applications/nhh-phd-2027/`: proposal, statement, research list | Ask phd@nhh.no about the grade rule, add transcripts and CV |
-| **15 Jan** (was 9 Jan) | EO4Agri, two abstracts: `abstract-rainfall-triggers.md` (new, send this one first) and `abstract.md` | `applications/eo4agri-2027/` | Submit |
+| **15 Jan** (was 9 Jan) | EO4Agri, two abstracts: `abstract-rainfall-triggers.md` (rewritten on 27 Dec with a test in 71 countries, send this one first) and `abstract.md` | `applications/eo4agri-2027/` | Submit |
 | **15 Jan** | JCCPE special issue | Gmail draft | Check and send |
 | **15 Jan** | AOGS abstract | `applications/aogs2027/` | Decide if SGD 85 is worth it |
 | **22 Jan** | Copernicus Digital Earth | `applications/cde-2027/` | Write nine short answers yourself |
@@ -164,7 +164,7 @@ Checked on the official pages on 25 December.
 | 15 Jan 2027 23:59 CET (03:59 PKT on 16 Jan) | UNCCD Land Heroes | $1,000 each for ten people | Age 18 to 32, with real work on land or drought | 2 | 🔎 | https://www.unccd.int/news-stories/notifications/call-applications-become-next-unccd-land-hero |
 | 27 Jan 2027 11:59 GMT (16:59 PKT) | Nine Dots Prize: "Who gains from saving nature?" in 3,000 words | $100,000 and a book contract | Anyone over 18. **No generative AI at all**, so it has to be your own essay. Very long odds | 2 | 🔎 | https://ninedotsprize.org/submit/ |
 | 31 Jan 2027 23:59 GMT | Commonwealth Youth Awards | £1,000, and £5,000 for the winner | Only if you were born after 31 Jan 1997. AI-written entries are thrown out | 2 | 🔎 | https://commonwealth-youthexcellence.awardsplatform.com/ |
-| 28 Feb 2027 23:59 UTC | Kaggle: PetFinder AI Fur Good | $50,000 in six prizes | Open to Pakistan, AI tools allowed. Needs a working fundraising app, a notebook and a video. 152 teams so far | 3 | 🔎 | https://www.kaggle.com/competitions/petfinder-ai-fur-good/rules |
+| **28 Feb 2027** 23:59 UTC (04:59 PKT on 1 March) | **Kaggle: PetFinder AI Fur Good** | $50,000 in six prizes | **Entry built on 27 Dec: working app, server, notebook, text, video.** It is private until you submit (files in the chat). Your steps: join, run the notebook on Kaggle's data, put the app online, submit. 297 teams on 27 Dec | 4 | 📝 ready | https://www.kaggle.com/competitions/petfinder-ai-fur-good/rules |
 | Early 2027, no date yet | **ACX/Metaculus 2027 prediction contest** | $10,000 pool | **AI bots may enter and win**, so the bot we have can play | 4 | 🛠️ bot ready | https://www.metaculus.com/tournament/ACX2027/ |
 
 Read and ruled out on 25 December: NASA Data to Discovery ($380,000, but no cash for people outside the US), Cambridge

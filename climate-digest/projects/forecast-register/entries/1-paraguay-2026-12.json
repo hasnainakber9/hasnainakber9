@@ -1,0 +1,13 @@
+{
+ "id": "paraguay-2026-12",
+ "title": "Paraguay flood: which districts are reported next",
+ "files": [
+  "flood-list/forecast/PRY_2026-12-23.csv",
+  "flood-list/forecast/README.md"
+ ],
+ "forecast": "172 districts in order, list C (satellite and people together) is the main bet",
+ "baseline": "chance (0.5), and the lists A and B alone",
+ "rule": "As written in the sealed README: chance that a newly reported district (Desastres Anunciados, 23 December to 10 January) stands higher on the list than one that stays unreported. 0.65 or more: helps. Below 0.55: does not. Fewer than 8 new districts: no score.",
+ "score_after": "2027-01-11",
+ "note": "Written and pushed on 23 December 2026 (see the git history). Sealed here four days later, without looking at newer reports."
+}
