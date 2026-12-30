@@ -250,6 +250,10 @@ Lasting preferences from the user, newest first. The weekly run applies them.
 
 ## Standing checks with a date
 
+- **The user tracks everything in a private Google Sheet, tab "Tracker"** (asked for on 30 December). Its address is in the stored Friday task, never in this repository. Every Friday: read the user's status and notes
+  first and never overwrite them, add new rows, correct dates, and carry status changes over to `opportunities.md`.
+- **Before saying "send this", check the user's Gmail for a confirmation.** On 27 December the tracker still said to send Asia House, a month after it was sent.
+
 - **1 January 2027 issue:** carry the correction to item 4 of 25 December (rice fields and flood triggers).
 
 - **Every forecast goes into `projects/forecast-register/`** before its result is known (`python3 seal.py add`). Run `python3 seal.py check` on Fridays. Road outlook reruns (1 February,

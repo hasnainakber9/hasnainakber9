@@ -43,7 +43,7 @@ The index in many papers (MNDWI above 0) sees the planting water well: 29% of Gu
 
 ## Who would pay for this
 
-Nobody pays for it alone. It is evidence for the flood version of the **Asia House Fellowship** (£24,000, 31 January 2027): a trigger design that others recommend, shown to fail on a real flood, with a better one next to it. It also corrects two of our own projects, [paddy-water](../paddy-water/) and [flood-triggers](../flood-triggers/).
+Nobody pays for it alone. It is evidence for flood insurance proposals, such as the IGC small grants (up to £30,000, call opens in late January 2027): a trigger design that others recommend, shown to fail on a real flood, with a better one next to it. It also corrects two of our own projects, [paddy-water](../paddy-water/) and [flood-triggers](../flood-triggers/).
 
 ## Run it
 

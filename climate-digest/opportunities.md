@@ -16,11 +16,10 @@ Re-check eligibility rules that need a final degree certificate or that restrict
 
 Status key: 🔎 found · ✍️ drafting · 📤 ready for you to submit · ✅ submitted · ❌ skipped/closed
 
-## Ready for you now (updated 25 Dec 2026)
+## Ready for you now (updated 30 Dec 2026)
 
 | Deadline | What | Where | You do |
 |---|---|---|---|
-| **31 Dec** | **FEL grant for Balti**: USD 817 to record grandparents' stories for homes and schools | `applications/fel-balti-2027/`, files with your contact details in the chat | Join FEL free (Solidarity membership), check the prices, sign, email the Word files |
 | **3 Jan** 11:59 pm US Eastern | Constellations Fellowship: remote, 12–14 weeks, $1,000. M&E role at Trillion Trees, GIS role at Oorja | `applications/constellations-2027/` | Write a one-page CV and a letter yourself (AI text is banned) |
 | **4 Jan** (send by the 3rd) | GeoSTL Humanitarian Challenge | `applications/geostl-humanitarian-2027/` | Register, paste, share four pages. Now with a tool that judges can play on the St. Louis flood |
 | **Before the January call** | IGC expression of interest | `applications/igc-eoi-2026/` | 10-minute form; an institution is required |
@@ -30,14 +29,13 @@ Status key: 🔎 found · ✍️ drafting · 📤 ready for you to submit · ✅
 | **15 Jan** | WWRP 2027 (WMO), two abstracts | `applications/wwrp-2027/`, the first one now with the world test | Submit in Oxford Abstracts |
 | **15 Jan** (send by the 14th) | **NHH Bergen, five paid PhD posts** | `applications/nhh-phd-2027/`: proposal, statement, research list | Ask phd@nhh.no about the grade rule, add transcripts and CV |
 | **15 Jan** (was 9 Jan) | EO4Agri, two abstracts: `abstract-rainfall-triggers.md` (rewritten on 27 Dec with a test in 71 countries, send this one first) and `abstract.md` | `applications/eo4agri-2027/` | Submit |
-| **15 Jan** | JCCPE special issue | Gmail draft | Check and send |
 | **15 Jan** | AOGS abstract | `applications/aogs2027/` | Decide if SGD 85 is worth it |
 | **22 Jan** | Copernicus Digital Earth | `applications/cde-2027/` | Write nine short answers yourself |
-| **31 Jan** 23:59 | **Asia House Fellowship 2027/28**: £24,000, 12 months, fully remote, any nationality | **Your finished version of 27 Nov** (sovereign AI models): branch `claude/friendly-fermi-btfxun`, folder `asia-house-fellowship-2027/`. A second version on flood insurance: `applications/asia-house-2027/` | Send the November version on Workable. It needs a second referee |
-| **31 Jan** | IASFM21 abstract | `applications/iasfm21/` | Submit |
 | **1 Feb** | Australian Disaster Resilience Conference 2027 (Brisbane, 1–2 Sep): abstract | Not drafted yet | Decide if you can travel; the page mentions no online talks |
 | **10 Feb** | EUPeace abstract | `applications/eupeace-2027/` | Submit |
 | **25 Feb** | ISCRAM paper (finished draft) | `applications/iscram-2027/`; paper in the private repo | Read, edit, submit |
+
+**Already sent by you (checked on 30 December):** Asia House Fellowship (27 Nov), FEL grant for Balti (26 Dec, signed form 30 Dec), JCCPE abstract (23 Dec), IASFM21 (14 Dec, another abstract), WEAVE 2027 (30 Nov), PRISM (17 Dec), the message to UN OCHA (26 Dec).
 
 ## Competitions, built on 24 and 25 December 2026
 
