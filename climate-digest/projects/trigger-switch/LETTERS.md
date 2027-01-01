@@ -1,4 +1,4 @@
-# Two letters, ready to send
+# Three letters, ready to send
 
 Nobody has sent these. Read them, change what you like, add your name and contact details, and send them yourself.
 
@@ -52,5 +52,38 @@ https://github.com/hasnainakber9/hasnainakber9/tree/main/climate-digest/projects
 
 How will the index be computed from January to April 2027? If it helps, I can send the new limits that keep the present number
 of payouts in each district.
+
+[your name and contact details]
+
+## 3. Tearfund and Global Parametrics (payouts for Pakistan, Nepal, Malawi and Ethiopia)
+
+Added on 1 January 2027. Tearfund holds an insurance that pays when a satellite index crosses a line. In the last two years it
+paid about $950,000 in all ([Artemis](https://www.artemis.bm/news/tearfund-and-global-parametrics-expand-drought-insurance-to-mozambique-and-zimbabwe/)).
+Cover for **too much rain** is planned in Pakistan, Nepal, Malawi and Ethiopia, paid in part by the InsuResilience Solutions Fund
+([ISF, 19 May 2026](https://insuresilience-solutions-fund.org/2026/05/19/scaling-up-humanitarian-anticipatory-financing/)).
+Send it to Tearfund's Pakistan office or its disaster risk financing team, with a copy to the ISF team.
+This is the first organisation we found that could really pay for this work.
+
+**Subject: Excess rainfall cover in Pakistan: rain alone misses much of the flood damage**
+
+Hello,
+
+I read that you plan to add excess rainfall cover in Pakistan. I have tested triggers for that country and would like to share
+the result before the product is fixed.
+
+I compared three indices with the official number of damaged houses, by province, from 2008 to 2025. An index of heavy rain
+covers 56% of the damage that a perfect trigger would cover. River runoff covers 65%. Water seen by satellite covers 94%. One
+likely reason: part of the water comes from rain that fell upstream. My test is by province, not for your
+districts, and two large floods (2010 and 2022) weigh heavily in it.
+
+A second point, for all your countries: if an index uses CHIRPS rain, version 2 ends with the data for December 2026. A limit set
+on version 2 does not keep its meaning on version 3. I checked 5,329 districts in 71 countries. Do your indices use CHIRPS?
+
+The code and the tests are public:
+https://github.com/hasnainakber9/hasnainakber9/tree/main/climate-digest/projects/flood-triggers
+https://github.com/hasnainakber9/hasnainakber9/tree/main/climate-digest/projects/trigger-switch
+
+I live in Karachi and work in monitoring and evaluation. I could run the same test for your pilot districts, with your own
+payout rules. May I send you a one-page example for one district?
 
 [your name and contact details]

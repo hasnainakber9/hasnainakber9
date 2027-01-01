@@ -1,0 +1,30 @@
+{
+ "districts": 95,
+ "district_years_that_pass": 37,
+ "rank_agreement": {
+  "A": 0.43,
+  "B": 0.54,
+  "C": 0.21
+ },
+ "rank_agreement_with_damage_per_person": {
+  "A": 0.33,
+  "B": 0.48,
+  "C": 0.2
+ },
+ "needless_alarms_in_ten_calm_province_years": {
+  "A": 4,
+  "B": 3,
+  "C": 5
+ },
+ "share_of_alarms_in_the_ten_worst": {
+  "A": 0.89,
+  "B": 0.92,
+  "C": 0.86
+ },
+ "july_2026_four_rice_districts": {
+  "Sialkot": false,
+  "Sheikhpura": false,
+  "Narowal": true,
+  "Gujranwala": false
+ }
+}

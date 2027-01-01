@@ -16,3 +16,7 @@ def test_loose_index():
 def test_cloudy_peaks():
     best = {y: max((x for x in JULY if x["day"].startswith(str(y))), key=lambda x: float(x["marked_km2"])) for y in (2021, 2022)}; assert [round(100 * float(best[y]["clear_share"])) for y in best] == [36, 18]
 def test_acres(): assert round(43188 * 0.00404686) == 175
+def test_second_test():
+    s = J("size_rule"); assert s["rank_agreement"] == {"A": .43, "B": .54, "C": .21} and s["needless_alarms_in_ten_calm_province_years"] == {"A": 4, "B": 3, "C": 5}
+    for x in ("| A. Plain size of the wet area | 0.43 | 4 |", "| B. The usual mask | **0.54** | **3** |", "| C. At least twice the largest other year | 0.21 | 5 |"): assert x in R
+def test_exploration(): e = J("explore_size"); assert e["area above the median of the other years"] == .56 and e["four rice districts, largest July day, km2"]["2026"] == [911, 60] and e["95% range"]["B"] == [-.01, .86]

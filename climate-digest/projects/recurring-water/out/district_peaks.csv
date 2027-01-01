@@ -1,0 +1,571 @@
+district,year,peak,masked,days,province,land,before,A,B,C
+Lahore,2021,7.67,3.37,46.0,Punjab,1727.1903,25.02,0.0044,0.002,False
+Lahore,2022,4.75,4.75,26.0,Punjab,1727.1903,25.02,0.0028,0.0028,False
+Lahore,2023,3.24,0.07,38.0,Punjab,1727.1903,25.02,0.0019,0.0,False
+Lahore,2024,4.16,3.37,60.0,Punjab,1727.1903,25.02,0.0024,0.002,False
+Lahore,2025,25.02,23.44,49.0,Punjab,1727.1903,7.67,0.0145,0.0136,True
+Lahore,2026,4.23,4.23,67.0,Punjab,1727.1903,25.02,0.0024,0.0024,False
+Pakpattan,2021,0.07,0.07,51.0,Punjab,2793.9759,155.91,0.0,0.0,False
+Pakpattan,2022,0.13,0.0,30.0,Punjab,2793.9759,155.91,0.0,0.0,False
+Pakpattan,2023,128.24,87.88,56.0,Punjab,2793.9759,155.91,0.0459,0.0315,False
+Pakpattan,2024,0.0,0.0,66.0,Punjab,2793.9759,155.91,0.0,0.0,False
+Pakpattan,2025,155.91,141.25,44.0,Punjab,2793.9759,128.24,0.0558,0.0506,False
+Pakpattan,2026,6.0,6.0,71.0,Punjab,2793.9759,155.91,0.0021,0.0021,False
+Kurram,2021,9.54,9.35,89.0,Khyber Pakhtunkhwa,3401.6414,12.89,0.0028,0.0027,False
+Kurram,2022,12.89,12.76,72.0,Khyber Pakhtunkhwa,3401.6414,9.54,0.0038,0.0038,False
+Kurram,2023,0.0,0.0,8.0,Khyber Pakhtunkhwa,3401.6414,12.89,0.0,0.0,False
+Kurram,2024,0.0,0.0,0.0,Khyber Pakhtunkhwa,3401.6414,12.89,0.0,0.0,False
+Kurram,2025,0.0,0.0,0.0,Khyber Pakhtunkhwa,3401.6414,12.89,0.0,0.0,False
+Kurram,2026,0.0,0.0,0.0,Khyber Pakhtunkhwa,3401.6414,12.89,0.0,0.0,False
+Lakki Marwat,2021,3.4,3.4,81.0,Khyber Pakhtunkhwa,3049.4935,9.66,0.0011,0.0011,False
+Lakki Marwat,2022,9.66,9.66,54.0,Khyber Pakhtunkhwa,3049.4935,3.4,0.0032,0.0032,False
+Lakki Marwat,2023,0.0,0.0,70.0,Khyber Pakhtunkhwa,3049.4935,9.66,0.0,0.0,False
+Lakki Marwat,2024,0.2,0.2,71.0,Khyber Pakhtunkhwa,3049.4935,9.66,0.0001,0.0001,False
+Lakki Marwat,2025,0.2,0.2,71.0,Khyber Pakhtunkhwa,3049.4935,9.66,0.0001,0.0001,False
+Lakki Marwat,2026,4.18,4.18,73.0,Khyber Pakhtunkhwa,3049.4935,9.66,0.0014,0.0014,False
+Mastung,2021,9.43,9.43,92.0,Balochistan,5053.6103,3.97,0.0019,0.0019,False
+Mastung,2022,3.97,3.97,75.0,Balochistan,5053.6103,9.43,0.0008,0.0008,False
+Mastung,2023,0.0,0.0,8.0,Balochistan,5053.6103,9.43,0.0,0.0,False
+Mastung,2024,0.0,0.0,0.0,Balochistan,5053.6103,9.43,0.0,0.0,False
+Mastung,2025,0.0,0.0,0.0,Balochistan,5053.6103,9.43,0.0,0.0,False
+Mastung,2026,0.0,0.0,0.0,Balochistan,5053.6103,9.43,0.0,0.0,False
+Jhang,2021,14.66,4.31,69.0,Punjab,9131.1804,355.17,0.0016,0.0005,False
+Jhang,2022,115.09,2.71,43.0,Punjab,9131.1804,355.17,0.0126,0.0003,False
+Jhang,2023,44.46,0.66,69.0,Punjab,9131.1804,355.17,0.0049,0.0001,False
+Jhang,2024,63.06,60.87,72.0,Punjab,9131.1804,355.17,0.0069,0.0067,False
+Jhang,2025,355.17,273.65,70.0,Punjab,9131.1804,115.09,0.0389,0.03,True
+Jhang,2026,38.25,1.25,82.0,Punjab,9131.1804,355.17,0.0042,0.0001,False
+Bahawalpur,2021,17.06,17.06,73.0,Punjab,24846.5405,1005.64,0.0007,0.0007,False
+Bahawalpur,2022,7.56,1.91,44.0,Punjab,24846.5405,1005.64,0.0003,0.0001,False
+Bahawalpur,2023,410.32,360.71,72.0,Punjab,24846.5405,1005.64,0.0165,0.0145,False
+Bahawalpur,2024,19.37,18.77,82.0,Punjab,24846.5405,1005.64,0.0008,0.0008,False
+Bahawalpur,2025,1005.64,907.68,63.0,Punjab,24846.5405,410.32,0.0405,0.0365,True
+Bahawalpur,2026,7.57,6.9,83.0,Punjab,24846.5405,1005.64,0.0003,0.0003,False
+Bannu,2021,0.0,0.0,81.0,Khyber Pakhtunkhwa,1138.3838,2.22,0.0,0.0,False
+Bannu,2022,2.22,2.22,60.0,Khyber Pakhtunkhwa,1138.3838,1.11,0.002,0.002,False
+Bannu,2023,0.0,0.0,76.0,Khyber Pakhtunkhwa,1138.3838,2.22,0.0,0.0,False
+Bannu,2024,0.07,0.07,75.0,Khyber Pakhtunkhwa,1138.3838,2.22,0.0001,0.0001,False
+Bannu,2025,1.11,1.11,74.0,Khyber Pakhtunkhwa,1138.3838,2.22,0.001,0.001,False
+Bannu,2026,0.0,0.0,80.0,Khyber Pakhtunkhwa,1138.3838,2.22,0.0,0.0,False
+Nowshera,2021,16.99,16.15,73.0,Khyber Pakhtunkhwa,1493.8557,7.33,0.0114,0.0108,True
+Nowshera,2022,7.33,7.33,55.0,Khyber Pakhtunkhwa,1493.8557,16.99,0.0049,0.0049,False
+Nowshera,2023,0.0,0.0,8.0,Khyber Pakhtunkhwa,1493.8557,16.99,0.0,0.0,False
+Nowshera,2024,0.0,0.0,0.0,Khyber Pakhtunkhwa,1493.8557,16.99,0.0,0.0,False
+Nowshera,2025,0.0,0.0,0.0,Khyber Pakhtunkhwa,1493.8557,16.99,0.0,0.0,False
+Nowshera,2026,0.0,0.0,0.0,Khyber Pakhtunkhwa,1493.8557,16.99,0.0,0.0,False
+Tando Allahyar,2021,0.42,0.21,44.0,Sindh,1474.6946,73.17,0.0003,0.0001,False
+Tando Allahyar,2022,73.17,65.06,28.0,Sindh,1474.6946,3.99,0.0496,0.0441,True
+Tando Allahyar,2023,0.7,0.07,45.0,Sindh,1474.6946,73.17,0.0005,0.0,False
+Tando Allahyar,2024,3.99,1.89,57.0,Sindh,1474.6946,73.17,0.0027,0.0013,False
+Tando Allahyar,2025,1.61,1.05,51.0,Sindh,1474.6946,73.17,0.0011,0.0007,False
+Tando Allahyar,2026,0.21,0.14,76.0,Sindh,1474.6946,73.17,0.0001,0.0001,False
+Rajanpur,2021,153.35,0.2,80.0,Punjab,7557.5664,636.03,0.0203,0.0,False
+Rajanpur,2022,636.03,306.18,53.0,Punjab,7557.5664,550.02,0.0842,0.0405,False
+Rajanpur,2023,316.95,30.35,81.0,Punjab,7557.5664,636.03,0.0419,0.004,False
+Rajanpur,2024,478.71,119.32,84.0,Punjab,7557.5664,636.03,0.0633,0.0158,False
+Rajanpur,2025,550.02,196.21,77.0,Punjab,7557.5664,636.03,0.0728,0.026,False
+Rajanpur,2026,100.1,5.3,87.0,Punjab,7557.5664,636.03,0.0132,0.0007,False
+Kachhi,2021,1.96,0.74,88.0,Balochistan,8926.7341,184.75,0.0002,0.0001,False
+Kachhi,2022,184.75,122.83,53.0,Balochistan,8926.7341,46.78,0.0207,0.0138,True
+Kachhi,2023,1.36,1.36,85.0,Balochistan,8926.7341,184.75,0.0002,0.0002,False
+Kachhi,2024,46.78,34.02,84.0,Balochistan,8926.7341,184.75,0.0052,0.0038,False
+Kachhi,2025,1.15,0.27,77.0,Balochistan,8926.7341,184.75,0.0001,0.0,False
+Kachhi,2026,1.15,0.07,91.0,Balochistan,8926.7341,184.75,0.0001,0.0,False
+Matiari,2021,9.97,0.0,53.0,Sindh,761.4638,304.73,0.0131,0.0,False
+Matiari,2022,304.73,40.63,37.0,Sindh,761.4638,230.49,0.4002,0.0534,False
+Matiari,2023,81.57,0.21,62.0,Sindh,761.4638,304.73,0.1071,0.0003,False
+Matiari,2024,211.49,6.14,66.0,Sindh,761.4638,304.73,0.2777,0.0081,False
+Matiari,2025,230.49,6.0,64.0,Sindh,761.4638,304.73,0.3027,0.0079,False
+Matiari,2026,73.7,0.14,79.0,Sindh,761.4638,304.73,0.0968,0.0002,False
+Kohlu,2021,2.56,2.56,90.0,Balochistan,9299.7154,14.6,0.0003,0.0003,False
+Kohlu,2022,14.6,14.6,55.0,Balochistan,9299.7154,2.56,0.0016,0.0016,False
+Kohlu,2023,0.0,0.0,8.0,Balochistan,9299.7154,14.6,0.0,0.0,False
+Kohlu,2024,0.0,0.0,0.0,Balochistan,9299.7154,14.6,0.0,0.0,False
+Kohlu,2025,0.0,0.0,0.0,Balochistan,9299.7154,14.6,0.0,0.0,False
+Kohlu,2026,0.0,0.0,0.0,Balochistan,9299.7154,14.6,0.0,0.0,False
+Multan,2021,3.29,0.27,66.0,Punjab,3589.2439,669.51,0.0009,0.0001,False
+Multan,2022,11.86,0.0,34.0,Punjab,3589.2439,669.51,0.0033,0.0,False
+Multan,2023,27.98,26.3,59.0,Punjab,3589.2439,669.51,0.0078,0.0073,False
+Multan,2024,37.97,0.81,70.0,Punjab,3589.2439,669.51,0.0106,0.0002,False
+Multan,2025,669.51,481.04,62.0,Punjab,3589.2439,37.97,0.1865,0.134,True
+Multan,2026,4.35,0.13,77.0,Punjab,3589.2439,669.51,0.0012,0.0,False
+Mianwali,2021,164.3,3.97,78.0,Punjab,5566.0538,358.56,0.0295,0.0007,False
+Mianwali,2022,231.16,17.3,51.0,Punjab,5566.0538,358.56,0.0415,0.0031,False
+Mianwali,2023,234.65,20.7,74.0,Punjab,5566.0538,358.56,0.0422,0.0037,False
+Mianwali,2024,358.56,61.08,75.0,Punjab,5566.0538,308.33,0.0644,0.011,False
+Mianwali,2025,308.33,25.65,71.0,Punjab,5566.0538,358.56,0.0554,0.0046,False
+Mianwali,2026,260.34,21.35,82.0,Punjab,5566.0538,358.56,0.0468,0.0038,False
+Qambar Shahdadkot,2021,79.48,1.17,78.0,Sindh,7352.0249,4197.4,0.0108,0.0002,False
+Qambar Shahdadkot,2022,4197.4,3208.48,44.0,Sindh,7352.0249,985.5,0.5709,0.4364,True
+Qambar Shahdadkot,2023,97.8,2.2,71.0,Sindh,7352.0249,4197.4,0.0133,0.0003,False
+Qambar Shahdadkot,2024,985.5,168.44,76.0,Sindh,7352.0249,4197.4,0.134,0.0229,False
+Qambar Shahdadkot,2025,513.41,181.37,66.0,Sindh,7352.0249,4197.4,0.0698,0.0247,False
+Qambar Shahdadkot,2026,176.88,2.95,84.0,Sindh,7352.0249,4197.4,0.0241,0.0004,False
+Loralai,2021,7.07,7.07,92.0,Balochistan,9836.6925,62.39,0.0007,0.0007,False
+Loralai,2022,62.39,35.42,69.0,Balochistan,9836.6925,7.07,0.0063,0.0036,True
+Loralai,2023,0.0,0.0,8.0,Balochistan,9836.6925,62.39,0.0,0.0,False
+Loralai,2024,0.0,0.0,0.0,Balochistan,9836.6925,62.39,0.0,0.0,False
+Loralai,2025,0.0,0.0,0.0,Balochistan,9836.6925,62.39,0.0,0.0,False
+Loralai,2026,0.0,0.0,0.0,Balochistan,9836.6925,62.39,0.0,0.0,False
+Nasirabad,2021,0.07,0.0,84.0,Balochistan,3146.9418,828.59,0.0,0.0,False
+Nasirabad,2022,828.59,694.39,50.0,Balochistan,3146.9418,75.19,0.2633,0.2207,True
+Nasirabad,2023,36.28,13.16,84.0,Balochistan,3146.9418,828.59,0.0115,0.0042,False
+Nasirabad,2024,75.19,49.13,83.0,Balochistan,3146.9418,828.59,0.0239,0.0156,False
+Nasirabad,2025,0.14,0.14,78.0,Balochistan,3146.9418,828.59,0.0,0.0,False
+Nasirabad,2026,9.26,0.82,85.0,Balochistan,3146.9418,828.59,0.0029,0.0003,False
+Khyber,2021,68.3,68.23,81.0,Khyber Pakhtunkhwa,2548.184,52.73,0.0268,0.0268,False
+Khyber,2022,52.73,52.73,61.0,Khyber Pakhtunkhwa,2548.184,68.3,0.0207,0.0207,False
+Khyber,2023,0.0,0.0,8.0,Khyber Pakhtunkhwa,2548.184,68.3,0.0,0.0,False
+Khyber,2024,0.0,0.0,0.0,Khyber Pakhtunkhwa,2548.184,68.3,0.0,0.0,False
+Khyber,2025,0.0,0.0,0.0,Khyber Pakhtunkhwa,2548.184,68.3,0.0,0.0,False
+Khyber,2026,0.0,0.0,0.0,Khyber Pakhtunkhwa,2548.184,68.3,0.0,0.0,False
+Umerkot,2021,3.57,2.45,41.0,Sindh,5507.713,381.05,0.0006,0.0004,False
+Umerkot,2022,381.05,199.17,26.0,Sindh,5507.713,18.82,0.0692,0.0362,True
+Umerkot,2023,0.7,0.49,42.0,Sindh,5507.713,381.05,0.0001,0.0001,False
+Umerkot,2024,18.82,2.45,47.0,Sindh,5507.713,381.05,0.0034,0.0004,False
+Umerkot,2025,5.18,0.91,43.0,Sindh,5507.713,381.05,0.0009,0.0002,False
+Umerkot,2026,0.35,0.21,59.0,Sindh,5507.713,381.05,0.0001,0.0,False
+Gujrat,2021,53.44,2.09,59.0,Punjab,3425.7581,61.95,0.0156,0.0006,False
+Gujrat,2022,57.26,2.08,37.0,Punjab,3425.7581,61.95,0.0167,0.0006,False
+Gujrat,2023,37.09,0.39,57.0,Punjab,3425.7581,61.95,0.0108,0.0001,False
+Gujrat,2024,46.34,20.49,69.0,Punjab,3425.7581,61.95,0.0135,0.006,False
+Gujrat,2025,61.95,13.91,52.0,Punjab,3425.7581,57.26,0.0181,0.0041,False
+Gujrat,2026,107.94,33.17,73.0,Punjab,3425.7581,61.95,0.0315,0.0097,False
+Naushehro Feroze,2021,1.18,0.97,68.0,Sindh,3008.4148,685.38,0.0004,0.0003,False
+Naushehro Feroze,2022,685.38,487.23,39.0,Sindh,3008.4148,170.88,0.2278,0.162,True
+Naushehro Feroze,2023,22.49,2.42,67.0,Sindh,3008.4148,685.38,0.0075,0.0008,False
+Naushehro Feroze,2024,97.86,8.15,72.0,Sindh,3008.4148,685.38,0.0325,0.0027,False
+Naushehro Feroze,2025,170.88,26.28,64.0,Sindh,3008.4148,685.38,0.0568,0.0087,False
+Naushehro Feroze,2026,22.9,0.62,84.0,Sindh,3008.4148,685.38,0.0076,0.0002,False
+Dera Ghazi Khan,2021,43.27,10.39,82.0,Punjab,15933.6945,226.6,0.0027,0.0007,False
+Dera Ghazi Khan,2022,226.6,151.02,60.0,Punjab,15933.6945,125.59,0.0142,0.0095,False
+Dera Ghazi Khan,2023,46.96,2.93,59.0,Punjab,15933.6945,226.6,0.0029,0.0002,False
+Dera Ghazi Khan,2024,88.04,13.86,64.0,Punjab,15933.6945,226.6,0.0055,0.0009,False
+Dera Ghazi Khan,2025,125.59,16.05,54.0,Punjab,15933.6945,226.6,0.0079,0.001,False
+Dera Ghazi Khan,2026,50.14,8.38,70.0,Punjab,15933.6945,226.6,0.0031,0.0005,False
+Bhakkar,2021,51.61,3.7,77.0,Punjab,7749.8814,70.27,0.0067,0.0005,False
+Bhakkar,2022,70.27,2.11,45.0,Punjab,7749.8814,61.7,0.0091,0.0003,False
+Bhakkar,2023,61.7,0.33,75.0,Punjab,7749.8814,70.27,0.008,0.0,False
+Bhakkar,2024,34.16,4.89,78.0,Punjab,7749.8814,70.27,0.0044,0.0006,False
+Bhakkar,2025,43.82,2.7,70.0,Punjab,7749.8814,70.27,0.0057,0.0003,False
+Bhakkar,2026,31.51,2.43,84.0,Punjab,7749.8814,70.27,0.0041,0.0003,False
+Toba Tek Singh,2021,2.33,1.07,59.0,Punjab,2993.1584,54.52,0.0008,0.0004,False
+Toba Tek Singh,2022,2.26,2.26,31.0,Punjab,2993.1584,54.52,0.0008,0.0008,False
+Toba Tek Singh,2023,3.2,1.0,59.0,Punjab,2993.1584,54.52,0.0011,0.0003,False
+Toba Tek Singh,2024,0.27,0.27,58.0,Punjab,2993.1584,54.52,0.0001,0.0001,False
+Toba Tek Singh,2025,54.52,52.78,59.0,Punjab,2993.1584,3.2,0.0182,0.0176,True
+Toba Tek Singh,2026,0.0,0.0,75.0,Punjab,2993.1584,54.52,0.0,0.0,False
+Hangu,2021,7.38,7.38,84.0,Khyber Pakhtunkhwa,1364.2671,6.01,0.0054,0.0054,False
+Hangu,2022,6.01,6.01,59.0,Khyber Pakhtunkhwa,1364.2671,7.38,0.0044,0.0044,False
+Hangu,2023,0.0,0.0,8.0,Khyber Pakhtunkhwa,1364.2671,7.38,0.0,0.0,False
+Hangu,2024,0.0,0.0,0.0,Khyber Pakhtunkhwa,1364.2671,7.38,0.0,0.0,False
+Hangu,2025,0.0,0.0,0.0,Khyber Pakhtunkhwa,1364.2671,7.38,0.0,0.0,False
+Hangu,2026,0.0,0.0,0.0,Khyber Pakhtunkhwa,1364.2671,7.38,0.0,0.0,False
+Sialkot,2021,12.03,0.52,51.0,Punjab,2767.2604,167.45,0.0043,0.0002,False
+Sialkot,2022,56.98,2.03,40.0,Punjab,2767.2604,167.45,0.0206,0.0007,False
+Sialkot,2023,23.95,0.65,52.0,Punjab,2767.2604,167.45,0.0087,0.0002,False
+Sialkot,2024,40.0,0.59,68.0,Punjab,2767.2604,167.45,0.0145,0.0002,False
+Sialkot,2025,167.45,80.61,48.0,Punjab,2767.2604,56.98,0.0605,0.0291,True
+Sialkot,2026,271.9,13.07,69.0,Punjab,2767.2604,167.45,0.0983,0.0047,False
+Khushab,2021,62.53,9.4,71.0,Punjab,6626.6464,8.89,0.0094,0.0014,True
+Khushab,2022,7.41,7.08,48.0,Punjab,6626.6464,62.53,0.0011,0.0011,False
+Khushab,2023,5.09,4.7,73.0,Punjab,6626.6464,62.53,0.0008,0.0007,False
+Khushab,2024,8.89,4.97,72.0,Punjab,6626.6464,62.53,0.0013,0.0008,False
+Khushab,2025,8.18,0.46,69.0,Punjab,6626.6464,62.53,0.0012,0.0001,False
+Khushab,2026,49.06,4.19,84.0,Punjab,6626.6464,62.53,0.0074,0.0006,False
+Jhal Magsi,2021,1.51,0.0,79.0,Balochistan,3809.5476,503.34,0.0004,0.0,False
+Jhal Magsi,2022,503.34,200.36,53.0,Balochistan,3809.5476,390.32,0.1321,0.0526,False
+Jhal Magsi,2023,145.58,1.3,86.0,Balochistan,3809.5476,503.34,0.0382,0.0003,False
+Jhal Magsi,2024,390.32,132.13,84.0,Balochistan,3809.5476,503.34,0.1025,0.0347,False
+Jhal Magsi,2025,0.41,0.0,79.0,Balochistan,3809.5476,503.34,0.0001,0.0,False
+Jhal Magsi,2026,0.27,0.0,91.0,Balochistan,3809.5476,503.34,0.0001,0.0,False
+Hyderabad,2021,5.96,1.61,51.0,Sindh,2244.6654,209.35,0.0027,0.0007,False
+Hyderabad,2022,209.35,107.12,30.0,Sindh,2244.6654,51.42,0.0933,0.0477,True
+Hyderabad,2023,12.92,0.28,53.0,Sindh,2244.6654,209.35,0.0058,0.0001,False
+Hyderabad,2024,27.36,1.19,59.0,Sindh,2244.6654,209.35,0.0122,0.0005,False
+Hyderabad,2025,51.42,4.13,57.0,Sindh,2244.6654,209.35,0.0229,0.0018,False
+Hyderabad,2026,19.44,1.61,76.0,Sindh,2244.6654,209.35,0.0087,0.0007,False
+Muzaffargarh,2021,198.47,3.75,71.0,Punjab,8090.5683,764.68,0.0245,0.0005,False
+Muzaffargarh,2022,416.11,209.56,42.0,Punjab,8090.5683,764.68,0.0514,0.0259,False
+Muzaffargarh,2023,163.5,3.28,70.0,Punjab,8090.5683,764.68,0.0202,0.0004,False
+Muzaffargarh,2024,389.97,66.67,75.0,Punjab,8090.5683,764.68,0.0482,0.0082,False
+Muzaffargarh,2025,764.68,373.75,72.0,Punjab,8090.5683,416.11,0.0945,0.0462,False
+Muzaffargarh,2026,210.82,20.94,81.0,Punjab,8090.5683,764.68,0.0261,0.0026,False
+Dadu,2021,30.24,1.59,75.0,Sindh,7832.2692,2113.98,0.0039,0.0002,False
+Dadu,2022,2113.98,1216.21,44.0,Sindh,7832.2692,561.47,0.2699,0.1553,True
+Dadu,2023,88.47,0.76,78.0,Sindh,7832.2692,2113.98,0.0113,0.0001,False
+Dadu,2024,442.11,56.71,74.0,Sindh,7832.2692,2113.98,0.0564,0.0072,False
+Dadu,2025,561.47,110.96,70.0,Sindh,7832.2692,2113.98,0.0717,0.0142,False
+Dadu,2026,53.27,1.45,86.0,Sindh,7832.2692,2113.98,0.0068,0.0002,False
+Qilla Saifullah,2021,9.11,9.11,92.0,Balochistan,11912.9582,9.37,0.0008,0.0008,False
+Qilla Saifullah,2022,9.37,8.05,71.0,Balochistan,11912.9582,9.11,0.0008,0.0007,False
+Qilla Saifullah,2023,2.67,2.67,82.0,Balochistan,11912.9582,9.37,0.0002,0.0002,False
+Qilla Saifullah,2024,0.0,0.0,0.0,Balochistan,11912.9582,9.37,0.0,0.0,False
+Qilla Saifullah,2025,0.0,0.0,0.0,Balochistan,11912.9582,9.37,0.0,0.0,False
+Qilla Saifullah,2026,0.0,0.0,0.0,Balochistan,11912.9582,9.37,0.0,0.0,False
+Chakwal,2021,12.24,9.38,71.0,Punjab,6445.5083,16.48,0.0019,0.0015,False
+Chakwal,2022,16.48,14.33,50.0,Punjab,6445.5083,12.24,0.0026,0.0022,False
+Chakwal,2023,0.0,0.0,8.0,Punjab,6445.5083,16.48,0.0,0.0,False
+Chakwal,2024,0.0,0.0,0.0,Punjab,6445.5083,16.48,0.0,0.0,False
+Chakwal,2025,0.0,0.0,0.0,Punjab,6445.5083,16.48,0.0,0.0,False
+Chakwal,2026,0.0,0.0,0.0,Punjab,6445.5083,16.48,0.0,0.0,False
+Islamabad Capital Territory,2021,0.58,0.26,65.0,Islamabad Capital Territory,850.1933,0.9,0.0007,0.0003,False
+Islamabad Capital Territory,2022,0.39,0.19,45.0,Islamabad Capital Territory,850.1933,0.9,0.0005,0.0002,False
+Islamabad Capital Territory,2023,0.19,0.19,48.0,Islamabad Capital Territory,850.1933,0.9,0.0002,0.0002,False
+Islamabad Capital Territory,2024,0.9,0.52,58.0,Islamabad Capital Territory,850.1933,0.58,0.0011,0.0006,False
+Islamabad Capital Territory,2025,0.39,0.19,41.0,Islamabad Capital Territory,850.1933,0.9,0.0005,0.0002,False
+Islamabad Capital Territory,2026,0.39,0.39,45.0,Islamabad Capital Territory,850.1933,0.9,0.0005,0.0005,False
+Ghotki,2021,17.42,16.87,79.0,Sindh,5683.5417,279.29,0.0031,0.003,False
+Ghotki,2022,279.29,258.63,49.0,Sindh,5683.5417,20.25,0.0491,0.0455,True
+Ghotki,2023,7.88,2.88,81.0,Sindh,5683.5417,279.29,0.0014,0.0005,False
+Ghotki,2024,10.88,4.18,81.0,Sindh,5683.5417,279.29,0.0019,0.0007,False
+Ghotki,2025,20.25,5.82,68.0,Sindh,5683.5417,279.29,0.0036,0.001,False
+Ghotki,2026,10.06,2.54,83.0,Sindh,5683.5417,279.29,0.0018,0.0004,False
+Lasbela,2021,58.62,20.32,72.0,Balochistan,11044.6109,103.1,0.0053,0.0018,False
+Lasbela,2022,103.1,26.49,42.0,Balochistan,11044.6109,72.35,0.0093,0.0024,False
+Lasbela,2023,72.35,7.48,25.0,Balochistan,11044.6109,103.1,0.0066,0.0007,False
+Lasbela,2024,26.37,2.31,41.0,Balochistan,11044.6109,103.1,0.0024,0.0002,False
+Lasbela,2025,8.79,1.39,27.0,Balochistan,11044.6109,103.1,0.0008,0.0001,False
+Lasbela,2026,6.24,6.24,47.0,Balochistan,11044.6109,103.1,0.0006,0.0006,False
+Rawalpindi,2021,15.14,11.07,64.0,Punjab,5966.6056,17.21,0.0025,0.0019,False
+Rawalpindi,2022,17.21,12.88,49.0,Punjab,5966.6056,15.14,0.0029,0.0022,False
+Rawalpindi,2023,0.0,0.0,8.0,Punjab,5966.6056,17.21,0.0,0.0,False
+Rawalpindi,2024,0.0,0.0,0.0,Punjab,5966.6056,17.21,0.0,0.0,False
+Rawalpindi,2025,0.0,0.0,0.0,Punjab,5966.6056,17.21,0.0,0.0,False
+Rawalpindi,2026,0.0,0.0,0.0,Punjab,5966.6056,17.21,0.0,0.0,False
+Haripur,2021,1.61,1.09,65.0,Khyber Pakhtunkhwa,1032.3952,5.02,0.0016,0.0011,False
+Haripur,2022,5.02,3.86,50.0,Khyber Pakhtunkhwa,1032.3952,1.61,0.0049,0.0037,False
+Haripur,2023,0.0,0.0,8.0,Khyber Pakhtunkhwa,1032.3952,5.02,0.0,0.0,False
+Haripur,2024,0.0,0.0,0.0,Khyber Pakhtunkhwa,1032.3952,5.02,0.0,0.0,False
+Haripur,2025,0.0,0.0,0.0,Khyber Pakhtunkhwa,1032.3952,5.02,0.0,0.0,False
+Haripur,2026,0.0,0.0,0.0,Khyber Pakhtunkhwa,1032.3952,5.02,0.0,0.0,False
+Sargodha,2021,15.3,5.18,61.0,Punjab,5855.4465,32.83,0.0026,0.0009,False
+Sargodha,2022,28.57,1.51,39.0,Punjab,5855.4465,32.83,0.0049,0.0003,False
+Sargodha,2023,10.64,0.85,65.0,Punjab,5855.4465,32.83,0.0018,0.0001,False
+Sargodha,2024,32.83,15.23,68.0,Punjab,5855.4465,28.57,0.0056,0.0026,False
+Sargodha,2025,22.81,3.74,61.0,Punjab,5855.4465,32.83,0.0039,0.0006,False
+Sargodha,2026,15.75,4.39,82.0,Punjab,5855.4465,32.83,0.0027,0.0007,False
+Kasur,2021,3.32,1.06,50.0,Punjab,3745.8341,88.02,0.0009,0.0003,False
+Kasur,2022,1.92,0.33,23.0,Punjab,3745.8341,88.02,0.0005,0.0001,False
+Kasur,2023,88.02,43.72,49.0,Punjab,3745.8341,22.35,0.0235,0.0117,True
+Kasur,2024,0.66,0.66,61.0,Punjab,3745.8341,88.02,0.0002,0.0002,False
+Kasur,2025,22.35,19.24,54.0,Punjab,3745.8341,88.02,0.006,0.0051,False
+Kasur,2026,1.26,0.8,71.0,Punjab,3745.8341,88.02,0.0003,0.0002,False
+Okara,2021,0.8,0.07,55.0,Punjab,4003.5332,122.18,0.0002,0.0,False
+Okara,2022,1.07,1.07,25.0,Punjab,4003.5332,122.18,0.0003,0.0003,False
+Okara,2023,122.18,67.18,51.0,Punjab,4003.5332,78.73,0.0305,0.0168,False
+Okara,2024,1.4,0.53,64.0,Punjab,4003.5332,122.18,0.0003,0.0001,False
+Okara,2025,78.73,65.12,50.0,Punjab,4003.5332,122.18,0.0197,0.0163,False
+Okara,2026,4.8,4.8,74.0,Punjab,4003.5332,122.18,0.0012,0.0012,False
+Sibi,2021,1.54,1.54,92.0,Balochistan,6420.1705,4.99,0.0002,0.0002,False
+Sibi,2022,4.99,4.99,59.0,Balochistan,6420.1705,1.54,0.0008,0.0008,False
+Sibi,2023,0.0,0.0,8.0,Balochistan,6420.1705,4.99,0.0,0.0,False
+Sibi,2024,0.0,0.0,0.0,Balochistan,6420.1705,4.99,0.0,0.0,False
+Sibi,2025,0.0,0.0,0.0,Balochistan,6420.1705,4.99,0.0,0.0,False
+Sibi,2026,0.0,0.0,0.0,Balochistan,6420.1705,4.99,0.0,0.0,False
+Ziarat,2021,9.63,9.63,90.0,Balochistan,1384.029,3.2,0.007,0.007,True
+Ziarat,2022,3.2,3.2,70.0,Balochistan,1384.029,9.63,0.0023,0.0023,False
+Ziarat,2023,0.0,0.0,8.0,Balochistan,1384.029,9.63,0.0,0.0,False
+Ziarat,2024,0.0,0.0,0.0,Balochistan,1384.029,9.63,0.0,0.0,False
+Ziarat,2025,0.0,0.0,0.0,Balochistan,1384.029,9.63,0.0,0.0,False
+Ziarat,2026,0.0,0.0,0.0,Balochistan,1384.029,9.63,0.0,0.0,False
+Layyah,2021,198.46,1.26,74.0,Punjab,5918.6218,230.16,0.0335,0.0002,False
+Layyah,2022,230.16,66.36,45.0,Punjab,5918.6218,198.46,0.0389,0.0112,False
+Layyah,2023,157.01,1.59,75.0,Punjab,5918.6218,230.16,0.0265,0.0003,False
+Layyah,2024,168.55,9.04,78.0,Punjab,5918.6218,230.16,0.0285,0.0015,False
+Layyah,2025,187.38,23.8,71.0,Punjab,5918.6218,230.16,0.0317,0.004,False
+Layyah,2026,105.38,11.83,82.0,Punjab,5918.6218,230.16,0.0178,0.002,False
+South Waziristan,2021,46.98,25.51,90.0,Khyber Pakhtunkhwa,8817.229,52.68,0.0053,0.0029,False
+South Waziristan,2022,52.68,15.47,73.0,Khyber Pakhtunkhwa,8817.229,46.98,0.006,0.0018,False
+South Waziristan,2023,0.0,0.0,8.0,Khyber Pakhtunkhwa,8817.229,52.68,0.0,0.0,False
+South Waziristan,2024,0.0,0.0,0.0,Khyber Pakhtunkhwa,8817.229,52.68,0.0,0.0,False
+South Waziristan,2025,0.0,0.0,0.0,Khyber Pakhtunkhwa,8817.229,52.68,0.0,0.0,False
+South Waziristan,2026,0.0,0.0,0.0,Khyber Pakhtunkhwa,8817.229,52.68,0.0,0.0,False
+Swabi,2021,3.02,0.51,65.0,Khyber Pakhtunkhwa,146.5329,18.51,0.0206,0.0035,False
+Swabi,2022,18.51,2.25,49.0,Khyber Pakhtunkhwa,146.5329,17.67,0.1263,0.0154,False
+Swabi,2023,6.94,0.19,74.0,Khyber Pakhtunkhwa,146.5329,18.51,0.0474,0.0013,False
+Swabi,2024,17.67,2.31,76.0,Khyber Pakhtunkhwa,146.5329,18.51,0.1206,0.0158,False
+Swabi,2025,12.4,4.88,69.0,Khyber Pakhtunkhwa,146.5329,18.51,0.0846,0.0333,False
+Swabi,2026,12.08,1.22,78.0,Khyber Pakhtunkhwa,146.5329,18.51,0.0824,0.0083,False
+Jacobabad,2021,93.8,1.43,71.0,Sindh,2751.9337,1600.83,0.0341,0.0005,False
+Jacobabad,2022,1600.83,1086.89,43.0,Sindh,2751.9337,249.25,0.5817,0.395,True
+Jacobabad,2023,120.1,17.99,72.0,Sindh,2751.9337,1600.83,0.0436,0.0065,False
+Jacobabad,2024,249.25,43.98,78.0,Sindh,2751.9337,1600.83,0.0906,0.016,False
+Jacobabad,2025,55.14,1.16,64.0,Sindh,2751.9337,1600.83,0.02,0.0004,False
+Jacobabad,2026,67.65,0.55,81.0,Sindh,2751.9337,1600.83,0.0246,0.0002,False
+Mandi Bahauddin,2021,43.35,1.64,60.0,Punjab,2837.9373,74.4,0.0153,0.0006,False
+Mandi Bahauddin,2022,52.55,0.72,40.0,Punjab,2837.9373,74.4,0.0185,0.0003,False
+Mandi Bahauddin,2023,31.21,0.33,59.0,Punjab,2837.9373,74.4,0.011,0.0001,False
+Mandi Bahauddin,2024,29.74,7.78,69.0,Punjab,2837.9373,74.4,0.0105,0.0027,False
+Mandi Bahauddin,2025,74.4,38.0,59.0,Punjab,2837.9373,52.55,0.0262,0.0134,False
+Mandi Bahauddin,2026,57.41,2.81,78.0,Punjab,2837.9373,74.4,0.0202,0.001,False
+Barkhan,2021,1.95,1.95,88.0,Balochistan,2976.0758,13.49,0.0007,0.0007,False
+Barkhan,2022,13.49,13.49,61.0,Balochistan,2976.0758,1.95,0.0045,0.0045,False
+Barkhan,2023,0.54,0.54,81.0,Balochistan,2976.0758,13.49,0.0002,0.0002,False
+Barkhan,2024,1.07,1.07,71.0,Balochistan,2976.0758,13.49,0.0004,0.0004,False
+Barkhan,2025,1.55,1.55,67.0,Balochistan,2976.0758,13.49,0.0005,0.0005,False
+Barkhan,2026,9.15,9.15,76.0,Balochistan,2976.0758,13.49,0.0031,0.0031,False
+Zhob,2021,36.35,34.95,92.0,Balochistan,16432.082,54.74,0.0022,0.0021,False
+Zhob,2022,54.74,53.94,73.0,Balochistan,16432.082,36.35,0.0033,0.0033,False
+Zhob,2023,0.0,0.0,8.0,Balochistan,16432.082,54.74,0.0,0.0,False
+Zhob,2024,0.0,0.0,0.0,Balochistan,16432.082,54.74,0.0,0.0,False
+Zhob,2025,0.0,0.0,0.0,Balochistan,16432.082,54.74,0.0,0.0,False
+Zhob,2026,0.0,0.0,0.0,Balochistan,16432.082,54.74,0.0,0.0,False
+North Waziristan,2021,40.49,40.36,87.0,Khyber Pakhtunkhwa,6198.8647,30.69,0.0065,0.0065,False
+North Waziristan,2022,30.69,29.91,71.0,Khyber Pakhtunkhwa,6198.8647,40.49,0.005,0.0048,False
+North Waziristan,2023,0.0,0.0,8.0,Khyber Pakhtunkhwa,6198.8647,40.49,0.0,0.0,False
+North Waziristan,2024,0.0,0.0,0.0,Khyber Pakhtunkhwa,6198.8647,40.49,0.0,0.0,False
+North Waziristan,2025,0.0,0.0,0.0,Khyber Pakhtunkhwa,6198.8647,40.49,0.0,0.0,False
+North Waziristan,2026,0.0,0.0,0.0,Khyber Pakhtunkhwa,6198.8647,40.49,0.0,0.0,False
+Attock,2021,5.8,2.0,72.0,Punjab,6881.951,14.44,0.0008,0.0003,False
+Attock,2022,14.44,12.7,53.0,Punjab,6881.951,5.8,0.0021,0.0018,False
+Attock,2023,0.0,0.0,8.0,Punjab,6881.951,14.44,0.0,0.0,False
+Attock,2024,0.0,0.0,0.0,Punjab,6881.951,14.44,0.0,0.0,False
+Attock,2025,0.0,0.0,0.0,Punjab,6881.951,14.44,0.0,0.0,False
+Attock,2026,0.0,0.0,0.0,Punjab,6881.951,14.44,0.0,0.0,False
+Mirpurkhas,2021,3.57,2.38,31.0,Sindh,2942.87,475.22,0.0012,0.0008,False
+Mirpurkhas,2022,475.22,291.27,29.0,Sindh,2942.87,61.62,0.1615,0.099,True
+Mirpurkhas,2023,2.67,0.35,38.0,Sindh,2942.87,475.22,0.0009,0.0001,False
+Mirpurkhas,2024,61.62,20.32,46.0,Sindh,2942.87,475.22,0.0209,0.0069,False
+Mirpurkhas,2025,5.47,1.82,42.0,Sindh,2942.87,475.22,0.0019,0.0006,False
+Mirpurkhas,2026,0.21,0.0,65.0,Sindh,2942.87,475.22,0.0001,0.0,False
+Pishin,2021,3.13,3.13,92.0,Balochistan,5001.8711,7.33,0.0006,0.0006,False
+Pishin,2022,7.33,7.33,78.0,Balochistan,5001.8711,3.13,0.0015,0.0015,False
+Pishin,2023,0.0,0.0,8.0,Balochistan,5001.8711,7.33,0.0,0.0,False
+Pishin,2024,0.0,0.0,0.0,Balochistan,5001.8711,7.33,0.0,0.0,False
+Pishin,2025,0.0,0.0,0.0,Balochistan,5001.8711,7.33,0.0,0.0,False
+Pishin,2026,0.0,0.0,0.0,Balochistan,5001.8711,7.33,0.0,0.0,False
+Thatta,2021,870.98,36.45,31.0,Sindh,15744.003,3027.34,0.0553,0.0023,False
+Thatta,2022,3027.34,457.11,24.0,Sindh,15744.003,2380.46,0.1923,0.029,False
+Thatta,2023,2380.46,8.34,37.0,Sindh,15744.003,3027.34,0.1512,0.0005,False
+Thatta,2024,927.24,21.56,48.0,Sindh,15744.003,3027.34,0.0589,0.0014,False
+Thatta,2025,577.13,71.21,45.0,Sindh,15744.003,3027.34,0.0367,0.0045,False
+Thatta,2026,371.8,7.12,55.0,Sindh,15744.003,3027.34,0.0236,0.0005,False
+Rahim Yar Khan,2021,80.21,3.14,77.0,Punjab,11754.7438,157.24,0.0068,0.0003,False
+Rahim Yar Khan,2022,107.55,12.08,44.0,Punjab,11754.7438,157.24,0.0091,0.001,False
+Rahim Yar Khan,2023,70.85,1.09,75.0,Punjab,11754.7438,157.24,0.006,0.0001,False
+Rahim Yar Khan,2024,97.69,6.63,82.0,Punjab,11754.7438,157.24,0.0083,0.0006,False
+Rahim Yar Khan,2025,157.24,21.96,68.0,Punjab,11754.7438,107.55,0.0134,0.0019,False
+Rahim Yar Khan,2026,33.05,12.24,85.0,Punjab,11754.7438,157.24,0.0028,0.001,False
+Musakhel,2021,10.11,10.04,92.0,Balochistan,4969.9401,6.85,0.002,0.002,False
+Musakhel,2022,6.85,6.85,64.0,Balochistan,4969.9401,10.11,0.0014,0.0014,False
+Musakhel,2023,0.0,0.0,8.0,Balochistan,4969.9401,10.11,0.0,0.0,False
+Musakhel,2024,0.0,0.0,0.0,Balochistan,4969.9401,10.11,0.0,0.0,False
+Musakhel,2025,0.0,0.0,0.0,Balochistan,4969.9401,10.11,0.0,0.0,False
+Musakhel,2026,0.0,0.0,0.0,Balochistan,4969.9401,10.11,0.0,0.0,False
+Khanewal,2021,12.47,3.0,59.0,Punjab,4790.3542,424.14,0.0026,0.0006,False
+Khanewal,2022,13.41,0.67,33.0,Punjab,4790.3542,424.14,0.0028,0.0001,False
+Khanewal,2023,61.95,22.14,60.0,Punjab,4790.3542,424.14,0.0129,0.0046,False
+Khanewal,2024,46.89,7.47,67.0,Punjab,4790.3542,424.14,0.0098,0.0016,False
+Khanewal,2025,424.14,302.09,65.0,Punjab,4790.3542,61.95,0.0885,0.0631,True
+Khanewal,2026,9.8,1.07,76.0,Punjab,4790.3542,424.14,0.002,0.0002,False
+Tharparkar,2021,184.17,1.97,36.0,Sindh,19191.1876,310.18,0.0096,0.0001,False
+Tharparkar,2022,310.18,2.68,24.0,Sindh,19191.1876,280.15,0.0162,0.0001,False
+Tharparkar,2023,280.15,1.69,40.0,Sindh,19191.1876,310.18,0.0146,0.0001,False
+Tharparkar,2024,127.71,2.54,42.0,Sindh,19191.1876,310.18,0.0067,0.0001,False
+Tharparkar,2025,265.57,12.13,41.0,Sindh,19191.1876,310.18,0.0138,0.0006,False
+Tharparkar,2026,41.27,25.81,49.0,Sindh,19191.1876,310.18,0.0022,0.0013,False
+Dera Ismail Khan,2021,124.87,2.89,78.0,Khyber Pakhtunkhwa,7347.1823,639.48,0.017,0.0004,False
+Dera Ismail Khan,2022,639.48,426.39,55.0,Khyber Pakhtunkhwa,7347.1823,179.62,0.087,0.058,True
+Dera Ismail Khan,2023,176.24,1.12,80.0,Khyber Pakhtunkhwa,7347.1823,639.48,0.024,0.0002,False
+Dera Ismail Khan,2024,156.89,41.24,83.0,Khyber Pakhtunkhwa,7347.1823,639.48,0.0214,0.0056,False
+Dera Ismail Khan,2025,179.62,19.76,80.0,Khyber Pakhtunkhwa,7347.1823,639.48,0.0244,0.0027,False
+Dera Ismail Khan,2026,103.24,8.3,88.0,Khyber Pakhtunkhwa,7347.1823,639.48,0.0141,0.0011,False
+Sukkur,2021,20.03,3.23,78.0,Sindh,4745.9375,496.69,0.0042,0.0007,False
+Sukkur,2022,496.69,270.93,54.0,Sindh,4745.9375,283.07,0.1047,0.0571,False
+Sukkur,2023,147.68,10.69,83.0,Sindh,4745.9375,496.69,0.0311,0.0023,False
+Sukkur,2024,213.53,13.02,81.0,Sindh,4745.9375,496.69,0.045,0.0027,False
+Sukkur,2025,283.07,95.52,68.0,Sindh,4745.9375,496.69,0.0596,0.0201,False
+Sukkur,2026,85.12,6.17,83.0,Sindh,4745.9375,496.69,0.0179,0.0013,False
+Sanghar,2021,76.5,31.87,56.0,Sindh,10468.2852,795.83,0.0073,0.003,False
+Sanghar,2022,795.83,458.3,33.0,Sindh,10468.2852,109.79,0.076,0.0438,True
+Sanghar,2023,109.79,6.33,57.0,Sindh,10468.2852,795.83,0.0105,0.0006,False
+Sanghar,2024,87.7,21.71,64.0,Sindh,10468.2852,795.83,0.0084,0.0021,False
+Sanghar,2025,16.92,4.12,64.0,Sindh,10468.2852,795.83,0.0016,0.0004,False
+Sanghar,2026,11.55,4.53,78.0,Sindh,10468.2852,795.83,0.0011,0.0004,False
+Peshawar,2021,0.64,0.64,76.0,Khyber Pakhtunkhwa,949.8789,0.64,0.0007,0.0007,False
+Peshawar,2022,0.64,0.64,56.0,Khyber Pakhtunkhwa,949.8789,0.64,0.0007,0.0007,False
+Peshawar,2023,0.51,0.51,72.0,Khyber Pakhtunkhwa,949.8789,0.64,0.0005,0.0005,False
+Peshawar,2024,0.0,0.0,72.0,Khyber Pakhtunkhwa,949.8789,0.64,0.0,0.0,False
+Peshawar,2025,0.13,0.13,64.0,Khyber Pakhtunkhwa,949.8789,0.64,0.0001,0.0001,False
+Peshawar,2026,2.38,2.38,65.0,Khyber Pakhtunkhwa,949.8789,0.64,0.0025,0.0025,False
+Lodhran,2021,0.0,0.0,58.0,Punjab,3155.627,56.6,0.0,0.0,False
+Lodhran,2022,0.07,0.07,32.0,Punjab,3155.627,56.6,0.0,0.0,False
+Lodhran,2023,14.84,14.64,58.0,Punjab,3155.627,56.6,0.0047,0.0046,False
+Lodhran,2024,0.67,0.67,74.0,Punjab,3155.627,56.6,0.0002,0.0002,False
+Lodhran,2025,56.6,56.2,57.0,Punjab,3155.627,14.84,0.0179,0.0178,True
+Lodhran,2026,0.0,0.0,72.0,Punjab,3155.627,56.6,0.0,0.0,False
+Shikarpur,2021,36.75,3.28,68.0,Sindh,2531.0783,1516.02,0.0145,0.0013,False
+Shikarpur,2022,1516.02,1012.31,42.0,Sindh,2531.0783,430.07,0.599,0.4,True
+Shikarpur,2023,104.79,5.82,69.0,Sindh,2531.0783,1516.02,0.0414,0.0023,False
+Shikarpur,2024,270.82,35.99,76.0,Sindh,2531.0783,1516.02,0.107,0.0142,False
+Shikarpur,2025,430.07,203.47,54.0,Sindh,2531.0783,1516.02,0.1699,0.0804,False
+Shikarpur,2026,99.77,12.4,79.0,Sindh,2531.0783,1516.02,0.0394,0.0049,False
+Abbottabad,2021,0.83,0.83,67.0,Khyber Pakhtunkhwa,215.5558,1.03,0.0039,0.0039,False
+Abbottabad,2022,1.03,1.03,48.0,Khyber Pakhtunkhwa,215.5558,0.83,0.0048,0.0048,False
+Abbottabad,2023,0.0,0.0,8.0,Khyber Pakhtunkhwa,215.5558,1.03,0.0,0.0,False
+Abbottabad,2024,0.0,0.0,0.0,Khyber Pakhtunkhwa,215.5558,1.03,0.0,0.0,False
+Abbottabad,2025,0.0,0.0,0.0,Khyber Pakhtunkhwa,215.5558,1.03,0.0,0.0,False
+Abbottabad,2026,0.0,0.0,0.0,Khyber Pakhtunkhwa,215.5558,1.03,0.0,0.0,False
+Kalat,2021,2.39,2.39,91.0,Balochistan,7779.8131,4.96,0.0003,0.0003,False
+Kalat,2022,4.96,4.96,67.0,Balochistan,7779.8131,2.39,0.0006,0.0006,False
+Kalat,2023,0.0,0.0,8.0,Balochistan,7779.8131,4.96,0.0,0.0,False
+Kalat,2024,0.0,0.0,0.0,Balochistan,7779.8131,4.96,0.0,0.0,False
+Kalat,2025,0.0,0.0,0.0,Balochistan,7779.8131,4.96,0.0,0.0,False
+Kalat,2026,0.0,0.0,0.0,Balochistan,7779.8131,4.96,0.0,0.0,False
+Khairpur,2021,17.69,17.21,78.0,Sindh,15388.2304,536.81,0.0011,0.0011,False
+Khairpur,2022,536.81,461.91,45.0,Sindh,15388.2304,87.8,0.0349,0.03,True
+Khairpur,2023,10.65,1.86,80.0,Sindh,15388.2304,536.81,0.0007,0.0001,False
+Khairpur,2024,52.88,6.05,74.0,Sindh,15388.2304,536.81,0.0034,0.0004,False
+Khairpur,2025,87.8,31.35,73.0,Sindh,15388.2304,536.81,0.0057,0.002,False
+Khairpur,2026,6.54,3.26,85.0,Sindh,15388.2304,536.81,0.0004,0.0002,False
+Kohat,2021,8.99,8.79,79.0,Khyber Pakhtunkhwa,2707.2166,4.4,0.0033,0.0032,False
+Kohat,2022,4.4,4.14,58.0,Khyber Pakhtunkhwa,2707.2166,8.99,0.0016,0.0015,False
+Kohat,2023,0.0,0.0,8.0,Khyber Pakhtunkhwa,2707.2166,8.99,0.0,0.0,False
+Kohat,2024,0.0,0.0,0.0,Khyber Pakhtunkhwa,2707.2166,8.99,0.0,0.0,False
+Kohat,2025,0.0,0.0,0.0,Khyber Pakhtunkhwa,2707.2166,8.99,0.0,0.0,False
+Kohat,2026,0.0,0.0,0.0,Khyber Pakhtunkhwa,2707.2166,8.99,0.0,0.0,False
+Azad Kashmir,2021,71.85,14.19,68.0,Azad Kashmir,6388.0861,63.24,0.0112,0.0022,False
+Azad Kashmir,2022,63.24,18.28,50.0,Azad Kashmir,6388.0861,71.85,0.0099,0.0029,False
+Azad Kashmir,2023,0.0,0.0,8.0,Azad Kashmir,6388.0861,71.85,0.0,0.0,False
+Azad Kashmir,2024,0.0,0.0,0.0,Azad Kashmir,6388.0861,71.85,0.0,0.0,False
+Azad Kashmir,2025,0.0,0.0,0.0,Azad Kashmir,6388.0861,71.85,0.0,0.0,False
+Azad Kashmir,2026,0.0,0.0,0.0,Azad Kashmir,6388.0861,71.85,0.0,0.0,False
+Sheikhpura,2021,51.09,13.42,58.0,Punjab,6162.2459,202.96,0.0083,0.0022,False
+Sheikhpura,2022,14.85,0.73,36.0,Punjab,6162.2459,202.96,0.0024,0.0001,False
+Sheikhpura,2023,85.17,6.49,57.0,Punjab,6162.2459,202.96,0.0138,0.0011,False
+Sheikhpura,2024,168.21,3.76,66.0,Punjab,6162.2459,202.96,0.0273,0.0006,False
+Sheikhpura,2025,202.96,39.24,52.0,Punjab,6162.2459,168.21,0.0329,0.0064,False
+Sheikhpura,2026,362.64,8.69,78.0,Punjab,6162.2459,202.96,0.0588,0.0014,False
+Faisalabad,2021,15.35,3.79,50.0,Punjab,5798.5519,28.64,0.0026,0.0007,False
+Faisalabad,2022,15.66,15.53,28.0,Punjab,5798.5519,28.64,0.0027,0.0027,False
+Faisalabad,2023,22.01,7.78,56.0,Punjab,5798.5519,28.64,0.0038,0.0013,False
+Faisalabad,2024,2.65,1.72,58.0,Punjab,5798.5519,28.64,0.0005,0.0003,False
+Faisalabad,2025,28.64,13.31,53.0,Punjab,5798.5519,22.01,0.0049,0.0023,False
+Faisalabad,2026,0.53,0.33,78.0,Punjab,5798.5519,28.64,0.0001,0.0001,False
+Narowal,2021,0.59,0.59,44.0,Punjab,2581.1649,67.08,0.0002,0.0002,False
+Narowal,2022,12.65,1.77,35.0,Punjab,2581.1649,67.08,0.0049,0.0007,False
+Narowal,2023,21.06,0.72,45.0,Punjab,2581.1649,67.08,0.0082,0.0003,False
+Narowal,2024,23.63,0.92,59.0,Punjab,2581.1649,67.08,0.0092,0.0004,False
+Narowal,2025,67.08,42.35,44.0,Punjab,2581.1649,23.63,0.026,0.0164,True
+Narowal,2026,173.4,50.06,62.0,Punjab,2581.1649,67.08,0.0672,0.0194,True
+Nawabshah,2021,4.23,1.94,66.0,Sindh,4518.6772,954.06,0.0009,0.0004,False
+Nawabshah,2022,954.06,595.76,41.0,Sindh,4518.6772,211.47,0.2111,0.1318,True
+Nawabshah,2023,53.72,1.25,66.0,Sindh,4518.6772,954.06,0.0119,0.0003,False
+Nawabshah,2024,143.2,8.47,71.0,Sindh,4518.6772,954.06,0.0317,0.0019,False
+Nawabshah,2025,211.47,13.08,67.0,Sindh,4518.6772,954.06,0.0468,0.0029,False
+Nawabshah,2026,27.25,1.32,82.0,Sindh,4518.6772,954.06,0.006,0.0003,False
+Badin,2021,215.1,9.01,25.0,Sindh,6617.6651,719.55,0.0325,0.0014,False
+Badin,2022,719.55,180.49,26.0,Sindh,6617.6651,332.84,0.1087,0.0273,True
+Badin,2023,214.6,6.76,34.0,Sindh,6617.6651,719.55,0.0324,0.001,False
+Badin,2024,259.51,33.1,44.0,Sindh,6617.6651,719.55,0.0392,0.005,False
+Badin,2025,332.84,44.07,44.0,Sindh,6617.6651,719.55,0.0503,0.0067,False
+Badin,2026,60.83,2.25,55.0,Sindh,6617.6651,719.55,0.0092,0.0003,False
+Quetta,2021,7.1,7.1,92.0,Balochistan,2363.9071,2.61,0.003,0.003,False
+Quetta,2022,2.61,2.61,74.0,Balochistan,2363.9071,7.1,0.0011,0.0011,False
+Quetta,2023,0.0,0.0,8.0,Balochistan,2363.9071,7.1,0.0,0.0,False
+Quetta,2024,0.0,0.0,0.0,Balochistan,2363.9071,7.1,0.0,0.0,False
+Quetta,2025,0.0,0.0,0.0,Balochistan,2363.9071,7.1,0.0,0.0,False
+Quetta,2026,0.0,0.0,0.0,Balochistan,2363.9071,7.1,0.0,0.0,False
+Qilla Abdullah,2021,0.07,0.07,92.0,Balochistan,5582.5989,8.96,0.0,0.0,False
+Qilla Abdullah,2022,8.96,8.96,81.0,Balochistan,5582.5989,0.07,0.0016,0.0016,False
+Qilla Abdullah,2023,0.0,0.0,8.0,Balochistan,5582.5989,8.96,0.0,0.0,False
+Qilla Abdullah,2024,0.0,0.0,0.0,Balochistan,5582.5989,8.96,0.0,0.0,False
+Qilla Abdullah,2025,0.0,0.0,0.0,Balochistan,5582.5989,8.96,0.0,0.0,False
+Qilla Abdullah,2026,0.0,0.0,0.0,Balochistan,5582.5989,8.96,0.0,0.0,False
+Karak,2021,5.78,5.78,81.0,Khyber Pakhtunkhwa,2570.8391,5.06,0.0022,0.0022,False
+Karak,2022,5.06,5.06,59.0,Khyber Pakhtunkhwa,2570.8391,5.78,0.002,0.002,False
+Karak,2023,0.0,0.0,8.0,Khyber Pakhtunkhwa,2570.8391,5.78,0.0,0.0,False
+Karak,2024,0.0,0.0,0.0,Khyber Pakhtunkhwa,2570.8391,5.78,0.0,0.0,False
+Karak,2025,0.0,0.0,0.0,Khyber Pakhtunkhwa,2570.8391,5.78,0.0,0.0,False
+Karak,2026,0.0,0.0,0.0,Khyber Pakhtunkhwa,2570.8391,5.78,0.0,0.0,False
+Bahawalnagar,2021,3.78,2.64,59.0,Punjab,9874.3399,612.88,0.0004,0.0003,False
+Bahawalnagar,2022,2.82,1.68,33.0,Punjab,9874.3399,612.88,0.0003,0.0002,False
+Bahawalnagar,2023,604.96,490.36,64.0,Punjab,9874.3399,612.88,0.0613,0.0497,False
+Bahawalnagar,2024,5.71,3.36,76.0,Punjab,9874.3399,612.88,0.0006,0.0003,False
+Bahawalnagar,2025,612.88,546.75,59.0,Punjab,9874.3399,604.96,0.0621,0.0554,False
+Bahawalnagar,2026,11.08,6.25,76.0,Punjab,9874.3399,612.88,0.0011,0.0006,False
+Vihari,2021,0.0,0.0,53.0,Punjab,3483.5072,4.91,0.0,0.0,False
+Vihari,2022,0.07,0.0,29.0,Punjab,3483.5072,4.91,0.0,0.0,False
+Vihari,2023,1.95,1.41,53.0,Punjab,3483.5072,4.91,0.0006,0.0004,False
+Vihari,2024,0.13,0.13,62.0,Punjab,3483.5072,4.91,0.0,0.0,False
+Vihari,2025,4.91,4.37,53.0,Punjab,3483.5072,1.95,0.0014,0.0013,False
+Vihari,2026,1.61,1.41,69.0,Punjab,3483.5072,4.91,0.0005,0.0004,False
+Gujranwala,2021,23.54,0.39,59.0,Punjab,3485.1009,165.09,0.0068,0.0001,False
+Gujranwala,2022,21.94,4.46,40.0,Punjab,3485.1009,165.09,0.0063,0.0013,False
+Gujranwala,2023,53.09,0.13,59.0,Punjab,3485.1009,165.09,0.0152,0.0,False
+Gujranwala,2024,165.09,1.83,71.0,Punjab,3485.1009,65.63,0.0474,0.0005,True
+Gujranwala,2025,65.63,3.79,50.0,Punjab,3485.1009,165.09,0.0188,0.0011,False
+Gujranwala,2026,201.83,9.05,75.0,Punjab,3485.1009,165.09,0.0579,0.0026,False
+Karachi,2021,15.47,1.83,44.0,Sindh,3384.7387,15.75,0.0046,0.0005,False
+Karachi,2022,15.18,0.7,25.0,Sindh,3384.7387,15.75,0.0045,0.0002,False
+Karachi,2023,15.75,0.56,29.0,Sindh,3384.7387,15.47,0.0047,0.0002,False
+Karachi,2024,14.91,0.84,39.0,Sindh,3384.7387,15.75,0.0044,0.0002,False
+Karachi,2025,1.19,0.28,37.0,Sindh,3384.7387,15.75,0.0004,0.0001,False
+Karachi,2026,1.34,0.21,48.0,Sindh,3384.7387,15.75,0.0004,0.0001,False
+Sahiwal,2021,9.99,2.8,52.0,Punjab,3068.3569,80.42,0.0033,0.0009,False
+Sahiwal,2022,0.2,0.0,24.0,Punjab,3068.3569,80.42,0.0001,0.0,False
+Sahiwal,2023,29.77,15.72,56.0,Punjab,3068.3569,80.42,0.0097,0.0051,False
+Sahiwal,2024,0.8,0.2,60.0,Punjab,3068.3569,80.42,0.0003,0.0001,False
+Sahiwal,2025,80.42,60.17,49.0,Punjab,3068.3569,29.77,0.0262,0.0196,True
+Sahiwal,2026,1.4,0.87,72.0,Punjab,3068.3569,80.42,0.0005,0.0003,False
+Jafarabad,2021,91.84,0.82,66.0,Balochistan,2648.1763,1983.22,0.0347,0.0003,False
+Jafarabad,2022,1983.22,1357.22,43.0,Balochistan,2648.1763,800.97,0.7489,0.5125,True
+Jafarabad,2023,800.97,193.92,74.0,Balochistan,2648.1763,1983.22,0.3025,0.0732,False
+Jafarabad,2024,726.39,293.61,72.0,Balochistan,2648.1763,1983.22,0.2743,0.1109,False
+Jafarabad,2025,34.33,0.27,58.0,Balochistan,2648.1763,1983.22,0.013,0.0001,False
+Jafarabad,2026,91.29,0.82,79.0,Balochistan,2648.1763,1983.22,0.0345,0.0003,False
+Khuzdar,2021,11.37,11.37,85.0,Balochistan,20366.5226,29.81,0.0006,0.0006,False
+Khuzdar,2022,29.81,26.72,57.0,Balochistan,20366.5226,11.37,0.0015,0.0013,False
+Khuzdar,2023,0.0,0.0,8.0,Balochistan,20366.5226,29.81,0.0,0.0,False
+Khuzdar,2024,0.0,0.0,0.0,Balochistan,20366.5226,29.81,0.0,0.0,False
+Khuzdar,2025,0.0,0.0,0.0,Balochistan,20366.5226,29.81,0.0,0.0,False
+Khuzdar,2026,0.0,0.0,0.0,Balochistan,20366.5226,29.81,0.0,0.0,False
+Kashmore,2021,125.98,3.75,69.0,Sindh,3010.0629,831.13,0.0419,0.0012,False
+Kashmore,2022,831.13,239.07,44.0,Sindh,3010.0629,521.47,0.2761,0.0794,False
+Kashmore,2023,216.0,4.57,73.0,Sindh,3010.0629,831.13,0.0718,0.0015,False
+Kashmore,2024,265.65,32.48,82.0,Sindh,3010.0629,831.13,0.0883,0.0108,False
+Kashmore,2025,521.47,90.82,59.0,Sindh,3010.0629,831.13,0.1732,0.0302,False
+Kashmore,2026,175.2,7.92,82.0,Sindh,3010.0629,831.13,0.0582,0.0026,False
+Jamshoro,2021,23.88,0.56,67.0,Sindh,11095.095,841.22,0.0022,0.0001,False
+Jamshoro,2022,841.22,293.79,37.0,Sindh,11095.095,345.06,0.0758,0.0265,True
+Jamshoro,2023,122.37,2.59,65.0,Sindh,11095.095,841.22,0.011,0.0002,False
+Jamshoro,2024,263.06,6.81,58.0,Sindh,11095.095,841.22,0.0237,0.0006,False
+Jamshoro,2025,345.06,6.28,64.0,Sindh,11095.095,841.22,0.0311,0.0006,False
+Jamshoro,2026,59.78,0.42,80.0,Sindh,11095.095,841.22,0.0054,0.0,False
+Hafizabad,2021,47.9,0.66,64.0,Punjab,2459.1917,196.35,0.0195,0.0003,False
+Hafizabad,2022,8.0,0.13,38.0,Punjab,2459.1917,196.35,0.0033,0.0001,False
+Hafizabad,2023,19.6,0.07,62.0,Punjab,2459.1917,196.35,0.008,0.0,False
+Hafizabad,2024,29.18,0.52,68.0,Punjab,2459.1917,196.35,0.0119,0.0002,False
+Hafizabad,2025,196.35,55.44,57.0,Punjab,2459.1917,47.9,0.0798,0.0225,True
+Hafizabad,2026,15.87,0.13,81.0,Punjab,2459.1917,196.35,0.0065,0.0001,False
+Tank,2021,0.59,0.39,79.0,Khyber Pakhtunkhwa,1738.3134,81.36,0.0003,0.0002,False
+Tank,2022,81.36,60.45,58.0,Khyber Pakhtunkhwa,1738.3134,49.82,0.0468,0.0348,False
+Tank,2023,0.13,0.13,82.0,Khyber Pakhtunkhwa,1738.3134,81.36,0.0001,0.0001,False
+Tank,2024,49.82,49.43,80.0,Khyber Pakhtunkhwa,1738.3134,81.36,0.0287,0.0284,False
+Tank,2025,6.49,6.49,80.0,Khyber Pakhtunkhwa,1738.3134,81.36,0.0037,0.0037,False
+Tank,2026,2.1,0.85,83.0,Khyber Pakhtunkhwa,1738.3134,81.36,0.0012,0.0005,False
+Orakzai,2021,8.51,7.67,77.0,Khyber Pakhtunkhwa,2314.6261,6.9,0.0037,0.0033,False
+Orakzai,2022,6.9,6.9,56.0,Khyber Pakhtunkhwa,2314.6261,8.51,0.003,0.003,False
+Orakzai,2023,0.0,0.0,8.0,Khyber Pakhtunkhwa,2314.6261,8.51,0.0,0.0,False
+Orakzai,2024,0.0,0.0,0.0,Khyber Pakhtunkhwa,2314.6261,8.51,0.0,0.0,False
+Orakzai,2025,0.0,0.0,0.0,Khyber Pakhtunkhwa,2314.6261,8.51,0.0,0.0,False
+Orakzai,2026,0.0,0.0,0.0,Khyber Pakhtunkhwa,2314.6261,8.51,0.0,0.0,False
+Jhelum,2021,29.78,9.46,62.0,Punjab,3681.0209,31.53,0.0081,0.0026,False
+Jhelum,2022,7.42,5.53,45.0,Punjab,3681.0209,31.53,0.002,0.0015,False
+Jhelum,2023,3.13,0.65,55.0,Punjab,3681.0209,31.53,0.0009,0.0002,False
+Jhelum,2024,31.53,28.49,63.0,Punjab,3681.0209,29.78,0.0086,0.0077,False
+Jhelum,2025,13.24,4.96,51.0,Punjab,3681.0209,31.53,0.0036,0.0013,False
+Jhelum,2026,15.32,4.37,71.0,Punjab,3681.0209,31.53,0.0042,0.0012,False
+Tando Muhammad Khan,2021,19.17,2.18,34.0,Sindh,1233.3011,75.75,0.0155,0.0018,False
+Tando Muhammad Khan,2022,75.75,21.42,25.0,Sindh,1233.3011,28.1,0.0614,0.0174,True
+Tando Muhammad Khan,2023,9.97,0.07,38.0,Sindh,1233.3011,75.75,0.0081,0.0001,False
+Tando Muhammad Khan,2024,9.2,1.05,52.0,Sindh,1233.3011,75.75,0.0075,0.0009,False
+Tando Muhammad Khan,2025,28.1,7.31,51.0,Sindh,1233.3011,75.75,0.0228,0.0059,False
+Tando Muhammad Khan,2026,5.83,0.7,66.0,Sindh,1233.3011,75.75,0.0047,0.0006,False
+Dera Bugti,2021,73.15,20.75,86.0,Balochistan,9287.952,105.54,0.0079,0.0022,False
+Dera Bugti,2022,105.54,25.25,58.0,Balochistan,9287.952,73.15,0.0114,0.0027,False
+Dera Bugti,2023,48.49,0.75,77.0,Balochistan,9287.952,105.54,0.0052,0.0001,False
+Dera Bugti,2024,31.59,12.92,76.0,Balochistan,9287.952,105.54,0.0034,0.0014,False
+Dera Bugti,2025,20.02,1.23,65.0,Balochistan,9287.952,105.54,0.0022,0.0001,False
+Dera Bugti,2026,18.73,1.43,82.0,Balochistan,9287.952,105.54,0.002,0.0002,False

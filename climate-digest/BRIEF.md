@@ -245,16 +245,16 @@ Lasting preferences from the user, newest first. The weekly run applies them.
 - **CHIRPS version 3 over Pakistan: use 1999 onwards only.** Before July 1998 it shows storms that did not happen
   (`projects/chirps-switch/`). Do not mix version 2 history with version 3 rain. Version 2 ends with December 2026.
 
-- **Do not mask "usually wet" fields out of a flood map.** On rice land the mask deletes real floods (94% of the one in July 2026). Compare the wet area with the district's usual size for that date
-  (`projects/recurring-water/`). Before calling a map label wrong, check the news and the single days.
+- **The "usually wet" mask on flood maps is blind on rice land in July** (it deletes 94% of the flood of July 2026), but over the whole country it beat the two other rules we tested
+  (`projects/recurring-water/`, second test on 1 January 2027). Before calling a map label wrong, check the news and the single days.
+- **Do not give advice from one flood.** The rule proposed on 27 December lost its first planned test five days later.
+- **Archived satellite layers can know the future.** Some are smoothed with later images. Test an early warning only on what was available on the day.
 
 ## Standing checks with a date
 
 - **The user tracks everything in a private Google Sheet, tab "Tracker"** (asked for on 30 December). Its address is in the stored Friday task, never in this repository. Every Friday: read the user's status and notes
   first and never overwrite them, add new rows, correct dates, and carry status changes over to `opportunities.md`.
 - **Before saying "send this", check the user's Gmail for a confirmation.** On 27 December the tracker still said to send Asia House, a month after it was sent.
-
-- **1 January 2027 issue:** carry the correction to item 4 of 25 December (rice fields and flood triggers).
 
 - **Every forecast goes into `projects/forecast-register/`** before its result is known (`python3 seal.py add`). Run `python3 seal.py check` on Fridays. Road outlook reruns (1 February,
   1 March, 1 April) and the wheat rerun (8 to 12 March) get new entries. The old ones stay.

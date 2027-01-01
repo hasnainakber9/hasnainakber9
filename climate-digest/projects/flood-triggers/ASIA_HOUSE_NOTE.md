@@ -9,7 +9,7 @@ There are two finished versions: yours of 27 November on sovereign AI models, an
 **If they ask in an interview**
 - *Is that not just 2010 and 2022?* Partly. Without them, water still covers 81%, against 61% for rain, but it picks only half of the worst years.
 - *Is the gap to rain certain?* No. It holds in 95% of redraws. That is why the fellowship adds more countries and goes down to districts.
-- *Where would it fail?* On rice land in July. We tested the usual advice, to leave out fields that are often wet, on the flood near Muridke in July 2026. It would have deleted 94% of it. Comparing the wet area with the district's usual July shows that flood clearly (877 km² on one day, at most 382 in the five years before). One flood is not proof, so districts and more floods come next ([test](../recurring-water/)).
+- *Where would it fail?* On rice land in July. We tested the usual advice, to leave out fields that are often wet, on the flood near Muridke in July 2026. It would have deleted 94% of it. Over the whole country the advice still holds up best of the three rules we tested ([both tests](../recurring-water/)). So rice land in July needs its own rule, and we do not have a proven one yet.
 - *What did you learn that surprised you?* The satellite used stopped this December. Contracts need a named replacement.
 
 **Change in step 1 of "What I will do":** Pakistan by province is done. The work is districts, then the Philippines, Bangladesh and Laos.

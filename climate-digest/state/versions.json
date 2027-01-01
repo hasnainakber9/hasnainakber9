@@ -39,7 +39,7 @@
   "gcsfs": "2026.12.0",
   "geopandas": "1.2.1",
   "h5netcdf": "1.9.0",
-  "icechunk": "2.6.0",
+  "icechunk": "2.6.1",
   "kerchunk": "0.2.10",
   "netCDF4": "1.7.6",
   "odc-stac": "0.5.3",
@@ -54,5 +54,5 @@
   "xskillscore": "0.0.29",
   "zarr": "3.5.0"
  },
- "updated": "2026-12-25"
+ "updated": "2027-01-01"
 }

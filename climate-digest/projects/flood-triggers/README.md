@@ -16,4 +16,4 @@ planting. The test is in [../paddy-water](../paddy-water/).
 
 **Known weakness, found on 27 December 2026.** This trigger would most likely not have paid for the flood near Muridke in late July 2026. Its window starts on 1 August, when most of the water was gone. An earlier start would not
 help by itself: 94% of that flood lay on fields that the "unusual water" rule leaves out in July ([test](../recurring-water/)). In August the rule still leaves out up to 27% of the cropland in Punjab's four
-main rice districts. The results for 2008 to 2025 do not change. A next version should compare the wet area of a district with its usual size.
+main rice districts. The results for 2008 to 2025 do not change. We proposed to compare the wet area of a district with its usual size. **Update, 1 January 2027:** in a second test over five years that rule did worse than the one used here. So this trigger stays as it is, and rice land in July needs its own rule.

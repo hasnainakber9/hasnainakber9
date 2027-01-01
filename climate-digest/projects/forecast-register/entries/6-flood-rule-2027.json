@@ -1,0 +1,10 @@
+{
+ "id": "flood-rule-2027",
+ "title": "Flood maps, monsoon 2027: which rule agrees best with the damage?",
+ "files": ["recurring-water/size_rule.py", "recurring-water/explore_size.py", "recurring-water/out/explore_size.json"],
+ "forecast": "The wet area above the middle value of the earlier years agrees at least as well with damaged houses as the usual mask",
+ "baseline": "the usual mask (rule B), and the plain size of the wet area (rule A)",
+ "rule": "NASA's daily flood map, 1 July to 30 September 2027, same code. For each of Punjab, Sindh, Balochistan and Khyber Pakhtunkhwa: wet area as a share of the province, rules A, B and 'above the median of 2021 to 2026'. Truth: houses damaged in 2027 from NDMA. Rank agreement over the 24 or more province-years from 2021 to 2027 that have damage data. We win if ours is at least as high as the mask's. In addition: if a flood is reported in the rice districts Sheikhupura, Gujranwala, Sialkot or Narowal in July, ours must show it on its day.",
+ "score_after": "2027-12-01",
+ "note": "Found on 1 January 2027 after the planned test had failed, so it starts as a guess. The fourth year of damage data (2026) was not used to choose it."
+}

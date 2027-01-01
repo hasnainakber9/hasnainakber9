@@ -1,8 +1,9 @@
 # A flooded rice field is not a flood
 
-> **Correction, 27 December 2026.** The finding below stands: much of the July water is planting water. **The fix we recommended was wrong.**
+> **Correction, 27 December 2026.** The finding below stands: much of the July water is planting water. **The fix we recommended has a blind spot.**
 > Leaving out fields that are often wet in July would have deleted 94% of the real flood near Muridke in late July 2026. Rice grows on low ground,
-> and floods go there too. Compare the size of the wet area with the district's usual July instead: [the test](../recurring-water/).
+> and floods go there too. **Update, 1 January 2027:** over the whole country the fix still works better than the rule we proposed in its place on 27 December.
+> Use it, but not for rice land in July: [both tests](../recurring-water/).
 
 A new paper maps how much of Pakistan's summer crop is exposed to floods
 ([Askari et al., Scientific Reports, 18 December 2026](https://doi.org/10.1038/s41598-026-64609-2)). It finds 938,951
@@ -45,7 +46,7 @@ In the two Punjab districts at the top of the list, more than half.
 
 Flood maps like this one feed insurance and relief plans. If a map counts paddies, it would point to Gujranwala almost
 every July. The [flood payout triggers](../flood-triggers/) in this repository count a cell only if it was wet in at most
-20% of the other years. That avoids paying for paddies, but it can also miss a real flood on the same fields (see the
+20% of the other years. That avoids paying for paddies, but it misses real floods on the same fields in July (see the
 correction above).
 
 **Where the money is:** nobody pays for this alone. It is evidence for the flood insurance proposal to the

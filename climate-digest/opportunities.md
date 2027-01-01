@@ -16,7 +16,7 @@ Re-check eligibility rules that need a final degree certificate or that restrict
 
 Status key: 🔎 found · ✍️ drafting · 📤 ready for you to submit · ✅ submitted · ❌ skipped/closed
 
-## Ready for you now (updated 30 Dec 2026)
+## Ready for you now (updated 1 Jan 2027)
 
 | Deadline | What | Where | You do |
 |---|---|---|---|
@@ -43,10 +43,7 @@ Every entry is finished or nearly finished and waits for you. Files and form tex
 
 | Deadline | Competition | Prize | Folder | You do |
 |---|---|---|---|---|
-| **28 Dec** (to be safe) | [Create AI Agents Championship](https://www.dubaichamberdigital.com/en/create-ai-agents), Dubai | $150,000 in each of four categories | `saaya` | Register now. Upload prototype, deck, video and report in January. Finalists travel to Dubai |
-| **31 Dec** | [Research Software Catalyst Fund](https://researchsoftwarecatalyst.fund/apply/) | up to $50,000 | `research-software-catalyst` | Check the day rate and the time, then send by 30 Dec |
-| **31 Dec** (free), 31 Jan ($5) | [CCCL Film Festival](https://www.ccclfilmfestival.com/en/submit), Asian Short Film | 50,000, 30,000, 20,000 baht | `film` | Upload the film, send the link |
-| **31 Dec** | [DH Awards](https://forms.gle/2W8m4X1kaCkVcMBE8), nominations | none, public vote | `forms` | Ten minutes |
+| **31 Jan** 23:59 PST (1 Feb, 12:59 PKT), now $5 | [CCCL Film Festival](https://www.ccclfilmfestival.com/en/submit), Asian Short Film | 50,000, 30,000, 20,000 baht | `film` | Upload the film, send the link |
 | apply now, closes 5 Feb | [ClickHouse Data for Good hackathon](https://globalhackathon.clickhouse.com/) | $5,000, 2,500, 1,500 | `forms` | Apply. Code only from 4 Jan |
 | **7 Jan** 23:45 Pacific (8 Jan, 12:45 PKT) | [Chroma Awards](https://chromaawards.com/) | $2,000, 1,000, 500 in each category | `xr-world`, `forty-one-names`, `film` | One category for each work, public links |
 | **11 Jan** 21:00 PKT | [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/) | $5,000, 3,000, 2,000 | `agentic-web` | Put two sites online, record the video |
@@ -55,7 +52,7 @@ Every entry is finished or nearly finished and waits for you. Files and form tex
 | **18 Jan** 23:59 PST, **31 Jan** | [Atlas of Design](https://atlasofdesign.org/) and [CaGIS map competition](https://cartogis.org/awards/map-competition/) | a place in the book, an award | `atlas-of-design` | Two forms, one map |
 | **24 Jan** 23:59 UTC | [Z-Axis Awards](https://www.meshy.ai/z-axis-awards), XR track | $5,000, 3,000, 1,000, seven times $300 | `xr-world` | Free account, public page, two sentences of your own |
 | **25 Jan** 17:00 Pacific | [Twilio Voice AI Hackathon](https://twilio.devpost.com) | $30,000 in all | `aman` | Twilio account, number, a filmed call |
-| **30 Jan** | [Molly Hageboeck Award](https://i4di.org/the-2027-molly-hageboeck-award-for-excellence-in-monitoring-evaluation-and-learning-mel/) for monitoring and evaluation | $3,500 | `hageboeck` | Check who may apply, then the form |
+| **22 Jan** (to be safe; the page shows 22 and 30 Jan) | [Molly Hageboeck Award](https://i4di.org/the-2027-molly-hageboeck-award-for-excellence-in-monitoring-evaluation-and-learning-mel/) for monitoring and evaluation | $3,500 | `hageboeck` | Check who may apply, then the form |
 | **31 Jan** 21:59 PKT | [UNDP and Tencent, Youth AI4SDGs](https://forms.cloud.microsoft/e/Np0Rntt5VF) | $5,000 to 10,000 | `undp-ai4sdgs` | Host the page, two-minute video, form |
 | **31 Jan** 23:59 UTC | [Global ACI poster contest](https://global-aci.org/en/contest/) | $2,000, 1,500, 500 | `aci-posters` | Three posters, links to Google Drive |
 | **31 Jan** midnight GMT (1 Feb, 05:00 PKT) | [FluxusMuseum Prize for Experimental Video](https://fluxusmuseum.org/prize27/) | 13 artists €1,500 each, one of them €5,000 more | `three-copies` | Google form with a clip under three minutes. The film stays unlisted until October 2027 |
@@ -82,7 +79,7 @@ Every entry is finished or nearly finished and waits for you. Files and form tex
 
 Ask KSBL now for a completion letter, a transcript and a letter that teaching was in English. Most of these need them.
 
-## Open (sorted by deadline). Last full check: 12 Nov 2026 · weekly scans 13, 20, 27 Nov, 4, 11, 18 and 25 Dec 2026 (all rows due by 22 Jan re-checked on official pages 25 Dec)
+## Open (sorted by deadline). Last full check: 12 Nov 2026 · weekly scans 13, 20, 27 Nov, 4, 11, 18 and 25 Dec 2026, 1 Jan 2027 (rows due by 16 Jan re-checked on official pages where they opened)
 
 | Deadline | Opportunity | Type | Funding | Eligibility notes | Fit | Status | Link |
 |---|---|---|---|---|---|---|---|
@@ -135,7 +132,6 @@ Checked on the official pages. The full list of 26 with details is in `overnight
 
 | Deadline | Opportunity | Type | Notes | Fit | Status | Link |
 |---|---|---|---|---|---|---|
-| 31 Dec 2026 | Compute Governance Career Accelerator, Cohort II | Remote course, free | Four short answers; AI-written answers strongly discouraged | 4 | 🔎 | https://computefellows.org/apply |
 | 4 Jan 2027 | AI for Good: Humanitarian Challenge (GeoSTL) | Challenge | Computing and technical help for one winner, no cash; proof of concept needed | 5 | 📤 | https://geostl.org/sostl/humanitarian/ |
 | 10 Jan 2027 AoE | MATS Summer 2027 | Funded fellowship | $6,400 a month; answers must be your own writing | 3 | 🔎 | https://www.matsprogram.org/apply |
 | 10 Jan 2027 | BlueDot Technical AI Safety course (18 Jan – 28 Feb) | Remote course, free | Opens the door to BlueDot's Project Sprint | 4 | 🔎 | https://bluedot.org/courses/technical-ai-safety |
@@ -156,7 +152,6 @@ Checked on the official pages on 25 December.
 
 | Deadline | Opportunity | Pays | Notes | Fit | Status | Link |
 |---|---|---|---|---|---|---|
-| **27 Dec 2026** | BlueDot Technical AI Safety, one-week version (4–9 Jan) | free course | Opens the door to BlueDot's Project Sprint | 4 | 🔎 | https://bluedot.org/courses/technical-ai-safety |
 | **3 Jan 2027** 23:59 PKT | **Youth Resilience Fund** (Chanan Development Association), about 15 grants | PKR 3.0–5.5 million over 12–15 months, 40% of it for the group itself | **Groups only**, registered or not: 5+ people, active for 2+ years. Young Shapers stopped in 2022, so another group must lead. The climate theme is narrow: women's needs and health in disasters, local adaptation plans, rights. No tree planting or relief | 3 | 🔎 only with a partner group | https://grants.cdapak.org/page/vVxWdjxe |
 | 8 Jan 2027 AoE (16:59 PKT on 9 Jan) | OpenAlex call: map of health research funding | $25,000 | Graduate students who stay enrolled to 31 Aug 2027, confirmed by a supervisor. Your award is pending, so ask KSBL first | 2 | 🔎 | https://blog.openalex.org/call-for-proposals-health-research-funding-landscape/ |
 | 15 Jan 2027 23:59 CET (03:59 PKT on 16 Jan) | UNCCD Land Heroes | $1,000 each for ten people | Age 18 to 32, with real work on land or drought | 2 | 🔎 | https://www.unccd.int/news-stories/notifications/call-applications-become-next-unccd-land-hero |
@@ -170,9 +165,19 @@ Climate Challenge (half the team must be from Cambridge), Al Qasimi Foundation (
 Researcher Award (Pakistan is not a member), St. Gallen (enrolled students), Metaculus Flucasting and Labor tournaments
 (bots cannot win), NDRMF risk-financing consultancy (registered firms).
 
+## Found on 1 January 2027
+
+| Deadline | Opportunity | Pays | Notes | Fit | Status | Link |
+|---|---|---|---|---|---|---|
+| No date yet, PhD starts about mid-2027 | **IAMO Halle (Germany), project TransMoP: quantitative PhD on environmental change, migration and staying** | not stated for the PhD | Announced, not advertised. Interested people were asked to send a short note and a CV (read in search excerpts only) | 5 | 📤 note in `applications/iamo-transmop-2027/` | https://www.iamo.de/en |
+| No date | **Letter to Tearfund and Global Parametrics**: they add excess rainfall cover in Pakistan, paid in part by the InsuResilience Solutions Fund | a first possible client | Our test: rain triggers cover 56% of the flood damage a perfect trigger would, satellite water 94% | 5 | 📤 letter 3 in `projects/trigger-switch/LETTERS.md` | https://insuresilience-solutions-fund.org/2026/05/19/scaling-up-humanitarian-anticipatory-financing/ |
+| **15 Jan 2027** 16:00 CET (20:00 PKT) | **SAIL Dual Degree PhD in Artificial Intelligence** (Técnico Lisbon and RPTU Kaiserslautern-Landau, four years) | up to four scholarships with stipend and fees, in a separate call in 2027 | Master's in computer science, AI, mathematics, engineering or a related field. CV, transcripts, **three reference letters**, statement of purpose. At least one supervisor in Portugal and one in Germany must agree | 4 | 🔎 needs the user's own statement | https://sail.inesc-id.pt/dual-degree/ |
+| 17 Jan 2027 23:59 BRT (07:59 PKT on 18 Jan), will not be extended | IST 2027, conference on sustainability transitions (Balneário Camboriú, Brazil, 28–30 Jun) | 13 travel packages: ticket and €1,000 (seen in search excerpts) | Tracks on farming and food, and on the Global South. Flights cost more than the grant | 3 | 🔎 | https://www.transitionsnetwork.org/ist-2027/ist-2027-call-for-abstracts/ |
+| Rolling | InsuResilience Solutions Fund, call for insurance projects | up to €2.5 million | Only for a consortium with a local partner, a risk taker and matching funds. Good to know, not for one person | 1 | 🔎 | https://insuresilience-solutions-fund.org/call-for-proposals/ |
+
 ## Watch list (deadline not yet published or not verified)
 
-- **Wikitongues fellowship** for endangered languages ($2,000 and a year of support): opens "at the end of the year", not open on 25 Dec. A good fit for Balti. https://wikitongues.org/revitalization/apply
+- **Wikitongues fellowship** for endangered languages ($2,000 and a year of support): opens "at the end of the year", still not open on 1 Jan. An undated post of theirs says that applications are on hold. A good fit for Balti. https://wikitongues.org/revitalization/apply
 - **Metaculus Market Pulse** ($7,500 a quarter, bots can win): no page for the first quarter of 2027 yet. https://www.metaculus.com/tournament/market-pulse-26q4/
 - ECMWF Code for Earth 2027: applications expected to open Feb 2027. https://codeforearth.ecmwf.int/
 - Stipendium Hungaricum 2027/28: roughly mid-Jan, unconfirmed; Pakistani applicants need an HEC nomination.
@@ -190,6 +195,9 @@ Researcher Award (Pakistan is not a member), St. Gallen (enrolled students), Met
 - Climate Change AI: no 2027 events or summer school announced (18 Dec).
 
 ## Closed / not eligible
+- Create AI Agents Championship, Dubai: registration closed on 28 Dec 2026. Anyone who registered must upload by 4 January 2027.
+- Research Software Catalyst Fund, DH Awards nominations, Compute Governance Career Accelerator (all 31 Dec 2026): deadline passed. Tell me whether you submitted.
+- BlueDot one-week course (27 Dec 2026): passed. The long version is open until 10 Jan.
 - NORC Fact Forward Awards 2027 (22 Jan 2027, USD 10,000, data journalism): the flood pages cannot be entered. [Rule 7](https://www.norc.org/content/dam/norc-org/pdf2026/fact-forward-awards-contest-rules.pdf) says work made in substantial part by an AI tool is not eligible, even if disclosed. A piece you write and draw yourself could be. Pakistan is not excluded.
 
 - EMMIR Erasmus Mundus (20 Dec 2026; checklist in `applications/emmir-2027/`): deadline passed (moved 25 Dec). Tell me whether you submitted.
